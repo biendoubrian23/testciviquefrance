@@ -404,3 +404,11 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-11-29 | corrige | timbre-naturalisation-1000-euros-senat | le Sénat a adopté l'amendement n° I-332 rect. ter le 28/11 (sort « Adopté » sur senat.fr ; compte rendu analytique : avis favorable de la rapporteure générale, défavorable du Gouvernement) : « rien n'est voté » devenu faux ; titre, `titreSeo` « Timbre naturalisation 1 000 € : le Sénat a voté », chapo, section « Qu'a voté le Sénat ? », suite de la procédure (séance jusqu'au 09/12, CMP, Constitution art. 45), FAQ ; page la plus vue du site (97 vues le 28/11, 1 523 impressions, position 3,9) | fait
 2026-11-29 | corrige | carte-sejour-vie-privee-et-familiale ; nationalite-francaise-par-declaration ; nationalite-francaise-par-mariage-2026-conditions-delai-4-ans-dossier | même fait : « rien n'est voté » remplacé par « le Sénat a voté le 28/11, ce n'est pas encore la loi » (exception d'erreur factuelle au délai de 7 jours) | fait
 2026-11-29 | experience | ddhc-declaration-droits-homme-citoyen | verdict : en partie (442 impressions, position 8,8 ; 0 clic d'appel) | fait
+2026-11-29 | publication | abolition-de-l-esclavage, timbre-naturalisation-1000-euros-senat, carte-sejour-vie-privee-et-familiale, nationalite-francaise-par-declaration, nationalite-francaise-par-mariage-2026-conditions-delai-4-ans-dossier | push accepté (9d85f03) ; les cinq en ligne, IndexNow accepté (200) | fait
+2026-11-29 | indexation | - | seo:indexation : 187 adresses indexées sur 191, 4 non indexées ; propriété ouverte sous /u/2/ | fait
+2026-11-29 | indexation | abolition-de-l-esclavage | nouvelle page du jour | demandée
+2026-11-29 | indexation | timbre-naturalisation-1000-euros-senat | retouché le 29/11, pas encore relu par Google | demandée
+2026-11-29 | indexation | carte-sejour-vie-privee-et-familiale | retouché le 29/11, pas encore relu par Google | demandée
+2026-11-29 | indexation | laicite-definition | Explorée, actuellement non indexée | demandée
+2026-11-29 | indexation | binationaux-franco-maghrebins-obligations-service-national-vote-consulaire | Explorée, actuellement non indexée | demandée
+2026-11-29 | geo | bing-webmaster-tools | session non connectée dans Chrome (renvoi vers l'accueil public) : chiffres Copilot non lus | à reconnecter (humain)
