@@ -107,6 +107,7 @@
  */
 import type { Auteur, Rubrique, ThematiqueOfficielle } from "@/contenu/rubriques";
 
+import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
 import a1EtrangerSur3NationaliteFrancaiseChiffresOfficiels2026 from "./articles/1-etranger-sur-3-nationalite-francaise-chiffres-officiels-2026";
 import a5ErreursRefusDossierPrefectureEtrangerFrance2026 from "./articles/5-erreurs-refus-dossier-prefecture-etranger-france-2026";
 import a930000DossiersBloquesPrefecture2026DroitsRecoursEtrangersFr from "./articles/930000-dossiers-bloques-prefecture-2026-droits-recours-etrangers-france";
@@ -424,6 +425,7 @@ export type Article = {
 };
 
 export const ARTICLES: readonly Article[] = [
+  abolitionDeLEsclavage,
   a1EtrangerSur3NationaliteFrancaiseChiffresOfficiels2026,
   a5ErreursRefusDossierPrefectureEtrangerFrance2026,
   a930000DossiersBloquesPrefecture2026DroitsRecoursEtrangersFr,

@@ -7,15 +7,21 @@ import type { Article } from "@/contenu/articles";
  * 25/11 (encore dans la liste des amendements restant à discuter ce jour-là).
  * Montants actuels lus le 25/11 sur Légifrance (CESEDA, L. 436-1 et L. 436-7)
  * et sur service-public (A18881, F2213).
+ * Corrigé le 29/11/2026 : le Sénat a adopté l'amendement le 28/11 (sort
+ * « Adopté » sur senat.fr ; compte rendu analytique de la séance du 28/11 :
+ * avis favorable de la rapporteure générale, avis défavorable du
+ * Gouvernement). Suite de la procédure : dossier législatif du PLF 2027
+ * (séance publique au Sénat jusqu'au 9/12) et Constitution, art. 45 et 47,
+ * lus le 29/11.
  */
 const article: Article = {
   slug: "timbre-naturalisation-1000-euros-senat",
-  titre: "Timbre de naturalisation à 1 000 € et titres de séjour doublés : ce que prévoit l'amendement examiné au Sénat",
-  titreSeo: "Timbre naturalisation 1 000 € : rien n'est voté",
-  resume: "Un amendement au Sénat propose un timbre de naturalisation à 1 000 € et des taxes de séjour doublées en 2027. Rien n'est voté : ce que cela changerait.",
-  chapo: "Un amendement déposé au Sénat le 20 novembre 2026 propose de porter le timbre de naturalisation de 255 € à ==1 000 €==. Il propose aussi de doubler les taxes des titres de séjour, à partir du 1er janvier 2027. ==Rien n'est voté== : le 25 novembre, le Sénat ne l'avait pas encore examiné. Aujourd'hui, les montants en vigueur restent ceux de mai 2026.",
+  titre: "Timbre de naturalisation à 1 000 € : le Sénat a voté l'amendement, mais rien ne change encore",
+  titreSeo: "Timbre naturalisation 1 000 € : le Sénat a voté",
+  resume: "Le Sénat a adopté le 28 novembre 2026 un timbre de naturalisation à 1 000 € et des taxes de séjour doublées. Ce n'est pas encore la loi : la suite.",
+  chapo: "Le 28 novembre 2026, le Sénat a ==adopté== un amendement qui porte le timbre de naturalisation de 255 € à ==1 000 €==. Il double aussi les taxes des titres de séjour au 1er janvier 2027. Mais ce vote ==ne change rien aujourd'hui== : la loi de finances n'est pas encore votée par tout le Parlement. Les montants de mai 2026 restent ceux qui s'appliquent.",
   publieLe: "2026-11-25",
-  modifieLe: "2026-11-25",
+  modifieLe: "2026-11-29",
   minutes: 6,
   theme: "Timbre de naturalisation et taxes de séjour : l'amendement du Sénat",
   motsCles: [
@@ -56,7 +62,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le texte fixe une entrée en vigueur au ==1er janvier 2027==. Sur la page du Sénat, l'amendement porte un avis « Favorable » de la commission des finances, le groupe de sénateurs qui prépare l'examen du budget. Cet avis n'est pas un vote.",
+      texte: "Le texte fixe une entrée en vigueur au ==1er janvier 2027==. Les auteurs l'ont présenté ainsi :",
     },
     {
       type: "citation",
@@ -69,7 +75,19 @@ const article: Article = {
     },
     {
       type: "h2",
-      texte: "Combien coûterait un titre de séjour si l'amendement était adopté ?",
+      texte: "Qu'a voté le Sénat le 28 novembre ?",
+    },
+    {
+      type: "p",
+      texte: "Le samedi 28 novembre 2026, le Sénat a examiné l'amendement pendant le débat sur le budget. Selon le [compte rendu de la séance](https://www.senat.fr/cra/s20261128/s20261128_0.html), la rapporteure générale de la commission des finances a donné un avis favorable. Le ministre a donné un avis défavorable. Le compte rendu conclut : « L'amendement n° I-332 rectifié ter est adopté et devient un article additionnel. »",
+    },
+    {
+      type: "p",
+      texte: "Un article additionnel est un nouvel article ajouté au projet de loi. Sur la [page de l'amendement](https://www.senat.fr/amendements/2026-2027/155/Amdt_I-332.html), le sort affiché est désormais « Adopté ».",
+    },
+    {
+      type: "h2",
+      texte: "Combien coûterait un titre de séjour si la mesure restait dans la loi ?",
     },
     {
       type: "p",
@@ -77,7 +95,7 @@ const article: Article = {
     },
     {
       type: "tableau",
-      entetes: ["Démarche", "Aujourd'hui (depuis le 1er mai 2026)", "Si l'amendement devenait loi"],
+      entetes: ["Démarche", "Aujourd'hui (depuis le 1er mai 2026)", "Voté par le Sénat, au 1er janvier 2027 si la loi le garde"],
       lignes: [
         ["Premier titre, tarif normal", "300 € + 50 € = **350 €**", "600 € + 100 € = **700 €**"],
         ["Premier titre, tarif minoré", "100 € + 50 € = **150 €**", "200 € + 100 € = **300 €**"],
@@ -86,7 +104,7 @@ const article: Article = {
         ["Autorisation provisoire de séjour (APS)", "**100 €**", "**200 €**"],
         ["Naturalisation (droit de timbre)", "**255 €**", "**1 000 €**"],
       ],
-      legende: "Montants actuels : CESEDA L. 436-1 et L. 436-7 (Légifrance) et service-public A18881, lus le 25/11/2026. Montants proposés : amendement n° I-332 rect. ter, lu le 25/11/2026.",
+      legende: "Montants actuels : CESEDA L. 436-1 et L. 436-7 (Légifrance) et service-public A18881, lus le 25/11/2026. Montants votés par le Sénat : amendement n° I-332 rect. ter, adopté le 28/11/2026, lu le 29/11/2026.",
     },
     {
       type: "p",
@@ -102,12 +120,16 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "==Non.== Un amendement n'est qu'une proposition. Le 25 novembre 2026, il figurait encore dans la liste des amendements que le Sénat devait discuter. Même s'il est adopté par le Sénat, il devra rester dans le texte final de la loi de finances, votée par l'Assemblée nationale et le Sénat. La loi ne s'applique qu'après sa publication au Journal officiel (le journal où l'État publie ses lois).",
+      texte: "==Non.== Le vote du Sénat est une étape, pas la loi. La mesure fait partie du projet de loi de finances pour 2027, le budget de l'État, qui n'est pas encore voté en entier. Selon le [dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html), le débat en séance continue jusqu'au 9 décembre 2026.",
+    },
+    {
+      type: "p",
+      texte: "Ensuite, la Constitution prévoit une commission mixte paritaire : 7 députés et 7 sénateurs cherchent un texte commun ([article 45](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). Ce texte peut garder la mesure, la modifier ou la retirer. S'ils ne s'accordent pas, le Gouvernement peut demander à l'Assemblée nationale de statuer en dernier. La loi ne s'applique qu'après sa publication au Journal officiel (le journal où l'État publie ses lois).",
     },
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Aujourd'hui, un premier titre de séjour coûte 350 € au tarif normal, un renouvellement 250 €, et le timbre de naturalisation 255 €. Ces montants ne changeront que si une loi publiée au Journal officiel le prévoit.",
+      texte: "Aujourd'hui, un premier titre de séjour coûte 350 € au tarif normal, un renouvellement 250 €, et le timbre de naturalisation 255 €. Le vote du Sénat du 28 novembre ne les change pas. Ils ne changeront que si la loi de finances publiée au Journal officiel garde la mesure.",
       ton: "bleu",
     },
     {
@@ -116,7 +138,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour la naturalisation, le timbre fiscal est une des pièces du dossier : il se paie au moment du dépôt ([service-public, F2213](https://www.service-public.gouv.fr/particuliers/vosdroits/F2213)). Mais l'amendement ne dit rien des demandes déjà déposées ou en cours. Personne ne peut donc dire aujourd'hui quel montant s'appliquerait à quel dossier.",
+      texte: "Pour la naturalisation, le timbre fiscal est une des pièces du dossier : il se paie au moment du dépôt ([service-public, F2213](https://www.service-public.gouv.fr/particuliers/vosdroits/F2213)). Mais le texte voté ne dit rien des demandes déjà déposées ou en cours. Personne ne peut donc dire aujourd'hui quel montant s'appliquerait à quel dossier.",
     },
     {
       type: "p",
@@ -129,7 +151,7 @@ const article: Article = {
         "Vérifiez que vous remplissez toutes les conditions avant de déposer.",
         "Passez l'examen civique et votre test de français B2 avant le dépôt.",
         "Achetez le timbre seulement sur timbres.impots.gouv.fr ou chez un buraliste agréé.",
-        "Suivez la fin du vote du budget : nous mettrons cette page à jour.",
+        "Suivez la fin du vote du budget, en décembre : nous mettrons cette page à jour.",
       ],
     },
     {
@@ -142,7 +164,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour un titre de séjour, vous ne payez pas au dépôt : vous recevez un SMS qui indique le montant quand la carte est prête (A18881). L'amendement ne précise pas ce qui se passerait pour une demande déposée avant le 1er janvier et remise après. Si la mesure est adoptée, service-public publiera les règles d'application. Le détail des montants actuels, cas par cas, est dans [notre article sur le timbre fiscal du titre de séjour](/articles/hausse-taxes-titres-sejour-mai-2026-nouveaux-tarifs-prefecture-loi-finances). Et le budget complet d'une naturalisation est dans [notre article sur son coût](/articles/cout-naturalisation-francaise-2026-budget-complet-timbre-fiscal).",
+      texte: "Pour un titre de séjour, vous ne payez pas au dépôt : vous recevez un SMS qui indique le montant quand la carte est prête (A18881). Le texte voté ne précise pas ce qui se passerait pour une demande déposée avant le 1er janvier et remise après. Si la mesure reste dans la loi, service-public publiera les règles d'application. Le détail des montants actuels, cas par cas, est dans [notre article sur le timbre fiscal du titre de séjour](/articles/hausse-taxes-titres-sejour-mai-2026-nouveaux-tarifs-prefecture-loi-finances). Et le budget complet d'une naturalisation est dans [notre article sur son coût](/articles/cout-naturalisation-francaise-2026-budget-complet-timbre-fiscal).",
     },
     {
       type: "p",
@@ -152,23 +174,45 @@ const article: Article = {
   faq: [
     {
       question: "Le timbre fiscal de naturalisation passe-t-il à 1 000 euros ?",
-      reponse: "Pas aujourd'hui. Un amendement déposé au Sénat le 20 novembre 2026 propose de passer de 255 € à 1 000 € au 1er janvier 2027. Ce n'est qu'une proposition : elle doit être adoptée, rester dans la loi de finances votée par le Parlement, puis être publiée au Journal officiel. Le montant en vigueur reste 255 €.",
+      reponse: "Pas aujourd'hui. Le Sénat a adopté le 28 novembre 2026 un amendement qui le porte de 255 € à 1 000 € au 1er janvier 2027. La mesure doit encore rester dans la loi de finances adoptée par le Parlement, puis être publiée au Journal officiel. Le montant en vigueur reste 255 €.",
     },
     {
       question: "Quel est le prix du timbre fiscal pour une naturalisation ?",
-      reponse: "Depuis le 1er mai 2026, le droit de timbre d'une demande de naturalisation est de 255 €, et de 127,50 € en Guyane, selon service-public. Il se paie au dépôt du dossier, sur timbres.impots.gouv.fr ou chez un buraliste. Un amendement au budget 2027 propose 1 000 €, mais il n'est pas adopté.",
+      reponse: "Depuis le 1er mai 2026, le droit de timbre d'une demande de naturalisation est de 255 €, et de 127,50 € en Guyane, selon service-public. Il se paie au dépôt du dossier, sur timbres.impots.gouv.fr ou chez un buraliste. Le Sénat a voté 1 000 € le 28 novembre 2026, mais la loi de finances n'est pas encore adoptée.",
     },
     {
       question: "Le prix du titre de séjour va-t-il doubler en 2027 ?",
-      reponse: "C'est ce que propose un amendement au Sénat : 700 € au lieu de 350 € pour un premier titre au tarif normal, 500 € au lieu de 250 € pour un renouvellement. Rien n'est voté. Tant qu'aucune loi n'est publiée au Journal officiel, les montants de mai 2026 restent ceux qui s'appliquent.",
+      reponse: "C'est ce qu'a voté le Sénat le 28 novembre 2026 : 700 € au lieu de 350 € pour un premier titre au tarif normal, 500 € au lieu de 250 € pour un renouvellement. Ce n'est pas encore la loi. Tant que la loi de finances n'est pas publiée au Journal officiel, les montants de mai 2026 s'appliquent.",
+    },
+    {
+      question: "Le Sénat a-t-il voté le timbre de naturalisation à 1 000 euros ?",
+      reponse: "Oui, le 28 novembre 2026, en adoptant l'amendement n° I-332 rectifié ter au projet de loi de finances pour 2027, malgré l'avis défavorable du Gouvernement. Ce vote n'est qu'une étape. Le texte doit encore passer par une commission mixte paritaire, puis être adopté et publié. Aujourd'hui, le timbre reste à 255 €.",
     },
   ],
   sources: [
     {
-      titre: "Sénat : amendement n° I-332 rect. ter au projet de loi de finances pour 2027 (20 novembre 2026)",
+      titre: "Sénat : amendement n° I-332 rect. ter au projet de loi de finances pour 2027, sort « Adopté »",
       url: "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-332.html",
       type: "officiel",
-      luLe: "2026-11-25",
+      luLe: "2026-11-29",
+    },
+    {
+      titre: "Sénat : compte rendu analytique de la séance du 28 novembre 2026 (loi de finances pour 2027)",
+      url: "https://www.senat.fr/cra/s20261128/s20261128_0.html",
+      type: "officiel",
+      luLe: "2026-11-29",
+    },
+    {
+      titre: "Sénat : dossier législatif du projet de loi de finances pour 2027 (mis à jour le 29 novembre 2026)",
+      url: "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+      type: "officiel",
+      luLe: "2026-11-29",
+    },
+    {
+      titre: "Conseil constitutionnel : texte intégral de la Constitution du 4 octobre 1958 (articles 45 et 47)",
+      url: "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      type: "juridique",
+      luLe: "2026-11-29",
     },
     {
       titre: "Légifrance : CESEDA, articles L. 436-1 à L. 436-9 (taxes des titres de séjour)",

@@ -22,7 +22,7 @@ const article: Article = {
   resume: "Les conditions de la nationalité française par mariage : 4 ou 5 ans de mariage, vie commune, niveau B2, dossier, prix de 255 € et délais.",
   chapo: "Après ==4 ans de mariage== avec une personne française, vous pouvez demander la nationalité française par déclaration, si votre vie commune n'a jamais cessé. Il faut aussi le niveau ==B2== de français, un dossier complet et un timbre de ==255 €==. Il n'y a pas d'examen civique, mais un entretien, en couple.",
   publieLe: "2026-04-06",
-  modifieLe: "2026-11-27",
+  modifieLe: "2026-11-29",
   minutes: 7,
   theme: "La nationalité française par mariage : conditions, niveau de langue, dossier, prix, entretien et délais",
   motsCles: [
@@ -128,7 +128,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Les actes étrangers doivent être traduits par un traducteur agréé, et parfois légalisés ou apostillés. Un amendement au Sénat propose de porter le droit de timbre de la naturalisation à 1 000 €. Rien n'est voté : notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
+      texte: "Les actes étrangers doivent être traduits par un traducteur agréé, et parfois légalisés ou apostillés. Le Sénat a voté le 28 novembre 2026 un amendement qui porte le droit de timbre de la naturalisation à 1 000 €. Ce n'est pas encore la loi : le budget n'est pas adopté, et notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
     },
     {
       type: "h2",

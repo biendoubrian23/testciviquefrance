@@ -384,3 +384,30 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | charte de l'environnement | 1 k à 10 k | + 900 % |
 | état de droit | 1 k à 10 k | + 900 % |
 | ve république ; 5eme république ; cinquième république | 1 k à 10 k | 0 % (sur un an : - 90 %) ; + 900 % pour « cinquième république » |
+
+## 29/11/2026
+
+**« Obtenir le volume de recherche et les prévisions »**, zone **France** seule (libellé lu sur la page des résultats), langue **toutes les langues** (bouton désactivé dans la vue des résultats, comme depuis le 02/11). Douze derniers mois : le vote du Sénat du 28/11 n'y est pas encore.
+
+| Requête | Volume mensuel | Remarque |
+|---|---|---|
+| abolition de l'esclavage | 10 k à 100 k | + 900 % sur trois mois ; porte l'article du 29/11 |
+| cérémonie naturalisation | 100 à 1 k | + 900 % sur trois mois ; déjà visée par `decret-de-naturalisation-trouver-et-apres` (section et FAQ) : pas d'article à part |
+| cérémonie de naturalisation | 100 à 1 k | |
+| cérémonie d'accueil dans la citoyenneté française | 10 à 100 | YoY - 90 % |
+| charte des droits et devoirs du citoyen français | 100 à 1 k | |
+| titre de séjour perdu | 100 à 1 k | mise à jour de `titre-sejour-perdu-vole-expire-2026-demarche` plutôt qu'un article |
+| duplicata titre de séjour prix | 10 à 100 | |
+| carte d'identité après naturalisation | 10 à 100 | |
+| après naturalisation que faire ; naturalisation 1000 euros ; timbre naturalisation 1000 euros ; taxe titre de séjour 2027 | pas de donnée | sujets trop neufs pour le Planificateur |
+
+**« Trouver de nouveaux mots clés »** (dimanche), zone **France**, langue par défaut. 10 mots de départ sur la famille vie en France : cérémonie naturalisation, recensement citoyen, carte vitale étranger, ouvrir compte bancaire étranger, permis de conduire étranger, fête nationale 14 juillet, mairie démarches, inscrire enfant école étranger, logement étranger garant, médecin traitant étranger.
+
+| Requête | Volume mensuel | Remarque |
+|---|---|---|
+| 14 juillet | 100 k à 1 M | aucune page dédiée chez nous ; saisonnier (juillet) ; symbole du référentiel |
+| recensement en ligne | 10 k à 100 k | + 900 % sur trois mois |
+| recensement citoyen | 1 k à 10 k | confirmé (déjà mesuré) |
+| fête nationale 14 juillet ; 14 juillet c'est quoi ; 14 juillet fête nationale ; fête nationale française ; le 14 juillet | 1 k à 10 k chacune | « le 14 juillet » + 900 % |
+| échange permis de conduire étranger ; echange de permis de conduire (et variantes) | 1 k à 10 k chacune | couvert par `echange-permis-conduire-etranger-…` |
+| carte d'identité en ligne | 1 k à 10 k | |

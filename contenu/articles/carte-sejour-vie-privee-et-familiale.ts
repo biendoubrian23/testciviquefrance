@@ -23,7 +23,7 @@ const article: Article = {
   resume: "Les cas qui ouvrent la carte vie privée et familiale, son prix, la démarche, et le passage à la carte pluriannuelle avec l'examen civique.",
   chapo: "La carte de séjour « vie privée et familiale » est un titre donné pour vos liens familiaux ou personnels en France. Par exemple : un mariage avec une personne française, un enfant français, une vie installée ici. Elle dure ==un an== au début et vous permet de travailler. Pour passer ensuite à une carte de ==2 ou 4 ans==, il faut en plus le niveau A2 de français et l'examen civique.",
   publieLe: "2026-11-26",
-  modifieLe: "2026-11-26",
+  modifieLe: "2026-11-29",
   minutes: 8,
   theme: "La carte de séjour vie privée et familiale : les cas prévus par la loi, le prix, la démarche et le passage à la carte pluriannuelle",
   motsCles: [
@@ -113,7 +113,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Un amendement examiné au Sénat propose de doubler ces taxes au 1er janvier 2027. ==Rien n'est voté== à ce jour : notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
+      texte: "Le Sénat a voté le 28 novembre 2026 un amendement qui double ces taxes au 1er janvier 2027. ==Ce n'est pas encore la loi== : le budget n'est pas adopté, et notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
     },
     {
       type: "h2",

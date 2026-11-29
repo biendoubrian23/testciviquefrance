@@ -25,7 +25,7 @@ const article: Article = {
   resume: "Mariage, parent de Français à 65 ans, frère ou sœur, enfant né en France : les cas de déclaration, leur prix, leurs délais, sans examen civique.",
   chapo: "La déclaration de nationalité est une autre voie que la naturalisation : si vous remplissez les conditions de la loi, l'État doit l'enregistrer. Elle existe pour quelques situations précises, comme un mariage avec une personne française ou un enfant né en France. Elle coûte ==255 €== dans les cas déposés à la préfecture, et elle ne demande ==pas d'examen civique==.",
   publieLe: "2026-11-27",
-  modifieLe: "2026-11-27",
+  modifieLe: "2026-11-29",
   minutes: 8,
   theme: "La nationalité française par déclaration : les cas prévus par le code civil, le prix, les délais et la différence avec la naturalisation par décret",
   motsCles: [
@@ -169,7 +169,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le timbre fiscal est une taxe payée en ligne ou dans un bureau de tabac équipé. Un amendement examiné au Sénat propose de porter le droit de timbre de la naturalisation à 1 000 €. ==Rien n'est voté== à ce jour : notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
+      texte: "Le timbre fiscal est une taxe payée en ligne ou dans un bureau de tabac équipé. Le Sénat a voté le 28 novembre 2026 un amendement qui porte le droit de timbre de la naturalisation à 1 000 €. ==Ce n'est pas encore la loi== : le budget n'est pas adopté, et notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
     },
     {
       type: "h2",
