@@ -92,8 +92,33 @@
  * | `++souligné++` | un soulignement, pour l'idée qui retourne la phrase |
  *
  * Ils valent dans `chapo`, `p`, `liste`, `encadre`, `citation`, `tableau`,
- * `qcm`, `cta` et les réponses de la FAQ ; pas dans les titres. Dans un
- * encadré, un retour à la ligne (`\n`) commence un nouveau paragraphe.
+ * `qcm`, `cta`, dans chaque texte des schémas (`etapes`, `frise`,
+ * `comparaison`, `chiffres`, `vraiFaux`, `appli`) et dans les réponses de la
+ * FAQ ; pas dans les titres. Dans un encadré, un retour à la ligne (`\n`)
+ * commence un nouveau paragraphe.
+ *
+ * # Les schémas (depuis le 01/12/2026)
+ *
+ * Un article explique son idée **en images** autant qu'en phrases : des
+ * blocs qui dessinent l'idée, rendus en HTML par
+ * `components/articles/CorpsArticle.tsx`, légers (aucune image à télécharger),
+ * lisibles sans JavaScript et sur un téléphone de 360 px. Chacun apparaît en
+ * douceur quand il entre à l'écran, en CSS seul (`app/globals.css`, section
+ * « Les schémas des articles »), et reste immobile si le lecteur a demandé
+ * moins de mouvement.
+ *
+ * | bloc | pour dessiner |
+ * |---|---|
+ * | `etapes` | une démarche dans l'ordre : 2 à 6 étapes numérotées, reliées par des flèches |
+ * | `frise` | des dates dans le temps : 2 à 8 jalons, `fort` pour celui qui compte |
+ * | `comparaison` | deux ou trois cas côte à côte (avant / après, oui / non, décret / déclaration) |
+ * | `chiffres` | 2 à 4 chiffres clés en grand, avec leur source |
+ * | `vraiFaux` | 1 à 4 affirmations : le lecteur répond « vrai » ou « faux », la page corrige |
+ * | `appli` | ce que Test Civique France fait pour le lecteur sur ce sujet, avec un aperçu de l'entraînement et un bouton (emplacement d'appel `appli`) |
+ *
+ * Chaque texte d'un schéma reste une **étiquette courte** : le vérificateur
+ * en compte les mots (`REGLAGES.json > mots_par_etiquette_max`) et ne les
+ * met pas dans le compte du corps, comme les cellules d'un tableau.
  *
  * # Les images
  *
@@ -322,6 +347,28 @@ export type Image = Credit & {
 export type TonEncadre = "bleu" | "vert" | "ambre" | "rouge" | "violet";
 
 /**
+ * Le ton d'une colonne de `comparaison` : la couleur de son en-tête et le
+ * signe de ses lignes (`vert` coche ✓, `rouge` croix ✕, les autres une puce).
+ */
+export type TonColonne = TonEncadre | "gris";
+
+/**
+ * L'écran dessiné dans le bloc `appli` : une question d'entraînement telle
+ * que la plateforme la montre, la bonne réponse surlignée. Une question type,
+ * fidèle au référentiel, jamais présentée comme une question de l'examen.
+ */
+export type EcranAppli = {
+  thematique: ThematiqueOfficielle;
+  question: string;
+  /** 3 choix au plus : l'écran est petit. */
+  choix: readonly string[];
+  /** L'indice de la bonne réponse dans `choix`, à partir de 0. */
+  reponse: number;
+  /** Une phrase courte, comme l'explication que la plateforme affiche après la réponse. */
+  explication?: string;
+};
+
+/**
  * Un bloc d'article, dans l'ordre où il s'affiche.
  *
  * | `type` | ce qu'il rend |
@@ -336,6 +383,12 @@ export type TonEncadre = "bleu" | "vert" | "ambre" | "rouge" | "violet";
  * | `qcm` | une question d'entraînement, sa bonne réponse et son explication, rattachée à une thématique officielle |
  * | `image` | une illustration, avec son crédit |
  * | `cta` | l'appel du milieu, à l'endroit choisi (un au plus) |
+ * | `etapes` | un schéma d'étapes numérotées, reliées par des flèches |
+ * | `frise` | une frise de dates |
+ * | `comparaison` | deux ou trois colonnes côte à côte |
+ * | `chiffres` | des chiffres clés en grand |
+ * | `vraiFaux` | un petit quiz « vrai ou faux », corrigé au clic |
+ * | `appli` | l'encadré « ce que Test Civique France fait pour vous », avec son aperçu et son bouton (un au plus) |
  */
 export type Bloc =
   | { type: "p"; texte: string }
@@ -365,7 +418,42 @@ export type Bloc =
    * (« Testez-vous sur les 40 questions types avant le jour J »). Un seul par
    * article. Le bouton mène toujours à l'inscription gratuite.
    */
-  | { type: "cta"; texte?: string; bouton?: string };
+  | { type: "cta"; texte?: string; bouton?: string }
+  /** Une démarche dans l'ordre : 2 à 6 étapes. `quand` dit le moment ou le délai (« sous 2 mois »). */
+  | { type: "etapes"; titre?: string; etapes: readonly { titre: string; texte?: string; quand?: string }[] }
+  /** Des dates dans l'ordre : 2 à 8 jalons. `fort` met en avant celui qui compte pour le lecteur. */
+  | { type: "frise"; titre?: string; dates: readonly { date: string; texte: string; fort?: boolean }[] }
+  /** Deux ou trois cas côte à côte, chacun avec ses lignes courtes. */
+  | {
+      type: "comparaison";
+      titre?: string;
+      colonnes: readonly { titre: string; ton?: TonColonne; items: readonly string[] }[];
+      legende?: string;
+    }
+  /** 2 à 4 chiffres clés. `source` (avec un lien) est obligatoire dès qu'un chiffre est une règle, un montant ou une statistique. */
+  | { type: "chiffres"; titre?: string; chiffres: readonly { valeur: string; libelle: string }[]; source?: string }
+  /** 1 à 4 affirmations sur le sujet de l'article ; le lecteur répond, la page corrige et explique. */
+  | { type: "vraiFaux"; titre?: string; affirmations: readonly { texte: string; vrai: boolean; explication: string }[] }
+  /**
+   * Ce que Test Civique France fait pour le lecteur, sur le sujet de
+   * l'article : un titre, 2 ou 3 points, un aperçu de l'entraînement
+   * (`ecran`, sinon une question type sur la devise) et un bouton vers
+   * l'inscription gratuite, mesuré à part (`cta_clic`, emplacement `appli`).
+   * Il prend la place de l'appel du milieu. Un seul par article.
+   *
+   * ⚠️ « Gratuit » ne s'écrit que pour ce qui l'est (doctrine du robot,
+   * `docs/seo/ROBOT.md`) ; aucun prix, aucune formule payante.
+   */
+  | {
+      type: "appli";
+      titre: string;
+      points: readonly string[];
+      ecran?: EcranAppli;
+      /** Le libellé du bouton ; « Essayer gratuitement » par défaut. */
+      bouton?: string;
+      /** Un lien de plus, sans inscription : le simulateur d'éligibilité ou les cours. */
+      lien?: "eligibilite" | "cours";
+    };
 
 /** Une question de la FAQ : la phrase qu'on taperait dans Google, et une réponse directe. */
 export type QuestionArticle = { question: string; reponse: string };

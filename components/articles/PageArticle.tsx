@@ -18,22 +18,30 @@ import { TexteRiche } from "./TexteRiche";
  * Les textes des appels. Vouvoiement, comme le reste du site ; aucun prix ici
  * (les prix vivent dans l'app et chez Stripe : `/tarifs`), aucune promesse de
  * résultat.
+ *
+ * ⚠️ **« Gratuit » ne se dit que de ce qui l'est** (relu dans le code le
+ * 30/11/2026) : l'inscription, sans carte bancaire ; le test de niveau qui
+ * suit l'inscription (`/onboarding/quiz`) ; les cours ; le premier niveau de
+ * chaque thème d'entraînement, avec l'explication de chaque réponse ; le
+ * simulateur d'éligibilité. Un compte gratuit n'a **pas** d'examen blanc
+ * (`lib/utils/examCredits.ts`) : jusqu'au 30/11/2026, le haut et la barre
+ * annonçaient pourtant un « examen blanc gratuit ».
  */
 const TEXTES = {
-  haut: "Vous passez bientôt l'examen civique ? Testez-vous gratuitement sur un examen blanc de 40 questions, avec la correction de chaque réponse.",
+  haut: "Vous passez bientôt l'examen civique ? Testez-vous gratuitement : le premier niveau de chaque thème d'entraînement est offert, avec l'explication de chaque réponse.",
   hautBouton: "Faire un test gratuit",
   milieu:
     "Ce que vous venez de lire peut tomber à l'examen civique. Entraînez-vous sur les cinq thématiques officielles, avec une explication pour chaque réponse.",
   milieuBouton: "M'entraîner gratuitement",
   colonneTitre: "L'examen civique, sans stress",
-  colonneTexte: "Des examens blancs de 40 questions, chronométrés et corrigés, sur les cinq thématiques officielles.",
+  colonneTexte: "Des cours et des questions corrigées sur les cinq thématiques officielles, puis des examens blancs de 40 questions, chronométrés.",
   colonneBouton: "Commencer gratuitement",
   finSurtitre: "Inscription gratuite, sans carte bancaire",
   finTitre: "Préparez l'examen civique avec Test Civique France",
   finTexte:
     "Des examens blancs en conditions réelles, des cours sur les cinq thématiques officielles et la correction de chaque réponse, pour arriver le jour J en sachant où vous en êtes.",
   finBouton: "Créer mon compte gratuit",
-  barreTexte: "Examen blanc gratuit, sans carte bancaire",
+  barreTexte: "Testez-vous gratuitement, sans carte bancaire",
   barreBouton: "Commencer",
 };
 
@@ -69,7 +77,9 @@ const TYPE_SOURCE: Record<Source["type"], string> = {
  *
  * Tous mènent à l'inscription gratuite, `/signup?c=<slug>&m=blog&e=<emplacement>`
  * (`AppelInscription`), et chacun se mesure à part (`cta_clic`,
- * `source: '<slug>-<emplacement>'`) :
+ * `source: '<slug>-<emplacement>'`). Un sixième, `appli`, est le bouton du
+ * bloc `appli` quand l'article en écrit un (il prend alors la place du milieu,
+ * `placesDesAppels`) :
  *
  * | emplacement | où | pour qui |
  * |---|---|---|
@@ -219,6 +229,7 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
             <div data-corps>
               <CorpsArticle
                 blocs={article.blocs}
+                slug={article.slug}
                 appel={(emplacement, texte, bouton) =>
                   emplacement === "haut" ? (
                     <aside className="mt-8 flex flex-col gap-4 rounded-2xl bg-primary-50 p-5 ring-1 ring-primary-100 sm:flex-row sm:items-center sm:justify-between">

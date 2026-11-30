@@ -5,8 +5,12 @@ import type { ReactNode } from "react";
 
 import { suivre } from "@/lib/mesure";
 
-/** Les cinq emplacements d'un article. Chacun se mesure à part. */
-export type EmplacementAppel = "haut" | "milieu" | "colonne" | "fin" | "barre";
+/**
+ * Les emplacements d'un article. Chacun se mesure à part. Les cinq premiers
+ * sont posés par la page ; `appli` est le bouton du bloc `appli`, quand
+ * l'article en écrit un (depuis le 01/12/2026).
+ */
+export type EmplacementAppel = "haut" | "milieu" | "colonne" | "fin" | "barre" | "appli";
 
 /** L'adresse d'un appel : l'inscription gratuite, avec la campagne de l'article. */
 export function adresseAppel(slug: string, emplacement: EmplacementAppel): string {

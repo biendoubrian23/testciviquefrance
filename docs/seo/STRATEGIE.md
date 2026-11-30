@@ -38,6 +38,8 @@ Les articles parlent de **ce qui change et de ce qu'il faut faire** pour les ét
 
 Chaque article cherche à faire essayer la formation (cinq emplacements, plus un geste naturel dans le texte), et lie la page d'éligibilité, les cours et les articles voisins.
 
+**Depuis le 01/12/2026 (demande de Brian du 30/11), le format est court et visuel, et le produit mis en avant** : 350 à 600 mots de texte courant, l'idée dessinée par au moins trois visuels (étapes, frise, comparaison, chiffres clés, vrai ou faux, question d'entraînement, tableau), une FAQ courte, et dans chaque article un bloc `appli` qui montre ce que Test Civique France fait pour le lecteur sur ce sujet, avec un aperçu de l'entraînement et un bouton vers l'inscription gratuite (emplacement mesuré `appli`). « Gratuit » ne se dit que de ce qui l'est : l'inscription sans carte bancaire, le test de niveau, les cours, le premier niveau de chaque thème, le simulateur ; jamais les examens blancs. Le pari : plus de lecteurs qui vont au bout et plus de clics d'appel, sans perdre la place que les pages neuves prennent en première page (`EXPERIENCES.md`, 01/12/2026).
+
 Les cinq grappes du premier mois :
 
 1. **Corriger l'existant** : les articles de la liste « à revérifier » (`MOTS-CLES.md`), un par jour en optimisation, sur la source officielle ;

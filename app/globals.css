@@ -680,3 +680,118 @@
 .article-html-content .table-wrapper {
   overflow-x: auto;
 }
+
+/* ------------------------------------------------------------------------
+   Les schémas des articles (blocs `etapes`, `frise`, `comparaison`,
+   `chiffres`, `vraiFaux`, `appli` : components/articles/CorpsArticle.tsx).
+
+   Une apparition douce quand le schéma entre à l'écran, liée au défilement,
+   en CSS seul : aucune ligne de JavaScript, aucune boucle infinie. Seulement
+   là où le navigateur sait lier une animation au défilement
+   (`animation-timeline: view()`), et jamais si le lecteur a demandé moins de
+   mouvement. Partout ailleurs, chaque schéma est visible d'emblée, dans son
+   état final : l'animation n'est qu'un plus.
+   ------------------------------------------------------------------------ */
+@keyframes schema-monte {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes appli-remplit {
+  from {
+    width: 0;
+  }
+}
+
+@keyframes appli-allume {
+  from {
+    background-color: #ffffff;
+    color: #374151;
+    box-shadow: 0 0 0 1px #e5e7eb;
+  }
+}
+
+@keyframes appli-coche {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes appli-penche {
+  from {
+    transform: rotate(-4deg) translateY(10px);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes vrai-faux-revele {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* La correction d'un « vrai ou faux » s'affiche après un clic : elle peut s'animer partout. */
+  .vrai-faux-reponse {
+    animation: vrai-faux-revele 0.25s ease-out both;
+  }
+
+  @supports (animation-timeline: view()) {
+    .schema-apparait {
+      animation: schema-monte linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 75%;
+    }
+
+    /* L'écran s'anime sur le défilement du téléphone entier (`--appli`), pas
+       sur celui de chaque ligne : tout s'allume quand le téléphone est en vue. */
+    .appli-telephone {
+      view-timeline-name: --appli;
+      animation: appli-penche linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 100%;
+    }
+
+    .appli-barre {
+      animation: appli-remplit linear both;
+      animation-timeline: --appli;
+      animation-range: entry 60% contain 10%;
+    }
+
+    .appli-juste {
+      animation: appli-allume linear both;
+      animation-timeline: --appli;
+      animation-range: contain 5% contain 20%;
+    }
+
+    .appli-coche {
+      animation: appli-coche linear both;
+      animation-timeline: --appli;
+      animation-range: contain 12% contain 25%;
+    }
+
+    .appli-explication {
+      animation: schema-monte linear both;
+      animation-timeline: --appli;
+      animation-range: contain 18% contain 32%;
+    }
+  }
+}

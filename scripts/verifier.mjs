@@ -186,6 +186,8 @@ for (const a of ARTICLES) {
   const places = placesDesAppels(a.blocs);
   const attendus = ['haut', 'colonne', 'fin', 'barre'];
   if (places.milieu !== null || a.blocs.some((b) => b.type === 'cta')) attendus.push('milieu');
+  // Le bloc `appli` porte son propre bouton, mesure a part (depuis le 01/12/2026).
+  if (a.blocs.some((b) => b.type === 'appli')) attendus.push('appli');
   if (places.haut === null) attendus.splice(attendus.indexOf('haut'), 1);
   // Les attributs d'un lien sortent dans l'ordre que React choisit : on lit chaque balise <a> a part.
   const liensAppel = [...html.matchAll(/<a\b[^>]*data-appel="([a-z]+)"[^>]*>/g)].map((m) => [m[1], m[0]]);

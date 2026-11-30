@@ -30,6 +30,18 @@ export function textesDuBloc(b: Bloc): string[] {
       return [b.question, ...b.choix, b.explication];
     case "cta":
       return b.texte ? [b.texte] : [];
+    case "etapes":
+      return [...(b.titre ? [b.titre] : []), ...b.etapes.flatMap((e) => [e.titre, ...(e.texte ? [e.texte] : []), ...(e.quand ? [e.quand] : [])])];
+    case "frise":
+      return [...(b.titre ? [b.titre] : []), ...b.dates.flatMap((d) => [d.date, d.texte])];
+    case "comparaison":
+      return [...(b.titre ? [b.titre] : []), ...b.colonnes.flatMap((c) => [c.titre, ...c.items]), ...(b.legende ? [b.legende] : [])];
+    case "chiffres":
+      return [...(b.titre ? [b.titre] : []), ...b.chiffres.flatMap((c) => [c.valeur, c.libelle]), ...(b.source ? [b.source] : [])];
+    case "vraiFaux":
+      return [...(b.titre ? [b.titre] : []), ...b.affirmations.flatMap((x) => [x.texte, x.explication])];
+    case "appli":
+      return [b.titre, ...b.points];
     default:
       return [b.texte];
   }
@@ -134,14 +146,16 @@ export function sommaire(blocs: readonly Bloc[]): { id: string; texte: string }[
  * - **milieu** : avant le `h2` qui tombe à la moitié des titres. Jamais avant
  *   le premier (le haut y est déjà), jamais au milieu d'une section.
  *
- * Un bloc `cta` écrit dans l'article remplace le milieu calculé. Les indices
- * rendus sont ceux du bloc **avant lequel** poser l'appel ; `null` quand il
- * n'y a pas de place.
+ * Un bloc `cta` écrit dans l'article remplace le milieu calculé, et un bloc
+ * `appli` aussi (il porte son propre bouton, mesuré comme l'emplacement
+ * `appli`) : un article court n'a pas besoin de deux appels au milieu. Les
+ * indices rendus sont ceux du bloc **avant lequel** poser l'appel ; `null`
+ * quand il n'y a pas de place.
  */
 export function placesDesAppels(blocs: readonly Bloc[]): { haut: number | null; milieu: number | null } {
   const titres = blocs.flatMap((b, i) => (b.type === "h2" ? [i] : []));
   const haut = titres[0] ?? null;
-  if (blocs.some((b) => b.type === "cta")) return { haut, milieu: null };
+  if (blocs.some((b) => b.type === "cta" || b.type === "appli")) return { haut, milieu: null };
   const rang = Math.floor(titres.length / 2);
   return { haut, milieu: rang > 0 ? titres[rang] : null };
 }

@@ -49,6 +49,28 @@
  * administratif jamais explique, tutoiement (le site vouvoie), genre presume,
  * moins de 3 liens internes ou de 3 h2, pas de FAQ, duree de lecture fausse.
  *
+ * ## Le format court et visuel (articles publies depuis `REGLAGES.json > format_court_depuis`)
+ *
+ * Demande de Brian du 30/11/2026 : des articles courts, peu de texte, l'idee
+ * expliquee par des schemas, et le produit mis en avant. Pour un article
+ * publie depuis cette date, en plus de ce qui precede (regles de forme,
+ * donc bloquantes) : le corps tient dans `mots_par_article` (350 a 600 mots
+ * de texte courant ; ni la FAQ, ni les tableaux, ni les schemas, ni les
+ * questions d'entrainement ne comptent) ; au moins `visuels_minimum` visuels
+ * de deux sortes, dont un schema (`etapes`, `frise`, `comparaison`,
+ * `chiffres`), et un visuel avant le deuxieme `h2` ; jamais plus de
+ * `paragraphes_d_affilee_max` paragraphes de suite ; aucun paragraphe de
+ * plus de `mots_par_paragraphe_max` mots ; un bloc `appli`, et un seul. Les
+ * articles plus anciens, quand ils sont retouches, gardent la fourchette
+ * `mots_par_article_avant_format_court` (sa borne basse permet une
+ * reecriture au format court).
+ *
+ * Partout : chaque texte d'un schema reste une etiquette courte
+ * (`mots_par_etiquette_max`) ; un bloc `chiffres` porte sa source ; les
+ * blocs produit (`appli`, `cta`) ne parlent ni d'abonnement ni de formule
+ * payante ; et « gratuit » ne s'ecrit jamais d'un examen blanc (il ne l'est
+ * pas pour un compte gratuit, `lib/utils/examCredits.ts`).
+ *
  * Les articles modifies depuis le dernier commit sont marques `*` : ce sont
  * ceux du jour. Les fichiers d'articles sont du TypeScript sans autre import
  * que des types : Node 24 les execute tel quel.
@@ -101,7 +123,14 @@ const REGLAGES = (() => {
 // `SEO_DOCTRINE_DEPUIS` sert aux essais du verificateur lui-meme, jamais au robot.
 const DOCTRINE_DEPUIS = process.env.SEO_DOCTRINE_DEPUIS || REGLAGES.doctrine_depuis || '2026-10-21';
 const LIENS_MIN = REGLAGES.liens_internes_minimum ?? 3;
-const [MOTS_MIN, MOTS_MAX] = REGLAGES.mots_par_article ?? [700, 1600];
+// Le format court vaut pour les articles publies depuis cette date ; les plus anciens gardent l'ancienne fourchette.
+const FORMAT_COURT_DEPUIS = process.env.SEO_FORMAT_COURT_DEPUIS || REGLAGES.format_court_depuis || '2026-12-01';
+const [MOTS_MIN, MOTS_MAX] = REGLAGES.mots_par_article ?? [350, 600];
+const [MOTS_MIN_ANCIEN, MOTS_MAX_ANCIEN] = REGLAGES.mots_par_article_avant_format_court ?? [350, 1600];
+const VISUELS_MIN = REGLAGES.visuels_minimum ?? 3;
+const MOTS_ETIQUETTE_MAX = REGLAGES.mots_par_etiquette_max ?? 30;
+const MOTS_PARAGRAPHE_MAX = REGLAGES.mots_par_paragraphe_max ?? 60;
+const PARAGRAPHES_D_AFFILEE_MAX = REGLAGES.paragraphes_d_affilee_max ?? 2;
 const MOTS_PAR_PHRASE_MAX = REGLAGES.mots_par_phrase_moyenne_max ?? 18;
 const PHRASE_LONGUE = REGLAGES.phrase_longue_mots ?? 30;
 const LISIBILITE_MIN = REGLAGES.lisibilite_min ?? 55;
@@ -167,6 +196,29 @@ const SOURCES_OFFICIELLES =
 /** Ce que l'outil photo laisse a ecrire, et qu'il ne faut jamais publier. */
 const A_ECRIRE = /<(À ÉCRIRE|A ECRIRE)>/i;
 
+/**
+ * « Gratuit » dit d'un examen blanc, ou un « essai gratuit » : faux pour un
+ * compte gratuit (aucun examen blanc sans formule ni Pack Examen,
+ * `lib/utils/examCredits.ts`), et l'essai des formules payantes n'a pas de
+ * conditions verifiees. Ce qui est gratuit, et seulement cela : l'inscription
+ * (sans carte bancaire), le test de niveau a l'inscription, les cours des
+ * cinq thematiques, le premier niveau de chaque theme d'entrainement, le
+ * simulateur d'eligibilite et les questions des articles.
+ */
+const GRATUIT_FAUX =
+  /examens?\s+blancs?\s+(?:gratuits?|offerts?)|(?:gratuit(?:e|s|es|ement)?|offerts?)\s+(?:sur\s+|avec\s+|à\s+)?(?:un|une|des|les|vos|votre|l['’]|le)?\s*examens?\s+blancs?|essai\s+gratuit|tests?\s+illimités?\s+gratuits?/i;
+
+/** Ce qu'un bloc produit (`appli`, `cta`) ne dit jamais : il montre ce que fait la plateforme, pas ce qu'elle coute. */
+const PAYWALL =
+  /\b(?:abonnements?|abonnez|premium|formules? (?:payantes?|standard|premium)|payante?s?|paiements?|tarifs?|débloqu\w*|illimité\w*|promo\w*|pack examen|offre découverte)\b/i;
+
+/** Les blocs qui dessinent : ils ne comptent pas dans le corps, et chacun de leurs textes reste court. */
+const SCHEMAS = new Set(['etapes', 'frise', 'comparaison', 'chiffres', 'vraiFaux', 'appli']);
+/** Les visuels d'un article au format court : les schemas (sauf `appli`, exige a part), les questions, les tableaux, les images. */
+const VISUELS = new Set(['etapes', 'frise', 'comparaison', 'chiffres', 'vraiFaux', 'qcm', 'tableau', 'image']);
+/** Les schemas qui expliquent l'idee par un dessin : un au moins par article au format court. */
+const DESSINS = new Set(['etapes', 'frise', 'comparaison', 'chiffres']);
+
 /** Le tutoiement, que le site n'emploie pas (il vouvoie). */
 const TUTOIEMENT = /(?<![\p{L}'’-])(?:tu|toi|ton|ta|tes|t['’](?:as|es))(?![\p{L}'’-])/iu;
 
@@ -228,7 +280,15 @@ function morceaux(a) {
     else if (b.type === 'citation') m.push([`${ou}${b.source ? ' attribuee' : ''}`, b.texte], [ou, b.source]);
     else if (b.type === 'tableau') for (const c of [...(b.entetes ?? []), ...(b.lignes ?? []).flat(), b.legende]) m.push([ou, c]);
     else if (b.type === 'qcm') m.push([ou, b.question], ...(b.choix ?? []).map((c) => [ou, c]), [ou, b.explication]);
-    else m.push([ou, b.texte]);
+    else if (b.type === 'etapes') m.push([ou, b.titre], ...(b.etapes ?? []).flatMap((e) => [[ou, e.titre], [ou, e.texte], [ou, e.quand]]));
+    else if (b.type === 'frise') m.push([ou, b.titre], ...(b.dates ?? []).flatMap((d) => [[ou, d.date], [ou, d.texte]]));
+    else if (b.type === 'comparaison') m.push([ou, b.titre], ...(b.colonnes ?? []).flatMap((c) => [[ou, c.titre], ...(c.items ?? []).map((x) => [ou, x])]), [ou, b.legende]);
+    else if (b.type === 'chiffres') m.push([ou, b.titre], ...(b.chiffres ?? []).flatMap((c) => [[ou, c.valeur], [ou, c.libelle]]), [ou, b.source]);
+    else if (b.type === 'vraiFaux') m.push([ou, b.titre], ...(b.affirmations ?? []).flatMap((x) => [[ou, x.texte], [ou, x.explication]]));
+    else if (b.type === 'appli') {
+      m.push([ou, b.titre], ...(b.points ?? []).map((p) => [ou, p]), [ou, b.bouton]);
+      if (b.ecran) m.push([`${ou} ecran`, b.ecran.question], ...(b.ecran.choix ?? []).map((c) => [`${ou} ecran`, c]), [`${ou} ecran`, b.ecran.explication]);
+    } else m.push([ou, b.texte]);
   }
   for (const [i, q] of (a.faq ?? []).entries()) m.push([`faq ${i + 1}`, q.question], [`faq ${i + 1}`, q.reponse]);
   return m.filter(([, t]) => typeof t === 'string' && t !== '');
@@ -388,6 +448,13 @@ for (const { qui, nom, fichier, source, a } of articles) {
     signe(PRIX_FORMATION, 'prix de la formation ecrit en dur', 'les prix vivent dans l app et chez Stripe : renvoyer a /tarifs');
     signe(VRAIES_QUESTIONS, 'question presentee comme officielle', "suivre le referentiel ; ne jamais ecrire « vraies questions de l'examen » ni « questions officielles »", (q, m) => doctrine(m));
     signe(A_ECRIRE, 'texte laisse a ecrire', null);
+    signe(
+      GRATUIT_FAUX,
+      '« gratuit » dit de ce qui ne l\'est pas',
+      "un compte gratuit n'a pas d'examen blanc ; gratuit = l'inscription sans carte bancaire, le test de niveau, les cours, le premier niveau de chaque theme, le simulateur (ROBOT.md, « Ce qui est gratuit »)",
+      (q, m) => doctrine(m),
+    );
+    if (/\((?:appli|cta)\)/.test(ou)) signe(PAYWALL, 'bloc produit qui parle de payer', "le bloc montre ce que fait la plateforme ; ni abonnement, ni formule, ni prix (/tarifs s'en charge)", (q, m) => doctrine(m));
     if (!euros && EUROS.test(texte)) euros = [ou, texte.match(EUROS)[0]];
     if (!/ (alt|credit)$/.test(ou)) {
       const v = texte.match(TUTOIEMENT);
@@ -404,6 +471,48 @@ for (const { qui, nom, fichier, source, a } of articles) {
     if (!Array.isArray(b.choix) || b.choix.length < 2 || !(b.reponse >= 0 && b.reponse < b.choix.length)) signaler(qui, `bloc ${i + 1} (qcm) : choix ou bonne reponse invalides`);
     if (!b.explication?.trim()) signaler(qui, `bloc ${i + 1} (qcm) : pas d'explication`);
   }
+
+  /* ---- les schemas : leur forme, et des etiquettes courtes ---- */
+  const nombre = (liste, min, max) => Array.isArray(liste) && liste.length >= min && liste.length <= max;
+  for (const [i, b] of (a.blocs ?? []).entries()) {
+    if (!SCHEMAS.has(b.type)) continue;
+    const ou = `bloc ${i + 1} (${b.type})`;
+    if (b.type === 'etapes') {
+      if (!nombre(b.etapes, 2, 6)) signaler(qui, `${ou} : 2 a 6 etapes`);
+      for (const e of b.etapes ?? []) if (!e.titre?.trim()) signaler(qui, `${ou} : une etape sans titre`);
+    } else if (b.type === 'frise') {
+      if (!nombre(b.dates, 2, 8)) signaler(qui, `${ou} : 2 a 8 dates`);
+      for (const d of b.dates ?? []) if (!d.date?.trim() || !d.texte?.trim()) signaler(qui, `${ou} : une date sans date ou sans texte`);
+    } else if (b.type === 'comparaison') {
+      if (!nombre(b.colonnes, 2, 3)) signaler(qui, `${ou} : 2 ou 3 colonnes`);
+      for (const c of b.colonnes ?? []) if (!c.titre?.trim() || !nombre(c.items, 1, 6)) signaler(qui, `${ou} : chaque colonne a un titre et 1 a 6 lignes`);
+    } else if (b.type === 'chiffres') {
+      if (!nombre(b.chiffres, 2, 4)) signaler(qui, `${ou} : 2 a 4 chiffres`);
+      if (!b.source?.trim()) forme(`${ou} sans source : un chiffre cle porte sa source, avec un lien (aucun chiffre invente)`);
+    } else if (b.type === 'vraiFaux') {
+      if (!nombre(b.affirmations, 1, 4)) signaler(qui, `${ou} : 1 a 4 affirmations`);
+      for (const x of b.affirmations ?? []) {
+        if (typeof x.vrai !== 'boolean') signaler(qui, `${ou} : « vrai » doit valoir true ou false`);
+        if (!x.explication?.trim()) signaler(qui, `${ou} : une affirmation sans explication`);
+      }
+    } else if (b.type === 'appli') {
+      if (!b.titre?.trim()) signaler(qui, `${ou} : pas de titre`);
+      if (!nombre(b.points, 1, 3)) signaler(qui, `${ou} : 1 a 3 points (2 ou 3 de preference)`);
+      if (b.lien !== undefined && !['eligibilite', 'cours'].includes(b.lien)) signaler(qui, `${ou} : lien « ${b.lien} » inconnu (eligibilite ou cours)`);
+      if (b.ecran) {
+        if (!THEMATIQUES_OFFICIELLES.includes(b.ecran.thematique)) signaler(qui, `${ou} : ecran sur la thematique « ${b.ecran.thematique} », hors des cinq thematiques officielles`);
+        if (!nombre(b.ecran.choix, 2, 3) || !(b.ecran.reponse >= 0 && b.ecran.reponse < b.ecran.choix.length)) signaler(qui, `${ou} : ecran a 2 ou 3 choix, et une bonne reponse valide`);
+      }
+    }
+    // Une etiquette, pas un paragraphe : chaque texte du schema reste court.
+    const textesSchema = textes.filter(([o]) => o === ou || o === `${ou} ecran`).map(([, x]) => x);
+    for (const x of textesSchema) {
+      const n = brut(x).split(/\s+/).filter(Boolean).length;
+      if (n > MOTS_ETIQUETTE_MAX) forme(`${ou} : un texte de ${n} mots (${MOTS_ETIQUETTE_MAX} au plus : un schema montre, il ne raconte pas) « ${brut(x).slice(0, 60)}… »`);
+    }
+  }
+  const nAppli = (a.blocs ?? []).filter((b) => b.type === 'appli').length;
+  if (nAppli > 1) forme(`${nAppli} blocs appli (un seul par article)`);
 
   /* ---- sources ---- */
   const tousLiens = textes.flatMap(([, t]) => liens(t));
@@ -497,9 +606,38 @@ for (const { qui, nom, fichier, source, a } of articles) {
   const courant = textes.filter(([ou]) => (ou === 'chapo' || ou.startsWith('bloc') || ou.startsWith('faq')) && !/ (alt|credit)$/.test(ou)).map(([, t]) => t);
   const compter = (liste) => liste.map(brut).join(' ').split(/\s+/).filter(Boolean).length;
   const mots = compter(courant);
-  // Le plafond ne vaut que pour le corps redige : ni la FAQ ni les cellules des tableaux (lecon de Cosme Check, 19/10/2026).
-  const corps = compter(textes.filter(([ou]) => (ou === 'chapo' || ou.startsWith('bloc')) && !/ (alt|credit)$/.test(ou) && !/\(tableau\)$/.test(ou)).map(([, t]) => t));
-  if (corps < MOTS_MIN || corps > MOTS_MAX) forme(`${corps} mots dans le corps, hors FAQ et tableaux (${MOTS_MIN} a ${MOTS_MAX})`);
+  // Le plafond ne vaut que pour le texte courant : ni la FAQ, ni les cellules des tableaux (lecon de Cosme Check,
+  // 19/10/2026), ni les schemas et les questions d'entrainement, qui dessinent l'idee au lieu de la raconter.
+  const HORS_CORPS = /\((?:tableau|qcm|etapes|frise|comparaison|chiffres|vraiFaux|appli)\)(?: ecran)?$/;
+  const corps = compter(textes.filter(([ou]) => (ou === 'chapo' || ou.startsWith('bloc')) && !/ (alt|credit)$/.test(ou) && !HORS_CORPS.test(ou)).map(([, t]) => t));
+  const court = (a.publieLe ?? '') >= FORMAT_COURT_DEPUIS;
+  const [motsMin, motsMax] = court ? [MOTS_MIN, MOTS_MAX] : [MOTS_MIN_ANCIEN, MOTS_MAX_ANCIEN];
+  if (corps < motsMin || corps > motsMax) {
+    forme(`${corps} mots dans le corps, hors FAQ, tableaux, schemas et questions (${motsMin} a ${motsMax}${court ? ' : format court et visuel' : ''})`);
+  }
+
+  /* ---- format court et visuel : peu de texte, l'idee dessinee, le produit en avant ---- */
+  if (court) {
+    const blocs = a.blocs ?? [];
+    const visuels = blocs.map((b, i) => [b, i]).filter(([b]) => VISUELS.has(b.type));
+    const sortes = new Set(visuels.map(([b]) => b.type));
+    if (visuels.length < VISUELS_MIN) forme(`${visuels.length} visuel(s) (${VISUELS_MIN} au moins : etapes, frise, comparaison, chiffres, vraiFaux, qcm, tableau, image)`);
+    else if (sortes.size < 2) forme(`visuels d'une seule sorte (${[...sortes].join(', ')}) : en varier deux au moins`);
+    if (!visuels.some(([b]) => DESSINS.has(b.type))) forme("aucun schema qui dessine l'idee (etapes, frise, comparaison ou chiffres)");
+    const h2s = blocs.flatMap((b, i) => (b.type === 'h2' ? [i] : []));
+    const premierVisuel = visuels[0]?.[1] ?? Infinity;
+    if (h2s.length >= 2 && premierVisuel > h2s[1]) forme('aucun visuel avant le deuxieme h2 : le lecteur doit voir un schema des la premiere section');
+    if (nAppli === 0) forme('pas de bloc appli : ce que Test Civique France fait pour le lecteur sur ce sujet (un par article)');
+    let suite = 0;
+    for (const [i, b] of blocs.entries()) {
+      suite = b.type === 'p' ? suite + 1 : 0;
+      if (suite === PARAGRAPHES_D_AFFILEE_MAX + 1) forme(`bloc ${i + 1} : ${suite} paragraphes d'affilee (${PARAGRAPHES_D_AFFILEE_MAX} au plus : une liste, un encadre ou un schema entre eux)`);
+      if (b.type === 'p') {
+        const n = brut(b.texte ?? '').split(/\s+/).filter(Boolean).length;
+        if (n > MOTS_PARAGRAPHE_MAX) forme(`bloc ${i + 1} (p) : paragraphe de ${n} mots (${MOTS_PARAGRAPHE_MAX} au plus)`);
+      }
+    }
+  }
   const minutes = Math.max(1, Math.round(mots / 200));
   if (Math.abs((a.minutes ?? 0) - minutes) > 1) forme(`minutes: ${a.minutes}, le texte en demande environ ${minutes} (mots / 200)`);
 

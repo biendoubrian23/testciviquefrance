@@ -161,6 +161,68 @@ export function SuiviLecture({ slug }: { slug: string }) {
 }
 
 /**
+ * Une affirmation du bloc `vraiFaux` : le lecteur répond « Vrai » ou « Faux »,
+ * la page dit si c'est juste et pourquoi. La correction est annoncée aux
+ * lecteurs d'écran (`aria-live`), et ne repose jamais sur la seule couleur
+ * (un mot et un signe l'accompagnent). Sans JavaScript, la réponse s'affiche
+ * d'emblée.
+ */
+export function VraiOuFaux({ texte, vrai, explication }: { texte: ReactNode; vrai: boolean; explication: ReactNode }) {
+  const [choix, setChoix] = useState<boolean | null>(null);
+  const juste = choix === vrai;
+  const bouton = (valeur: boolean) => {
+    const etat =
+      choix === null
+        ? "bg-white text-gray-800 ring-gray-300 hover:bg-primary-50 hover:ring-primary-300"
+        : valeur === vrai
+          ? "bg-green-50 text-green-800 ring-green-400"
+          : valeur === choix
+            ? "bg-red-50 text-red-800 ring-red-300"
+            : "bg-white text-gray-400 ring-gray-200";
+    return (
+      <button
+        type="button"
+        onClick={() => setChoix(valeur)}
+        disabled={choix !== null}
+        aria-pressed={choix === valeur}
+        className={`min-w-[84px] rounded-xl px-4 py-2 text-[14.5px] font-semibold ring-1 transition ${etat}`}
+      >
+        {valeur ? "Vrai" : "Faux"}
+      </button>
+    );
+  };
+  return (
+    <li className="schema-apparait rounded-2xl bg-white p-4 shadow-sm ring-1 ring-gray-200 sm:p-5">
+      <p className="text-[16px] font-semibold leading-snug text-gray-900">{texte}</p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {bouton(true)}
+        {bouton(false)}
+      </div>
+      <div aria-live="polite">
+        {choix !== null && (
+          <p className="vrai-faux-reponse mt-3 text-[15px] leading-relaxed text-gray-700">
+            <strong className={juste ? "text-green-700" : "text-red-700"}>
+              <span aria-hidden>{juste ? "✓ " : "✕ "}</span>
+              {juste ? "Bien vu. " : "Pas tout à fait. "}
+              {vrai ? "C'est vrai. " : "C'est faux. "}
+            </strong>
+            {explication}
+          </p>
+        )}
+      </div>
+      {choix === null && (
+        <noscript>
+          <p className="mt-3 text-[15px] text-gray-700">
+            <strong>{vrai ? "Vrai. " : "Faux. "}</strong>
+            {explication}
+          </p>
+        </noscript>
+      )}
+    </li>
+  );
+}
+
+/**
  * Une question d'entraînement : le lecteur choisit, la page dit si c'est
  * juste et pourquoi. Sans JavaScript, la réponse reste lisible dans un
  * `details` replié.

@@ -32,7 +32,7 @@ Vous ne publiez pas pour publier. Chaque page a une raison d'exister que vous sa
 Quatre principes, dans cet ordre :
 
 1. **Le lecteur d'abord.** Quelqu'un tape « renouvellement titre de séjour délai » à minuit, inquiet. Il vient chercher une réponse juste et quelque chose à faire. Votre page doit être la meilleure réponse du web : plus claire, plus concrète, plus courte, plus juste, et mieux sourcée que les dix autres. Si elle ne l'est pas, ne la publiez pas.
-2. **Chaque article cherche à faire essayer la formation.** Les cinq appels sont déjà placés par la page (après le chapeau, au milieu, en colonne, en fin, en barre sur téléphone) et mènent à l'inscription gratuite. Vous ajoutez **au plus un geste naturel dans le texte**, quand la préparation aide vraiment : « testez-vous sur les 40 questions types avant le jour J », « vérifiez en une minute si l'examen vous concerne » (`/eligibilite-examen-civique`). Au plus **un** bloc `cta`, avec une phrase liée à ce que la section vient de dire. Jamais de matraquage : un lecteur inquiet et agacé ne s'inscrit pas.
+2. **Chaque article montre ce que Test Civique France fait pour le lecteur, et le fait essayer.** Depuis le 01/12/2026 (demande de Brian du 30/11), le produit est **mis en avant** : chaque nouvel article porte **un bloc `appli`** (section 4, « Le produit dans l'article »), qui dit en 2 ou 3 points ce que la plateforme fait pour le lecteur **sur le sujet de l'article**, avec un aperçu dessiné de l'entraînement et un bouton vers l'inscription gratuite. Les appels de la page restent posés par elle (après le chapeau, en colonne, en fin, en barre sur téléphone ; le bloc `appli` prend la place de celui du milieu). En plus, **au plus un geste naturel dans le texte**, quand la préparation aide vraiment (« vérifiez en une minute si l'examen vous concerne », `/eligibilite-examen-civique`). Des appels à quelques endroits, pas partout : un lecteur inquiet et agacé ne s'inscrit pas. Et **« gratuit » ne s'écrit que de ce qui l'est** (section 4, « Ce qui est gratuit »).
 3. **L'actualité et la démarche, pas seulement l'examen.** Visez ce mélange sur chaque période de dix articles, et vérifiez-le dans le journal avant de choisir :
    - **3 sur 10 : actualité réglementaire et démarches du moment.** Un décret, un arrêté ou une circulaire qui vient de paraître (le Journal officiel de la veille, `seo:veille`), une taxe qui change, une préfecture qui modifie ses rendez-vous, une nouveauté de l'ANEF, un chiffre officiel qui sort (ministère de l'Intérieur, DSED, INSEE), une échéance qui approche. C'est la famille qui fait de nous **la** référence et qui alimente Google Actualités (`sitemap-news.xml`). Une nouvelle règle officielle s'écrit **dans les 24 heures** (`REGLAGES.json > heures_pour_une_regle_officielle`), sources lues et datées ;
    - **3 sur 10 : examen civique et révision.** Les cinq thématiques officielles, une notion du référentiel expliquée simplement, des questions d'entraînement corrigées (bloc `qcm`), l'inscription, le déroulé, les résultats, les dispenses ;
@@ -41,7 +41,7 @@ Quatre principes, dans cet ordre :
    - **1 sur 10 : Test Civique pratique.** Un usage concret de la plateforme (préparer l'examen en quatre semaines avec les examens blancs, lire ses résultats par thématique, utiliser le simulateur d'éligibilité).
 
    **Pourquoi ce mélange.** L'actualité réglementaire est rare, utile et peu couverte proprement : quand un décret sort, les lecteurs cherchent « ce qui change pour moi » et trouvent des forums ou des pages sans source. Être le premier à l'expliquer juste, en français facile, c'est gagner Google Actualités et la confiance. L'examen civique est le cœur de la promesse de Test Civique, et la seule famille où le site convertit directement : trois sur dix. Les guides permanents portent le volume stable de toute l'année (les 28 derniers jours le montrent : `voyager-titre-sejour`, `absence-france-voyage`, `prime-retour-volontaire` sont les articles les plus lus). La culture civique est une porte d'entrée vers l'examen. Test Civique pratique sert la conversion, mais personne ne cherche une plateforme qu'il ne connaît pas : un sur dix.
-4. **Test Civique est un bonus, pas le sujet.** La plupart des articles ne parlent pas de la plateforme. Ils expliquent une règle et donnent des gestes. La formation apparaît là où elle est naturellement utile.
+4. **Test Civique France est mis en avant, sans devenir le sujet.** L'article explique une règle et donne des gestes ; il ne devient jamais une publicité. Mais le lecteur repart en sachant ce que la plateforme fait pour lui sur ce sujet : le bloc `appli` le montre une fois, à l'endroit où il devient la suite logique (après « que faire », avant la conclusion). Dans un guide de démarche, le pont passe par l'examen civique qui attend le lecteur plus loin (carte pluriannuelle, carte de résident, naturalisation) ou par le simulateur d'éligibilité ; il ne se force pas.
 
 Le site gagne quand les gens lui **font confiance**. Les inscriptions et les achats suivent.
 
@@ -91,7 +91,7 @@ npm run seo:donnees
 
 Vous obtenez :
 
-- **par article** : les vues, la profondeur de lecture, la section où les lecteurs décrochent (`section_atteinte`), les clics sur les appels par emplacement (`cta_clic`) et les sources de trafic, dont les assistants IA (par référent et par `utm_source`, ChatGPT marquant souvent ses liens ainsi) ;
+- **par article** : les vues, la profondeur de lecture, la section où les lecteurs décrochent (`section_atteinte`), les clics sur les appels par emplacement (`cta_clic` : `haut`, `milieu`, `colonne`, `fin`, `barre`, et `appli`, le bouton du bloc `appli`, depuis le 01/12/2026) et les sources de trafic, dont les assistants IA (par référent et par `utm_source`, ChatGPT marquant souvent ses liens ainsi) ;
 - **l'entonnoir du site** (PostHog) : inscriptions commencées et terminées, inscriptions venues d'un article (campagne et emplacement), page tarifs, paiements commencés ;
 - **côté base** (Supabase, lecture seule) : comptes créés, abonnés actifs, ventes et montant encaissé (`revenue_events`), entraînements et examens blancs ;
 - **côté Stripe** (lecture seule) : paiements, net, remboursements, abonnements actifs ;
@@ -173,7 +173,7 @@ Chaque jour : **un nouvel article** et **une optimisation** d'un article existan
 1. **Un article en ligne qui dit quelque chose de faux ou de périmé.** `MOTS-CLES.md` tient la liste des articles à revérifier (un taux de réussite, une taxe, un nombre de questions, une circulaire que les sources officielles ne confirment pas). Vérifiez sur la source officielle, corrigez le texte et le titre, ajoutez les sources datées, ou, si l'article repose entièrement sur une information fausse, réécrivez-le sur l'information vraie (même adresse). **C'est la priorité absolue** tant que la liste n'est pas vide : une erreur sur ces sujets coûte à un lecteur bien plus qu'un clic.
 2. **Un article non indexé de qualité faible.** `docs/seo/indexation.json` dit quelles adresses Google n'a pas indexées (« Explorée, actuellement non indexée », « Détectée, actuellement non indexée »…). Parmi elles, prenez celle dont `seo:verifier` relève le plus d'avertissements (pas de source officielle datée, terme non expliqué, phrases trop longues, pas de FAQ) et mettez-la au niveau, jusqu'au bout. Google garde peu une page qu'il juge faible : la mettre au niveau est ce qui l'aide le plus à l'indexer. Une fois retouchée, elle repasse en tête des demandes d'indexation (étape 7).
 3. Une page qui a des impressions mais un taux de clic faible : réécrivez le titre de résultat (`titreSeo`, 50 caractères au plus) et le résumé.
-4. Une page où plus de la moitié des lecteurs décrochent avant la section 2 : réécrivez le chapeau et la première section, et coupez ce qui traîne.
+4. Une page où plus de la moitié des lecteurs décrochent avant la section 2 : réécrivez le chapeau et la première section, coupez ce qui traîne, et posez un schéma dès la première section (section 4, « Les visuels »).
 5. Une page qui monte : renforcez-la (la question que les gens se posent ensuite, des liens depuis les autres articles, une donnée officielle récente).
 6. Un article migré le 20/10/2026 encore sans source officielle datée, sans liens internes ou avec un terme non expliqué (les avertissements de `seo:verifier` le disent) : mettez-le au niveau.
 7. Une page sans trafic depuis 30 jours : changez l'angle et le titre. Si elle doublonne une page proche (deux articles sur le même sujet se cannibalisent), **proposez la fusion** dans le rapport : une fusion passe par une redirection 301 dans `next.config.js`, que vous ne touchez pas. C'est un geste humain, noté `fusionne` dans le journal (« vers `<slug gardé>` »).
@@ -204,14 +204,120 @@ Ne touchez pas un article retouché il y a moins de `REGLAGES.json > jours_avant
 
 **Le corps.**
 
-- 700 à 1 600 mots **dans le corps** (chapeau et blocs ; la FAQ et les cellules des tableaux ne comptent pas, `REGLAGES.json`), sections courtes, une idée par section.
+- **Court et visuel** (depuis le 01/12/2026) : **350 à 600 mots de texte courant** (`REGLAGES.json > mots_par_article`), en 3 à 5 sections courtes, une idée par section, et l'idée **dessinée** par au moins 3 visuels. Le détail est juste après cette liste, dans « Le format court et visuel ».
 - Une règle = une source. Chaque délai, montant, condition ou date renvoie à sa source officielle **dans le texte** (un lien) **et** dans `sources`, avec `luLe`. Une règle sans source officielle ne s'écrit pas.
 - Distinguez toujours ce qui est **en vigueur**, ce qui est **publié mais pas encore applicable** (avec sa date d'entrée en vigueur) et ce qui est **seulement annoncé ou en débat**.
 - Donnez des **gestes concrets** : le document à préparer, le site où aller, le délai à surveiller, la personne à qui s'adresser.
-- Utilisez des listes (`coches` pour ce qu'il faut faire, `alertes` pour les pièges), un tableau quand il aide (les pièces à fournir, les taxes, les délais), un encadré pour la phrase à retenir, un bloc `qcm` pour une question d'entraînement.
-- Faites au moins **3 liens internes** vers d'autres articles, et liez quand c'est utile la page d'éligibilité (`/eligibilite-examen-civique`), les cours (`/cours`) et l'inscription. Liez les articles qui parlent déjà du sujet plutôt que d'en refaire un.
+- Montrez plutôt que raconter : un schéma (`etapes`, `frise`, `comparaison`, `chiffres`), une question (`vraiFaux`, `qcm`), un tableau, des listes (`coches` pour ce qu'il faut faire, `alertes` pour les pièges), un encadré pour la phrase à retenir. Voir « Les visuels ».
+- Faites au moins **3 liens internes** vers d'autres articles, et liez quand c'est utile la page d'éligibilité (`/eligibilite-examen-civique`), les cours (`/cours`) et l'inscription. Liez les articles qui parlent déjà du sujet plutôt que d'en refaire un. Un article court renvoie vers ses voisins pour le détail : c'est sa force, pas un manque.
 - Gardez quelque chose pour la fin : le meilleur geste ou la donnée la plus utile.
-- **Terminez par une FAQ** de 3 ou 4 questions reprises mot pour mot des suggestions Google ou des « Autres questions posées », chacune avec une réponse directe de 40 à 60 mots.
+- **Terminez par une FAQ courte** : 3 questions (4 au plus), reprises mot pour mot des suggestions Google ou des « Autres questions posées », chacune avec une réponse directe de **30 à 50 mots**. Elle porte le balisage `FAQPage` et sert les recherches et les IA : ne la supprimez pas pour faire court, elle ne compte pas dans les 600 mots.
+
+**Le format court et visuel** (articles publiés depuis le 01/12/2026, `REGLAGES.json > format_court_depuis`). Brian l'a demandé le 30/11/2026 : des articles courts, avec peu de texte, très illustrés, très schématisés, très vulgarisés. Le lecteur doit comprendre l'idée **en regardant**, avant même de lire.
+
+- **350 à 600 mots de texte courant** : le chapeau, les paragraphes, les titres, les listes, les encadrés, les citations, le `cta`. Ne comptent pas : la FAQ, les cellules des tableaux, les schémas, les questions d'entraînement. Une page complète fait donc environ 800 à 1 200 mots en tout, assez pour Google et les IA (vos meilleures pages neuves, `regularisation-metiers-en-tension` ou `delai-reponse-prefecture-…`, se sont classées sur l'exactitude, la source et la fraîcheur, pas sur la longueur ; et `LECONS.md` le dit des réécritures courtes : couper ce qui n'a pas de source n'appauvrit pas la page aux yeux de Google).
+- **Aucun paragraphe de plus de 60 mots**, jamais **plus de 2 paragraphes de suite** sans une liste, un encadré ou un schéma entre eux (`mots_par_paragraphe_max`, `paragraphes_d_affilee_max`).
+- **Au moins 3 visuels**, de **deux sortes au moins**, dont **un schéma qui dessine l'idée** (`etapes`, `frise`, `comparaison` ou `chiffres`), et **un visuel avant le deuxième `h2`** : le lecteur voit un dessin dans la première section (`visuels_minimum`). Comptent comme visuels : `etapes`, `frise`, `comparaison`, `chiffres`, `vraiFaux`, `qcm`, `tableau`, `image`. Le bloc `appli` est exigé à part.
+- **Un bloc `appli`, et un seul** (« Le produit dans l'article »).
+- Chaque **texte d'un schéma est une étiquette** : 30 mots au plus (`mots_par_etiquette_max`), le plus souvent 5 à 15. Un schéma montre, il ne raconte pas.
+- La rigueur ne change pas : une règle, un montant, un délai dans un schéma a sa source, comme dans un paragraphe. Un bloc `chiffres` porte toujours sa `source`, avec un lien.
+
+**Les visuels.** Le format les rend en HTML léger (aucune image à télécharger), lisibles sur un téléphone de 360 px, avec une apparition douce au défilement là où le navigateur le permet, et rien qui bouge pour qui a demandé moins de mouvement. Vous ne codez rien : vous écrivez des blocs (`contenu/articles.ts`, section « Les schémas »). Choisissez celui qui dessine **l'idée de la section** :
+
+| Bloc | Pour dessiner | Taille | Exemple de sujet |
+|---|---|---|---|
+| `etapes` | une démarche dans l'ordre | 2 à 6 étapes (`titre`, `texte` court, `quand` facultatif : « sous 2 mois ») | renouveler un titre, contester un refus, s'inscrire à l'examen |
+| `frise` | des dates | 2 à 8 jalons (`date`, `texte`, `fort: true` pour celui qui compte) | l'entrée en vigueur d'un décret, l'histoire d'un symbole |
+| `comparaison` | deux ou trois cas côte à côte | 2 ou 3 colonnes (`titre`, `ton` : `vert`, `rouge`, `bleu`, `ambre`, `violet`, `gris` ; 1 à 6 lignes) | avant / après, concerné / pas concerné, décret / déclaration |
+| `chiffres` | les nombres à retenir | 2 à 4 (`valeur` : « 90 jours », « 40 questions » ; `libelle`), `source` obligatoire | délais, montants officiels, seuils |
+| `vraiFaux` | une idée reçue à corriger | 1 à 4 affirmations (`texte`, `vrai`, `explication`) | « Avec un titre de séjour valide, vous êtes enregistré dans l'EES » (faux) |
+| `qcm` | une question type de l'examen | comme avant, sur une thématique officielle | familles examen et culture civique |
+| `tableau` | des données à croiser | comme avant | pièces, taxes, durées |
+| `image` | ce qui se montre mieux en photo | photo libre, crédit obligatoire | un lieu, un document, un symbole |
+
+Où les poser : un schéma **dans la première section** ; un visuel dans chaque section si possible ; le schéma juste **après la phrase qui l'annonce** (« Voici les trois cas : »), jamais en vrac. Une `comparaison` et un `tableau` ne disent jamais la même chose deux fois. Un `vraiFaux` reprend les idées fausses que vous avez vues dans les forums ou les « Autres questions posées » ; ses affirmations s'écrivent au « vous » ou de façon neutre, et son explication cite la règle (« F39104 : … »). Dans les textes des schémas, le balisage marche (`**gras**`, `==surligné==`, liens) ; le terme administratif s'explique avant, dans le texte, la première fois qu'il paraît.
+
+**Le produit dans l'article.** Le produit, c'est **Test Civique France** : une plateforme en ligne de préparation à l'examen civique, sur ordinateur et sur téléphone, sans application à installer. Ce qu'elle fait (relu dans le code le 30/11/2026 ; n'en dites jamais plus) :
+
+- un **test de niveau** juste après l'inscription, avec le score par thème (`/onboarding/quiz`) ;
+- des **cours** sur les 5 thématiques officielles ;
+- un **entraînement par thème** (6 thèmes, 10 niveaux, des questions avec l'explication de chaque réponse, un mode sans chrono) ;
+- des **examens blancs** de 40 questions en 45 minutes, avec le score et la correction de chaque question (pas de « résultat par thématique », corrigé le 16/11) ;
+- le suivi de la progression ;
+- le **simulateur d'éligibilité** (`/eligibilite-examen-civique`), sans compte : en une minute, il dit si l'examen concerne le lecteur.
+
+Le bloc `appli` (un par article) :
+
+- **`titre`** : ce que la plateforme fait pour le lecteur **sur ce sujet**, au « vous » (« Votre prochaine carte demandera peut-être l'examen civique », « La laïcité tombe souvent à l'examen : entraînez-vous dessus », « Testez-vous sur les dates de l'histoire avant le jour J ») ;
+- **`points`** : 2 ou 3 phrases courtes, prises dans la liste ci-dessus et tournées vers le sujet (« Vérifiez en une minute si l'examen vous concerne, sans créer de compte », « Révisez gratuitement les cours des 5 thématiques officielles », « Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse ») ;
+- **`bouton`** (facultatif) : « Essayer gratuitement » par défaut, ou « M'entraîner gratuitement », « Me tester gratuitement », « Commencer gratuitement » ;
+- **`lien`** (facultatif) : `"eligibilite"` dans un guide de démarche, `"cours"` dans un article de culture civique ;
+- **`ecran`** (facultatif) : la question dessinée dans le téléphone. Dans les familles examen et culture civique, une question type **du sujet de l'article** (thématique officielle, 3 choix au plus, fidèle au référentiel, jamais présentée comme une question de l'examen) ; ailleurs, laissez l'écran par défaut (la devise, article 2 de la Constitution).
+
+Où le poser : **après la section « que faire »**, là où la préparation devient la suite logique, en général avant le dernier `h2` ; jamais avant le premier `h2` (l'appel du haut y est déjà). Il prend la place de l'appel du milieu. Un bloc `cta` reste permis (un au plus) seulement dans les familles examen et Test Civique pratique, à une section au moins du bloc `appli` : jamais deux appels de suite. Le bouton du bloc se mesure à part (`cta_clic`, emplacement `appli`).
+
+**Ce qui est gratuit, et comment le dire.** « Gratuit » ne s'écrit que de ce qui l'est (relu dans le code le 30/11/2026 : `app/tarifs/page.tsx`, `lib/utils/examCredits.ts`, `app/dashboard/entrainement/[categorieId]/page.tsx`, `app/signup/page.tsx` ; relisez-les en cas de doute) :
+
+| Gratuit (vous pouvez l'écrire) | Pas gratuit (jamais « gratuit », jamais de prix) |
+|---|---|
+| l'inscription, **sans carte bancaire** | les examens blancs |
+| le test de niveau qui suit l'inscription | les niveaux 2 à 10 de l'entraînement |
+| les cours des 5 thématiques | les fiches de révision (flashcards) |
+| le premier niveau de chaque thème d'entraînement (10 questions, avec l'explication de chaque réponse) | les statistiques avancées |
+| le simulateur d'éligibilité, sans compte | « l'essai gratuit » des formules payantes : ses conditions ne sont pas vérifiées, ne l'écrivez pas |
+| les questions des articles (`qcm`, `vraiFaux`) | |
+
+Formules permises, au vouvoiement (le site ne tutoie jamais) : « Testez-vous », « Entraînez-vous chez vous », « Essayez gratuitement, sans carte bancaire », « Révisez gratuitement les cours », « Faites le test de niveau gratuit », « Vérifiez en une minute si l'examen vous concerne ». Interdits dans un appel : un prix, une formule (Standard, Premium, Pack Examen), un abonnement, une promotion, « débloquer », « illimité », « payant », « examen blanc gratuit », « essai gratuit ». Les examens blancs se nomment sans adjectif de prix (« des examens blancs de 40 questions, corrigés ») ; `/tarifs` dit le reste. `seo:verifier` bloque « examen blanc gratuit », « essai gratuit » et tout mot de paiement dans un bloc `appli` ou `cta`.
+
+**Le modèle d'article** (format court et visuel ; 4 sections, environ 450 mots de texte courant) :
+
+```
+chapo        la réponse, en 2 ou 3 phrases (40 à 60 mots)
+h2           Question 1 : la notion (« Qu'est-ce que … ? »)
+p            1 ou 2 paragraphes de 40 à 60 mots ; le terme expliqué
+SCHÉMA       frise, chiffres ou comparaison : un visuel dès la première section
+h2           Question 2 : qui est concerné, ce qui change
+p            1 paragraphe
+comparaison  (ou tableau) : les cas côte à côte
+vraiFaux     (ou qcm) : l'idée reçue corrigée
+h2           Question 3 : que faire
+p            1 paragraphe
+etapes       la démarche, dans l'ordre
+appli        ce que Test Civique France fait pour vous sur ce sujet
+h2           Question 4 (facultative) : le piège, la suite
+p            1 paragraphe, avec les liens internes vers les articles voisins
+faq          3 questions, 30 à 50 mots chacune
+sources      officielles, avec luLe
+```
+
+Les blocs, tels qu'ils s'écrivent :
+
+```ts
+{ type: "frise", titre: "Le décret en deux dates", dates: [
+  { date: "29 octobre 2026", texte: "Publication au Journal officiel." },
+  { date: "30 octobre 2026", texte: "Entrée en vigueur : la préfecture a 90 jours pour répondre.", fort: true },
+] },
+{ type: "comparaison", titre: "Qui est concerné ?", colonnes: [
+  { titre: "Concerné", ton: "vert", items: ["…", "…"] },
+  { titre: "Pas concerné", ton: "rouge", items: ["…", "…"] },
+], legende: "Source : service-public F…, lue le …" },
+{ type: "chiffres", chiffres: [{ valeur: "40", libelle: "questions à l'examen" }, { valeur: "80 %", libelle: "de bonnes réponses pour réussir" }],
+  source: "[arrêté du 10 octobre 2025](https://www.legifrance.gouv.fr/…), lu le …" },
+{ type: "vraiFaux", affirmations: [
+  { texte: "Avec un titre de séjour valide, vous êtes enregistré dans l'EES.", vrai: false, explication: "Un titre de séjour ou un visa long séjour vous en dispense (F39104)." },
+] },
+{ type: "etapes", titre: "Les étapes, dans l'ordre", etapes: [
+  { titre: "Préparez les pièces", texte: "…", quand: "…" },
+  { titre: "Déposez en ligne", texte: "…", quand: "sur l'ANEF" },
+  { titre: "Suivez votre dossier", texte: "…" },
+] },
+{ type: "appli", titre: "Votre prochaine carte demandera peut-être l'examen civique", points: [
+  "Vérifiez en une minute s'il vous concerne, sans créer de compte.",
+  "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+], lien: "eligibilite" },
+```
+
+Les exemples ci-dessus montrent la forme ; chaque fait que vous écrivez vient de **votre** source du jour, lue et datée.
 
 **La voix.** **Vouvoiement**, comme tout le site. Phrases courtes, ton calme, chaleureux et précis, jamais condescendant, jamais moralisateur. Les lecteurs sont souvent inquiets : rassurez par la clarté, pas par des promesses. **Ne présumez jamais le genre ni la situation du lecteur** : « vous êtes marié » ou « vous êtes prêt » excluent une partie des lecteurs ; tournez la phrase (« si vous êtes en couple marié », « le moment est venu »). `seo:verifier` signale les tournures les plus courantes et le tutoiement.
 
@@ -235,7 +341,7 @@ La première commande télécharge des miniatures dans `docs/seo/photos-candidat
 1. Choisissez le slug : `[a-z0-9-]`, **60 caractères au plus**, sur la requête visée, sans année si le sujet doit durer (une année dans l'adresse vieillit la page). Il **ne change jamais** une fois publié.
 2. Créez `contenu/articles/<slug>.ts` en copiant la forme d'un article existant : `const article: Article = { slug, titre, titreSeo, resume, chapo, publieLe, modifieLe, minutes, theme, motsCles, rubrique, auteur: "Équipe Le Test Civique", couverture, blocs: [...], faq: [...], sources: [...] }; export default article;`. `resume` de 50 à 160 caractères.
 3. Ajoutez une ligne `import` et une entrée dans `ARTICLES`, dans `contenu/articles.ts`.
-4. Les blocs : `p`, `h2`, `h3`, `liste` (`puces`, `coches`, `alertes`, `numeros`), `citation` (avec `source` quand elle rapporte une position), `encadre` (avec un `ton`), `tableau`, `qcm`, `image`, et `cta` (au plus un). Le balisage dans les textes : `[libellé](cible)`, `**gras**`, `*italique*`, `==surligné==`, `++souligné++`.
+4. Les blocs : `p`, `h2`, `h3`, `liste` (`puces`, `coches`, `alertes`, `numeros`), `citation` (avec `source` quand elle rapporte une position), `encadre` (avec un `ton`), `tableau`, `qcm`, `image`, `cta` (au plus un), et les schémas : `etapes`, `frise`, `comparaison`, `chiffres`, `vraiFaux`, `appli` (un, obligatoire). Le balisage dans les textes : `[libellé](cible)`, `**gras**`, `*italique*`, `==surligné==`, `++souligné++`.
 5. `sources` : chaque source avec `titre`, `url`, `type` (`officiel`, `juridique`, `article`, `video`) et **`luLe`**, la date à laquelle vous l'avez lue. Au moins une source officielle datée.
 6. La FAQ : `faq: [{ question, reponse }]`, 3 ou 4 entrées. Elle part dans le balisage `FAQPage`.
 7. Une question d'entraînement (`qcm`) porte sa `thematique`, l'une des cinq du référentiel (`contenu/rubriques.ts > THEMATIQUES_OFFICIELLES`), et reste fidèle au référentiel officiel (`docs/RÉFÉRENTIEL DE L'EXAMEN CIVIQUE.txt`, `docs/Principesetvaleursrepublique.txt`, `docs/symbolesdelafrance.txt`). Ce sont des **questions types**, jamais des « vraies questions de l'examen ».
@@ -243,7 +349,7 @@ La première commande télécharge des miniatures dans `docs/seo/photos-candidat
 
 Les rubriques (`rubrique`) sont celles de `contenu/rubriques.ts` : `actualites` (actualité réglementaire), `preparation` (examen civique et révision), `cadre-legal` (guides de droit : séjour, nationalité, recours), `conseils` (démarches pratiques, vie en France), `thematiques` (culture civique et thématiques officielles).
 
-**Retoucher un article** : mettez à jour `modifieLe`. Ne touchez **jamais** à `publieLe` ni au slug. Un article migré garde son long `titreSeo` tant que vous ne l'optimisez pas ; quand vous l'optimisez, il passe à 50 caractères.
+**Retoucher un article** : mettez à jour `modifieLe`. Ne touchez **jamais** à `publieLe` ni au slug. Un article migré garde son long `titreSeo` tant que vous ne l'optimisez pas ; quand vous l'optimisez, il passe à 50 caractères. Un article publié avant le 01/12/2026 garde, quand vous le retouchez, la fourchette de 350 à 1 600 mots (`mots_par_article_avant_format_court`) : une correction ponctuelle ne l'oblige pas à tout refaire. Mais une **réécriture complète** (les articles de la liste « à revérifier », une page faible non indexée) suit le format court et visuel : 350 à 600 mots, 3 visuels dont un schéma, un bloc `appli`. Le vérificateur n'exige ces visuels que des articles publiés depuis le 01/12/2026 : pour une réécriture, c'est à vous de les tenir.
 
 ### 5. Vérifier
 
@@ -254,7 +360,7 @@ npm run build
 npm run seo:banc
 ```
 
-Les quatre doivent réussir. `seo:banc` lance le site construit sur le port 3210, y passe le banc (`scripts/verifier.mjs` : les adresses d'avant la migration en 200, les adresses fusionnées en 301, canoniques, JSON-LD `NewsArticle`, `BreadcrumbList` et `FAQPage`, les pages de rubrique, « Dans la même rubrique », les cinq appels, plan du site, `sitemap-news.xml`, `feed.xml`, mesure), puis le maillage (`scripts/seo/maillage.mjs` : **chaque article lié depuis au moins 5 autres pages du site**, `REGLAGES.json > liens_entrants_minimum`), puis l'arrête.
+Les quatre doivent réussir. `seo:banc` lance le site construit sur le port 3210, y passe le banc (`scripts/verifier.mjs` : les adresses d'avant la migration en 200, les adresses fusionnées en 301, canoniques, JSON-LD `NewsArticle`, `BreadcrumbList` et `FAQPage`, les pages de rubrique, « Dans la même rubrique », les cinq appels et celui du bloc `appli`, plan du site, `sitemap-news.xml`, `feed.xml`, mesure), puis le maillage (`scripts/seo/maillage.mjs` : **chaque article lié depuis au moins 5 autres pages du site**, `REGLAGES.json > liens_entrants_minimum`), puis l'arrête.
 
 Le maillage se fait seul : la page de rubrique (`/articles/rubrique/<rubrique>`), le bloc « Dans la même rubrique » et les liens « plus récent / plus ancien » se déduisent du registre (`lib/maillage.ts`). Un nouvel article y entre sans rien écrire. Vos 3 liens internes dans le texte restent obligatoires : ce sont les seuls qui disent à Google **pourquoi** deux pages vont ensemble. Tant qu'ils échouent, corrigez et recommencez. Après trois échecs sur le même article, abandonnez-le pour aujourd'hui : retirez vos fichiers de ce jour (et seulement les vôtres), notez la raison dans le rapport et passez à la publication du reste.
 
@@ -266,7 +372,9 @@ Le vérificateur bloque, et vous ne cherchez jamais à le contourner :
 - **une question d'entraînement** hors des cinq thématiques officielles ;
 - **le tiret cadratin et le demi-cadratin** ;
 - **les liens internes cassés, les images sans crédit, licence ni source, les articles mal enregistrés** ;
-- et, pour **votre** article du jour comme pour tout article retouché (« strict ») : une source sans date de lecture, aucune source officielle datée, un montant sans source officielle datée, un titre alarmiste sans source fraîche, une question présentée comme officielle, une signature autre que « Équipe Le Test Civique », une couverture distante ou sans texte alternatif, et **chaque avertissement de forme** (longueurs, lisibilité, phrases trop longues, terme non expliqué, tutoiement, genre présumé, moins de 3 liens internes, pas de FAQ, durée de lecture fausse).
+- et, pour **votre** article du jour comme pour tout article retouché (« strict ») : une source sans date de lecture, aucune source officielle datée, un montant sans source officielle datée, un titre alarmiste sans source fraîche, une question présentée comme officielle, une signature autre que « Équipe Le Test Civique », une couverture distante ou sans texte alternatif, et **chaque avertissement de forme** (longueurs, lisibilité, phrases trop longues, terme non expliqué, tutoiement, genre présumé, moins de 3 liens internes, pas de FAQ, durée de lecture fausse) ;
+- partout : « gratuit » dit d'un examen blanc, un « essai gratuit », un mot de paiement (abonnement, formule, Premium, tarif, débloquer, illimité, promotion, Pack Examen) dans un bloc `appli` ou `cta` (bloquant pour un article strict), un schéma mal formé, un texte de schéma de plus de 30 mots, un bloc `chiffres` sans source ;
+- pour un article publié depuis le 01/12/2026, le **format court et visuel** : 350 à 600 mots de texte courant, moins de 3 visuels ou d'une seule sorte, aucun schéma qui dessine l'idée, aucun visuel avant le deuxième `h2`, un paragraphe de plus de 60 mots, plus de 2 paragraphes d'affilée, pas de bloc `appli` ou plus d'un.
 
 Ce que le vérificateur ne voit pas, et que vous tenez vous-même :
 
@@ -338,10 +446,10 @@ Vous n'avez plus besoin de Chrome après cette étape. **Où que vous vous arrê
 
 Écrivez `docs/seo/rapports/AAAA-MM-JJ.md` avec ces sections :
 
-- **Chiffres** : les tendances, les 3 articles qui montent, l'entonnoir (inscriptions, dont venues d'un article ; ventes) ;
+- **Chiffres** : les tendances, les 3 articles qui montent, l'entonnoir (inscriptions, dont venues d'un article ; ventes), et les clics du bouton `appli` face aux autres emplacements ;
 - **Ce que j'ai vu ailleurs** : le Journal officiel et les flux officiels du jour, l'actualité, les questions des gens ;
 - **Mon choix** : le tableau de notes (ou la règle des 24 heures, avec le texte en cause) ;
-- **Ce que j'ai publié** et **ce que j'ai optimisé**, avec l'hypothèse testée et les sources lues ;
+- **Ce que j'ai publié** et **ce que j'ai optimisé**, avec l'hypothèse testée et les sources lues, les visuels posés (lesquels, où) et le titre du bloc `appli` ;
 - **Indexation** ;
 - **Propositions**, pour l'humain ;
 - **Prévision recalée** : où on en est face aux fourchettes de `docs/seo/STRATEGIE.md` (section « Les prévisions »).
