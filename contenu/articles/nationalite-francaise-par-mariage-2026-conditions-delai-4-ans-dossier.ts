@@ -22,7 +22,7 @@ const article: Article = {
   resume: "Les conditions de la nationalité française par mariage : 4 ou 5 ans de mariage, vie commune, niveau B2, dossier, prix de 255 € et délais.",
   chapo: "Après ==4 ans de mariage== avec une personne française, vous pouvez demander la nationalité française par déclaration, si votre vie commune n'a jamais cessé. Il faut aussi le niveau ==B2== de français, un dossier complet et un timbre de ==255 €==. Il n'y a pas d'examen civique, mais un entretien, en couple.",
   publieLe: "2026-04-06",
-  modifieLe: "2026-11-29",
+  modifieLe: "2026-11-30",
   minutes: 7,
   theme: "La nationalité française par mariage : conditions, niveau de langue, dossier, prix, entretien et délais",
   motsCles: [
@@ -201,7 +201,7 @@ const article: Article = {
     },
     {
       question: "Combien coûte la demande de nationalité française par mariage ?",
-      reponse: "La démarche coûte 255 €, payés par timbre fiscal en France, ou 127,50 € en Guyane, selon service-public. À l'étranger, les 255 € se paient au consulat. Prévoyez aussi le prix du test de français et des traductions. Un amendement au Sénat sur ce timbre est en discussion, mais rien n'est voté.",
+      reponse: "La démarche coûte 255 €, payés par timbre fiscal en France, ou 127,50 € en Guyane, selon service-public. À l'étranger, les 255 € se paient au consulat. Prévoyez aussi le prix du test de français et des traductions. Le Sénat a voté le 28 novembre 2026 un timbre à 1 000 €, mais ce n'est pas encore la loi.",
     },
   ],
   sources: [

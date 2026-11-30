@@ -411,3 +411,16 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | fête nationale 14 juillet ; 14 juillet c'est quoi ; 14 juillet fête nationale ; fête nationale française ; le 14 juillet | 1 k à 10 k chacune | « le 14 juillet » + 900 % |
 | échange permis de conduire étranger ; echange de permis de conduire (et variantes) | 1 k à 10 k chacune | couvert par `echange-permis-conduire-etranger-…` |
 | carte d'identité en ligne | 1 k à 10 k | |
+
+## 30/11/2026 (France, toutes les langues : bouton de langue toujours désactivé dans la vue des résultats)
+
+| Requête | Volume mensuel | Remarque |
+|---|---|---|
+| ees | 1 k à 10 k | stable sur trois mois ; terme ambigu |
+| entry exit system | 1 k à 10 k | - 90 % sur trois mois et sur un an (pic au lancement) |
+| ees france | 100 à 1 k | |
+| ees aéroport ; ees schengen ; système entrée sortie | 10 à 100 chacune | |
+| ees titre de séjour ; ees empreintes | pas de donnée | |
+| révolution française | 10 k à 100 k | |
+| recensement citoyen | 1 k à 10 k | confirmé |
+
