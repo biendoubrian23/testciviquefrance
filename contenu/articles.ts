@@ -132,6 +132,7 @@
  */
 import type { Auteur, Rubrique, ThematiqueOfficielle } from "@/contenu/rubriques";
 
+import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
 import a1EtrangerSur3NationaliteFrancaiseChiffresOfficiels2026 from "./articles/1-etranger-sur-3-nationalite-francaise-chiffres-officiels-2026";
@@ -514,6 +515,7 @@ export type Article = {
 };
 
 export const ARTICLES: readonly Article[] = [
+  mariageSousOqtf,
   eesTitreDeSejour,
   abolitionDeLEsclavage,
   a1EtrangerSur3NationaliteFrancaiseChiffresOfficiels2026,

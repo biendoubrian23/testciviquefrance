@@ -424,3 +424,15 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | révolution française | 10 k à 100 k | |
 | recensement citoyen | 1 k à 10 k | confirmé |
 
+## 01/12/2026 (France, toutes les langues : bouton de langue toujours désactivé dans la vue des résultats)
+
+| Requête | Volume mensuel | Remarque |
+|---|---|---|
+| mariage oqtf | 100 à 1 k | 0 % sur trois mois, + 900 % sur un an |
+| mariage sous oqtf | 100 à 1 k | + 900 % sur trois mois et sur un an |
+| robert ménard mariage | 100 à 1 k | + 900 % sur trois mois (actualité) |
+| se marier sous oqtf ; maire refus mariage | 10 à 100 chacune | |
+| simulateur examen civique | 100 à 1 k | |
+| titre de séjour prix | 100 à 1 k | |
+| test civique naturalisation exemple | 10 à 100 | |
+| oqtf mariage avec un français ; naturalisation par décret liste des pièces à fournir ; carte de résident 10 ans documents à fournir ; examen civique carte de résident 10 ans exemple | pas de donnée | |
