@@ -16,7 +16,8 @@ import type { Article } from "@/contenu/articles";
  * (considérants 94 et 95) ; service-public F2209 (vérifiée le 06/11/2026) ;
  * Sénat, question d'actualité n° 0659G et sa réponse (JO Sénat du
  * 22/01/2026).
- * Non écrit : le sens du jugement (pas encore publié à l'écriture), le détail
+ * Complété le 02/12/2026 : le jugement du 01/12 (franceinfo, lu le 02/12),
+ * l'appel annoncé. Non écrit : le détail
  * des débats de l'Assemblée nationale de juin 2026 (seulement dans la presse).
  */
 const article: Article = {
@@ -26,7 +27,7 @@ const article: Article = {
   resume: "Se marier sous OQTF est permis en France. Ce que le maire peut faire en cas de doute, et pourquoi le mariage n'annule pas l'OQTF.",
   chapo: "Oui, une personne sous OQTF peut se marier en France : un séjour irrégulier ==n'empêche pas, à lui seul, le mariage==. Le maire ne peut pas refuser pour ce motif. S'il a des doutes sérieux sur le consentement, il saisit le procureur. Mais attention : le mariage ==n'annule pas l'OQTF==.",
   publieLe: "2026-12-01",
-  modifieLe: "2026-12-01",
+  modifieLe: "2026-12-02",
   minutes: 5,
   theme: "Le mariage en France d'une personne étrangère sous OQTF : la liberté du mariage, le rôle du maire et du procureur, les effets sur l'OQTF et le titre de séjour",
   motsCles: [
@@ -106,7 +107,11 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Un maire qui refuse un mariage hors de cette procédure s'expose à des poursuites. Refuser par discrimination ==un droit accordé par la loi== est puni de ==5 ans de prison et 75 000 € d'amende== ([Code pénal, art. 432-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026268216)). Selon France 3 Occitanie, c'est le motif des poursuites contre le maire de Béziers, jugé le 1er décembre 2026.",
+      texte: "Un maire qui refuse un mariage hors de cette procédure s'expose à des poursuites. Refuser par discrimination ==un droit accordé par la loi== est puni de ==5 ans de prison et 75 000 € d'amende== ([Code pénal, art. 432-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026268216)). Selon France 3 Occitanie, c'est le motif des poursuites contre le maire de Béziers.",
+    },
+    {
+      type: "p",
+      texte: "Le 1er décembre 2026, le tribunal correctionnel de Montpellier l'a condamné à ==10 000 € d'amende et un an d'inéligibilité==, selon [franceinfo](https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html). Il a annoncé faire appel : la décision n'est pas définitive.",
     },
     {
       type: "h2",
@@ -215,6 +220,12 @@ const article: Article = {
       url: "https://www.senat.fr/questions/base/2026/qSEQ26010659G.html",
       type: "officiel",
       luLe: "2026-12-01",
+    },
+    {
+      titre: "franceinfo : le maire de Béziers condamné à 10 000 euros d'amende et un an d'inéligibilité (01/12/2026)",
+      url: "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html",
+      type: "article",
+      luLe: "2026-12-02",
     },
     {
       titre: "France 3 Occitanie : le procès du maire de Béziers pour son refus de marier un homme sous OQTF",
