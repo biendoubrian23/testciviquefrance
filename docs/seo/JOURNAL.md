@@ -437,3 +437,9 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-02 | corrige | mariage-sous-oqtf | jugement du 01/12 ajouté (10 000 € d'amende, un an d'inéligibilité, appel annoncé ; franceinfo, attribué), exception d'actualité au délai de 7 jours | fait
 2026-12-02 | experience | timbre-naturalisation-1000-euros-senat ; naturalisation-francaise-refusee-2026-raisons-cachees-contester-recours | verdicts : confirmée pour la place (6 864 impressions, position 6,1, 924 vues sur 7 jours, 5 clics d'appel) ; infirmée pour les impressions (2 contre 28, position 9,5, lecture tenue à 64 %) | fait
 2026-12-02 | volume | - | aucune mesure : les requêtes retenues ont été mesurées le 15/11 et le 01/12 (moins de 60 jours) | fait
+2026-12-02 | publication | simulation-examen-civique, cout-regularisation-situation-france-2026-budget-complet, mariage-sous-oqtf | push accepté (c607c69) ; les trois en ligne, IndexNow accepté (200), annoncées séparément | fait
+2026-12-02 | indexation | - | seo:indexation : 189 adresses indexées sur 194, 5 non indexées ; Search Console refuse encore l'accès sous /u/0/, /u/1/ et /u/2/ (deuxième jour : aucun compte connecté n'a accès à la propriété) | échec (humain : reconnecter le compte propriétaire dans Chrome)
+2026-12-02 | indexation | simulation-examen-civique | nouvelle page du jour | non demandée (pas d'accès à la propriété)
+2026-12-02 | indexation | cout-regularisation-situation-france-2026-budget-complet | retouché le 02/12, pas encore relu par Google | non demandée (pas d'accès à la propriété)
+2026-12-02 | indexation | mariage-sous-oqtf | retouché le 02/12, pas encore relu par Google | non demandée (pas d'accès à la propriété)
+2026-12-02 | indexation | delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir | retouché le 01/12, pas encore relu par Google | non demandée (pas d'accès à la propriété)
