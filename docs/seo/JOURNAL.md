@@ -454,3 +454,10 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-04 | indexation | revolution-francaise | nouvelle page du jour | non demandée (Chrome non sélectionnable)
 2026-12-04 | indexation | entretien-naturalisation-2026-preparation-assimilation-prefecture | retouché le 04/12, pas encore relu par Google | non demandée (Chrome non sélectionnable)
 2026-12-04 | indexation | cout-regularisation-situation-france-2026-budget-complet ; mariage-sous-oqtf ; delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir ; simulation-examen-civique | retouchés ou publiés du 01 au 02/12, pas encore relus par Google | non demandées (Chrome non sélectionnable, troisième jour sans demande)
+2026-12-04 | indexation | - | reprise à la demande de Brian : Chrome de nouveau joignable ; la propriété répond sur /u/0/ (compte djayoubrian), /u/1/ dit « pas accès » | fait
+2026-12-04 | indexation | revolution-francaise | nouvelle page du jour | demandée
+2026-12-04 | indexation | entretien-naturalisation-2026-preparation-assimilation-prefecture | retouché le 04/12, pas encore relu par Google | demandée
+2026-12-04 | indexation | cout-regularisation-situation-france-2026-budget-complet | retouché du 01 au 02/12, pas encore relu par Google | demandée
+2026-12-04 | indexation | mariage-sous-oqtf | publié le 02/12, non indexé | demandée
+2026-12-04 | indexation | delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir | retouché du 01 au 02/12, pas encore relu par Google | demandée
+2026-12-04 | indexation | simulation-examen-civique | publié le 01/12, « Détectée, actuellement non indexée » | demandée

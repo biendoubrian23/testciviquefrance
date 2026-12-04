@@ -1,38 +1,13 @@
 {
   "note": "Tenu par `npm run seo:indexation` (scripts/seo/indexation.mjs) : l'etat de chaque adresse du plan du site selon l'API URL Inspection de Search Console, et les adresses a faire demander aujourd'hui. `demandeLe` est ecrit par `--demandee` quand le robot a demande l'indexation dans Search Console.",
   "propriete": "https://www.testciviquefrance.fr/",
-  "mis_a_jour": "2026-12-04 06:43",
+  "mis_a_jour": "2026-12-04 15:38",
   "derniere_execution": {
     "le": "2026-12-04 06:43",
     "inspectees": 60,
     "plan": "sitemap.xml en ligne"
   },
-  "a_demander": [
-    {
-      "adresse": "https://www.testciviquefrance.fr/articles/entretien-naturalisation-2026-preparation-assimilation-prefecture",
-      "raison": "retouche le 2026-12-04 (journal), pas encore relue par Google"
-    },
-    {
-      "adresse": "https://www.testciviquefrance.fr/articles/cout-regularisation-situation-france-2026-budget-complet",
-      "raison": "retouche le 2026-12-02 (journal), pas encore relue par Google"
-    },
-    {
-      "adresse": "https://www.testciviquefrance.fr/articles/mariage-sous-oqtf",
-      "raison": "retouche le 2026-12-02 (journal), pas encore relue par Google"
-    },
-    {
-      "adresse": "https://www.testciviquefrance.fr/articles/delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir",
-      "raison": "retouche le 2026-12-01 (journal), pas encore relue par Google"
-    },
-    {
-      "adresse": "https://www.testciviquefrance.fr/articles/revolution-francaise",
-      "raison": "Google ne reconnaît pas cette URL, publie le 2026-12-04"
-    },
-    {
-      "adresse": "https://www.testciviquefrance.fr/articles/simulation-examen-civique",
-      "raison": "Google ne reconnaît pas cette URL, publie le 2026-12-02"
-    }
-  ],
+  "a_demander": [],
   "a_signaler": [],
   "adresses": {
     "https://www.testciviquefrance.fr": {
@@ -637,7 +612,7 @@
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/cout-regularisation-situation-france-2026-budget-complet",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/cout-regularisation-situation-france-2026-budget-complet",
       "inspecteLe": "2026-12-02 06:42",
-      "demandeLe": "2026-11-02"
+      "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/cra-retention-etrangers-7-jours-7-mois-2026-droits-recours-expulsion": {
       "verdict": "PASS",
@@ -779,7 +754,7 @@
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir",
       "inspecteLe": "2026-12-01 06:45",
-      "demandeLe": "2026-10-31"
+      "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/demande-asile-france-2026-ofpra-cnda-procedure-delais": {
       "verdict": "PASS",
@@ -968,7 +943,7 @@
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/entretien-naturalisation-2026-preparation-assimilation-prefecture",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/entretien-naturalisation-2026-preparation-assimilation-prefecture",
       "inspecteLe": "2026-12-04 06:43",
-      "demandeLe": "2026-10-20"
+      "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/entretien-visa-consulat-ambassade-france-2026-reussir-visa-long-sejour": {
       "verdict": "PASS",
@@ -1298,7 +1273,8 @@
       "derniereExploration": null,
       "canoniqueGoogle": null,
       "canoniqueDeclaree": null,
-      "inspecteLe": "2026-12-02 06:42"
+      "inspecteLe": "2026-12-02 06:42",
+      "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/medecin-traitant-secu-sociale-etranger-france-2026-ameli-carte-vitale": {
       "verdict": "PASS",
@@ -1879,7 +1855,8 @@
       "derniereExploration": null,
       "canoniqueGoogle": null,
       "canoniqueDeclaree": null,
-      "inspecteLe": "2026-12-04 06:43"
+      "inspecteLe": "2026-12-04 06:43",
+      "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/rubrique/actualites": {
       "verdict": "PASS",
@@ -1983,7 +1960,8 @@
       "derniereExploration": null,
       "canoniqueGoogle": null,
       "canoniqueDeclaree": null,
-      "inspecteLe": "2026-12-02 06:42"
+      "inspecteLe": "2026-12-02 06:42",
+      "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/statistiques-test-civique-2026-taux-reussite-72-pourcent": {
       "verdict": "PASS",
