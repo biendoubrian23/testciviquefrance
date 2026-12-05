@@ -466,3 +466,8 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-05 | experience | anef-etudiant-etranger-2026 ; france-services ; frais-inscription-universites-france-etudiants-hors-ue-2026 | verdicts : en partie (indexée, 7 impressions, position 8,9) ; infirmée à J+7 (« Google ne reconnaît pas cette URL ») ; confirmée pour les impressions (36, position 13,3) | fait
 2026-12-05 | volume | - | aucune mesure : « constitution 1958 » et « ve république » mesurées le 22/11 (moins de 60 jours) ; la page asile est une correction | fait
 2026-12-05 | mesure | - | seo:donnees : PostHog en 504 (query_timeout), vues et clics d'appel non lus ce jour ; Search Console, Supabase, Stripe et indexation lus | noté
+2026-12-05 | publication | constitution-1958, demande-asile-france-2026-ofpra-cnda-procedure-delais | push accepté (bc81064) ; les deux en ligne, IndexNow accepté (200), annoncées séparément | fait
+2026-12-05 | indexation | - | seo:indexation : 190 adresses indexées sur 196, 6 non indexées (5 « Google ne reconnaît pas cette URL », 1 « Explorée, actuellement non indexée ») ; trois adresses proposées ; la propriété refuse /u/0/ (compte enablermoney) et /u/1/, répond sur /u/2/ (compte djayoubrian) | fait
+2026-12-05 | indexation | demande-asile-france-2026-ofpra-cnda-procedure-delais | retouché le 05/12, pas encore relu par Google | échec : « Quota dépassé » au premier envoi (quota quotidien du compte, sans doute partagé avec les robots jumeaux)
+2026-12-05 | indexation | constitution-1958 | nouvelle page du jour | non demandée (quota dépassé)
+2026-12-05 | indexation | france-services | publié le 28/11, « Google ne reconnaît pas cette URL » | non demandée (quota dépassé)
