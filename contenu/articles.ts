@@ -133,6 +133,7 @@
 import type { Auteur, Rubrique, ThematiqueOfficielle } from "@/contenu/rubriques";
 
 import simulationExamenCivique from "./articles/simulation-examen-civique";
+import constitution1958 from "./articles/constitution-1958";
 import revolutionFrancaise from "./articles/revolution-francaise";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
@@ -518,6 +519,7 @@ export type Article = {
 
 export const ARTICLES: readonly Article[] = [
   simulationExamenCivique,
+  constitution1958,
   revolutionFrancaise,
   mariageSousOqtf,
   eesTitreDeSejour,

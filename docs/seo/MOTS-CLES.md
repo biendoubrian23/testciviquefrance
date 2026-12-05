@@ -38,7 +38,6 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 
 | Article | Point à vérifier |
 |---|---|
-| /articles/demande-asile-france-2026-ofpra-cnda-procedure-delais | Ajouté le 21/11/2026 : délai de recours devant la CNDA et procédure modifiés par les décrets de juin à octobre 2026 (F2232 « en cours de mise à jour ») ; lien posé depuis `ofpra-outre-mer-convocation-notification` |
 | /articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal (`naturalisation-francaise-refusee-…` réécrit le 25/11 sur le décret n° 93-1362, art. 43 à 45 et 49 : la décision est prise par le préfet, l'ajournement fixe lui-même son délai, recours au ministre obligatoire sauf classement sans suite, par le même téléservice ; `refus-naturalisation-7-erreurs-…` réécrit le 24/11 sur le code civil, F2213 et F11926 : « 90 % », revenus minimum, B1 et recours gracieux étaient faux) | Ajoutés le 23/11/2026 (`1-etranger-sur-3-…` réécrit ce jour : sa série et ses taux étaient inventés) : vérifier tout pourcentage (« 90 % des candidats ») et la procédure de recours sur le décret n° 93-1362, art. 43 à 45, et F2213 (recours au ministre sous 2 mois, obligatoire ; silence de 4 mois ; tribunal administratif de Nantes) avant tout lien |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
@@ -737,7 +736,18 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 
 | Sujet | Requêtes | Volume | Remarque |
 |---|---|---|---|
-| La Constitution de 1958 et la Ve République pour l'examen | constitution 1958 ; ve république ; cinquième république | 1 k à 10 k | Prochain sujet histoire et institutions (référentiel : « Constitution de la Ve République »). Fiche officielle « La Vème République » à lire |
+| ~~La Constitution de 1958 et la Ve République pour l'examen~~ → `constitution-1958`, 05/12/2026 | constitution 1958 ; ve république ; cinquième république | 1 k à 10 k | Prochain sujet histoire et institutions (référentiel : « Constitution de la Ve République »). Fiche officielle « La Vème République » à lire |
 | L'État de droit expliqué simplement | état de droit | 1 k à 10 k | Recoupe `separation-des-pouvoirs` (fiche officielle « État de droit et séparation des pouvoirs ») : section ou article court |
 | AME : le Sénat vote une baisse de 400 millions d'euros au budget 2027 | aide médicale d'état ; ame sénat | à mesurer | Le Monde, 03/12 : vote budgétaire, rien au Journal officiel. `aide-medicale-etat-ame` (1 339 impressions, position 13,9) à compléter quand la loi de finances sera publiée |
 | TCF naturalisation à Évry | tcf naturalisation evry | à mesurer | Suggestion nouvelle du 04/12 : trop locale pour un article ; `delf-tcf-dilf-…` couvre le TCF |
+
+## Ajouts du 05/12/2026 (veille, sans Planificateur : volumes du 22/11 encore valables)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~Demande d'asile : délais de recours CNDA après les décrets de juin 2026~~ → `demande-asile-france-2026-ofpra-cnda-procedure-delais` réécrite le 05/12 | recours cnda délai ; demande d'asile france | à mesurer | Décret n° 2026-451 (Légifrance, lu le 05/12) : un mois, ou 10 jours (procédure accélérée, irrecevabilité ; frontière d'après cnda.fr). F2232 encore « en cours de mise à jour » (vérifiée le 07/05/2025) : la relire, et compléter la page avec les délais de décision de l'OFPRA quand elle sera à jour |
+| Travail des demandeurs d'asile : 6 mois depuis l'enregistrement au GUDA | demandeur d'asile travailler ; autorisation de travail demandeur d'asile | à mesurer | F2741 vérifiée le 16/09/2026 ; le Pacte supprime l'accès au travail des personnes sous décision de transfert Dublin. Section possible, pas un article |
+| Carte de résident 10 ans et autorisation de travail | carte de résident 10 ans autorisation de travail | à mesurer | Suggestion nouvelle du 05/12 |
+| Renouvellement du titre de séjour sur l'ANEF | titre de séjour renouvellement anef | à mesurer | Suggestion nouvelle du 05/12 ; `renouvellement-titre-sejour-2026-…` la couvre |
+| L'État de droit expliqué simplement | état de droit | 1 k à 10 k | Toujours en attente (voir 04/12) ; prochain sujet institutions avec les fiches « État de droit et séparation des pouvoirs » |
+
