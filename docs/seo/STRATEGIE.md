@@ -65,6 +65,8 @@ Trois fourchettes (basse, médiane, haute). Hypothèses : un article par jour sa
 
 **Recalé le 01/11/2026 (premier dimanche du mois).** Mesuré : 1 791 vues d'articles sur 28 jours (du 04/10 au 31/10), dont environ 120 par jour sur les 7 derniers jours (en rythme, 3 400 à 3 600 par mois, au niveau de la fourchette haute d'un mois). La bascule sans cookie du 20/10 explique une grande part du saut : le rythme des 7 derniers jours devient la base. La fourchette de 3 mois monte en bas (le rythme actuel tient déjà 3 500), celles de 6 et 12 mois baissent en haut : Search Console montre 102 pages indexées sur 165 et des positions de 5 à 10, sans encore de page en tête sur une requête à 10 k et plus.
 
+**Recalé le 06/12/2026 (premier dimanche du mois).** Mesuré : 3 601 vues d'articles sur 28 jours (du 08/11 au 05/12), dont environ 1 300 sur les 7 derniers jours, mais seulement 68 à 74 par jour du 03 au 05/12 (le pic du timbre à 1 000 € est passé : 801 vues sur 7 jours, 9 hier). Le rythme de fond est donc d'environ 2 100 à 2 700 vues par mois, sous la fourchette basse de 3 mois (3 500). En même temps, Search Console monte : 1 552 clics sur 28 jours (contre 1 293 au 29/11 et 964 au 01/11), 54 455 impressions, 190 pages indexées sur 196. L'écart entre les clics Google (environ 55 par jour) et les vues PostHog des articles est à surveiller (PostHog était en 504 le 05/12). Fourchettes recalées : 3 mois 2 500 · 4 500 · 8 000 ; 6 mois 4 000 · 9 000 · 18 000 ; 12 mois 7 000 · 18 000 · 40 000. Le tableau ci-dessus garde les fourchettes d'origine, pour mémoire.
+
 Point de départ : 657 vues d'articles sur 28 jours, consentements seuls. La bascule sans cookie à elle seule devrait multiplier ce chiffre (une majorité de visiteurs refusent ou ignorent le bandeau) : la fourchette d'un mois en tient compte, et le premier recalage (02/11) dira de combien.
 
 ### Inscriptions par mois (comptes Supabase)
@@ -75,6 +77,8 @@ Point de départ : 657 vues d'articles sur 28 jours, consentements seuls. La bas
 | 3 mois | 50 | 140 · 190 · 260 |
 | 6 mois | 100 | 160 · 260 · 450 |
 | 12 mois | 250 | 250 · 450 · 900 |
+
+**Recalé le 06/12/2026.** Mesuré : 136 comptes sur 30 jours (26 sur les 7 derniers jours, soit un rythme de 110 par mois), et 29 inscriptions attribuées à un article dans PostHog sur 28 jours (haut 17, barre 6, milieu 5, fin 1 ; aucune encore par le bouton `appli`). Les inscriptions venues d'un article (29 sur 28 jours) restent sous la médiane de 3 mois (50) : la fourchette tient. Toutes sources, on est entre la basse (140) et la médiane (190) de 3 mois en comptant les 30 jours, sous la basse au rythme des 7 derniers jours. Ventes : 23 sur 28 jours pour 124,77 € TTC (Stripe : net 116,49 €, 4 abonnements actifs).
 
 Point de départ : 110 comptes sur 30 jours, aucune inscription attribuée à un article (la mesure commence ce jour).
 

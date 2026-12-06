@@ -38,7 +38,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 
 | Article | Point à vérifier |
 |---|---|
-| /articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal (`naturalisation-francaise-refusee-…` réécrit le 25/11 sur le décret n° 93-1362, art. 43 à 45 et 49 : la décision est prise par le préfet, l'ajournement fixe lui-même son délai, recours au ministre obligatoire sauf classement sans suite, par le même téléservice ; `refus-naturalisation-7-erreurs-…` réécrit le 24/11 sur le code civil, F2213 et F11926 : « 90 % », revenus minimum, B1 et recours gracieux étaient faux) | Ajoutés le 23/11/2026 (`1-etranger-sur-3-…` réécrit ce jour : sa série et ses taux étaient inventés) : vérifier tout pourcentage (« 90 % des candidats ») et la procédure de recours sur le décret n° 93-1362, art. 43 à 45, et F2213 (recours au ministre sous 2 mois, obligatoire ; silence de 4 mois ; tribunal administratif de Nantes) avant tout lien |
+| ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -709,7 +709,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 |---|---|---|---|
 | ~~L'abolition de l'esclavage à l'examen civique~~ → `abolition-de-l-esclavage`, 29/11/2026 | abolition de l'esclavage ; date abolition esclavage ; loi taubira | 10 k à 100 k | Publié. Prochain sujet histoire : la Révolution française (10 k à 100 k) |
 | Le 14 juillet, fête nationale : ce que l'examen civique vous demande | 14 juillet ; fête nationale 14 juillet ; 14 juillet c'est quoi ; fête nationale française | 100 k à 1 M ; 1 k à 10 k | Aucune page chez nous. Saisonnier : à publier en juin 2027 (avant le pic), sources : loi du 6 juillet 1880, fiches symboles de la formation civique |
-| Recensement en ligne et recensement citoyen après une naturalisation | recensement en ligne ; recensement citoyen | 10 k à 100 k (+ 900 %) ; 1 k à 10 k | « recensement en ligne » mêle sans doute le recensement de l'INSEE (campagne de janvier) : vérifier l'intention avant d'écrire |
+| ~~Recensement en ligne et recensement citoyen après une naturalisation~~ → `recensement-etranger`, 06/12/2026 (angle INSEE : étranger, dois-je répondre ?) ; le recensement citoyen des naturalisés reste un sujet | recensement en ligne ; recensement citoyen | 10 k à 100 k (+ 900 %) ; 1 k à 10 k | Intention vérifiée : « recensement en ligne » vise surtout la collecte de l'Insee (janvier) |
 | Cérémonie de naturalisation | cérémonie naturalisation ; cérémonie de naturalisation ; charte des droits et devoirs du citoyen français | 100 à 1 k chacune | **Pas d'article** : `decret-de-naturalisation-trouver-et-apres` la couvre (section et FAQ). La renforcer à son tour d'optimisation avec F15868 (vérifiée le 09/07/2026 : congé d'une demi-journée, dossier d'accueil, titres remis selon les préfectures) et le Code civil (21-28 : 6 mois, députés et sénateurs invités) |
 | Timbre de naturalisation et taxes de séjour : la suite du PLF 2027 | naturalisation 1000 euros ; taxe titre de séjour 2027 | pas de donnée | Suivre la fin de la séance au Sénat (09/12), la CMP et le texte publié ; mettre à jour `timbre-naturalisation-1000-euros-senat` à chaque étape, puis les trois pages qui le citent |
 
@@ -750,4 +750,13 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Carte de résident 10 ans et autorisation de travail | carte de résident 10 ans autorisation de travail | à mesurer | Suggestion nouvelle du 05/12 |
 | Renouvellement du titre de séjour sur l'ANEF | titre de séjour renouvellement anef | à mesurer | Suggestion nouvelle du 05/12 ; `renouvellement-titre-sejour-2026-…` la couvre |
 | L'État de droit expliqué simplement | état de droit | 1 k à 10 k | Toujours en attente (voir 04/12) ; prochain sujet institutions avec les fiches « État de droit et séparation des pouvoirs » |
+
+## Vu le 06/12/2026 (veille, sans Planificateur : volumes du 22/11 encore valables)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| Aide médicale de l'État : ce que le Sénat a voté dans le budget 2027 | AME 2026 conditions ; AME réforme 2027 | 1 k à 10 k (« aide médicale d état ») | Le Sénat a réduit les crédits de 400 millions d'euros (Le Monde, 04/12, attribué) : un vote budgétaire, pas une règle en vigueur. Candidat d'optimisation de `aide-medicale-etat-ame` (1 220 impressions, position 14,4) quand la loi de finances sera publiée |
+| Pacte européen sur la migration et l'asile : ce qui s'applique en France | pacte asile migration ; pacte européen asile 2026 | à mesurer | franceinfo, 06/12 ; `pacte-europeen-migration-asile` existe (172 impressions, position 10,6) : optimisation plutôt qu'article |
+| Retrait de la carte de résident pour menace à l'ordre public | retrait carte de résident ; retrait titre de séjour | 1 k à 10 k (« retrait titre de séjour », + 900 %) | Cité par un blog d'avocat (QPC annoncée) : lire la décision sur conseil-constitutionnel.fr avant d'écrire ; candidat guide |
+| Cérémonie d'accueil dans la citoyenneté | cérémonie naturalisation ; cérémonie d'accueil citoyenneté française | à mesurer | Var Actu, 06/12 (74 personnes) ; code civil art. 21-28 ; pas d'article dédié |
 
