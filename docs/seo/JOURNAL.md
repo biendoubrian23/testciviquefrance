@@ -489,3 +489,8 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-07 | experience | ees-titre-de-sejour ; naturalisation-decret-mariage-2026-comparatif-conditions-delais | verdicts : confirmée (51 impressions, position 7,4) ; infirmée (2 impressions, position 8,5) | fait
 2026-12-07 | volume | - | aucune mesure : « retrait titre de séjour » mesurée le 17/11 (moins de 60 jours) ; la page binationaux est une optimisation | fait
 2026-12-07 | mesure | - | seo:donnees : toutes les sources lues ; PostHog 53 vues d'articles hier (plus bas de la période) ; Search Console 1 512 clics sur 28 jours | noté
+2026-12-07 | publication | retrait-titre-de-sejour, binationaux-franco-maghrebins-obligations-service-national-vote-consulaire | push accepté (3264728) ; les deux en ligne, IndexNow accepté (200), annoncées séparément | fait
+2026-12-07 | indexation | - | seo:indexation : 191 adresses indexées sur 198, 7 non indexées (5 « Google ne reconnaît pas cette URL », 2 « Explorée, actuellement non indexée ») ; trois adresses proposées ; la propriété répond sur /u/3/ | fait
+2026-12-07 | indexation | retrait-titre-de-sejour | nouvelle page du jour | demandée
+2026-12-07 | indexation | binationaux-franco-maghrebins-obligations-service-national-vote-consulaire | retouché le 07/12, pas encore relu par Google | demandée
+2026-12-07 | indexation | oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique | « Explorée, actuellement non indexée », 27 impressions (à corriger demain : délai de recours) | demandée
