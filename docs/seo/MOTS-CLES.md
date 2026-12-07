@@ -39,6 +39,9 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | Article | Point à vérifier |
 |---|---|
 | ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
+| /articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique | Ajouté le 07/12/2026 : écrit « 30 jours (ou 48h) » ; R. 911-1 du CESEDA (en vigueur depuis le 08/06/2026, lu le 07/12) fixe le recours à **1 mois** après la notification, 7 jours si assigné, 48 heures si retenu (F18362) |
+| /articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises | Ajouté le 07/12/2026 : « 30 jours dans la plupart des cas, parfois 15 jours » ; même règle à vérifier sur R. 911-1 |
+| /articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense | Ajouté le 07/12/2026 : « 30 jours maximum pour le recours au fond » ; même règle |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -757,6 +760,14 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 |---|---|---|---|
 | Aide médicale de l'État : ce que le Sénat a voté dans le budget 2027 | AME 2026 conditions ; AME réforme 2027 | 1 k à 10 k (« aide médicale d état ») | Le Sénat a réduit les crédits de 400 millions d'euros (Le Monde, 04/12, attribué) : un vote budgétaire, pas une règle en vigueur. Candidat d'optimisation de `aide-medicale-etat-ame` (1 220 impressions, position 14,4) quand la loi de finances sera publiée |
 | Pacte européen sur la migration et l'asile : ce qui s'applique en France | pacte asile migration ; pacte européen asile 2026 | à mesurer | franceinfo, 06/12 ; `pacte-europeen-migration-asile` existe (172 impressions, position 10,6) : optimisation plutôt qu'article |
-| Retrait de la carte de résident pour menace à l'ordre public | retrait carte de résident ; retrait titre de séjour | 1 k à 10 k (« retrait titre de séjour », + 900 %) | Cité par un blog d'avocat (QPC annoncée) : lire la décision sur conseil-constitutionnel.fr avant d'écrire ; candidat guide |
+| ~~Retrait de la carte de résident pour menace à l'ordre public~~ → `retrait-titre-de-sejour`, 07/12/2026 (aucune QPC 2026 trouvée sur conseil-constitutionnel.fr) | retrait carte de résident ; retrait titre de séjour | 1 k à 10 k (« retrait titre de séjour », + 900 %) | Cité par un blog d'avocat (QPC annoncée) : lire la décision sur conseil-constitutionnel.fr avant d'écrire ; candidat guide |
 | Cérémonie d'accueil dans la citoyenneté | cérémonie naturalisation ; cérémonie d'accueil citoyenneté française | à mesurer | Var Actu, 06/12 (74 personnes) ; code civil art. 21-28 ; pas d'article dédié |
 
+
+## Vu le 07/12/2026 (veille, sans Planificateur : volumes du 17/11 encore valables)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| Notification d'OQTF sur l'ANEF : quand court le délai | oqtf anef notification ; délai recours oqtf | à mesurer | Blog d'avocat, 07/12 ; R. 911-1 (1 mois depuis le 08/06/2026) lu ce jour. Les pages OQTF migrées disent peut-être « 30 jours » ou « 48 h / 15 jours » : **à revérifier** (`refus-titre-sejour-oqtf-recours-…`, `oqtf-2026-droits-recours-…`, `oqtf-etudiant-etranger-…`) |
+| Demande de rendez-vous AES sans réponse : refus implicite ? | admission exceptionnelle au séjour sans réponse ; refus implicite rendez-vous préfecture | à mesurer | Le Conseil d'État saisi (blog d'avocat, 07/12) : attendre la décision publiée |
+| Binationaux : service national franco-marocain | double nationalité maroc service militaire | à mesurer | Aucun accord dans la liste de diplomatie.gouv.fr (lu le 07/12) ; rien d'officiel côté français |
