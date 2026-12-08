@@ -21,7 +21,7 @@ const article: Article = {
   resume: "Licence 2 902 €, master 3 950 €, doctorat 398 € : les frais 2026-2027 pour les étudiants hors UE, qui paie le tarif français et les exonérations.",
   chapo: "Selon Campus France, un étudiant venu d'un pays hors de l'Union européenne paie en principe ==2 902 € par an en licence== et ==3 950 € en master== en 2026-2027. C'est le tarif des universités publiques. Mais beaucoup paient le même tarif que les Français (178 € et 255 €). C'est le cas des résidents de longue durée, des réfugiés, des doctorants et des familles installées en France depuis 2 ans. Depuis le décret du 19 mai 2026, les autres exonérations sont limitées.",
   publieLe: "2026-05-25",
-  modifieLe: "2026-11-28",
+  modifieLe: "2026-12-08",
   minutes: 7,
   theme: "Les droits d'inscription à l'université pour les étudiants étrangers hors Union européenne en 2026-2027 : montants, cas du tarif français, exonérations et décret n° 2026-385",
   motsCles: [
@@ -148,7 +148,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour obtenir ou renouveler un titre de séjour étudiant, vous devez prouver des ressources d'au moins ==877,50 € par mois==, selon [service-public (F2231)](https://www.service-public.gouv.fr/particuliers/vosdroits/F2231). Les frais d'inscription s'ajoutent à ce budget : prévoyez-les dès le départ. La validation de votre visa long séjour étudiant coûte aussi 100 €. Notre guide sur [l'ANEF pour les étudiants étrangers](/articles/anef-etudiant-etranger-2026) détaille ces étapes, et celui sur [Campus France](/articles/campus-france-etude-france-2026-visa-inscription-procedure) la procédure pour venir étudier.",
+      texte: "Pour obtenir ou renouveler un titre de séjour étudiant, vous devez prouver des ressources d'au moins ==891,80 € par mois==, selon [service-public (F2231)](https://www.service-public.gouv.fr/particuliers/vosdroits/F2231). Les frais d'inscription s'ajoutent à ce budget : prévoyez-les dès le départ. La validation de votre visa long séjour étudiant coûte aussi 100 €. Notre guide sur [l'ANEF pour les étudiants étrangers](/articles/anef-etudiant-etranger-2026) détaille ces étapes, et celui sur [Campus France](/articles/campus-france-etude-france-2026-visa-inscription-procedure) la procédure pour venir étudier.",
     },
     {
       type: "p",
@@ -197,10 +197,10 @@ const article: Article = {
       luLe: "2026-11-27",
     },
     {
-      titre: "Service-public : carte de séjour temporaire étudiant (F2231, vérifiée le 01/08/2026), ressources de 877,50 € par mois et taxe de validation du visa",
+      titre: "Service-public : carte de séjour temporaire étudiant (F2231, vérifiée le 01/12/2026), ressources de 891,80 € par mois et taxe de validation du visa",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
       type: "officiel",
-      luLe: "2026-11-28",
+      luLe: "2026-12-08",
     },
   ],
 };

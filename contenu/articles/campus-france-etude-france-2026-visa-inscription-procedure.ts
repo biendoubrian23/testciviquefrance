@@ -19,10 +19,10 @@ const article: Article = {
   slug: "campus-france-etude-france-2026-visa-inscription-procedure",
   titre: "Campus France : la procédure « Études en France » pas à pas, et l'argent à prouver pour le visa",
   titreSeo: "Campus France : la procédure Études en France",
-  resume: "Campus France pas à pas : les 75 pays concernés, la plateforme Études en France, le calendrier 2027, le visa étudiant, 877,5 € par mois, le travail.",
-  chapo: "Si vous vivez dans l'un des ==75 pays== de la procédure « Études en France », votre inscription dans le supérieur français passe par Campus France, jusqu'à la demande de visa. Pour une 1re année de licence en 2027, le dépôt ferme le ==15 décembre 2026==. Pour le visa, vous devez prouver au moins ==877,5 € par mois==.",
+  resume: "Campus France pas à pas : les 75 pays concernés, la plateforme Études en France, le calendrier 2027, le visa étudiant, 891,8 € par mois, le travail.",
+  chapo: "Si vous vivez dans l'un des ==75 pays== de la procédure « Études en France », votre inscription dans le supérieur français passe par Campus France, jusqu'à la demande de visa. Pour une 1re année de licence en 2027, le dépôt ferme le ==15 décembre 2026==. Pour le visa, vous devez prouver au moins ==891,8 € par mois==.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-11-13",
+  modifieLe: "2026-12-08",
   minutes: 7,
   theme: "campus france",
   motsCles: [
@@ -50,7 +50,7 @@ const article: Article = {
     {
       type: "encadre",
       titre: "Article corrigé le 13/11/2026",
-      texte: "La version précédente contenait des erreurs. Les étudiants étrangers non boursiers n'ont plus droit à l'APL depuis le 1er juillet 2026, sauf exceptions. Les ressources à prouver sont de 877,5 € par mois, et non de 615 €. La procédure concerne 75 pays, et non 65. Les chiffres sans source officielle ont été retirés.",
+      texte: "La version précédente contenait des erreurs. Les étudiants étrangers non boursiers n'ont plus droit à l'APL depuis le 1er juillet 2026, sauf exceptions. Les ressources à prouver sont de 891,8 € par mois depuis le 1er décembre 2026, et non de 615 €. La procédure concerne 75 pays, et non 65. Les chiffres sans source officielle ont été retirés.",
       ton: "ambre",
     },
     {
@@ -114,7 +114,7 @@ const article: Article = {
       style: "coches",
       items: [
         "**Être inscrit ou préinscrit** dans un établissement d'enseignement supérieur, public ou privé.",
-        "**Prouver au moins 877,5 € de ressources par mois.** Cette condition ne s'applique pas si vous avez réussi le concours d'entrée d'un établissement qui a signé une convention avec l'État.",
+        "**Prouver au moins 891,8 € de ressources par mois.** Cette condition ne s'applique pas si vous avez réussi le concours d'entrée d'un établissement qui a signé une convention avec l'État.",
         "**Valider le VLS-TS une fois en France** et payer la taxe de 100 €. Sans validation, le visa ne vaut pas titre de séjour.",
       ],
     },
@@ -157,7 +157,7 @@ const article: Article = {
     {
       type: "encadre",
       titre: "Le geste à faire dès maintenant",
-      texte: "Pour une 1re année de licence à la rentrée 2027, créez votre dossier sur Études en France avant le 15 décembre 2026. Préparez en même temps la preuve de vos ressources : 877,5 € par mois. Et si vous pensez déjà à la suite, [vérifiez en une minute si l'examen civique vous concernera](/eligibilite-examen-civique).",
+      texte: "Pour une 1re année de licence à la rentrée 2027, créez votre dossier sur Études en France avant le 15 décembre 2026. Préparez en même temps la preuve de vos ressources : 891,8 € par mois. Et si vous pensez déjà à la suite, [vérifiez en une minute si l'examen civique vous concernera](/eligibilite-examen-civique).",
       ton: "vert",
     },
   ],
@@ -172,7 +172,7 @@ const article: Article = {
     },
     {
       question: "Combien d'argent faut-il pour un visa étudiant en France ?",
-      reponse: "Service-public indique qu'il faut justifier de ressources d'au moins 877,5 € par mois pour un visa ou un titre de séjour « étudiant ». Cette condition ne s'applique pas si vous avez réussi le concours d'entrée d'un établissement conventionné avec l'État. La validation du VLS-TS en France coûte 100 €.",
+      reponse: "Service-public indique qu'il faut justifier de ressources d'au moins 891,8 € par mois pour un visa ou un titre de séjour « étudiant ». Cette condition ne s'applique pas si vous avez réussi le concours d'entrée d'un établissement conventionné avec l'État. La validation du VLS-TS en France coûte 100 €.",
     },
     {
       question: "Un étudiant étranger a-t-il droit à l'APL ?",
@@ -187,10 +187,10 @@ const article: Article = {
       luLe: "2026-11-13",
     },
     {
-      titre: "Service-public : étudiant étranger en France, visa de long séjour ou titre de séjour, fiche F2231 (vérifiée le 01/08/2026)",
+      titre: "Service-public : étudiant étranger en France, visa de long séjour ou titre de séjour, fiche F2231 (vérifiée le 01/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
       type: "officiel",
-      luLe: "2026-11-13",
+      luLe: "2026-12-08",
     },
     {
       titre: "Service-public : un étudiant non européen peut-il travailler en France ?, fiche F2713 (vérifiée le 07/10/2025)",

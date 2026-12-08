@@ -22,7 +22,7 @@ const article: Article = {
   resume: "VLS-TS à valider en 3 mois, carte pluriannuelle, 964 heures de travail par an, carte recherche d'emploi : les règles du titre de séjour étudiant en 2026.",
   chapo: "Pour faire vos études en France, il vous faut un titre de séjour (la carte qui vous autorise à vivre en France) avec la mention « étudiant ». La première année, c'est un visa VLS-TS, à valider en ligne dans les 3 mois après votre arrivée. Ensuite viennent la carte, son renouvellement et, après le diplôme, le choix de rester.",
   publieLe: "2025-12-15",
-  modifieLe: "2026-10-20",
+  modifieLe: "2026-12-08",
   minutes: 10,
   theme: "titre séjour étudiant",
   motsCles: [
@@ -85,7 +85,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour le visa comme pour la carte, vous devez prouver des ressources d'au moins **877,5 € par mois** (F2231). Cette règle ne s'applique pas si vous avez réussi le concours d'une école liée à l'État par une convention. Ces preuves sont acceptées :",
+      texte: "Pour le visa comme pour la carte, vous devez prouver des ressources d'au moins **891,8 € par mois** (F2231). Cette règle ne s'applique pas si vous avez réussi le concours d'une école liée à l'État par une convention. Ces preuves sont acceptées :",
     },
     {
       type: "liste",
@@ -130,7 +130,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La préfecture vérifie trois points. Vous êtes inscrit dans une école ou une université. Vous avez des ressources d'au moins 877,5 € par mois, vues selon votre situation. Vos études sont réelles et sérieuses : présence, notes, diplômes. Bonne nouvelle : un redoublement par cycle ne remet pas en cause, à lui seul, le sérieux des études.",
+      texte: "La préfecture vérifie trois points. Vous êtes inscrit dans une école ou une université. Vous avez des ressources d'au moins 891,8 € par mois, vues selon votre situation. Vos études sont réelles et sérieuses : présence, notes, diplômes. Bonne nouvelle : un redoublement par cycle ne remet pas en cause, à lui seul, le sérieux des études.",
     },
     {
       type: "tableau",
@@ -259,10 +259,10 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Service-public : étudiant étranger en France, visa de long séjour ou carte de séjour (F2231)",
+      titre: "Service-public : étudiant étranger en France, visa de long séjour ou carte de séjour (F2231, vérifiée le 01/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
       type: "officiel",
-      luLe: "2026-10-20",
+      luLe: "2026-12-08",
     },
     {
       titre: "Service-public : titres de séjour, hausse du montant des taxes à partir du 1er mai 2026 (A18881)",

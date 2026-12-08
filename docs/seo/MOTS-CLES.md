@@ -536,7 +536,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Sujet | Requêtes | Volume | Remarque |
 |---|---|---|---|
 | Titre de voyage pour réfugié ou apatride (famille 3, candidat de tête) | titre de voyage réfugié ; passeport réfugié France | 1 k à 10 k | Premiers résultats à vérifier ; recoupe /articles/demande-asile-france-2026-ofpra-cnda-procedure-delais |
-| Carte de séjour « visiteur » | carte de séjour visiteur | 100 à 1 k, + 900 % sur trois mois | CESEDA L. 426-20 |
+| ~~Carte de séjour « visiteur »~~ → `carte-sejour-visiteur`, 08/12/2026 | carte de séjour visiteur | 100 à 1 k, + 900 % sur trois mois | CESEDA L. 426-20 |
 | Attestation de décision favorable (ANEF) | attestation de décision favorable | 100 à 1 k | |
 | ~~Carte de séjour « vie privée et familiale »~~ → carte-sejour-vie-privee-et-familiale, 2026-11-26 (tous les cas, prix, carte pluriannuelle) | carte de séjour vie privée et familiale ; titre de séjour conjoint de français ; titre de séjour pluriannuel vie privée et familiale | 100 à 1 k chacune | CESEDA L. 423-1 à L. 423-23, F2209 |
 | Apostille d'un acte de naissance | apostille acte de naissance | 100 à 1 k | |
@@ -566,7 +566,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 |---|---|---|---|
 | ~~11 novembre et Première Guerre mondiale à l'examen civique~~ → `11-novembre-examen-civique`, 11/11/2026 | 11 novembre ; 11 novembre 1918 ; armistice 11 novembre ; première guerre mondiale | 10 k à 100 k | Pic annuel le 11/11 ; « première guerre mondiale » + 900 % sur trois mois |
 | ~~Titre de voyage pour réfugié~~ → `titre-voyage-refugie`, 13/11/2026 | titre de voyage réfugié ; titre de voyage pour réfugié | 1 k à 10 k | Grappe : renouvellement, délai, pays sans visa, passeport réfugié (100 à 1 k chacune). Le meilleur guide permanent en attente |
-| Carte de séjour « visiteur » | carte de séjour visiteur ; titre de sejour visiteur | 100 à 1 k (+ 900 % sur trois mois) | CESEDA L. 426-20 |
+| ~~Carte de séjour « visiteur »~~ → `carte-sejour-visiteur`, 08/12/2026 | carte de séjour visiteur ; titre de sejour visiteur | 100 à 1 k (+ 900 % sur trois mois) | CESEDA L. 426-20 |
 | Parent d'enfant français, réfugié : quel examen civique | titre de séjour parent d'enfant français ; réfugié examen civique ; examen civique parent d'enfant français | pas de donnée | Section d'un article plus large, pas un article seul |
 | Les 3 articles encore faux sur l'APL des étudiants | - | - | `campus-france-…` et `avoir-enfant-france-…` restent dans la liste « à revérifier » |
 
@@ -598,7 +598,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Mises en situation de l'examen civique | mise en situation examen civique ; examen civique mise en situation exemple | 10 à 100 | Section d'une page de la famille examen, pas un article |
 | Questions de l'examen civique | examen civique questions | 1 k à 10 k | Porte `examen-civique-2026-exemples-questions-corrigees` (88 vues sur 28 jours, mais 2 impressions Google seulement) : candidat d'optimisation (titre et indexation à comprendre) |
 | Liste des questions | liste questions examen civique | 100 à 1 k | Porte `formation-civique-site-officiel` |
-| Carte de séjour visiteur | carte de séjour visiteur | 100 à 1 k (YoY - 90 %) | Guide permanent en attente |
+| ~~Carte de séjour visiteur~~ → `carte-sejour-visiteur`, 08/12/2026 | carte de séjour visiteur | 100 à 1 k (YoY - 90 %) | Guide permanent en attente |
 | ADA | allocation demandeur d asile montant | 10 à 100 | Section d'un guide asile |
 | Durée de l'examen | durée examen civique | 10 à 100 | Déjà dans les pages examen |
 | « Projet de loi immigration » | - | - | Vu dans la presse le 14/11 (Franceinfo) ; aucun texte trouvé au Journal officiel ni de communiqué du Conseil des ministres : rien à écrire tant qu'aucun texte n'est déposé |
@@ -771,3 +771,5 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Notification d'OQTF sur l'ANEF : quand court le délai | oqtf anef notification ; délai recours oqtf | à mesurer | Blog d'avocat, 07/12 ; R. 911-1 (1 mois depuis le 08/06/2026) lu ce jour. Les pages OQTF migrées disent peut-être « 30 jours » ou « 48 h / 15 jours » : **à revérifier** (`refus-titre-sejour-oqtf-recours-…`, `oqtf-2026-droits-recours-…`, `oqtf-etudiant-etranger-…`) |
 | Demande de rendez-vous AES sans réponse : refus implicite ? | admission exceptionnelle au séjour sans réponse ; refus implicite rendez-vous préfecture | à mesurer | Le Conseil d'État saisi (blog d'avocat, 07/12) : attendre la décision publiée |
 | Binationaux : service national franco-marocain | double nationalité maroc service militaire | à mesurer | Aucun accord dans la liste de diplomatie.gouv.fr (lu le 07/12) ; rien d'officiel côté français |
+| Inscription à France Travail par un organisme (décret n° 2026-1120 du 04/12/2026, JO du 05/12) | inscription france travail étranger ; france travail étranger | 10 à 100 (08/12) | Primo-arrivants signataires du CIR ; la liste des organismes attend un arrêté. Section de `contrat-integration-republicaine-cir-2026-formation-civique` ou de `chomage-perte-emploi-etranger-…` le jour de l'arrêté, pas un article. Le filtre JO de `veille-requetes.json` l'a manqué (« France Travail » absent) |
+| Ressources des étudiants étrangers : 891,8 € par mois | ressources étudiant étranger ; justificatif de ressources étudiant étranger | 10 à 100 (08/12) | Corrigé dans quatre pages le 08/12. Le seuil suit le SMIC (R. 422-2) : à revérifier à chaque revalorisation (prochaine au 01/01/2027), comme celui de la carte visiteur (SMIC net annuel) |

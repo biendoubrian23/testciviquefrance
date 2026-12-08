@@ -23,10 +23,10 @@ const article: Article = {
   slug: "anef-etudiant-etranger-2026",
   titre: "ANEF pour les étudiants étrangers : valider le VLS-TS, renouveler la carte, et l'erreur de date qui coûte 180 €",
   titreSeo: "ANEF étudiant : valider le VLS-TS et renouveler",
-  resume: "Étudiant étranger : valider le VLS-TS sur l'ANEF (100 €), renouveler votre carte au bon moment, 877,5 € par mois, et la carte après le master.",
+  resume: "Étudiant étranger : valider le VLS-TS sur l'ANEF (100 €), renouveler votre carte au bon moment, 891,8 € par mois, et la carte après le master.",
   chapo: "Sur l'ANEF (le site officiel des démarches de séjour), un étudiant étranger fait deux démarches clés. D'abord, ==valider son VLS-TS (son visa de long séjour) dans les 3 mois== après son arrivée. Ensuite, ==demander sa carte « étudiant » entre 4 et 2 mois avant la fin== de son document. Une demande hors délai peut coûter 180 € de plus. Voici les étapes, les montants officiels et la suite après le diplôme.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-11-21",
+  modifieLe: "2026-12-08",
   minutes: 7,
   theme: "anef étudiant",
   motsCles: [
@@ -53,7 +53,7 @@ const article: Article = {
     {
       type: "encadre",
       titre: "Article corrigé le 21/11/2026",
-      texte: "La version précédente contenait des erreurs. La validation du VLS-TS coûte 100 €, et non 50 €. Les ressources à prouver sont de 877,5 € par mois, et non de 615 €. Après un master, la carte à demander est la carte « recherche d'emploi ou création d'entreprise ». Les chiffres sans source officielle ont été retirés.",
+      texte: "La version précédente contenait des erreurs. La validation du VLS-TS coûte 100 €, et non 50 €. Les ressources à prouver sont de 891,8 € par mois depuis le 1er décembre 2026, et non de 615 €. Après un master, la carte à demander est la carte « recherche d'emploi ou création d'entreprise ». Les chiffres sans source officielle ont été retirés.",
       ton: "ambre",
     },
     {
@@ -104,7 +104,7 @@ const article: Article = {
         ["Carte de séjour « étudiant »", "1 an, renouvelable", "100 €"],
         ["Carte pluriannuelle « étudiant », après 1 an en France sous VLS-TS ou carte « étudiant »", "les années qui restent dans votre cycle d'études", "150 € (100 € de taxe et 50 € de droit de timbre)"],
       ],
-      legende: "Source : service-public, fiche F2231 (vérifiée le 01/08/2026), lue le 21/11/2026.",
+      legende: "Source : service-public, fiche F2231 (vérifiée le 01/12/2026), lue le 21/11/2026.",
     },
     {
       type: "p",
@@ -119,7 +119,7 @@ const article: Article = {
       style: "coches",
       items: [
         "**Être inscrit**, ou préinscrit, dans un établissement d'enseignement supérieur, public ou privé.",
-        "**Prouver au moins 877,5 € de ressources par mois** : bourse, fiches de paie, virements réguliers d'un proche, ou solde bancaire suffisant.",
+        "**Prouver au moins 891,8 € de ressources par mois** : bourse, fiches de paie, virements réguliers d'un proche, ou solde bancaire suffisant.",
         "**Montrer des études réelles et sérieuses** : assiduité, résultats, diplômes, explications si vous changez de cursus.",
         "**Joindre vos relevés de notes de l'année écoulée**, votre dernier diplôme obtenu en France, une e-photo et le contrat d'engagement à respecter les principes de la République, signé.",
       ],
@@ -175,7 +175,7 @@ const article: Article = {
     },
     {
       question: "Combien coûte le renouvellement d'un titre de séjour étudiant ?",
-      reponse: "Selon service-public, la carte de séjour « étudiant » d'un an coûte 100 € en timbres fiscaux. La carte pluriannuelle « étudiant », possible après un an en France, coûte 150 € : 100 € de taxe et 50 € de droit de timbre. Il faut aussi prouver au moins 877,5 € de ressources par mois.",
+      reponse: "Selon service-public, la carte de séjour « étudiant » d'un an coûte 100 € en timbres fiscaux. La carte pluriannuelle « étudiant », possible après un an en France, coûte 150 € : 100 € de taxe et 50 € de droit de timbre. Il faut aussi prouver au moins 891,8 € de ressources par mois.",
     },
     {
       question: "L'APS existe-t-elle encore pour les étudiants ?",
@@ -184,10 +184,10 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Service-public : étudiant étranger en France, visa de long séjour ou titre de séjour, fiche F2231 (vérifiée le 01/08/2026)",
+      titre: "Service-public : étudiant étranger en France, visa de long séjour ou titre de séjour, fiche F2231 (vérifiée le 01/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
       type: "officiel",
-      luLe: "2026-11-21",
+      luLe: "2026-12-08",
     },
     {
       titre: "Service-public : carte de séjour ou VLS-TS recherche d'emploi ou création d'entreprise, fiche F17319 (vérifiée le 01/06/2026)",

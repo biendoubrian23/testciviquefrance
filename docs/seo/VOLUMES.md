@@ -436,3 +436,13 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | titre de séjour prix | 100 à 1 k | |
 | test civique naturalisation exemple | 10 à 100 | |
 | oqtf mariage avec un français ; naturalisation par décret liste des pièces à fournir ; carte de résident 10 ans documents à fournir ; examen civique carte de résident 10 ans exemple | pas de donnée | |
+
+## 08/12/2026 (France, toutes les langues : bouton de langue toujours désactivé dans la vue des résultats)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule (libellé lu sur la page des résultats). Douze derniers mois.
+
+| Requête | Volume mensuel | Concurrence | Note |
+|---|---|---|---|
+| ressources titre de séjour étudiant ; ressources étudiant étranger ; justificatif de ressources étudiant étranger | 10 à 100 | faible | Le montant se cherche dans la requête large « titre de séjour étudiant » : correction des pages, pas d'article |
+| france travail étranger ; inscription france travail étranger | 10 à 100 | faible | Décret n° 2026-1120 |
+| ressources minimum titre de séjour étudiant ; attestation de ressources étudiant étranger ; contrat d'intégration républicaine france travail | pas de donnée | | |
