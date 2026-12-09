@@ -39,7 +39,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | Article | Point à vérifier |
 |---|---|
 | ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
-| /articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique | Ajouté le 07/12/2026 : écrit « 30 jours (ou 48h) » ; R. 911-1 du CESEDA (en vigueur depuis le 08/06/2026, lu le 07/12) fixe le recours à **1 mois** après la notification, 7 jours si assigné, 48 heures si retenu (F18362) |
+| ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
 | /articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises | Ajouté le 07/12/2026 : « 30 jours dans la plupart des cas, parfois 15 jours » ; même règle à vérifier sur R. 911-1 |
 | /articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense | Ajouté le 07/12/2026 : « 30 jours maximum pour le recours au fond » ; même règle |
 
@@ -752,7 +752,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Travail des demandeurs d'asile : 6 mois depuis l'enregistrement au GUDA | demandeur d'asile travailler ; autorisation de travail demandeur d'asile | à mesurer | F2741 vérifiée le 16/09/2026 ; le Pacte supprime l'accès au travail des personnes sous décision de transfert Dublin. Section possible, pas un article |
 | Carte de résident 10 ans et autorisation de travail | carte de résident 10 ans autorisation de travail | à mesurer | Suggestion nouvelle du 05/12 |
 | Renouvellement du titre de séjour sur l'ANEF | titre de séjour renouvellement anef | à mesurer | Suggestion nouvelle du 05/12 ; `renouvellement-titre-sejour-2026-…` la couvre |
-| L'État de droit expliqué simplement | état de droit | 1 k à 10 k | Toujours en attente (voir 04/12) ; prochain sujet institutions avec les fiches « État de droit et séparation des pouvoirs » |
+| ~~L'État de droit expliqué simplement~~ → `etat-de-droit`, 09/12/2026 | état de droit | 1 k à 10 k | Toujours en attente (voir 04/12) ; prochain sujet institutions avec les fiches « État de droit et séparation des pouvoirs » |
 
 ## Vu le 06/12/2026 (veille, sans Planificateur : volumes du 22/11 encore valables)
 
@@ -773,3 +773,12 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Binationaux : service national franco-marocain | double nationalité maroc service militaire | à mesurer | Aucun accord dans la liste de diplomatie.gouv.fr (lu le 07/12) ; rien d'officiel côté français |
 | Inscription à France Travail par un organisme (décret n° 2026-1120 du 04/12/2026, JO du 05/12) | inscription france travail étranger ; france travail étranger | 10 à 100 (08/12) | Primo-arrivants signataires du CIR ; la liste des organismes attend un arrêté. Section de `contrat-integration-republicaine-cir-2026-formation-civique` ou de `chomage-perte-emploi-etranger-…` le jour de l'arrêté, pas un article. Le filtre JO de `veille-requetes.json` l'a manqué (« France Travail » absent) |
 | Ressources des étudiants étrangers : 891,8 € par mois | ressources étudiant étranger ; justificatif de ressources étudiant étranger | 10 à 100 (08/12) | Corrigé dans quatre pages le 08/12. Le seuil suit le SMIC (R. 422-2) : à revérifier à chaque revalorisation (prochaine au 01/01/2027), comme celui de la carte visiteur (SMIC net annuel) |
+
+## Vu le 09/12/2026 (veille et Planificateur)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| Crèches de Noël en mairie et laïcité | crèche de noël mairie | 10 à 100 (09/12) | Trop faible pour un article ; une section possible de `laicite-definition` (loi de 1905, art. 28) chaque décembre |
+| Examen civique : y a-t-il une date limite ? | examen civique date limite ; examen civique naturalisation date | pas de donnée | Suggestions nouvelles du 09/12 ; à couvrir dans une page existante de la famille examen plutôt qu'un article |
+| Examen civique : gratuit ou payant ? | examen civique gratuit ou pas ; examen civique inscription prix | 100 à 1 k (« examen civique gratuit », mesuré le 30/10) | Suggestion nouvelle du 09/12 : `prix-test-civique-2026-…` (70 impressions, position 33) est la page à optimiser, prix fixé par les centres (60 à 80 €, QE n° 11488) |
+| Complémentaire santé solidaire et titre de séjour | complémentaire santé solidaire étranger | pas de donnée | Algerie360, 09/12 ; `mutuelle-sante-etranger-…` (migré) la couvre : à revérifier avant de la citer |

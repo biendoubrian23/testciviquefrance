@@ -135,6 +135,7 @@ import type { Auteur, Rubrique, ThematiqueOfficielle } from "@/contenu/rubriques
 import simulationExamenCivique from "./articles/simulation-examen-civique";
 import retraitTitreDeSejour from "./articles/retrait-titre-de-sejour";
 import carteSejourVisiteur from "./articles/carte-sejour-visiteur";
+import etatDeDroit from "./articles/etat-de-droit";
 import recensementEtranger from "./articles/recensement-etranger";
 import constitution1958 from "./articles/constitution-1958";
 import revolutionFrancaise from "./articles/revolution-francaise";
@@ -524,6 +525,7 @@ export const ARTICLES: readonly Article[] = [
   simulationExamenCivique,
   retraitTitreDeSejour,
   carteSejourVisiteur,
+  etatDeDroit,
   recensementEtranger,
   constitution1958,
   revolutionFrancaise,
