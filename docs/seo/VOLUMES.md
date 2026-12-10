@@ -459,3 +459,14 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | examen civique date limite ; complémentaire santé solidaire étranger | pas de donnée | | Suggestion nouvelle du 09/12 ; article de presse Algerie360 du 09/12 |
 
 « état de droit » (1 k à 10 k, mesuré le 22/11) n'est pas remesuré : moins de 60 jours.
+
+## 10/12/2026 (France, toutes les langues : zone France déjà réglée, langue non changée)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule (libellé lu sur la page des résultats). Douze derniers mois.
+
+| Requête | Volume mensuel | Concurrence | Note |
+|---|---|---|---|
+| égalité femmes hommes | 1 k à 10 k | faible | Sujet du jour : `egalite-femmes-hommes` (référentiel : « égalité entre les femmes et les hommes ») |
+| déclaration universelle des droits de l'homme | 1 k à 10 k | faible | 10 décembre, anniversaire de 1948 ; absente du référentiel de l'examen |
+| conseil constitutionnel rôle ; liberté d'expression limites ; préambule 1946 ; rôle du président de la république | 100 à 1 k chacune | faible | Sujets examen et institutions de réserve |
+| différence assemblée nationale sénat ; examen civique gratuit pdf ; oqtf enfant français ; parent d'enfant français titre de séjour | pas de donnée | | La page OQTF enfants a pourtant 539 impressions sur 28 jours (position 5,8) : la demande existe |

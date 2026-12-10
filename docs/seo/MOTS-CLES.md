@@ -40,7 +40,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 |---|---|
 | ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
 | ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
-| /articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises | Ajouté le 07/12/2026 : « 30 jours dans la plupart des cas, parfois 15 jours » ; même règle à vérifier sur R. 911-1 |
+| ~~/articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises~~ | Corrigé le 10/12/2026 (réécrit sur L. 611-3, L. 613-1, L. 423-7, L. 423-23, L. 911-1 et F18362). **À savoir pour la dernière page OQTF** : depuis la loi n° 2024-42 (en vigueur le 28/01/2024), L. 611-3 ne protège plus contre l'OQTF que l'étranger mineur ; toute page qui présente un parent, un conjoint ou un résident ancien comme « protégé » contre l'OQTF est fausse |
 | /articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense | Ajouté le 07/12/2026 : « 30 jours maximum pour le recours au fond » ; même règle |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
@@ -782,3 +782,14 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Examen civique : y a-t-il une date limite ? | examen civique date limite ; examen civique naturalisation date | pas de donnée | Suggestions nouvelles du 09/12 ; à couvrir dans une page existante de la famille examen plutôt qu'un article |
 | Examen civique : gratuit ou payant ? | examen civique gratuit ou pas ; examen civique inscription prix | 100 à 1 k (« examen civique gratuit », mesuré le 30/10) | Suggestion nouvelle du 09/12 : `prix-test-civique-2026-…` (70 impressions, position 33) est la page à optimiser, prix fixé par les centres (60 à 80 €, QE n° 11488) |
 | Complémentaire santé solidaire et titre de séjour | complémentaire santé solidaire étranger | pas de donnée | Algerie360, 09/12 ; `mutuelle-sante-etranger-…` (migré) la couvre : à revérifier avant de la citer |
+
+## Vu le 10/12/2026 (veille et Planificateur)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~L'égalité entre les femmes et les hommes à l'examen civique~~ → `egalite-femmes-hommes`, 10/12/2026 | égalité femmes hommes | 1 k à 10 k (10/12) | Questions CSP (« Certains métiers peuvent-ils être réservés aux hommes ? », « Une femme peut-elle créer son entreprise ? », « Une femme peut avorter : ») et CR (« Un employeur refuse d'embaucher des femmes… », « La répudiation de sa femme est : ») |
+| Déclaration universelle des droits de l'homme (10 décembre 1948) | déclaration universelle des droits de l'homme | 1 k à 10 k (10/12) | Absente du référentiel ; un article de culture civique possible, à publier avant le 10/12/2027 plutôt que le jour même |
+| Préambule de 1946 ; rôle du Conseil constitutionnel ; liberté d'expression et ses limites ; rôle du Président | préambule 1946 ; conseil constitutionnel rôle ; liberté d'expression limites ; rôle du président de la république | 100 à 1 k chacune (10/12) | Prochains sujets de la famille examen (institutions, droits et devoirs) |
+| Métiers en tension : fin du dispositif au 31/12, circulaire annoncée | régularisation métiers en tension | 1 k à 10 k (mesures d'octobre) | Diasporas, 10/12 : « circulaire en préparation », rien d'officiel. `regularisation-metiers-en-tension` (1 impression, position 10 sur 28 jours) à mettre à jour le jour de la circulaire ou au 31/12 |
+| Carte de résident volée à l'étranger : revenir en France | carte de résident perdue à l'étranger ; visa de retour titre de séjour volé | à mesurer | Bladi.net, 10/12 ; `titre-sejour-perdu-vole-expire-2026-…` (migré) la couvre : à revérifier avant de la citer |
+| Examen civique PDF | examen civique gratuit pdf ; examen civique pdf | pas de donnée ; 100 à 1 k (mesuré le 30/10) | Suggestion nouvelle du 10/12 : les listes officielles CSP et CR sont en ligne (pas de PDF lu) ; section de `formation-civique-site-officiel` à son tour d'optimisation |
