@@ -793,3 +793,12 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Métiers en tension : fin du dispositif au 31/12, circulaire annoncée | régularisation métiers en tension | 1 k à 10 k (mesures d'octobre) | Diasporas, 10/12 : « circulaire en préparation », rien d'officiel. `regularisation-metiers-en-tension` (1 impression, position 10 sur 28 jours) à mettre à jour le jour de la circulaire ou au 31/12 |
 | Carte de résident volée à l'étranger : revenir en France | carte de résident perdue à l'étranger ; visa de retour titre de séjour volé | à mesurer | Bladi.net, 10/12 ; `titre-sejour-perdu-vole-expire-2026-…` (migré) la couvre : à revérifier avant de la citer |
 | Examen civique PDF | examen civique gratuit pdf ; examen civique pdf | pas de donnée ; 100 à 1 k (mesuré le 30/10) | Suggestion nouvelle du 10/12 : les listes officielles CSP et CR sont en ligne (pas de PDF lu) ; section de `formation-civique-site-officiel` à son tour d'optimisation |
+
+## Vu le 11/12/2026 (veille, Planificateur et dossiers législatifs)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~La Charte de l'environnement à l'examen civique~~ → `charte-de-l-environnement`, 11/12/2026 | charte de l'environnement | 1 k à 10 k (11/11) | Référentiel (« principaux textes garants des droits fondamentaux ») et liste CR (« Que prévoit la Charte de l'environnement ? ») |
+| Budget 2027 : la suite de la procédure | timbre naturalisation 1000 euros ; naturalisation 1000 euros | 10 à 100 (11/12), mais 222 impressions Search Console sur 28 jours | **Mise à jour, pas d'article** : `timbre-naturalisation-1000-euros-senat` à chaque étape (nouvelle lecture à l'Assemblée, lecture définitive, décision du Conseil constitutionnel, publication au JO). Le jour de la publication, si l'article 27 bis (texte n° 3609) reste : corriger aussi `hausse-taxes-titres-sejour-mai-2026-…` et `cout-naturalisation-francaise-2026-…` le même jour |
+| Mineur étranger et contrat d'apprentissage | apprentissage étranger ; autorisation de travail apprenti étranger | 10 à 100 (11/12) | Blog d'avocat, 11/12 ; code du travail L. 5221-5. Une section d'un guide « travailler en France », pas un article |
+| Déclaration universelle des droits de l'homme | déclaration universelle des droits de l'homme | 1 k à 10 k (11/12) | Toujours de réserve (absente du référentiel) |

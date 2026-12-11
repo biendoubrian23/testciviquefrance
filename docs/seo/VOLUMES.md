@@ -470,3 +470,17 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | déclaration universelle des droits de l'homme | 1 k à 10 k | faible | 10 décembre, anniversaire de 1948 ; absente du référentiel de l'examen |
 | conseil constitutionnel rôle ; liberté d'expression limites ; préambule 1946 ; rôle du président de la république | 100 à 1 k chacune | faible | Sujets examen et institutions de réserve |
 | différence assemblée nationale sénat ; examen civique gratuit pdf ; oqtf enfant français ; parent d'enfant français titre de séjour | pas de donnée | | La page OQTF enfants a pourtant 539 impressions sur 28 jours (position 5,8) : la demande existe |
+
+## 11/12/2026 (France, toutes les langues : bouton de langue désactivé dans la vue des résultats)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule (libellé lu sur la page des résultats). Douze derniers mois.
+
+| Requête | Volume mensuel | Concurrence | Note |
+|---|---|---|---|
+| déclaration universelle des droits de l'homme | 1 k à 10 k | faible | Confirme la mesure du 10/12 ; absente du référentiel |
+| préambule de 1946 | 100 à 1 k | faible | Confirme la mesure du 10/12 |
+| naturalisation 1000 euros ; timbre fiscal naturalisation 2027 | 10 à 100 | faible | Variation « + ∞ » : demande neuve, que la Search Console voit déjà mieux (« naturalisation 1000 euros » 114 impressions, « timbre naturalisation 1000 euros » 108 sur 28 jours) |
+| apprentissage étranger ; contrat d'apprentissage étranger ; autorisation de travail apprenti étranger | 10 à 100 | faible | Sujet de presse du 11/12 (mineur étranger refusé par un CFA) : trop faible pour un article |
+| taxe titre de séjour 2027 ; mineur étranger apprentissage ; mineur centre de rétention | pas de donnée | | |
+
+« charte de l'environnement » (1 k à 10 k, + 900 %, mesuré le 11/11) n'est pas remesuré : moins de 60 jours. Sujet du jour : `charte-de-l-environnement`.
