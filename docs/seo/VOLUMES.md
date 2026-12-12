@@ -484,3 +484,15 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | taxe titre de séjour 2027 ; mineur étranger apprentissage ; mineur centre de rétention | pas de donnée | | |
 
 « charte de l'environnement » (1 k à 10 k, + 900 %, mesuré le 11/11) n'est pas remesuré : moins de 60 jours. Sujet du jour : `charte-de-l-environnement`.
+## 12/12/2026 (France, toutes les langues)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule (libellé lu sur la page des résultats). Période : décembre 2025 à novembre 2026.
+
+| Requête | Volume mensuel | Concurrence | Note |
+|---|---|---|---|
+| prime de noël | 10 k à 100 k | faible | + 9 900 % sur trois mois ; saisonnier (novembre et décembre). Sujet du jour : `prime-de-noel-etranger` |
+| prime de noël 2026 | 1 k à 10 k | faible | + 900 % sur un an |
+| prime de noël rsa | 1 k à 10 k | faible | + 900 % sur trois mois, - 90 % sur un an |
+| rsa étranger | 100 à 1 k | faible | Couvert par `aides-sociales-etrangers-…` ; un article à part est possible |
+| oqtf étudiant | 10 à 100 | faible | La page corrigée ce jour a 338 impressions sur 28 jours |
+| prime de noël étranger ; prime de noël titre de séjour ; rsa étranger 5 ans ; perte d'emploi titre de séjour salarié | pas de donnée | | |

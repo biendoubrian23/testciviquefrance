@@ -41,7 +41,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
 | ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
 | ~~/articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises~~ | Corrigé le 10/12/2026 (réécrit sur L. 611-3, L. 613-1, L. 423-7, L. 423-23, L. 911-1 et F18362). **À savoir pour la dernière page OQTF** : depuis la loi n° 2024-42 (en vigueur le 28/01/2024), L. 611-3 ne protège plus contre l'OQTF que l'étranger mineur ; toute page qui présente un parent, un conjoint ou un résident ancien comme « protégé » contre l'OQTF est fausse |
-| /articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense | Ajouté le 07/12/2026 : « 30 jours maximum pour le recours au fond » ; même règle |
+| ~~/articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense~~ | Corrigé le 12/12/2026 (réécrit sur R. 911-1, L. 611-1, L. 911-1, F18362, F2231, F18074). **Liste vide au 12/12/2026.** À savoir : F2231 (vérifiée le 01/12/2026) écrit encore « 48 heures, 15 jours ou 30 jours » pour le recours ; R. 911-1 en vigueur (LEGIARTI000054213317) dit un mois |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -802,3 +802,11 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Budget 2027 : la suite de la procédure | timbre naturalisation 1000 euros ; naturalisation 1000 euros | 10 à 100 (11/12), mais 222 impressions Search Console sur 28 jours | **Mise à jour, pas d'article** : `timbre-naturalisation-1000-euros-senat` à chaque étape (nouvelle lecture à l'Assemblée, lecture définitive, décision du Conseil constitutionnel, publication au JO). Le jour de la publication, si l'article 27 bis (texte n° 3609) reste : corriger aussi `hausse-taxes-titres-sejour-mai-2026-…` et `cout-naturalisation-francaise-2026-…` le même jour |
 | Mineur étranger et contrat d'apprentissage | apprentissage étranger ; autorisation de travail apprenti étranger | 10 à 100 (11/12) | Blog d'avocat, 11/12 ; code du travail L. 5221-5. Une section d'un guide « travailler en France », pas un article |
 | Déclaration universelle des droits de l'homme | déclaration universelle des droits de l'homme | 1 k à 10 k (11/12) | Toujours de réserve (absente du référentiel) |
+## Vu le 12/12/2026 (veille et Planificateur)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~Prime de Noël : un étranger y a-t-il droit ?~~ → `prime-de-noel-etranger`, 12/12/2026 | prime de noël ; prime de noël 2026 ; prime de noël rsa | 10 k à 100 k ; 1 k à 10 k ; 1 k à 10 k (12/12) | **À compléter** à la parution du décret au Journal officiel (numéro, date, montants confirmés), et chaque année fin novembre |
+| RSA et étrangers : la règle des 5 ans | rsa étranger | 100 à 1 k (12/12) | CASF L. 262-4 à L. 262-6 lus le 12/12 ; `aides-sociales-etrangers-…` la couvre en une section |
+| Perte d'emploi et titre de séjour salarié | perte d'emploi titre de séjour salarié | pas de donnée (12/12) | Presse du 12/12. `chomage-perte-emploi-etranger-…` (migré, 20 minutes, aucune source) : à revérifier en priorité |
+| Examen civique : délai des résultats | examen civique résultat combien de temps | pas mesuré | Suggestion nouvelle du 12/12 ; à traiter dans `resultat-examen-civique` (« test civique fr résultat », 439 impressions, position 9) |
