@@ -810,3 +810,14 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | RSA et étrangers : la règle des 5 ans | rsa étranger | 100 à 1 k (12/12) | CASF L. 262-4 à L. 262-6 lus le 12/12 ; `aides-sociales-etrangers-…` la couvre en une section |
 | Perte d'emploi et titre de séjour salarié | perte d'emploi titre de séjour salarié | pas de donnée (12/12) | Presse du 12/12. `chomage-perte-emploi-etranger-…` (migré, 20 minutes, aucune source) : à revérifier en priorité |
 | Examen civique : délai des résultats | examen civique résultat combien de temps | pas mesuré | Suggestion nouvelle du 12/12 ; à traiter dans `resultat-examen-civique` (« test civique fr résultat », 439 impressions, position 9) |
+
+## Vu le 13/12/2026 (veille, Planificateur et « Trouver de nouveaux mots clés »)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~Retirer son titre de séjour en préfecture (SMS, timbre, rendez-vous)~~ → `recuperer-titre-de-sejour`, 13/12/2026 | rendez vous retrait titre de séjour ; préfecture rendez vous titre de séjour | 1 k à 10 k chacune, + 900 % (13/12) | F2209, A18881 |
+| Budget 2027 : 49.3 du 11/12, article 27 bis supprimé (amendement n° 1805) | naturalisation 1000 euros ; prix naturalisation 2027 | 10 à 100 (11/12), mais 8 000 impressions Search Console | **Mise à jour faite le 13/12** sur `timbre-naturalisation-…`. Suite : vote des motions de censure, nouvelle lecture au Sénat, lecture définitive, Conseil constitutionnel, JO. Corriger alors aussi les quatre pages voisines qui disent « ce n'est pas encore la loi » |
+| Timbre fiscal du titre de séjour, par cas | timbre fiscal pour titre de séjour ; prix timbre fiscal titre de séjour | 10 k à 100 k ; 100 à 1 k (13/12) | **Optimisation** de `hausse-taxes-…` (2 048 impressions, position 10,9 ; touchée le 20/10, migrée) : titre de résultat sur le montant par cas |
+| Opposition à la nationalité par mariage (indignité, défaut d'assimilation) | opposition nationalité par mariage ; indignité nationalité française | pas de donnée (13/12) | Conseil d'État, 10/11/2026, n° 505864 (4 310,72 € d'aides Caf indues) ; une section de `nationalite-francaise-par-mariage-…` à sa prochaine retouche |
+| Journée internationale des migrants (18 décembre) | journée internationale des migrants | 100 à 1 k, + 900 % (13/12) | Sujet sensible pour la neutralité ; pas d'article |
+| Valeurs de la République pour enfants | valeurs de la république cp | pas mesuré | Suggestion nouvelle du 13/12 ; hors cible |

@@ -496,3 +496,29 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | rsa étranger | 100 à 1 k | faible | Couvert par `aides-sociales-etrangers-…` ; un article à part est possible |
 | oqtf étudiant | 10 à 100 | faible | La page corrigée ce jour a 338 impressions sur 28 jours |
 | prime de noël étranger ; prime de noël titre de séjour ; rsa étranger 5 ans ; perte d'emploi titre de séjour salarié | pas de donnée | | |
+
+## 13/12/2026 (France, toutes les langues, puis France, French)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule, toutes les langues (libellé lu sur la page des résultats). Période : décembre 2025 à novembre 2026.
+
+| Requête | Volume mensuel | Concurrence | Note |
+|---|---|---|---|
+| journée internationale des migrants | 100 à 1 k | faible | + 900 % sur trois mois (18 décembre) |
+| préambule de 1946 | 100 à 1 k | faible | Confirme le 10/12 |
+| timbre fiscal renouvellement titre de séjour | 100 à 1 k | faible | Suggestion nouvelle du 13/12 ; couvert par `hausse-taxes-…` |
+| motion de censure budget ; métiers en tension 2027 ; régularisation métiers en tension | 10 à 100 | faible | « régularisation métiers en tension » mesurée 1 k à 10 k en octobre : la demande est retombée |
+| opposition nationalité par mariage ; indignité nationalité française ; défaut d'assimilation nationalité ; nationalité par mariage refusée ; refus nationalité caf | pas de donnée | | Conseil d'État, 10/11/2026, n° 505864 (aides Caf indues, indignité) : une section, pas un article |
+
+« Trouver de nouveaux mots clés » (dimanche), zone **France**, langue **French (par défaut)**. Dix mots de départ, famille actualité et démarches du moment : titre de séjour 2027, naturalisation 2027, taxe titre de séjour, carte de résident 2027, loi immigration 2027, anef titre de séjour, préfecture rendez-vous titre de séjour, régularisation 2027, examen civique 2027, nouvelle loi étrangers. 102 idées lues ; les plus utiles :
+
+| Requête | Volume mensuel | Note |
+|---|---|---|
+| anef titre de séjour ; anef renouvellement titre de séjour ; anef étrangers | 10 k à 100 k | Couvert par les pages ANEF (`guide-anef-complet-…`, `compte-anef-creer-…`) |
+| timbre fiscal pour titre de séjour | 10 k à 100 k | `hausse-taxes-…` (2 048 impressions, position 10,9) : à optimiser sur cette requête |
+| préfecture rendez vous titre de séjour ; rendez vous préfecture titre de séjour | 1 k à 10 k | + 900 % sur trois mois |
+| rendez vous retrait titre de sejour | 1 k à 10 k | + 900 % ; **le « retrait » de la carte au guichet**. Sujet du jour : `recuperer-titre-de-sejour` |
+| anef prefecture ; anef sejour ; anef etudiant etranger | 1 k à 10 k | |
+| taxe titre de séjour ; prix timbre fiscal titre de séjour ; préfecture renouvellement titre de séjour ; anef changement d'adresse ; anef changement de statut ; rdv recuperer titre de sejour (+ 900 %) ; rdv retrait titre de sejour ; rdv remise titre de sejour | 100 à 1 k | |
+| droit de timbre titre de séjour ; duplicata titre de séjour timbre fiscal ; cout timbre fiscal titre de séjour | 10 à 100 | |
+
+⚠️ « retrait titre de séjour » (1 k à 10 k, + 900 %, mesuré le 17/11) a deux sens : la sanction (`retrait-titre-de-sejour`, 28 impressions, position 11,4) et la remise de la carte. La hausse de trois mois porte sur le second (les variantes « rendez vous », « rdv » montent du même + 900 %).

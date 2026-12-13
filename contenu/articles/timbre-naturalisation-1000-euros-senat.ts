@@ -20,15 +20,21 @@ import type { Article } from "@/contenu/articles";
  * 01/01/2027 ; nouvelle lecture à l'Assemblée (rapport n° 3615 de la
  * commission des finances, 10/12). Lus le 11/12 sur senat.fr et
  * assemblee-nationale.fr.
+ * Mis à jour le 13/12/2026 : le 11/12, le Premier ministre a engagé la
+ * responsabilité du Gouvernement (article 49, alinéa 3) sur la première partie
+ * en nouvelle lecture, « dans sa version adoptée par le Sénat modifiée par les
+ * amendements figurant en annexe » ; l'annexe porte, à l'article 27 bis,
+ * l'amendement n° 1805 « Supprimer cet article ». Lettre et liste lues le
+ * 13/12 sur assemblee-nationale.fr ; motion de censure n° 28 déposée le 11/12.
  */
 const article: Article = {
   slug: "timbre-naturalisation-1000-euros-senat",
-  titre: "Timbre de naturalisation à 1 000 € : voté par le Sénat, pas encore la loi. Où en est le budget 2027 ?",
-  titreSeo: "Timbre naturalisation 1 000 € : où en est la loi",
-  resume: "Le timbre de naturalisation à 1 000 € est dans le budget voté par le Sénat. Accord raté le 9 décembre : l'Assemblée relit le texte. Rien ne change encore.",
-  chapo: "Le 28 novembre 2026, le Sénat a ==adopté== un amendement qui porte le timbre de naturalisation de 255 € à ==1 000 €==. Il double aussi les taxes des titres de séjour au 1er janvier 2027. Le 9 décembre, députés et sénateurs ne se sont pas mis d'accord : l'Assemblée nationale relit le texte. ==Rien ne change aujourd'hui== : les montants de mai 2026 restent ceux qui s'appliquent.",
+  titre: "Timbre de naturalisation à 1 000 € : le Gouvernement retire la mesure du budget 2027. Où en est la loi ?",
+  titreSeo: "Timbre naturalisation 1 000 € : retiré du budget ?",
+  resume: "Le 11 décembre, le Gouvernement a retiré du budget 2027 le timbre de naturalisation à 1 000 € voté par le Sénat. La loi n'est pas finie : le point.",
+  chapo: "Le Sénat avait voté un timbre de naturalisation à 1 000 € au lieu de 255 €, et des taxes de titre de séjour doublées. Le 11 décembre 2026, le Gouvernement a ==retiré== cet article du budget 2027. La loi n'est pas encore définitive. ==Rien ne change aujourd'hui== : les montants de mai 2026 s'appliquent.",
   publieLe: "2026-11-25",
-  modifieLe: "2026-12-11",
+  modifieLe: "2026-12-13",
   minutes: 8,
   theme: "Timbre de naturalisation et taxes de séjour : l'amendement du Sénat",
   motsCles: [
@@ -127,31 +133,43 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "==Non.== La mesure fait partie du projet de loi de finances pour 2027, le budget de l'État, qui n'est pas encore voté par tout le Parlement. Le 9 décembre 2026, le Sénat a adopté le budget en entier. La mesure y figure, à l'article 27 bis, avec une entrée en vigueur au 1er janvier 2027 ([texte adopté par le Sénat, n° 3609](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609_projet-loi)).",
+      texte: "==Non.== La mesure fait partie du projet de loi de finances pour 2027, le budget de l'État, qui n'est pas encore voté par tout le Parlement. Le 9 décembre 2026, le Sénat a adopté le budget en entier. La mesure y figurait, à l'article 27 bis, avec une entrée en vigueur au 1er janvier 2027 ([texte adopté par le Sénat, n° 3609](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609_projet-loi)).",
     },
     {
       type: "p",
-      texte: "Le même jour, la commission mixte paritaire (7 députés et 7 sénateurs qui cherchent un texte commun) a échoué ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html)). Le texte repart donc à l'Assemblée nationale pour une nouvelle lecture. Voici où en est la procédure :",
+      texte: "Le même jour, la commission mixte paritaire (7 députés et 7 sénateurs qui cherchent un texte commun) a échoué ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html)). Le texte est donc reparti à l'Assemblée nationale pour une nouvelle lecture.",
+    },
+    {
+      type: "h3",
+      texte: "Ce qui s'est passé le 11 décembre",
+    },
+    {
+      type: "p",
+      texte: "Le 11 décembre 2026, le Premier ministre a utilisé l'article 49, alinéa 3, de la Constitution. Cet article permet au Gouvernement de faire adopter un texte sans vote, sauf si les députés le renversent par une motion de censure. Il l'a fait sur la première partie du budget, « dans sa version adoptée par le Sénat modifiée par les amendements figurant en annexe » ([lettre et liste des amendements](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1141598/file/PLF%202027%20P1%20nvelle%20lect%20liste%20des%20amendements%20retenus.pdf)).",
+    },
+    {
+      type: "p",
+      texte: "Dans cette annexe, l'article 27 bis porte l'amendement n° 1805 : « Supprimer cet article ». Le timbre à 1 000 € et le doublement des taxes ne sont donc ==plus dans le texte== sur lequel le Gouvernement s'engage. Des motions de censure ont été déposées le même jour ([motion n° 28](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n28_motion-censure)). Voici où en est la procédure :",
     },
     {
       type: "frise",
       titre: "Le budget 2027, étape par étape",
       dates: [
         { date: "28 novembre 2026", texte: "Le Sénat adopte l'amendement : timbre à 1 000 €, taxes doublées." },
-        { date: "9 décembre 2026", texte: "Le Sénat adopte tout le budget. La commission mixte paritaire échoue.", fort: true },
-        { date: "10 décembre 2026", texte: "Nouvelle lecture : la commission des finances de l'Assemblée rend son rapport." },
-        { date: "Ensuite", texte: "Nouvelle lecture au Sénat, puis l'Assemblée peut statuer en dernier (Constitution, art. 45)." },
+        { date: "9 décembre 2026", texte: "Le Sénat adopte tout le budget. La commission mixte paritaire échoue." },
+        { date: "11 décembre 2026", texte: "Article 49.3 à l'Assemblée : le Gouvernement retire l'article 27 bis (amendement n° 1805).", fort: true },
+        { date: "Ensuite", texte: "Vote des motions de censure, nouvelle lecture au Sénat, puis lecture définitive à l'Assemblée (Constitution, art. 45)." },
         { date: "Après", texte: "Publication de la loi. Avant, rien ne change." },
       ],
     },
     {
       type: "p",
-      texte: "En nouvelle lecture, les députés peuvent garder l'article 27 bis, le modifier ou le retirer ([article 45](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). La loi ne s'applique qu'après sa publication au Journal officiel (le journal où l'État publie ses lois).",
+      texte: "Si aucune motion de censure n'est adoptée, ce texte est considéré comme adopté par l'Assemblée, sans l'article 27 bis. Le Sénat le relira ensuite, et l'Assemblée aura le dernier mot ([article 45](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). La loi ne s'applique qu'après sa publication au Journal officiel (le journal où l'État publie ses lois).",
     },
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Aujourd'hui, un premier titre de séjour coûte 350 € au tarif normal, un renouvellement 250 €, et le timbre de naturalisation 255 €. Le vote du Sénat du 28 novembre ne les change pas. Ils ne changeront que si la loi de finances publiée au Journal officiel garde la mesure.",
+      texte: "Aujourd'hui, un premier titre de séjour coûte 350 € au tarif normal, un renouvellement 250 €, et le timbre de naturalisation 255 €. Le Gouvernement a retiré la hausse de son texte le 11 décembre. Ces montants ne changeraient que si la loi de finances publiée au Journal officiel contenait encore la mesure.",
       ton: "bleu",
     },
     {
@@ -196,19 +214,19 @@ const article: Article = {
   faq: [
     {
       question: "Le timbre fiscal de naturalisation passe-t-il à 1 000 euros ?",
-      reponse: "Pas aujourd'hui. Le Sénat a adopté le 28 novembre 2026 un amendement qui le porte de 255 € à 1 000 € au 1er janvier 2027. Le Sénat a adopté le budget avec cette mesure le 9 décembre, mais la commission mixte paritaire a échoué : l'Assemblée nationale relit le texte. Le montant en vigueur reste 255 €.",
+      reponse: "Pas aujourd'hui. Le Sénat a voté le 28 novembre 2026 un timbre à 1 000 € au 1er janvier 2027. Mais le 11 décembre, le Gouvernement a retiré cet article du texte sur lequel il a engagé sa responsabilité à l'Assemblée. La loi n'est pas encore définitive. Le montant en vigueur reste 255 €.",
     },
     {
       question: "Quel est le prix du timbre fiscal pour une naturalisation ?",
-      reponse: "Depuis le 1er mai 2026, le droit de timbre d'une demande de naturalisation est de 255 €, et de 127,50 € en Guyane, selon service-public. Il se paie au dépôt du dossier, sur timbres.impots.gouv.fr ou chez un buraliste. Le Sénat a voté 1 000 € le 28 novembre 2026, mais la loi de finances n'est pas encore adoptée.",
+      reponse: "Depuis le 1er mai 2026, le droit de timbre d'une demande de naturalisation est de 255 €, et de 127,50 € en Guyane, selon service-public. Il se paie au dépôt du dossier, sur timbres.impots.gouv.fr ou chez un buraliste. Le Sénat a voté 1 000 € le 28 novembre 2026, mais le Gouvernement a retiré la mesure le 11 décembre.",
     },
     {
       question: "Le prix du titre de séjour va-t-il doubler en 2027 ?",
-      reponse: "C'est ce qu'a voté le Sénat le 28 novembre 2026 : 700 € au lieu de 350 € pour un premier titre au tarif normal, 500 € au lieu de 250 € pour un renouvellement. Ce n'est pas encore la loi. Tant que la loi de finances n'est pas publiée au Journal officiel, les montants de mai 2026 s'appliquent.",
+      reponse: "Le Sénat l'a voté le 28 novembre 2026 : 700 € au lieu de 350 € pour un premier titre, 500 € au lieu de 250 € pour un renouvellement. Le 11 décembre, le Gouvernement a retiré cette mesure de son texte à l'Assemblée. Aujourd'hui, les montants de mai 2026 s'appliquent.",
     },
     {
       question: "Le Sénat a-t-il voté le timbre de naturalisation à 1 000 euros ?",
-      reponse: "Oui, le 28 novembre 2026, en adoptant l'amendement n° I-332 rectifié ter au projet de loi de finances pour 2027, malgré l'avis défavorable du Gouvernement. Le 9 décembre, le Sénat a adopté tout le budget, mesure comprise, mais la commission mixte paritaire a échoué. L'Assemblée nationale relit le texte. Aujourd'hui, le timbre reste à 255 €.",
+      reponse: "Oui, le 28 novembre 2026, en adoptant l'amendement n° I-332 rectifié ter au projet de loi de finances pour 2027, malgré l'avis défavorable du Gouvernement. Le 11 décembre, le Gouvernement a retiré la mesure du texte sur lequel il a engagé sa responsabilité à l'Assemblée. Aujourd'hui, le timbre reste à 255 €.",
     },
   ],
   sources: [
@@ -235,6 +253,24 @@ const article: Article = {
       url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609_projet-loi",
       type: "officiel",
       luLe: "2026-12-11",
+    },
+    {
+      titre: "Assemblée nationale : lettre du Premier ministre du 11/12/2026 (article 49, alinéa 3) et liste des amendements retenus, PLF 2027, première partie, nouvelle lecture (article 27 bis : amendement n° 1805, « Supprimer cet article »)",
+      url: "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1141598/file/PLF%202027%20P1%20nvelle%20lect%20liste%20des%20amendements%20retenus.pdf",
+      type: "officiel",
+      luLe: "2026-12-13",
+    },
+    {
+      titre: "Assemblée nationale : motion de censure n° 28, déposée le 11/12/2026",
+      url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n28_motion-censure",
+      type: "officiel",
+      luLe: "2026-12-13",
+    },
+    {
+      titre: "Assemblée nationale : dossier législatif du projet de loi de finances pour 2027",
+      url: "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+      type: "officiel",
+      luLe: "2026-12-13",
     },
     {
       titre: "Conseil constitutionnel : texte intégral de la Constitution du 4 octobre 1958 (articles 45 et 47)",
