@@ -563,3 +563,10 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-14 | optimise | resultat-examen-civique | vue sans clic : « test civique fr résultat » 428 impressions, position 8,9, 4 clics (taux 0,9 %) ; titreSeo « Résultat test civique : 12 h ou 48 h, où le voir » (48 caractères, au lieu de « Résultat examen civique : quand et où le trouver ») et résumé sur « test civique » ; délais relus le 14/12 (FEI 12 heures, CCI Paris 24 h à 48 h ouvrées) | fait
 2026-12-14 | corrige | retrait-titre-de-sejour | lien de « R. 911-1 » qui pointait vers L. 911-1 (LEGIARTI000049049997) : remplacé par LEGIARTI000054213317 (lu le 12/12 pour `oqtf-etudiant-…`), source scindée en deux ; Légifrance en vérification anti-robot ce jour, non contournée | fait
 2026-12-14 | experience | retrait-titre-de-sejour | verdict à 7 jours : confirmée (38 impressions, position 9,9) | fait
+2026-12-14 | publication | anef-code-connexion ; resultat-examen-civique ; retrait-titre-de-sejour | push accepté (c6d4a89) ; seo:publie : 3/3 en ligne, IndexNow 200 | fait
+2026-12-14 | indexation | - | seo:indexation : 199 adresses indexées sur 205, 6 non indexées (3 « Google ne reconnaît pas cette URL », 2 « Explorée », 1 « Détectée ») ; cinq adresses proposées ; Search Console sur /u/3/ | fait
+2026-12-14 | indexation | anef-code-connexion | nouvelle page du jour, « Google ne reconnaît pas cette URL » | demandée
+2026-12-14 | indexation | resultat-examen-civique | retouchée le 14/12, pas encore relue par Google | demandée
+2026-12-14 | indexation | retrait-titre-de-sejour | retouchée le 14/12, pas encore relue par Google | demandée
+2026-12-14 | indexation | binationaux-franco-maghrebins-obligations-service-national-vote-consulaire | « Explorée, actuellement non indexée » | demandée
+2026-12-14 | indexation | france-services | proposée (« Détectée ») mais Search Console la disait indexée le 13/12 | non demandée
