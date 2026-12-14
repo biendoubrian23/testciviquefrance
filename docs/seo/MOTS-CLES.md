@@ -42,6 +42,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
 | ~~/articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises~~ | Corrigé le 10/12/2026 (réécrit sur L. 611-3, L. 613-1, L. 423-7, L. 423-23, L. 911-1 et F18362). **À savoir pour la dernière page OQTF** : depuis la loi n° 2024-42 (en vigueur le 28/01/2024), L. 611-3 ne protège plus contre l'OQTF que l'étranger mineur ; toute page qui présente un parent, un conjoint ou un résident ancien comme « protégé » contre l'OQTF est fausse |
 | ~~/articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense~~ | Corrigé le 12/12/2026 (réécrit sur R. 911-1, L. 611-1, L. 911-1, F18362, F2231, F18074). **Liste vide au 12/12/2026.** À savoir : F2231 (vérifiée le 01/12/2026) écrit encore « 48 heures, 15 jours ou 30 jours » pour le recours ; R. 911-1 en vigueur (LEGIARTI000054213317) dit un mois |
+| /articles/anef-mon-compte-connexion-probleme-solution-2026 | Ajouté le 14/12/2026 : conseille « Activez la double authentification par mail (plus fiable que SMS) ». La page du ministère (lue le 14/12) annonce la double authentification pour plus tard, par e-mail ou par application, sans SMS. Page migrée sans source officielle datée, sans lien interne : réécrire au format court sur la page du ministère, et la lier à `anef-code-connexion` |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -821,3 +822,10 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Opposition à la nationalité par mariage (indignité, défaut d'assimilation) | opposition nationalité par mariage ; indignité nationalité française | pas de donnée (13/12) | Conseil d'État, 10/11/2026, n° 505864 (4 310,72 € d'aides Caf indues) ; une section de `nationalite-francaise-par-mariage-…` à sa prochaine retouche |
 | Journée internationale des migrants (18 décembre) | journée internationale des migrants | 100 à 1 k, + 900 % (13/12) | Sujet sensible pour la neutralité ; pas d'article |
 | Valeurs de la République pour enfants | valeurs de la république cp | pas mesuré | Suggestion nouvelle du 13/12 ; hors cible |
+
+## Ajouts du 14/12/2026
+
+| Sujet | Requêtes | Volume | Note |
+|---|---|---|---|
+| ~~Le code de connexion ANEF (double authentification)~~ → `anef-code-connexion`, 14/12/2026 | anef connexion ; code anef ; anef authentification | 10 k à 100 k ; 10 à 100 | À mettre à jour le jour de la mise en place (date, captures de la première connexion si une page officielle les donne) |
+| Changer d'adresse sur l'ANEF | anef changement d'adresse | 100 à 1 k (14/12) | Démarche fréquente ; vérifier d'abord ce que disent les pages ANEF migrées (`anef-erreurs-courantes-…`, `guide-anef-complet-…`) |

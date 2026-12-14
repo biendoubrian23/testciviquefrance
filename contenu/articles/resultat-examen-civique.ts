@@ -11,15 +11,20 @@ import type { Article } from "@/contenu/articles";
  * Île-de-France (pages « Obtenir son attestation » et « Comprendre ses
  * résultats ») ; arrêté du 10/10/2025 ; formation-civique.interieur.gouv.fr ;
  * service-public F39530 ; réponse ministérielle à la question écrite n° 11488.
+ * Retouché le 14/12/2026 (titre de résultat et résumé) : « test civique fr
+ * résultat » 428 impressions, position 8,9, 4 clics sur 28 jours ; les gens
+ * tapent « test civique », pas « examen civique ». Délais relus le 14/12/2026
+ * sur la page candidats de FEI (12 heures) et la page « Obtenir son
+ * attestation » de la CCI Paris (24 h à 48 h ouvrées).
  */
 const article: Article = {
   slug: "resultat-examen-civique",
   titre: "Résultat de l'examen civique : sous 12 h ou 48 h selon l'organisme, et que faire de votre attestation",
-  titreSeo: "Résultat examen civique : quand et où le trouver",
-  resume: "Résultat de l'examen civique : le délai chez FEI et à la CCI Paris, où télécharger l'attestation, ce qu'elle contient et que faire en cas d'échec.",
+  titreSeo: "Résultat test civique : 12 h ou 48 h, où le voir",
+  resume: "Résultat du test civique : 12 h chez FEI, 24 à 48 h à la CCI Paris. Où voir votre attestation, comment la lire, que faire en cas d'échec.",
   chapo: "Le résultat de l'examen civique arrive vite : ==12 heures== après l'épreuve chez France Éducation international, ==24 à 48 heures ouvrées== à la CCI Paris Île-de-France. Dans les deux cas, vous le recevez en ligne, sous la forme d'une attestation à télécharger. Voici où la trouver, comment la lire et quoi en faire.",
   publieLe: "2026-10-28",
-  modifieLe: "2026-10-28",
+  modifieLe: "2026-12-14",
   minutes: 7,
   theme: "résultat examen civique",
   motsCles: [
@@ -206,7 +211,7 @@ const article: Article = {
       titre: "France Éducation international : examen civique, informations pour les candidats (résultats sous 12 heures, attestation à durée illimitée)",
       url: "https://www.france-education-international.fr/examen-civique/examen-civique-informations-pour-les-candidats",
       type: "officiel",
-      luLe: "2026-10-28",
+      luLe: "2026-12-14",
     },
     {
       titre: "France Éducation international : manuel du candidat à l'examen civique, version B, septembre 2026 (résultats p. 20, réinscriptions p. 21, sanctions et accès des préfectures p. 25, lecture de l'attestation p. 35)",
@@ -218,13 +223,13 @@ const article: Article = {
       titre: "CCI Paris Île-de-France (Le français des affaires) : examen civique, obtenir son attestation",
       url: "https://www.lefrancaisdesaffaires.fr/candidat/examen-civique/attestation/",
       type: "officiel",
-      luLe: "2026-10-28",
+      luLe: "2026-12-14",
     },
     {
       titre: "CCI Paris Île-de-France (Le français des affaires) : examen civique, comprendre ses résultats",
       url: "https://www.lefrancaisdesaffaires.fr/candidat/examen-civique/resultats/",
       type: "officiel",
-      luLe: "2026-10-28",
+      luLe: "2026-12-14",
     },
     {
       titre: "Légifrance : arrêté du 10 octobre 2025 relatif au programme, aux épreuves et aux modalités d'organisation de l'examen civique",

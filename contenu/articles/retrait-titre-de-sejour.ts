@@ -23,7 +23,7 @@ const article: Article = {
   resume: "Retrait du titre de séjour : les cas prévus par le CESEDA, le droit de vous expliquer avant la décision, et le délai d'un mois pour contester avec une OQTF.",
   chapo: "La préfecture peut retirer un titre de séjour encore valide, mais seulement dans des cas fixés par la loi. Par exemple : menace pour l'ordre public, fraude, certaines infractions. Le retrait n'est ==jamais automatique== : en général, vous pouvez vous expliquer avant la décision, puis la contester.",
   publieLe: "2026-12-07",
-  modifieLe: "2026-12-07",
+  modifieLe: "2026-12-14",
   minutes: 4,
   theme: "Le retrait d'un titre de séjour en cours de validité : les cas prévus par le CESEDA, la procédure contradictoire, l'OQTF et le recours",
   motsCles: [
@@ -124,7 +124,7 @@ const article: Article = {
       type: "liste",
       style: "alertes",
       items: [
-        "Un recours gracieux auprès du préfet ne prolonge pas le délai d'un mois pour saisir le tribunal ([R. 911-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049049997) ; [F18362](https://www.service-public.gouv.fr/particuliers/vosdroits/F18362)).",
+        "Un recours gracieux auprès du préfet ne prolonge pas le délai d'un mois pour saisir le tribunal ([R. 911-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054213317) ; [F18362](https://www.service-public.gouv.fr/particuliers/vosdroits/F18362)).",
         "Si vous êtes assigné à résidence ou placé en rétention, les délais sont bien plus courts : 7 jours ou 48 heures (F18362).",
       ],
     },
@@ -203,10 +203,16 @@ const article: Article = {
       luLe: "2026-12-07",
     },
     {
-      titre: "Légifrance : CESEDA, articles L. 911-1 et R. 911-1 (recours d'un mois, en vigueur depuis le 08/06/2026)",
+      titre: "Légifrance : CESEDA, article L. 911-1 (recours contre les décisions d'éloignement)",
       url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049049997",
       type: "juridique",
       luLe: "2026-12-07",
+    },
+    {
+      titre: "Légifrance : CESEDA, article R. 911-1 (recours d'un mois contre l'OQTF, en vigueur depuis le 08/06/2026, décret n° 2026-455)",
+      url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054213317",
+      type: "juridique",
+      luLe: "2026-12-12",
     },
     {
       titre: "Légifrance : code des relations entre le public et l'administration, articles L. 121-1, L. 121-2 et L. 122-1 (procédure contradictoire)",

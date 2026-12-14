@@ -140,6 +140,7 @@ import egaliteFemmesHommes from "./articles/egalite-femmes-hommes";
 import charteDeLEnvironnement from "./articles/charte-de-l-environnement";
 import primeDeNoelEtranger from "./articles/prime-de-noel-etranger";
 import recupererTitreDeSejour from "./articles/recuperer-titre-de-sejour";
+import anefCodeConnexion from "./articles/anef-code-connexion";
 import recensementEtranger from "./articles/recensement-etranger";
 import constitution1958 from "./articles/constitution-1958";
 import revolutionFrancaise from "./articles/revolution-francaise";
@@ -529,6 +530,7 @@ export const ARTICLES: readonly Article[] = [
   charteDeLEnvironnement,
   primeDeNoelEtranger,
   recupererTitreDeSejour,
+  anefCodeConnexion,
   simulationExamenCivique,
   retraitTitreDeSejour,
   carteSejourVisiteur,

@@ -522,3 +522,14 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | droit de timbre titre de séjour ; duplicata titre de séjour timbre fiscal ; cout timbre fiscal titre de séjour | 10 à 100 | |
 
 ⚠️ « retrait titre de séjour » (1 k à 10 k, + 900 %, mesuré le 17/11) a deux sens : la sanction (`retrait-titre-de-sejour`, 28 impressions, position 11,4) et la remise de la carte. La hausse de trois mois porte sur le second (les variantes « rendez vous », « rdv » montent du même + 900 %).
+
+## 14/12/2026 (France, toutes les langues)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule, toutes les langues (libellé lu sur la page des résultats). Période : décembre 2025 à novembre 2026.
+
+| Requête | Volume mensuel | Concurrence | Note |
+|---|---|---|---|
+| anef connexion | 10 k à 100 k | faible | Sujet du jour : `anef-code-connexion` (le code arrive à la connexion) |
+| anef changement d'adresse | 100 à 1 k | faible | Candidat |
+| anef authentification ; code anef | 10 à 100 | faible | |
+| anef code de sécurité ; anef double authentification ; anef code email ; anef connexion code ; anef code de vérification ; carte de résident 10 ans prix | pas de donnée | | Demande neuve : le changement n'est pas encore en place |
