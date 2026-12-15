@@ -578,3 +578,10 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-15 | optimise | anef-mon-compte-connexion-probleme-solution-2026 | liste « à revérifier » : réécriture complète au format court sur sources officielles ; code SMS et chiffres sans source retirés | fait
 2026-12-15 | corrige | timbre-naturalisation-1000-euros-senat | motions de censure rejetées le 14/12 (compte rendu de l'Assemblée nationale), 49.3 sur la seconde partie ; frise et procédure à jour | fait
 2026-12-15 | experience | format court ; carte-sejour-visiteur ; quatre pages étudiants | verdicts : sans conclusion (PostHog) ; en partie ; en partie | fait
+2026-12-15 | publication | seconde-guerre-mondiale ; anef-code-connexion ; anef-mon-compte-connexion-probleme-solution-2026 ; timbre-naturalisation-1000-euros-senat | push accepté (b7d71ca) ; seo:publie : 4/4 en ligne, IndexNow 200 | fait
+2026-12-15 | indexation | - | seo:indexation : 200 adresses indexées sur 206, 6 non indexées (3 « Google ne reconnaît pas cette URL », 2 « Explorée », 1 « Détectée ») ; cinq adresses proposées ; Search Console sur /u/3/ | fait
+2026-12-15 | indexation | seconde-guerre-mondiale | nouvelle page du jour, « Google ne reconnaît pas cette URL » | demandée
+2026-12-15 | indexation | anef-code-connexion | retouchée le 15/12, pas encore relue par Google | demandée
+2026-12-15 | indexation | anef-mon-compte-connexion-probleme-solution-2026 | réécrite le 15/12, pas encore relue par Google | demandée
+2026-12-15 | indexation | timbre-naturalisation-1000-euros-senat | retouchée le 15/12, pas encore relue par Google | demandée
+2026-12-15 | indexation | france-services | proposée (« Détectée ») mais Search Console la dit indexée | non demandée
