@@ -42,7 +42,9 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
 | ~~/articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises~~ | Corrigé le 10/12/2026 (réécrit sur L. 611-3, L. 613-1, L. 423-7, L. 423-23, L. 911-1 et F18362). **À savoir pour la dernière page OQTF** : depuis la loi n° 2024-42 (en vigueur le 28/01/2024), L. 611-3 ne protège plus contre l'OQTF que l'étranger mineur ; toute page qui présente un parent, un conjoint ou un résident ancien comme « protégé » contre l'OQTF est fausse |
 | ~~/articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense~~ | Corrigé le 12/12/2026 (réécrit sur R. 911-1, L. 611-1, L. 911-1, F18362, F2231, F18074). **Liste vide au 12/12/2026.** À savoir : F2231 (vérifiée le 01/12/2026) écrit encore « 48 heures, 15 jours ou 30 jours » pour le recours ; R. 911-1 en vigueur (LEGIARTI000054213317) dit un mois |
-| /articles/anef-mon-compte-connexion-probleme-solution-2026 | Ajouté le 14/12/2026 : conseille « Activez la double authentification par mail (plus fiable que SMS) ». La page du ministère (lue le 14/12) annonce la double authentification pour plus tard, par e-mail ou par application, sans SMS. Page migrée sans source officielle datée, sans lien interne : réécrire au format court sur la page du ministère, et la lier à `anef-code-connexion` |
+| ~~/articles/anef-mon-compte-connexion-probleme-solution-2026~~ | Corrigé le 15/12/2026 (réécrit sur la page de connexion et la FAQ de l'ANEF, la page et la fiche du ministère) |
+| /articles/anef-franceconnect-bloque-2026-erreur-connexion-solutions | Ajouté le 15/12/2026 : page migrée sans source officielle, 2 255 mots ; parle de codes par SMS. À réécrire au format court, sur la page de connexion de l'ANEF et le site de FranceConnect |
+| /articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | Ajouté le 15/12/2026 : page migrée sans aucune source externe, 1 892 mots, un montant de 25 € sans source. À réécrire au format court, sur la FAQ de l'ANEF |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -829,3 +831,16 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 |---|---|---|---|
 | ~~Le code de connexion ANEF (double authentification)~~ → `anef-code-connexion`, 14/12/2026 | anef connexion ; code anef ; anef authentification | 10 k à 100 k ; 10 à 100 | À mettre à jour le jour de la mise en place (date, captures de la première connexion si une page officielle les donne) |
 | Changer d'adresse sur l'ANEF | anef changement d'adresse | 100 à 1 k (14/12) | Démarche fréquente ; vérifier d'abord ce que disent les pages ANEF migrées (`anef-erreurs-courantes-…`, `guide-anef-complet-…`) |
+
+## Ajouts du 15/12/2026
+
+| Sujet | Requêtes | Volume | Note |
+|---|---|---|---|
+| ~~La Seconde Guerre mondiale~~ → `seconde-guerre-mondiale`, 15/12/2026 | seconde guerre mondiale ; 8 mai 1945 | 10 k à 100 k chacune | « 8 mai 1945 » : y revenir fin avril 2027, avant le jour férié |
+| Le Conseil constitutionnel | conseil constitutionnel | 10 k à 100 k (15/12) | Culture civique ou examen ; aucune page dédiée |
+| Changer d'adresse sur son titre de séjour | changement d'adresse titre de séjour ; anef changement d'adresse | 1 k à 10 k (- 90 %) ; 100 à 1 k | FAQ de l'ANEF (lue le 15/12) : téléprocédure « Je déclare un changement de situation (Domicile) » ; bon guide permanent |
+| Charles de Gaulle ; Jeanne d'Arc | charles de gaulle ; jeanne d'arc | 100 k à 1 M chacune | Très larges, chance faible ; seulement avec l'angle de l'examen |
+| Simone Veil | simone veil | 10 k à 100 k (- 90 % sur un an) | Angle examen : droits des femmes |
+| Les régions de France | régions de france | 10 k à 100 k (- 90 % sur un an) | Thématique géographie |
+| Le Parlement ; loi de 1905 ; liberté d'expression ; suffrage universel | | 1 k à 10 k chacune | Vérifier d'abord les pages voisines (`separation-des-pouvoirs`, `laicite-definition`) |
+| Réviser l'examen civique ; examen blanc | réviser examen civique ; examen blanc examen civique | 100 à 1 k chacune, en hausse | Test Civique pratique : aucune des neuf dernières |

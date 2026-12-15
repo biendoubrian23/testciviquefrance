@@ -533,3 +533,22 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | anef changement d'adresse | 100 à 1 k | faible | Candidat |
 | anef authentification ; code anef | 10 à 100 | faible | |
 | anef code de sécurité ; anef double authentification ; anef code email ; anef connexion code ; anef code de vérification ; carte de résident 10 ans prix | pas de donnée | | Demande neuve : le changement n'est pas encore en place |
+
+## 15/12/2026 (France, toutes les langues)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule, toutes les langues. Période : décembre 2025 à novembre 2026.
+
+| Requête | Volume mensuel | Note |
+|---|---|---|
+| charles de gaulle ; jeanne d'arc | 100 k à 1 M | |
+| seconde guerre mondiale | 10 k à 100 k | Stable (0 % sur trois mois et sur un an). Sujet du jour : `seconde-guerre-mondiale` |
+| 8 mai 1945 ; conseil constitutionnel | 10 k à 100 k | |
+| simone veil ; régions de france | 10 k à 100 k | - 90 % sur un an |
+| changement d'adresse titre de séjour | 1 k à 10 k | - 90 % sur trois mois et sur un an |
+| le parlement ; loi 1905 | 1 k à 10 k | |
+| liberté d'expression ; suffrage universel | 1 k à 10 k | - 90 % sur un an |
+| droit de grève | 100 à 1 k | + 900 % |
+| examen blanc examen civique ; réviser examen civique | 100 à 1 k | Requêtes neuves sur un an |
+| rôle du président de la république ; sécurité sociale 1945 | 100 à 1 k | |
+| déclarer changement d'adresse titre de séjour | 10 à 100 | |
+| anef double authentification ; droit de vote des femmes ; fiche de révision examen civique ; président de la république rôle | pas de donnée | |

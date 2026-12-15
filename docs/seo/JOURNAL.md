@@ -570,3 +570,11 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-14 | indexation | retrait-titre-de-sejour | retouchée le 14/12, pas encore relue par Google | demandée
 2026-12-14 | indexation | binationaux-franco-maghrebins-obligations-service-national-vote-consulaire | « Explorée, actuellement non indexée » | demandée
 2026-12-14 | indexation | france-services | proposée (« Détectée ») mais Search Console la disait indexée le 13/12 | non demandée
+2026-12-15 | mesure | - | seo:donnees : PostHog en 403 (clé refusée, septième jour) ; Search Console 1 432 clics et 54 445 impressions sur 28 jours ; Supabase 39 comptes sur 7 jours ; Stripe 6 paiements sur 7 jours | noté
+2026-12-15 | veille | - | JORF n° 0292 du 15/12 : aucun texte sur nos sujets ; flux officiels : rien sur 7 jours ; Reddit en 404 ; 302 suggestions, 1 nouvelle (« anef connexion ») ; code de connexion ANEF : date publiée le 14/12 (4 janvier 2027) | pas de règle des 24 heures
+2026-12-15 | volume | - | Planificateur (France, toutes les langues) : seconde guerre mondiale, 8 mai 1945, conseil constitutionnel 10 k à 100 k ; charles de gaulle, jeanne d'arc 100 k à 1 M ; changement d'adresse titre de séjour 1 k à 10 k ; détail dans VOLUMES.md | fait
+2026-12-15 | publie | seconde-guerre-mondiale | famille examen civique (2 sur les neuf dernières) ; 10 k à 100 k ; au référentiel et dans les listes CSP et CR ; aucune page chez nous ; deux erreurs de dates des fiches officielles écartées (armistice « 20 juin », Vichy « jusqu'au 8 mai 1945 ») | fait
+2026-12-15 | corrige | anef-code-connexion | la date est publiée : 4 janvier 2027 (DGEF), facultatif jusqu'à début février (préfecture de Saône-et-Loire, 14/12) ; la page disait « aucune date » | fait
+2026-12-15 | optimise | anef-mon-compte-connexion-probleme-solution-2026 | liste « à revérifier » : réécriture complète au format court sur sources officielles ; code SMS et chiffres sans source retirés | fait
+2026-12-15 | corrige | timbre-naturalisation-1000-euros-senat | motions de censure rejetées le 14/12 (compte rendu de l'Assemblée nationale), 49.3 sur la seconde partie ; frise et procédure à jour | fait
+2026-12-15 | experience | format court ; carte-sejour-visiteur ; quatre pages étudiants | verdicts : sans conclusion (PostHog) ; en partie ; en partie | fait

@@ -14,15 +14,18 @@ import type { Article } from "@/contenu/articles";
  * mots clés, France, le 14/12/2026 (`docs/seo/VOLUMES.md`). Les requêtes sur
  * le code lui-même n'ont pas encore de donnée : la demande naîtra à la mise en
  * place.
+ * Mis à jour le 15/12/2026 : la date est publiée. Fiche outil et guide de la
+ * DGEF (« À partir du 4 janvier 2027 ») et page de la préfecture de
+ * Saône-et-Loire du 14/12 (« facultative jusqu'à début février »), lus le 15/12.
  */
 const article: Article = {
   slug: "anef-code-connexion",
-  titre: "ANEF : bientôt un code à chaque connexion, ce qu'il faut préparer",
-  titreSeo: "Connexion ANEF : le code par e-mail ou appli",
-  resume: "La connexion à l'ANEF va demander un code en plus du mot de passe : par e-mail ou par une application. Ce qui change et ce qu'il faut vérifier dès maintenant.",
-  chapo: "Pour entrer dans votre compte ANEF (le site de vos démarches de séjour), il faudra bientôt ==un code en plus du mot de passe==. Vous le recevrez par e-mail ou dans une application sur votre téléphone. Le ministère de l'Intérieur l'annonce « très bientôt », sans date publiée au 14 décembre 2026.",
+  titre: "ANEF : un code à la connexion dès le 4 janvier 2027, ce qu'il faut préparer",
+  titreSeo: "Connexion ANEF : le code dès le 4 janvier 2027",
+  resume: "Dès le 4 janvier 2027, l'ANEF propose un code à la connexion, par e-mail ou application. Il reste d'abord facultatif : ce qui change, ce qu'il faut préparer.",
+  chapo: "Pour entrer dans votre compte ANEF (le site de vos démarches de séjour), un code s'ajoute au mot de passe ==à partir du 4 janvier 2027==. Vous le recevrez par e-mail ou dans une application sur votre téléphone. Il sera d'abord facultatif, jusqu'à début février selon la préfecture de Saône-et-Loire.",
   publieLe: "2026-12-14",
-  modifieLe: "2026-12-14",
+  modifieLe: "2026-12-15",
   minutes: 4,
   theme: "La double authentification du portail ANEF : le code par e-mail ou par application, la première connexion, ce qu'il faut vérifier et à qui demander de l'aide",
   motsCles: [
@@ -55,11 +58,24 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Demain, il faudra aussi un **code envoyé par un second moyen**. Le ministère appelle cela « l'authentification multifacteur » (MFA) : une deuxième preuve que c'est bien vous. Le but est de protéger votre compte contre les accès non autorisés ([page du ministère](https://www.immigration.interieur.gouv.fr/renforcement-de-securite-des-comptes-anef)). Voici la connexion, une fois le changement en place :",
+      texte: "Dès le 4 janvier 2027, l'ANEF proposera en plus un **code à 6 chiffres**. Le ministère appelle cela « l'authentification multifacteur » (MFA) : une deuxième preuve que c'est bien vous. Le but est de protéger votre compte contre les accès non autorisés ([page du ministère](https://www.immigration.interieur.gouv.fr/renforcement-de-securite-des-comptes-anef)). Voici le calendrier :",
+    },
+    {
+      type: "frise",
+      titre: "Le code ANEF, en trois temps",
+      dates: [
+        { date: "Jusqu'au 3 janvier 2027", texte: "Rien ne change : identifiant et mot de passe." },
+        { date: "4 janvier 2027", texte: "L'ANEF propose le code. Vous pouvez choisir « Ne pas activer la double authentification ».", fort: true },
+        { date: "Début février 2027", texte: "Fin de la période facultative, selon la préfecture de Saône-et-Loire. Le jour exact n'est pas publié." },
+      ],
+    },
+    {
+      type: "p",
+      texte: "Ces dates viennent de la [fiche du ministère](https://www.saone-et-loire.gouv.fr/contenu/telechargement/39531/330041/file/MFA%20Usagers%20-%20Fiche%20outil%20aidants-1.pdf) et de la [préfecture de Saône-et-Loire](https://www.saone-et-loire.gouv.fr/Demarches/Accueil-des-etrangers-en-Saone-et-Loire/Nouvelles-modalites-de-connexion-a-l-ANEF). Cette préfecture annonce aussi un e-mail d'explication aux personnes qui ont déjà un compte. Avec le code, la connexion se passera ainsi :",
     },
     {
       type: "etapes",
-      titre: "La connexion ANEF, en trois temps",
+      titre: "La connexion avec le code",
       etapes: [
         { titre: "Identifiant et mot de passe", texte: "Comme aujourd'hui." },
         { titre: "Le code", texte: "Reçu par e-mail ou lu dans une application de votre téléphone.", quand: "à chaque connexion" },
@@ -72,7 +88,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "À la première connexion après le changement, l'ANEF vous demandera de **choisir votre méthode**. Vous pourrez la changer ensuite, à tout moment, dans votre profil. Voici les deux méthodes côte à côte :",
+      texte: "À la première connexion à partir du 4 janvier, l'ANEF vous demandera de **choisir votre méthode**. Vous pourrez la changer ensuite, à tout moment, dans votre profil. Voici les deux méthodes côte à côte :",
     },
     {
       type: "comparaison",
@@ -94,11 +110,12 @@ const article: Article = {
           items: [
             "Une application d'authentification, par exemple Google Authenticator, Microsoft Authenticator ou FreeOTP.",
             "Le code change toutes les **30 secondes**.",
-            "Il faut avoir votre téléphone avec vous.",
+            "La première fois, vous scannez un QR code affiché par l'ANEF.",
+            "**Gardez le code de récupération** : il sert si vous perdez l'application.",
           ],
         },
       ],
-      legende: "Source : ministère de l'Intérieur, « Renforcement de la sécurité des comptes ANEF », lue le 14/12/2026.",
+      legende: "Sources : page et guide du ministère de l'Intérieur, lus le 15/12/2026.",
     },
     {
       type: "vraiFaux",
@@ -114,9 +131,9 @@ const article: Article = {
           explication: "Vous pourrez la modifier à tout moment depuis votre profil, dit le ministère.",
         },
         {
-          texte: "La date de mise en place est publiée.",
+          texte: "Le code sera obligatoire dès le 4 janvier 2027.",
           vrai: false,
-          explication: "Au 14/12/2026, le ministère et le portail ANEF disent « très bientôt », sans date.",
+          explication: "Il arrive ce jour-là, mais reste d'abord facultatif : l'écran de l'ANEF permettra de ne pas l'activer.",
         },
       ],
     },
@@ -160,17 +177,17 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Un code e-mail expire après 15 minutes : passé ce délai, reconnectez-vous pour en recevoir un nouveau. Pour les autres blocages, voyez [nos solutions aux problèmes de connexion ANEF](/articles/anef-mon-compte-connexion-probleme-solution-2026) et [comment créer votre compte pas à pas](/articles/compte-anef-creer-2026-guide-pas-a-pas). Un faux message vous demande votre code ? Lisez [les arnaques qui visent les étrangers](/articles/arnaques-etrangers-france-2026-faux-avocats-prefecture-anef).",
+      texte: "Un code e-mail expire après 15 minutes : passé ce délai, reconnectez-vous. Application perdue ? Utilisez le code de récupération, ou appelez le CCC ([fiche du ministère](https://www.saone-et-loire.gouv.fr/contenu/telechargement/39531/330041/file/MFA%20Usagers%20-%20Fiche%20outil%20aidants-1.pdf)). Pour le reste, voyez [nos solutions aux problèmes de connexion](/articles/anef-mon-compte-connexion-probleme-solution-2026) et [comment créer votre compte](/articles/compte-anef-creer-2026-guide-pas-a-pas). Un faux message vous demande votre code ? Lisez [les arnaques qui visent les étrangers](/articles/arnaques-etrangers-france-2026-faux-avocats-prefecture-anef).",
     },
   ],
   faq: [
     {
       question: "Comment recevoir le code ANEF ?",
-      reponse: "À la première connexion après le changement, vous choisirez entre deux méthodes. La première : un code envoyé à l'adresse e-mail de votre compte ANEF, valable 15 minutes. La seconde : une application d'authentification sur votre téléphone, dont le code change toutes les 30 secondes.",
+      reponse: "À partir du 4 janvier 2027, vous choisirez entre deux méthodes à la connexion. La première : un code envoyé à l'adresse e-mail de votre compte ANEF, valable 15 minutes. La seconde : une application d'authentification sur votre téléphone, dont le code change toutes les 30 secondes.",
     },
     {
       question: "Quand le code de connexion ANEF sera-t-il obligatoire ?",
-      reponse: "Le ministère de l'Intérieur ne donne pas encore de date. Au 14 décembre 2026, sa page et le portail ANEF annoncent le changement « très bientôt ». Vérifiez dès maintenant que vous pouvez ouvrir la boîte e-mail liée à votre compte.",
+      reponse: "Le code arrive le 4 janvier 2027, mais il reste d'abord facultatif. La préfecture de Saône-et-Loire indique « jusqu'à début février ». Le jour exact de l'obligation n'est pas publié au 15 décembre 2026. Vérifiez dès maintenant que votre boîte e-mail s'ouvre.",
     },
     {
       question: "Que faire si je n'ai plus accès à l'e-mail de mon compte ANEF ?",
@@ -179,16 +196,34 @@ const article: Article = {
   ],
   sources: [
     {
+      titre: "Préfecture de Saône-et-Loire : Nouvelles modalités de connexion à l'ANEF, mise à jour le 14/12/2026 (4 janvier 2027, facultative jusqu'à début février)",
+      url: "https://www.saone-et-loire.gouv.fr/Demarches/Accueil-des-etrangers-en-Saone-et-Loire/Nouvelles-modalites-de-connexion-a-l-ANEF",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
+    {
+      titre: "Ministère de l'Intérieur (DGEF) : fiche outil sur le code de connexion ANEF (à partir du 4 janvier 2027, perte d'accès)",
+      url: "https://www.saone-et-loire.gouv.fr/contenu/telechargement/39531/330041/file/MFA%20Usagers%20-%20Fiche%20outil%20aidants-1.pdf",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
+    {
+      titre: "Ministère de l'Intérieur (DGEF) : guide détaillé du code de connexion ANEF, version 1, décembre 2026",
+      url: "https://www.saone-et-loire.gouv.fr/contenu/telechargement/39532/330046/file/MFA%20Usagers%20-%20Guide%20d%C3%A9taill%C3%A9-1.pdf",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
+    {
       titre: "Ministère de l'Intérieur (DGEF) : Renforcement de la sécurité des comptes ANEF (deux méthodes, code e-mail valable 15 minutes, application renouvelée toutes les 30 secondes, Centre de contact citoyen)",
       url: "https://www.immigration.interieur.gouv.fr/renforcement-de-securite-des-comptes-anef",
       type: "officiel",
-      luLe: "2026-12-14",
+      luLe: "2026-12-15",
     },
     {
       titre: "Portail ANEF, page d'accueil : bandeau « Information : la connexion ANEF évolue »",
       url: "https://administration-etrangers-en-france.interieur.gouv.fr/",
       type: "officiel",
-      luLe: "2026-12-14",
+      luLe: "2026-12-15",
     },
     {
       titre: "Service-public, annuaire : trouver un point d'accueil numérique",

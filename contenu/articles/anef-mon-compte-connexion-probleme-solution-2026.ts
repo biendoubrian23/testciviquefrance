@@ -1,204 +1,185 @@
 import type { Article } from "@/contenu/articles";
 
 /**
- * Migré le 20/10/2026 depuis `lib/data/seo-content/articles-anef-2026.ts` et `lib/data/seo-articles.ts`, sans changer d'adresse
- * (`/articles/anef-mon-compte-connexion-probleme-solution-2026`). Texte d'origine conservé ; seuls les tirets
- * cadratins ont été remplacés. L'image de couverture vient d'Unsplash
- * (licence Unsplash : usage libre, commercial compris) ; ses dimensions sont
- * nominales.
+ * Migré le 20/10/2026 sans changer d'adresse. Réécrit par le robot éditorial
+ * le 15/12/2026 (liste « à revérifier »), au format court et visuel, sur la
+ * page de connexion et la FAQ de l'ANEF, la page du ministère « Renforcement
+ * de la sécurité des comptes ANEF », la fiche outil de la DGEF et la page de la
+ * préfecture de Saône-et-Loire du 14/12/2026 (lues le 15/12/2026). Retirés
+ * faute de source officielle, ou faux : le « code SMS » (deux méthodes
+ * seulement, e-mail ou application, à partir du 04/01/2027), la double
+ * authentification déjà active, « 4 millions de connexions par mois »,
+ * « 80 % » et « 90 % des cas », les heures creuses, les durées de blocage et de
+ * suspension, les formats de fichiers et de photo, l'adresse
+ * contact-usagers.anef.interieur.gouv.fr, les délais de réponse, le
+ * « Médiateur de la République ». Les quatre ancres historiques sont gardées.
  */
 const article: Article = {
   slug: "anef-mon-compte-connexion-probleme-solution-2026",
-  titre: "ANEF mon compte : connexion impossible ? 15 solutions 2026",
-  titreSeo: "ANEF mon compte : connexion impossible ? 15 solutions 2026",
-  resume: "Connexion ANEF impossible ? Page blanche, mot de passe refusé, FranceConnect en boucle, code SMS absent : les 15 problèmes les plus fréquents et leur solution exacte, testée en 2026, avec les bons numéros de support et les heures de moindre affluence.",
-  chapo: "Vous n'arrivez plus à vous connecter à ANEF ? Page blanche, mot de passe refusé, FranceConnect qui boucle, code reçu par SMS qui ne fonctionne pas ? Vous n'êtes pas seul : en 2026, ANEF (Administration Numérique pour les Étrangers en France) traite plus de 4 millions de connexions par mois et les bugs sont fréquents.",
+  titre: "Connexion ANEF impossible : d'où vient le blocage, et que faire dans l'ordre",
+  titreSeo: "Connexion ANEF impossible : que faire ?",
+  resume: "Mot de passe oublié, identifiant refusé, message d'erreur : les solutions officielles pour retrouver votre compte ANEF, et le code proposé dès janvier 2027.",
+  chapo: "Connexion ANEF impossible ? Vérifiez d'abord votre identifiant : c'est ==votre numéro étranger==, ou votre e-mail si vous n'en avez pas. Mot de passe perdu ? Cliquez sur « Mot de passe oublié ». L'ANEF est le site du ministère de l'Intérieur pour les démarches des étrangers, et son assistance répond au 0 806 001 620.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-04-28",
-  minutes: 14,
-  theme: "anef",
+  modifieLe: "2026-12-15",
+  minutes: 4,
+  theme: "Problèmes de connexion au compte ANEF : identifiant, mot de passe oublié, FranceConnect, assistance, et code de connexion à partir du 4 janvier 2027",
   motsCles: [
-    "anef",
-    "anef mon compte",
     "anef connexion",
-    "anef bug 2026",
-    "anef ne fonctionne pas",
+    "anef mon compte",
     "mon compte anef",
-    "anef panne",
-    "anef support",
+    "anef connexion impossible",
+    "anef mot de passe oublié",
+    "anef ne fonctionne pas",
+    "anef contact",
   ],
   rubrique: "conseils",
-  auteur: "Brian B",
+  auteur: "Équipe Le Test Civique",
   couverture: {
-    src: "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop",
-    alt: "",
-    largeur: 1200,
-    hauteur: 800,
-    credit: "Unsplash",
-    licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+    src: "/images/articles/anef-connexion-ordinateur.webp",
+    alt: "Deux mains posées sur le clavier d'un ordinateur portable, sur un bureau",
+    largeur: 1024,
+    hauteur: 683,
+    credit: "Image Catalog, via Flickr",
+    licence: "CC0",
+    source: "https://www.flickr.com/photos/132795455@N08/21713977623",
   },
   blocs: [
+    { type: "h2", texte: "Pourquoi l'ANEF refuse votre connexion ?", id: "panne-anef-comment-savoir" },
     {
       type: "p",
-      texte: "Ce guide recense les **15 problèmes de connexion ANEF les plus fréquents en 2026** et donne pour chacun la solution exacte testée. Vous trouverez aussi les bons numéros de support, les heures de moindre affluence pour vous reconnecter et la procédure officielle pour récupérer un compte bloqué.",
+      texte: "La [page de connexion](https://administration-etrangers-en-france.interieur.gouv.fr/) demande un identifiant et un mot de passe. Elle propose aussi FranceConnect, la solution de l'État pour se connecter aux services en ligne. Cherchez votre cas :",
     },
     {
-      type: "h2",
-      texte: "Comment savoir si ANEF est en panne ou si c'est mon compte ?",
-      id: "panne-anef-comment-savoir",
+      type: "tableau",
+      entetes: ["Ce que vous voyez", "Ce qu'il faut faire"],
+      lignes: [
+        ["Identifiant refusé", "Tapez votre numéro étranger. Si vous n'en avez pas, votre adresse e-mail."],
+        ["Mot de passe refusé", "Cliquez sur « Mot de passe oublié ? », sous la case du mot de passe."],
+        ["Aucun e-mail reçu", "Le lien part à l'adresse donnée à la création du compte. Regardez aussi les courriers indésirables."],
+        ["Pas encore de compte", "Cliquez sur « Créer un compte », en bas de la page de connexion."],
+        ["Message d'erreur", "Faites une capture d'écran pour l'assistance."],
+      ],
+      legende: "Sources : page de connexion et FAQ de l'ANEF, lues le 15/12/2026.",
     },
-    { type: "p", texte: "Avant de paniquer, vérifiez si la panne est globale :" },
-    { type: "p", texte: "**3 vérifications en 30 secondes :**" },
     {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "Allez sur **administration-etrangers-en-france.interieur.gouv.fr** depuis un navigateur **différent** (Edge si vous étiez sur Chrome)",
-        "Testez en **navigation privée** (Ctrl+Maj+N)",
-        "Vérifiez **downdetector.fr/statut/anef** : si la courbe explose, c'est une panne globale",
+      type: "p",
+      texte: "Le numéro étranger est écrit sur votre titre de séjour, la carte qui vous autorise à vivre en France. Notre guide montre [où le trouver et comment créer votre compte](/articles/compte-anef-creer-2026-guide-pas-a-pas).",
+    },
+    { type: "h2", texte: "Que faire, dans l'ordre ?", id: "15-problemes-frequents" },
+    {
+      type: "p",
+      texte: "La [FAQ de l'ANEF](https://administration-etrangers-en-france.interieur.gouv.fr/usagers/#/faq) prévoit plusieurs recours. Le dernier est la préfecture, le bureau de l'État dans votre département. Suivez-les un par un :",
+    },
+    {
+      type: "etapes",
+      titre: "Retrouver l'accès à votre compte",
+      etapes: [
+        { titre: "Vérifiez l'adresse du site", texte: "Elle finit par **interieur.gouv.fr**. Sinon, quittez la page." },
+        { titre: "Changez le mot de passe", texte: "« Mot de passe oublié ? », puis le lien reçu par e-mail." },
+        { titre: "Contactez l'assistance", texte: "Par téléphone, ou avec « Nous contacter », en haut du site.", quand: "si ça bloque encore" },
+        { titre: "Contactez votre préfecture", texte: "Demandez l'accès à son point d'accueil numérique pour les étrangers (e-MERAUDE).", quand: "sans solution de l'assistance" },
       ],
     },
-    { type: "p", texte: "**Si la panne est globale :**" },
+    { type: "h2", texte: "Comment contacter l'assistance de l'ANEF ?", id: "support-anef" },
+    {
+      type: "p",
+      texte: "L'assistance s'appelle le Centre de contact citoyen (CCC). Son numéro est le **0 806 001 620**, du lundi au vendredi, de 9 h à 17 h. Préparez ces éléments avant de l'appeler ou de lui écrire :",
+    },
     {
       type: "liste",
-      style: "puces",
+      style: "coches",
       items: [
-        "Réessayez **entre 6h et 8h du matin** (créneau le moins saturé)",
-        "Évitez 11h-14h et 18h-22h (pics de trafic)",
-        "Le **week-end matin** est idéal",
-      ],
-    },
-    { type: "p", texte: "**Si seul votre compte plante :**" },
-    { type: "p", texte: "Passez à la section suivante." },
-    {
-      type: "h2",
-      texte: "Les 15 problèmes de connexion ANEF et leur solution",
-      id: "15-problemes-frequents",
-    },
-    { type: "p", texte: "**1. \"Identifiants incorrects\" alors qu'ils sont bons**" },
-    { type: "p", texte: "→ Videz le cache du navigateur (Ctrl+Maj+Suppr). 80% des cas résolus." },
-    { type: "p", texte: "**2. FranceConnect tourne en boucle**" },
-    {
-      type: "p",
-      texte: "→ Connectez-vous à **impots.gouv.fr** d'abord, puis cliquez sur ANEF dans un nouvel onglet.",
-    },
-    { type: "p", texte: "**3. Le code SMS n'arrive jamais**" },
-    {
-      type: "p",
-      texte: "→ Vérifiez que votre numéro est au format **+33 6 XX XX XX XX** dans votre profil. Sinon, demandez le code par mail.",
-    },
-    { type: "p", texte: "**4. Page blanche après connexion**" },
-    { type: "p", texte: "→ Désactivez les bloqueurs de pub (uBlock, AdBlock) sur le domaine ANEF." },
-    { type: "p", texte: "**5. \"Votre session a expiré\" en boucle**" },
-    { type: "p", texte: "→ Activez les **cookies tiers** dans les paramètres du navigateur." },
-    { type: "p", texte: "**6. Mot de passe oublié et le mail \"réinitialisation\" n'arrive pas**" },
-    {
-      type: "p",
-      texte: "→ Vérifiez le dossier **Spam / Indésirables**. Sinon, attendez 30 minutes et recommencez (limite anti-spam ANEF).",
-    },
-    { type: "p", texte: "**7. Compte bloqué après 3 tentatives**" },
-    {
-      type: "p",
-      texte: "→ Attendez **1 heure** automatiquement. Sinon contactez le **support ANEF : 0806 001 620** (gratuit, lun-ven 9h-16h).",
-    },
-    { type: "p", texte: "**8. \"Une erreur est survenue\" sans détail**" },
-    { type: "p", texte: "→ Code 500 côté serveur ANEF. Réessayez 30 min plus tard." },
-    { type: "p", texte: "**9. Impossible de téléverser un document**" },
-    {
-      type: "p",
-      texte: "→ Le fichier doit être **PDF, JPG ou PNG**, **<5 Mo**, et **non protégé par mot de passe**.",
-    },
-    { type: "p", texte: "**10. \"Document non lisible\"**" },
-    { type: "p", texte: "→ Scannez à **300 DPI minimum**, en **couleur**, sans rogner." },
-    { type: "p", texte: "**11. Le paiement timbre fiscal échoue**" },
-    {
-      type: "p",
-      texte: "→ Utilisez **timbres.impots.gouv.fr** d'abord, puis collez le numéro de référence dans ANEF.",
-    },
-    { type: "p", texte: "**12. Convocation préfecture introuvable**" },
-    {
-      type: "p",
-      texte: "→ Cliquez sur l'icône cloche en haut à droite. Si rien, attendez : la convocation arrive parfois avec 48h de retard.",
-    },
-    { type: "p", texte: "**13. Photo refusée**" },
-    {
-      type: "p",
-      texte: "→ Format **35x45 mm**, fond **blanc/gris clair**, **sans lunettes**, **sans sourire**, prise il y a moins de 6 mois.",
-    },
-    { type: "p", texte: "**14. ANEF demande un document déjà fourni**" },
-    { type: "p", texte: "→ Re-téléversez-le. Le bug \"document fantôme\" est connu et fréquent." },
-    { type: "p", texte: "**15. Numéro AGDREF perdu / inconnu**" },
-    {
-      type: "p",
-      texte: "→ Vous le trouverez sur votre **récépissé** ou votre **ancien titre de séjour** (8 à 10 chiffres).",
-    },
-    { type: "h2", texte: "Contacter le support ANEF en 2026 : les bons canaux", id: "support-anef" },
-    { type: "p", texte: "**Téléphone (le plus efficace) :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "**0806 001 620** : gratuit, lun-ven 9h-16h",
-        "Astuce : appelez **à 9h00 pile**, l'attente est <5 minutes",
-      ],
-    },
-    { type: "p", texte: "**Formulaire de contact officiel :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["contact-usagers.anef.interieur.gouv.fr", "Réponse en 5 à 15 jours"],
-    },
-    { type: "p", texte: "**Préfecture :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Inutile pour les bugs ANEF : elles n'ont pas accès aux comptes ANEF",
-        "Utile si votre dossier est bloqué côté préfecture (instruction)",
-      ],
-    },
-    { type: "p", texte: "**Médiateur de la République :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Si aucune réponse après 30 jours et dossier bloqué : **defenseurdesdroits.fr**"],
-    },
-    { type: "h2", texte: "5 astuces pour ne plus jamais être bloqué sur ANEF", id: "astuce-pas-bloque" },
-    {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "**Sauvegardez votre mot de passe** dans un gestionnaire (Bitwarden, KeePass)",
-        "**Notez votre numéro AGDREF** quelque part de sûr",
-        "**Activez la double authentification** par mail (plus fiable que SMS)",
-        "**Mettez Edge ou Firefox** comme navigateur de secours",
-        "**Connectez-vous tous les 30 jours** au minimum pour éviter la suspension de compte",
+        "Votre numéro étranger.",
+        "L'adresse e-mail de votre compte.",
+        "Une capture d'écran du message d'erreur, avec l'adresse de la page, la date et l'heure.",
       ],
     },
     {
       type: "encadre",
-      titre: "À retenir",
-      texte: "Les bugs ANEF sont frustrants mais rarement définitifs. Dans 90% des cas, vider le cache, changer de navigateur ou attendre l'heure creuse résout le problème. Si votre compte est durablement bloqué, le 0806 001 620 reste l'arme la plus efficace. Conservez précieusement votre numéro AGDREF et votre mot de passe : c'est la clé pour toutes vos démarches futures (renouvellement, changement de statut, naturalisation).",
+      titre: "Vous n'avez plus accès à votre e-mail ?",
+      texte: "Contactez aussi le CCC. Il vérifie votre identité, puis peut vous aider à retrouver votre compte ([fiche du ministère](https://www.saone-et-loire.gouv.fr/contenu/telechargement/39531/330041/file/MFA%20Usagers%20-%20Fiche%20outil%20aidants-1.pdf)). Ne donnez jamais votre mot de passe à une personne qui promet de débloquer le compte : lisez [les arnaques qui visent les étrangers](/articles/arnaques-etrangers-france-2026-faux-avocats-prefecture-anef).",
       ton: "bleu",
+    },
+    {
+      type: "appli",
+      titre: "Compte retrouvé ? Votre démarche demandera peut-être l'examen civique",
+      points: [
+        "Vérifiez en une minute si l'examen vous concerne, sans créer de compte.",
+        "Révisez gratuitement les cours des 5 thématiques officielles.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      lien: "eligibilite",
+    },
+    { type: "h2", texte: "Qu'est-ce qui change à la connexion en janvier 2027 ?", id: "astuce-pas-bloque" },
+    {
+      type: "p",
+      texte: "À partir du 4 janvier 2027, l'ANEF proposera un code de sécurité après le mot de passe. Vous le recevrez par e-mail ou dans une application. Au début, vous pourrez refuser. Vérifiez dès maintenant que votre boîte e-mail s'ouvre. Tout est expliqué dans [notre article sur le code de connexion ANEF](/articles/anef-code-connexion).",
+    },
+    {
+      type: "vraiFaux",
+      affirmations: [
+        {
+          texte: "Le code de connexion ANEF arrivera par SMS.",
+          vrai: false,
+          explication: "Le ministère prévoit deux méthodes, dès le 4 janvier 2027 : l'e-mail ou une application.",
+        },
+        {
+          texte: "Sans mot de passe, il faut créer un nouveau compte.",
+          vrai: false,
+          explication: "Le lien « Mot de passe oublié ? » sert à en choisir un nouveau, sur le même compte.",
+        },
+      ],
+    },
+    {
+      type: "p",
+      texte: "Vous entrez dans votre compte, mais votre demande n'avance pas ? C'est un autre problème : voyez [que faire si un dossier ANEF est bloqué](/articles/anef-dossier-bloque-en-attente-2026-debloquer-relancer).",
     },
   ],
   faq: [
     {
-      question: "ANEF est-il en panne aujourd'hui ?",
-      reponse: "Vérifiez sur downdetector.fr/statut/anef. Les pannes globales durent généralement entre 30 minutes et 4 heures. Le matin (6h-8h) et le week-end sont les créneaux les plus stables.",
+      question: "Quel est l'identifiant pour se connecter à l'ANEF ?",
+      reponse: "C'est votre numéro étranger. Il est écrit sur votre titre de séjour. Si vous n'avez pas de numéro étranger, la page de connexion demande votre adresse e-mail. Vous pouvez aussi choisir FranceConnect, proposé plus bas sur la même page.",
     },
     {
-      question: "Combien de temps prend la récupération d'un compte ANEF ?",
-      reponse: "Avec le formulaire en ligne : 5 à 15 jours. Par téléphone (0806 001 620) : souvent résolu en moins de 24 heures pour les cas simples.",
+      question: "Comment récupérer son mot de passe ANEF ?",
+      reponse: "Sur la page de connexion, cliquez sur « Mot de passe oublié ? » et suivez les indications. Vous recevez un lien à l'adresse e-mail donnée à la création du compte. Si vous n'avez plus accès à cette adresse, contactez l'assistance au 0 806 001 620.",
     },
     {
-      question: "Que faire si le code SMS ANEF n'arrive jamais ?",
-      reponse: "Vérifiez le format du numéro (+33 6 XX XX XX XX), demandez le code par mail à la place, ou changez votre numéro dans votre profil ANEF (depuis un appareil déjà connecté).",
+      question: "Comment contacter l'ANEF par téléphone ?",
+      reponse: "Appelez le Centre de contact citoyen au 0 806 001 620, du lundi au vendredi, de 9 h à 17 h. L'appel est gratuit depuis un poste fixe, ou si votre forfait mobile comprend les appels vers les fixes. Le site propose aussi un formulaire, « Nous contacter ».",
+    },
+  ],
+  sources: [
+    {
+      titre: "ANEF : page de connexion (identifiant, mot de passe oublié, FranceConnect, création de compte)",
+      url: "https://administration-etrangers-en-france.interieur.gouv.fr/",
+      type: "officiel",
+      luLe: "2026-12-15",
     },
     {
-      question: "Puis-je avoir 2 comptes ANEF ?",
-      reponse: "Non, un seul compte par personne (lié à votre numéro AGDREF). Créer un doublon peut bloquer définitivement vos demandes.",
+      titre: "ANEF : FAQ officielle, rubrique « Votre demande de titre de séjour » (mot de passe oublié, problème technique, e-MERAUDE)",
+      url: "https://administration-etrangers-en-france.interieur.gouv.fr/usagers/#/faq",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
+    {
+      titre: "Ministère de l'Intérieur (DGEF) : Renforcement de la sécurité des comptes ANEF (deux méthodes, horaires du Centre de contact citoyen)",
+      url: "https://www.immigration.interieur.gouv.fr/renforcement-de-securite-des-comptes-anef",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
+    {
+      titre: "Ministère de l'Intérieur (DGEF) : fiche outil sur le code de connexion ANEF, diffusée par la préfecture de Saône-et-Loire",
+      url: "https://www.saone-et-loire.gouv.fr/contenu/telechargement/39531/330041/file/MFA%20Usagers%20-%20Fiche%20outil%20aidants-1.pdf",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
+    {
+      titre: "Préfecture de Saône-et-Loire : Nouvelles modalités de connexion à l'ANEF, mise à jour le 14/12/2026",
+      url: "https://www.saone-et-loire.gouv.fr/Demarches/Accueil-des-etrangers-en-Saone-et-Loire/Nouvelles-modalites-de-connexion-a-l-ANEF",
+      type: "officiel",
+      luLe: "2026-12-15",
     },
   ],
 };

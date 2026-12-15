@@ -26,6 +26,9 @@ import type { Article } from "@/contenu/articles";
  * amendements figurant en annexe » ; l'annexe porte, à l'article 27 bis,
  * l'amendement n° 1805 « Supprimer cet article ». Lettre et liste lues le
  * 13/12 sur assemblee-nationale.fr ; motion de censure n° 28 déposée le 11/12.
+ * Mis à jour le 15/12/2026 : motions de censure rejetées le 14/12, puis
+ * engagement de responsabilité sur la seconde partie (compte rendu de la
+ * première séance du 14/12, lu le 15/12 sur assemblee-nationale.fr).
  */
 const article: Article = {
   slug: "timbre-naturalisation-1000-euros-senat",
@@ -34,7 +37,7 @@ const article: Article = {
   resume: "Le 11 décembre, le Gouvernement a retiré du budget 2027 le timbre de naturalisation à 1 000 € voté par le Sénat. La loi n'est pas finie : le point.",
   chapo: "Le Sénat avait voté un timbre de naturalisation à 1 000 € au lieu de 255 €, et des taxes de titre de séjour doublées. Le 11 décembre 2026, le Gouvernement a ==retiré== cet article du budget 2027. La loi n'est pas encore définitive. ==Rien ne change aujourd'hui== : les montants de mai 2026 s'appliquent.",
   publieLe: "2026-11-25",
-  modifieLe: "2026-12-13",
+  modifieLe: "2026-12-15",
   minutes: 8,
   theme: "Timbre de naturalisation et taxes de séjour : l'amendement du Sénat",
   motsCles: [
@@ -141,7 +144,7 @@ const article: Article = {
     },
     {
       type: "h3",
-      texte: "Ce qui s'est passé le 11 décembre",
+      texte: "Ce qui s'est passé les 11 et 14 décembre",
     },
     {
       type: "p",
@@ -149,7 +152,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Dans cette annexe, l'article 27 bis porte l'amendement n° 1805 : « Supprimer cet article ». Le timbre à 1 000 € et le doublement des taxes ne sont donc ==plus dans le texte== sur lequel le Gouvernement s'engage. Des motions de censure ont été déposées le même jour ([motion n° 28](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n28_motion-censure)). Voici où en est la procédure :",
+      texte: "Dans cette annexe, l'article 27 bis porte l'amendement n° 1805 : « Supprimer cet article ». Le timbre à 1 000 € et le doublement des taxes ne sont donc ==plus dans le texte== sur lequel le Gouvernement s'engage. Des motions de censure ont été déposées le même jour ([motion n° 28](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n28_motion-censure)). Le 14 décembre, aucune n'a réuni les 288 voix nécessaires ([compte rendu de la séance](https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-14-decembre-2026)). Voici où en est la procédure :",
     },
     {
       type: "frise",
@@ -158,13 +161,14 @@ const article: Article = {
         { date: "28 novembre 2026", texte: "Le Sénat adopte l'amendement : timbre à 1 000 €, taxes doublées." },
         { date: "9 décembre 2026", texte: "Le Sénat adopte tout le budget. La commission mixte paritaire échoue." },
         { date: "11 décembre 2026", texte: "Article 49.3 à l'Assemblée : le Gouvernement retire l'article 27 bis (amendement n° 1805).", fort: true },
-        { date: "Ensuite", texte: "Vote des motions de censure, nouvelle lecture au Sénat, puis lecture définitive à l'Assemblée (Constitution, art. 45)." },
+        { date: "14 décembre 2026", texte: "Motions de censure rejetées. Nouveau 49.3, sur la seconde partie du budget." },
+        { date: "Ensuite", texte: "Fin de la nouvelle lecture à l'Assemblée, puis au Sénat, et lecture définitive à l'Assemblée (Constitution, art. 45)." },
         { date: "Après", texte: "Publication de la loi. Avant, rien ne change." },
       ],
     },
     {
       type: "p",
-      texte: "Si aucune motion de censure n'est adoptée, ce texte est considéré comme adopté par l'Assemblée, sans l'article 27 bis. Le Sénat le relira ensuite, et l'Assemblée aura le dernier mot ([article 45](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). La loi ne s'applique qu'après sa publication au Journal officiel (le journal où l'État publie ses lois).",
+      texte: "Les motions de censure ayant échoué, la première partie est considérée comme adoptée, sans l'article 27 bis. Il reste la seconde partie. Le Sénat relira ensuite le texte, et l'Assemblée aura le dernier mot ([article 45](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). La loi ne s'applique qu'après sa publication au Journal officiel (le journal où l'État publie ses lois).",
     },
     {
       type: "encadre",
@@ -230,6 +234,12 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Assemblée nationale : compte rendu de la première séance du lundi 14 décembre 2026 (motions de censure non adoptées, article 49, alinéa 3, sur la seconde partie du PLF 2027)",
+      url: "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-14-decembre-2026",
+      type: "officiel",
+      luLe: "2026-12-15",
+    },
     {
       titre: "Sénat : amendement n° I-332 rect. ter au projet de loi de finances pour 2027, sort « Adopté »",
       url: "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-332.html",
