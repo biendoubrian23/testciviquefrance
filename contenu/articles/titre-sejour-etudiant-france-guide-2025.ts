@@ -22,7 +22,7 @@ const article: Article = {
   resume: "VLS-TS à valider en 3 mois, carte pluriannuelle, 964 heures de travail par an, carte recherche d'emploi : les règles du titre de séjour étudiant en 2026.",
   chapo: "Pour faire vos études en France, il vous faut un titre de séjour (la carte qui vous autorise à vivre en France) avec la mention « étudiant ». La première année, c'est un visa VLS-TS, à valider en ligne dans les 3 mois après votre arrivée. Ensuite viennent la carte, son renouvellement et, après le diplôme, le choix de rester.",
   publieLe: "2025-12-15",
-  modifieLe: "2026-12-08",
+  modifieLe: "2026-12-17",
   minutes: 10,
   theme: "titre séjour étudiant",
   motsCles: [
@@ -81,7 +81,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour une première année de licence, sans bac français ou européen, vous faites une demande d'admission préalable. Pour la rentrée 2027, elle se dépose du 1er octobre au 15 décembre 2026. Le doctorat suit une autre voie : vous contactez l'école doctorale. Notre guide de la [procédure Campus France](/articles/campus-france-etude-france-2026-visa-inscription-procedure) détaille chaque étape.",
+      texte: "Pour une première année de licence, sans bac français ou européen, vous faites une demande d'admission préalable. Pour la rentrée 2027, elle se dépose jusqu'au [15 janvier 2027](/articles/demande-admission-prealable-dap-date-limite), au lieu du 15 décembre 2026 ([arrêté du 10 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260766)). Le doctorat suit une autre voie : vous contactez l'école doctorale. Notre guide de la [procédure Campus France](/articles/campus-france-etude-france-2026-visa-inscription-procedure) détaille chaque étape.",
     },
     {
       type: "p",
@@ -258,6 +258,12 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Journal officiel du 16/12/2026 : arrêté du 10 décembre 2026 modifiant, pour l'année 2027, le calendrier des demandes d'admission en première année de licence (ESRS2630651A)",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260766",
+      type: "officiel",
+      luLe: "2026-12-17",
+    },
     {
       titre: "Service-public : étudiant étranger en France, visa de long séjour ou carte de séjour (F2231, vérifiée le 01/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",

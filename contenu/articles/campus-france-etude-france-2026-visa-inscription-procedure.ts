@@ -14,15 +14,17 @@ import type { Article } from "@/contenu/articles";
  * Sources lues le 13/11/2026 : Campus France (procédure « Études en France »,
  * mise à jour le 28/09/2026) ; service-public F2231, F2713, F17319, F1563,
  * F39426 ; Légifrance, code civil art. 21-18.
+ * Corrigé le 17/12/2026 : calendrier de la DAP déplacé pour 2027 par l'arrêté du
+ * 10/12/2026 (JORF n° 0293 du 16/12/2026), clôture au 15/01/2027.
  */
 const article: Article = {
   slug: "campus-france-etude-france-2026-visa-inscription-procedure",
   titre: "Campus France : la procédure « Études en France » pas à pas, et l'argent à prouver pour le visa",
   titreSeo: "Campus France : la procédure Études en France",
   resume: "Campus France pas à pas : les 75 pays concernés, la plateforme Études en France, le calendrier 2027, le visa étudiant, 891,8 € par mois, le travail.",
-  chapo: "Si vous vivez dans l'un des ==75 pays== de la procédure « Études en France », votre inscription dans le supérieur français passe par Campus France, jusqu'à la demande de visa. Pour une 1re année de licence en 2027, le dépôt ferme le ==15 décembre 2026==. Pour le visa, vous devez prouver au moins ==891,8 € par mois==.",
+  chapo: "Si vous vivez dans l'un des ==75 pays== de la procédure « Études en France », votre inscription dans le supérieur français passe par Campus France, jusqu'à la demande de visa. Pour une 1re année de licence en 2027, le dépôt ferme le ==15 janvier 2027== (la date a été repoussée). Pour le visa, vous devez prouver au moins ==891,8 € par mois==.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-12-08",
+  modifieLe: "2026-12-17",
   minutes: 7,
   theme: "campus france",
   motsCles: [
@@ -91,15 +93,15 @@ const article: Article = {
       entetes: ["Étape de la DAP (rentrée 2027)", "Date"],
       lignes: [
         ["Ouverture des inscriptions", "1er octobre 2026"],
-        ["Clôture des inscriptions", "15 décembre 2026"],
-        ["Réponse des universités", "avant le 30 avril 2027"],
-        ["Votre réponse", "avant le 31 mai 2027"],
+        ["Clôture des inscriptions", "15 janvier 2027 (au lieu du 15 décembre 2026)"],
+        ["Réponse des universités", "au plus tard le 14 mai 2027"],
+        ["Votre réponse", "au plus tard le 7 juin 2027"],
       ],
-      legende: "Source : Campus France, procédure « Études en France », page lue le 13/11/2026.",
+      legende: "Sources : arrêté du 10 décembre 2026 (Journal officiel du 16/12/2026), lu le 17/12/2026 ; ouverture : Campus France.",
     },
     {
       type: "p",
-      texte: "Votre dossier de DAP est examiné en même temps par les 3 universités que vous avez demandées. ==Sans réponse de votre part avant le 31 mai 2027==, votre silence vaut refus. Les universités peuvent aussi vous proposer une exonération des droits d'inscription : regardez bien leur réponse.",
+      texte: "Un [arrêté du 10 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260766) a déplacé ces dates, pour 2027 seulement. Notre article sur [la nouvelle date limite de la DAP](/articles/demande-admission-prealable-dap-date-limite) explique quel dossier remplir. Votre dossier est examiné en même temps par les 3 universités que vous avez demandées. ==Sans réponse de votre part au 7 juin 2027==, votre silence vaut refus. Les universités peuvent aussi vous proposer une exonération des droits d'inscription : regardez bien leur réponse.",
     },
     {
       type: "h2",
@@ -157,7 +159,7 @@ const article: Article = {
     {
       type: "encadre",
       titre: "Le geste à faire dès maintenant",
-      texte: "Pour une 1re année de licence à la rentrée 2027, créez votre dossier sur Études en France avant le 15 décembre 2026. Préparez en même temps la preuve de vos ressources : 891,8 € par mois. Et si vous pensez déjà à la suite, [vérifiez en une minute si l'examen civique vous concernera](/eligibilite-examen-civique).",
+      texte: "Pour une 1re année de licence à la rentrée 2027, déposez votre dossier sur Études en France au plus tard le 15 janvier 2027. Préparez en même temps la preuve de vos ressources : 891,8 € par mois. Et si vous pensez déjà à la suite, [vérifiez en une minute si l'examen civique vous concernera](/eligibilite-examen-civique).",
       ton: "vert",
     },
   ],
@@ -168,7 +170,7 @@ const article: Article = {
     },
     {
       question: "Quelle est la date limite pour Campus France ?",
-      reponse: "Pour une 1re année de licence à la rentrée 2027, la demande d'admission préalable ouvre le 1er octobre 2026 et ferme le 15 décembre 2026. Les universités répondent avant le 30 avril 2027, et vous avant le 31 mai 2027. Pour la licence 2, la licence 3 ou le master, le calendrier dépend de votre pays.",
+      reponse: "Pour une 1re année de licence à la rentrée 2027, la demande d'admission préalable ferme le 15 janvier 2027. La date du 15 décembre 2026 a été repoussée par un arrêté. Les universités répondent au plus tard le 14 mai 2027, et vous au plus tard le 7 juin 2027. Pour la licence 2, la licence 3 ou le master, le calendrier dépend de votre pays.",
     },
     {
       question: "Combien d'argent faut-il pour un visa étudiant en France ?",
@@ -180,6 +182,12 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Journal officiel du 16/12/2026 : arrêté du 10 décembre 2026 modifiant, pour l'année 2027, le calendrier des demandes d'admission en première année de licence (ESRS2630651A)",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260766",
+      type: "officiel",
+      luLe: "2026-12-17",
+    },
     {
       titre: "Campus France : candidater si vous résidez dans un pays relevant de la procédure « Études en France » (mise à jour le 28/09/2026)",
       url: "https://www.campusfrance.org/fr/candidature-procedure-etudes-en-france",

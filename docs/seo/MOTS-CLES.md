@@ -43,7 +43,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | ~~/articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises~~ | Corrigé le 10/12/2026 (réécrit sur L. 611-3, L. 613-1, L. 423-7, L. 423-23, L. 911-1 et F18362). **À savoir pour la dernière page OQTF** : depuis la loi n° 2024-42 (en vigueur le 28/01/2024), L. 611-3 ne protège plus contre l'OQTF que l'étranger mineur ; toute page qui présente un parent, un conjoint ou un résident ancien comme « protégé » contre l'OQTF est fausse |
 | ~~/articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense~~ | Corrigé le 12/12/2026 (réécrit sur R. 911-1, L. 611-1, L. 911-1, F18362, F2231, F18074). **Liste vide au 12/12/2026.** À savoir : F2231 (vérifiée le 01/12/2026) écrit encore « 48 heures, 15 jours ou 30 jours » pour le recours ; R. 911-1 en vigueur (LEGIARTI000054213317) dit un mois |
 | ~~/articles/anef-mon-compte-connexion-probleme-solution-2026~~ | Corrigé le 15/12/2026 (réécrit sur la page de connexion et la FAQ de l'ANEF, la page et la fiche du ministère) |
-| /articles/anef-franceconnect-bloque-2026-erreur-connexion-solutions | Ajouté le 15/12/2026 : page migrée sans source officielle, 2 255 mots ; parle de codes par SMS. À réécrire au format court, sur la page de connexion de l'ANEF et le site de FranceConnect |
+| ~~/articles/anef-franceconnect-bloque-2026-erreur-connexion-solutions~~ | Corrigé le 17/12/2026 (réécrit sur l'aide officielle de FranceConnect et la page de connexion de l'ANEF) |
 | /articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | Ajouté le 15/12/2026 : page migrée sans aucune source externe, 1 892 mots, un montant de 25 € sans source. À réécrire au format court, sur la FAQ de l'ANEF |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
@@ -844,3 +844,11 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Les régions de France | régions de france | 10 k à 100 k (- 90 % sur un an) | Thématique géographie |
 | Le Parlement ; loi de 1905 ; liberté d'expression ; suffrage universel | | 1 k à 10 k chacune | Vérifier d'abord les pages voisines (`separation-des-pouvoirs`, `laicite-definition`) |
 | Réviser l'examen civique ; examen blanc | réviser examen civique ; examen blanc examen civique | 100 à 1 k chacune, en hausse | Test Civique pratique : aucune des neuf dernières |
+
+## Ajouts du 17/12/2026
+
+| Sujet | Requêtes | Volume | Note |
+|---|---|---|---|
+| ~~DAP 2027 : date limite au 15 janvier~~ → `demande-admission-prealable-dap-date-limite`, 17/12/2026 | dap 2027 ; date limite campus france | 10 à 100 (17/12) | Arrêté du 10/12/2026. À compléter si France Éducation international rouvre l'inscription au TCF en université ; à relire après le 15/01/2027 (passer au calendrier des réponses) |
+| Erreur FranceConnect avec un numéro de sécurité sociale provisoire | erreur y010008 ; numéro de sécurité sociale provisoire | pas mesuré | Aide FranceConnect : seul le numéro définitif est au RNIPP. Fréquent chez les nouveaux arrivants |
+| Naturalisation au Journal officiel | naturalisation journal officiel | pas mesuré | Suggestion nouvelle du 17/12 ; à traiter dans `decret-de-naturalisation-trouver-et-apres` |

@@ -145,6 +145,7 @@ import recensementEtranger from "./articles/recensement-etranger";
 import constitution1958 from "./articles/constitution-1958";
 import revolutionFrancaise from "./articles/revolution-francaise";
 import secondeGuerreMondiale from "./articles/seconde-guerre-mondiale";
+import demandeAdmissionPrealableDapDateLimite from "./articles/demande-admission-prealable-dap-date-limite";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
@@ -541,6 +542,7 @@ export const ARTICLES: readonly Article[] = [
   constitution1958,
   revolutionFrancaise,
   secondeGuerreMondiale,
+  demandeAdmissionPrealableDapDateLimite,
   mariageSousOqtf,
   eesTitreDeSejour,
   abolitionDeLEsclavage,

@@ -552,3 +552,16 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | rôle du président de la république ; sécurité sociale 1945 | 100 à 1 k | |
 | déclarer changement d'adresse titre de séjour | 10 à 100 | |
 | anef double authentification ; droit de vote des femmes ; fiche de révision examen civique ; président de la république rôle | pas de donnée | |
+
+## 17/12/2026 (France, toutes les langues)
+
+« Obtenir le volume de recherche et les prévisions », zone **France** seule, toutes les langues. Période : décembre 2025 à novembre 2026. Le sujet du jour relève de la règle des 24 heures ; une grande part des lecteurs de la DAP vit hors de France et n'est pas comptée ici.
+
+| Requête | Volume mensuel | Note |
+|---|---|---|
+| conseil constitutionnel | 10 k à 100 k | Stable ; candidat |
+| études en france | 1 k à 10 k | Stable |
+| campus france algérie ; dossier vert | 100 à 1 k | - 90 % sur un an |
+| dap 2027 ; dap campus france ; date limite campus france ; dossier blanc campus france | 10 à 100 | Sujet du jour ; « dap 2027 » est neuve sur un an |
+| campus france 2027 | 10 à 100 | - 90 % sur trois mois |
+| demande d'admission préalable | 10 à 100 | - 90 % sur un an |

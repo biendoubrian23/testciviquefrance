@@ -25,7 +25,7 @@ const article: Article = {
   resume: "Faire reconnaître un diplôme étranger en France : l'attestation ENIC-NARIC (120 €, 4 mois au plus), les études, les métiers réglementés, sources officielles.",
   chapo: "En France, il n'existe pas d'équivalence pour un diplôme obtenu à l'étranger. Le document qui s'en approche est l'**attestation de comparabilité** du centre ENIC-NARIC : elle coûte ==120 €== et arrive en 4 mois au plus, selon service-public. Voici à quoi elle sert, comment la demander, et quand elle ne suffit pas.",
   publieLe: "2026-04-06",
-  modifieLe: "2026-10-26",
+  modifieLe: "2026-12-17",
   minutes: 7,
   theme: "reconnaissance diplôme étranger France",
   motsCles: [
@@ -171,7 +171,7 @@ const article: Article = {
       style: "puces",
       items: [
         "**Vous vivez dans un des 73 pays de la procédure « Études en France »** : passez par cette plateforme ([service-public, F2863](https://www.service-public.gouv.fr/particuliers/vosdroits/F2863)). Notre article sur [Campus France](/articles/campus-france-etude-france-2026-visa-inscription-procedure) détaille les étapes.",
-        "**Vous vivez déjà en Europe** : pour une première année de licence, faites une demande d'admission préalable (DAP), en général d'octobre à mi-décembre. Pour un master, passez par la plateforme Mon Master (F2863).",
+        "**Vous vivez déjà en Europe** : pour une première année de licence, faites une demande d'admission préalable (DAP), en général d'octobre à mi-décembre. Pour la rentrée 2027, la date limite est [repoussée au 15 janvier 2027](/articles/demande-admission-prealable-dap-date-limite). Pour un master, passez par la plateforme Mon Master (F2863).",
         "**Vous êtes réfugié, apatride ou bénéficiaire de la protection subsidiaire** : vous pouvez candidater directement à l'université, sans DAP ni test de français. Un récépissé, c'est-à-dire le papier qui prouve que la demande de protection est en cours, ne suffit pas pour cette dispense (F2863).",
       ],
     },
@@ -211,6 +211,12 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Journal officiel du 16/12/2026 : arrêté du 10 décembre 2026 modifiant, pour l'année 2027, le calendrier des demandes d'admission en première année de licence (ESRS2630651A)",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260766",
+      type: "officiel",
+      luLe: "2026-12-17",
+    },
     {
       titre: "Service-public : faire reconnaître en France un diplôme obtenu à l'étranger (F463)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F463",
