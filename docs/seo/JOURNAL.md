@@ -599,3 +599,4 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-17 | indexation | anef-franceconnect-bloque-2026-erreur-connexion-solutions | retouchée le 17/12, pas encore relue par Google | demandée
 2026-12-17 | indexation | titre-sejour-etudiant-france-guide-2025 | corrigée le 17/12 (date de la DAP), non proposée par le script | demandée
 2026-12-17 | indexation | reconnaissance-diplomes-etrangers-france-2026-enic-naric-equivalences | corrigée le 17/12 (date de la DAP), non proposée par le script | demandée
+2026-12-17 | passage | - | déjà fait aujourd'hui : second passage à 6 h 30, article du jour publié à 2 h 35 (b279c8b) ; un article par jour, rien publié de plus | noté
