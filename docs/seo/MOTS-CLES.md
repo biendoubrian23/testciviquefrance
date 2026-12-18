@@ -44,7 +44,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | ~~/articles/oqtf-etudiant-etranger-france-2026-recours-droits-defense~~ | Corrigé le 12/12/2026 (réécrit sur R. 911-1, L. 611-1, L. 911-1, F18362, F2231, F18074). **Liste vide au 12/12/2026.** À savoir : F2231 (vérifiée le 01/12/2026) écrit encore « 48 heures, 15 jours ou 30 jours » pour le recours ; R. 911-1 en vigueur (LEGIARTI000054213317) dit un mois |
 | ~~/articles/anef-mon-compte-connexion-probleme-solution-2026~~ | Corrigé le 15/12/2026 (réécrit sur la page de connexion et la FAQ de l'ANEF, la page et la fiche du ministère) |
 | ~~/articles/anef-franceconnect-bloque-2026-erreur-connexion-solutions~~ | Corrigé le 17/12/2026 (réécrit sur l'aide officielle de FranceConnect et la page de connexion de l'ANEF) |
-| /articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | Ajouté le 15/12/2026 : page migrée sans aucune source externe, 1 892 mots, un montant de 25 € sans source. À réécrire au format court, sur la FAQ de l'ANEF |
+| ~~/articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500~~ | Corrigé le 18/12/2026 (réécrit sur la FAQ de l'ANEF et la FAQ transverse de la DGEF). **Liste vide au 18/12/2026.** À savoir : la FAQ de l'ANEF se lit sans navigateur dans `https://administration-etrangers-en-france.interieur.gouv.fr/usagers/assets/i18n/faq/sejour/fr.json` (aussi `faq/vlsts`, `faq/nat`, `faq/dcem`) |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -838,7 +838,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 |---|---|---|---|
 | ~~La Seconde Guerre mondiale~~ → `seconde-guerre-mondiale`, 15/12/2026 | seconde guerre mondiale ; 8 mai 1945 | 10 k à 100 k chacune | « 8 mai 1945 » : y revenir fin avril 2027, avant le jour férié |
 | Le Conseil constitutionnel | conseil constitutionnel | 10 k à 100 k (15/12) | Culture civique ou examen ; aucune page dédiée |
-| Changer d'adresse sur son titre de séjour | changement d'adresse titre de séjour ; anef changement d'adresse | 1 k à 10 k (- 90 %) ; 100 à 1 k | FAQ de l'ANEF (lue le 15/12) : téléprocédure « Je déclare un changement de situation (Domicile) » ; bon guide permanent |
+| ~~Changer d'adresse sur son titre de séjour~~ → `changement-adresse-titre-de-sejour`, 18/12/2026 | changement d'adresse titre de séjour ; anef changement d'adresse | 1 k à 10 k (- 90 %) ; 100 à 1 k | FAQ de l'ANEF (lue le 15/12) : téléprocédure « Je déclare un changement de situation (Domicile) » ; bon guide permanent |
 | Charles de Gaulle ; Jeanne d'Arc | charles de gaulle ; jeanne d'arc | 100 k à 1 M chacune | Très larges, chance faible ; seulement avec l'angle de l'examen |
 | Simone Veil | simone veil | 10 k à 100 k (- 90 % sur un an) | Angle examen : droits des femmes |
 | Les régions de France | régions de france | 10 k à 100 k (- 90 % sur un an) | Thématique géographie |
@@ -852,3 +852,13 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | ~~DAP 2027 : date limite au 15 janvier~~ → `demande-admission-prealable-dap-date-limite`, 17/12/2026 | dap 2027 ; date limite campus france | 10 à 100 (17/12) | Arrêté du 10/12/2026. À compléter si France Éducation international rouvre l'inscription au TCF en université ; à relire après le 15/01/2027 (passer au calendrier des réponses) |
 | Erreur FranceConnect avec un numéro de sécurité sociale provisoire | erreur y010008 ; numéro de sécurité sociale provisoire | pas mesuré | Aide FranceConnect : seul le numéro définitif est au RNIPP. Fréquent chez les nouveaux arrivants |
 | Naturalisation au Journal officiel | naturalisation journal officiel | pas mesuré | Suggestion nouvelle du 17/12 ; à traiter dans `decret-de-naturalisation-trouver-et-apres` |
+
+## Ajouts du 18/12/2026
+
+| Sujet | Requêtes | Volume | Note |
+|---|---|---|---|
+| Budget 2027 : adoption définitive attendue le 18/12, puis Conseil constitutionnel (saisine annoncée) | naturalisation 1000 euros ; prix naturalisation 2027 | 10 à 100 (11/12), mais 8 821 impressions Search Console | **Mise à jour, pas d'article** : `timbre-naturalisation-1000-euros-senat` à l'adoption définitive (lire le texte adopté), à la décision du Conseil constitutionnel et à la publication au JO |
+| Le Conseil constitutionnel | conseil constitutionnel | 10 k à 100 k (15/12) | Candidat du 18/12 (13 points) ; la saisine sur le budget 2027 lui donne une actualité fin décembre |
+| SMIC à Mayotte (décret n° 2026-1196 du 17/12/2026) | smic mayotte | à mesurer | JORF n° 0295 du 18/12. Pas une règle pour les étrangers ; à vérifier si une page cite un seuil de ressources calé sur le SMIC de Mayotte |
+| Duplicata du titre de séjour (perte, vol) | duplicata titre de séjour | à mesurer | FAQ de l'ANEF, question 25 : « Je signale la perte, le vol ou la détérioration » ; renouvellement proposé si la carte expire dans moins de 90 jours. `titre-sejour-perdu-vole-expire-2026-…` (migré) à revérifier sur ce point |
+| Suggestion nouvelle « anef ofii » | anef ofii | pas mesuré | Suggestion du 18/12 |
