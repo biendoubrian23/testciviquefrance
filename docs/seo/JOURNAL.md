@@ -607,3 +607,9 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-18 | optimise | anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | liste « à revérifier » (dernière) : réécriture complète au format court sur la FAQ de l'ANEF ; 12 erreurs, délais, navigateurs, formats, maintenance et 25 € sans source retirés ; liste vide | fait
 2026-12-18 | experience | charte-de-l-environnement ; timbre-naturalisation-1000-euros-senat | verdicts à 7 jours : en partie (24 impressions, position 15) ; confirmée (8 821 impressions, 734 clics, position 6,3) | fait
 2026-12-18 | banc | - | port 3210 tenu par le serveur d'un autre projet (Briab BIENDOU Micro, depuis le 17/12, non arrêté) : banc et maillage passés sur 3211 par BASE_VERIF, 8 167/8 167, minimum 7 liens entrants | fait
+2026-12-18 | publication | changement-adresse-titre-de-sejour ; anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | push accepté (5e0e594) ; seo:publie : 2/2 en ligne, IndexNow 200 | fait
+2026-12-18 | indexation | - | seo:indexation : 202 adresses indexées sur 208, 6 non indexées (3 « Explorée », 3 « Google ne reconnaît pas cette URL ») ; quatre adresses proposées ; Search Console sur /u/3/ | fait
+2026-12-18 | indexation | changement-adresse-titre-de-sejour | nouvelle page du jour, « Google ne reconnaît pas cette URL » | demandée
+2026-12-18 | indexation | anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | réécrite le 18/12, pas encore relue par Google (indexée) | demandée
+2026-12-18 | indexation | residance-fiscale-france-etranger-imposabilite-test-2026 | « Explorée, actuellement non indexée », 36 impressions | demandée
+2026-12-18 | indexation | travailler-france-etranger-autorisation-droits | « Explorée, actuellement non indexée » | demandée

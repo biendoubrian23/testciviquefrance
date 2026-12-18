@@ -1,9 +1,9 @@
 {
   "note": "Tenu par `npm run seo:indexation` (scripts/seo/indexation.mjs) : l'etat de chaque adresse du plan du site selon l'API URL Inspection de Search Console, et les adresses a faire demander aujourd'hui. `demandeLe` est ecrit par `--demandee` quand le robot a demande l'indexation dans Search Console.",
   "propriete": "https://www.testciviquefrance.fr/",
-  "mis_a_jour": "2026-12-17 02:52",
+  "mis_a_jour": "2026-12-18 07:09",
   "derniere_execution": {
-    "le": "2026-12-17 02:36",
+    "le": "2026-12-18 06:55",
     "inspectees": 60,
     "plan": "sitemap.xml en ligne"
   },
@@ -16,10 +16,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-13T12:06:02Z",
+      "derniereExploration": "2026-12-16T03:35:52Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/",
-      "inspecteLe": "2026-12-14 06:42"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/a-propos": {
       "verdict": "PASS",
@@ -124,7 +124,7 @@
       "derniereExploration": "2026-12-11T21:50:45Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/aide-medicale-etat-ame",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/aide-medicale-etat-ame",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-03"
     },
     "https://www.testciviquefrance.fr/articles/aides-sociales-etrangers-france-2026-caf-rsa-apl-prime-activite": {
@@ -133,10 +133,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-02T13:51:27Z",
+      "derniereExploration": "2026-12-15T15:07:21Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/aides-sociales-etrangers-france-2026-caf-rsa-apl-prime-activite",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/aides-sociales-etrangers-france-2026-caf-rsa-apl-prime-activite",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-11"
     },
     "https://www.testciviquefrance.fr/articles/algeriens-examen-civique-2026-accord-1968-dispense-sejour-mais-pas-naturalisation": {
@@ -171,7 +171,7 @@
       "derniereExploration": "2026-10-23T01:18:14Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/ameli-demarches-2026-guide-complet-affiliation-carte-vitale-remboursements",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/ameli-demarches-2026-guide-complet-affiliation-carte-vitale-remboursements",
-      "inspecteLe": "2026-12-14 06:42"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/anef-code-connexion": {
       "verdict": "PASS",
@@ -194,7 +194,7 @@
       "derniereExploration": "2026-11-21T08:23:52Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/anef-dossier-bloque-en-attente-2026-debloquer-relancer",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/anef-dossier-bloque-en-attente-2026-debloquer-relancer",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-02"
     },
     "https://www.testciviquefrance.fr/articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500": {
@@ -206,8 +206,8 @@
       "derniereExploration": "2026-10-26T06:06:55Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/anef-erreurs-courantes-2026-page-blanche-session-expiree-500",
-      "inspecteLe": "2026-12-14 06:42",
-      "demandeLe": "2026-10-26"
+      "inspecteLe": "2026-12-18 06:55",
+      "demandeLe": "2026-12-18"
     },
     "https://www.testciviquefrance.fr/articles/anef-etudiant-etranger-2026": {
       "verdict": "PASS",
@@ -218,7 +218,7 @@
       "derniereExploration": "2026-11-22T07:56:06Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/anef-etudiant-etranger-2026",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/anef-etudiant-etranger-2026",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-08"
     },
     "https://www.testciviquefrance.fr/articles/anef-franceconnect-bloque-2026-erreur-connexion-solutions": {
@@ -254,7 +254,7 @@
       "derniereExploration": "2026-11-30T03:50:18Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/ants-demarches-en-ligne-2026-guide-complet",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/ants-demarches-en-ligne-2026-guide-complet",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-23"
     },
     "https://www.testciviquefrance.fr/articles/ants-permis-conduire-2026-echange-demande-suivi": {
@@ -346,10 +346,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-14T04:59:50Z",
+      "derniereExploration": "2026-12-16T05:24:11Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/attestation-prolongation-instruction",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/attestation-prolongation-instruction",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-26"
     },
     "https://www.testciviquefrance.fr/articles/auto-entrepreneur-etranger-france-2026-creer-entreprise-titre-sejour": {
@@ -361,7 +361,7 @@
       "derniereExploration": "2026-11-30T19:33:23Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/auto-entrepreneur-etranger-france-2026-creer-entreprise-titre-sejour",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/auto-entrepreneur-etranger-france-2026-creer-entreprise-titre-sejour",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-03"
     },
     "https://www.testciviquefrance.fr/articles/avoir-enfant-france-etranger-2026-droit-sol-nationalite-allocations": {
@@ -397,7 +397,7 @@
       "derniereExploration": "2026-11-22T06:09:59Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/cadre-general-examen-civique",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/cadre-general-examen-civique",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-22"
     },
     "https://www.testciviquefrance.fr/articles/campus-france-etude-france-2026-visa-inscription-procedure": {
@@ -469,7 +469,7 @@
       "derniereExploration": "2026-12-08T05:57:00Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/carte-sejour-visiteur",
       "canoniqueDeclaree": null,
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-08"
     },
     "https://www.testciviquefrance.fr/articles/centres-agrees-examen-civique-2026": {
@@ -496,6 +496,18 @@
       "inspecteLe": "2026-12-15 06:45",
       "demandeLe": "2026-11-09"
     },
+    "https://www.testciviquefrance.fr/articles/changement-adresse-titre-de-sejour": {
+      "verdict": "NEUTRAL",
+      "coverageState": "Google ne reconnaît pas cette URL",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "derniereExploration": null,
+      "canoniqueGoogle": null,
+      "canoniqueDeclaree": null,
+      "inspecteLe": "2026-12-18 06:55",
+      "demandeLe": "2026-12-18"
+    },
     "https://www.testciviquefrance.fr/articles/changement-statut-etudiant-salarie-2026-demarches-anef": {
       "verdict": "PASS",
       "coverageState": "Envoyée et indexée",
@@ -517,7 +529,7 @@
       "derniereExploration": "2026-12-11T05:54:42Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/charte-de-l-environnement",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/charte-de-l-environnement",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-11"
     },
     "https://www.testciviquefrance.fr/articles/chomage-perte-emploi-etranger-france-2026-are-france-travail-droits": {
@@ -541,7 +553,7 @@
       "derniereExploration": "2026-12-13T16:46:06Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/circulaire-avril-2026-naturalisation-maghreb-maroc-algerie-tunisie",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/circulaire-avril-2026-naturalisation-maghreb-maroc-algerie-tunisie",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-05"
     },
     "https://www.testciviquefrance.fr/articles/comment-reussir-test-civique-premier-coup": {
@@ -565,7 +577,7 @@
       "derniereExploration": "2026-12-03T23:31:44Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/commission-titre-de-sejour",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/commission-titre-de-sejour",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-15"
     },
     "https://www.testciviquefrance.fr/articles/compte-anef-creer-2026-guide-pas-a-pas": {
@@ -574,10 +586,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-11-29T05:51:40Z",
+      "derniereExploration": "2026-12-16T12:41:19Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/compte-anef-creer-2026-guide-pas-a-pas",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/compte-anef-creer-2026-guide-pas-a-pas",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-24"
     },
     "https://www.testciviquefrance.fr/articles/constitution-1958": {
@@ -589,7 +601,7 @@
       "derniereExploration": "2026-12-12T13:07:43Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/constitution-1958",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/constitution-1958",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-06"
     },
     "https://www.testciviquefrance.fr/articles/contrat-engagement-republicain-2026-obligations-formation-civique": {
@@ -647,7 +659,7 @@
       "derniereExploration": "2026-10-25T06:06:17Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/cout-naturalisation-francaise-2026-budget-complet-timbre-fiscal",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/cout-naturalisation-francaise-2026-budget-complet-timbre-fiscal",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-25"
     },
     "https://www.testciviquefrance.fr/articles/cout-regularisation-situation-france-2026-budget-complet": {
@@ -707,7 +719,7 @@
       "derniereExploration": "2026-12-12T13:46:17Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/ddhc-declaration-droits-homme-citoyen",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/ddhc-declaration-droits-homme-citoyen",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-22"
     },
     "https://www.testciviquefrance.fr/articles/declaration-impots-etranger-france-2026-obligations-seuils-risques": {
@@ -731,7 +743,7 @@
       "derniereExploration": "2026-11-21T20:09:56Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise",
-      "inspecteLe": "2026-12-14 06:42"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant": {
       "verdict": "PASS",
@@ -742,7 +754,7 @@
       "derniereExploration": "2026-11-28T01:28:24Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant",
-      "inspecteLe": "2026-12-14 06:42"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/decret-de-naturalisation-trouver-et-apres": {
       "verdict": "PASS",
@@ -801,7 +813,7 @@
       "derniereExploration": "2026-12-04T14:39:11Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/delf-tcf-dilf-certification-francais-2026-titre-sejour-naturalisation-laquelle-choisir",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/demande-admission-prealable-dap-date-limite": {
@@ -825,7 +837,7 @@
       "derniereExploration": "2026-12-06T06:10:36Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/demande-asile-france-2026-ofpra-cnda-procedure-delais",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/demande-asile-france-2026-ofpra-cnda-procedure-delais",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-06"
     },
     "https://www.testciviquefrance.fr/articles/dispense-examen-civique-2026-qui-est-exempte-age-refugie-accords": {
@@ -834,10 +846,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-03T04:51:29Z",
+      "derniereExploration": "2026-12-15T15:08:27Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/dispense-examen-civique-2026-qui-est-exempte-age-refugie-accords",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/dispense-examen-civique-2026-qui-est-exempte-age-refugie-accords",
-      "inspecteLe": "2026-12-14 06:42"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/divorce-separation-titre-sejour-2026-droits-renouvellement-etranger": {
       "verdict": "PASS",
@@ -895,7 +907,7 @@
       "derniereExploration": "2026-12-13T04:48:30Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/double-nationalite-france-2026-pays-interdisent-risques-declaration",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/double-nationalite-france-2026-pays-interdisent-risques-declaration",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-30"
     },
     "https://www.testciviquefrance.fr/articles/double-nationalite-franco-marocaine-2026-test-civique-demarches": {
@@ -931,7 +943,7 @@
       "derniereExploration": "2026-10-28T06:15:13Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/droit-du-sol-mayotte",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/droit-du-sol-mayotte",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-28"
     },
     "https://www.testciviquefrance.fr/articles/droits-devoirs-citoyens-france-guide": {
@@ -964,10 +976,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-03T04:43:36Z",
+      "derniereExploration": "2026-12-17T21:29:53Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/echange-permis-conduire-etranger-france-2026-pays-accords-liste-complete",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/echange-permis-conduire-etranger-france-2026-pays-accords-liste-complete",
-      "inspecteLe": "2026-12-14 06:42",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-26"
     },
     "https://www.testciviquefrance.fr/articles/ees-titre-de-sejour": {
@@ -1024,10 +1036,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-04T12:43:35Z",
+      "derniereExploration": "2026-12-16T09:34:41Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/entretien-visa-consulat-ambassade-france-2026-reussir-visa-long-sejour",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/entretien-visa-consulat-ambassade-france-2026-reussir-visa-long-sejour",
-      "inspecteLe": "2026-12-14 06:42"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/envoyer-argent-pays-etranger-france-fisc-seuil-declaration-2026": {
       "verdict": "PASS",
@@ -1049,7 +1061,7 @@
       "derniereExploration": "2026-11-18T01:10:53Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/erreurs-frequentes-test-civique-2026-pieges-qcm",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/erreurs-frequentes-test-civique-2026-pieges-qcm",
-      "inspecteLe": "2026-12-13 06:45"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/espagne-regularisation-500000-sans-papiers-2026-pourquoi-pas-france": {
       "verdict": "PASS",
@@ -1203,7 +1215,7 @@
       "derniereExploration": "2026-12-12T18:51:38Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/geographie-france-regions-departements-villes",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/geographie-france-regions-departements-villes",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-18"
     },
     "https://www.testciviquefrance.fr/articles/gta-6-casier-judiciaire-titre-de-sejour": {
@@ -1251,7 +1263,7 @@
       "derniereExploration": "2026-11-27T20:18:34Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/inscription-listes-electorales-naturalise",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/inscription-listes-electorales-naturalise",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-14"
     },
     "https://www.testciviquefrance.fr/articles/inscription-test-civique-2026-ou-quand-comment-sinscrire": {
@@ -1274,7 +1286,7 @@
       "derniereExploration": "2026-11-22T16:12:45Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/institutions-francaises-president-assemblee-senat",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/institutions-francaises-president-assemblee-senat",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-17"
     },
     "https://www.testciviquefrance.fr/articles/intelligence-artificielle-metiers-disparaissent-2026-travail-france-test-civique": {
@@ -1286,7 +1298,7 @@
       "derniereExploration": "2026-11-07T06:03:34Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/intelligence-artificielle-metiers-disparaissent-2026-travail-france-test-civique",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/intelligence-artificielle-metiers-disparaissent-2026-travail-france-test-civique",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-07"
     },
     "https://www.testciviquefrance.fr/articles/la-marseillaise": {
@@ -1307,10 +1319,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-12T20:33:20Z",
+      "derniereExploration": "2026-12-13T23:00:34Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/laicite-definition",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/laicite-definition",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-29"
     },
     "https://www.testciviquefrance.fr/articles/logement-etudiant-etranger-france-2026-crous-visale-garant-dossier": {
@@ -1322,7 +1334,7 @@
       "derniereExploration": "2026-11-30T01:28:50Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/logement-etudiant-etranger-france-2026-crous-visale-garant-dossier",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/logement-etudiant-etranger-france-2026-crous-visale-garant-dossier",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-09"
     },
     "https://www.testciviquefrance.fr/articles/louer-appartement-etranger-france-discrimination-refus-illegaux-2026": {
@@ -1334,7 +1346,7 @@
       "derniereExploration": "2026-11-01T06:05:40Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/louer-appartement-etranger-france-discrimination-refus-illegaux-2026",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/louer-appartement-etranger-france-discrimination-refus-illegaux-2026",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-01"
     },
     "https://www.testciviquefrance.fr/articles/mariage-etranger-france-2026-papiers-visa-conjoint-titre-sejour": {
@@ -1346,7 +1358,7 @@
       "derniereExploration": "2026-11-26T03:20:50Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/mariage-etranger-france-2026-papiers-visa-conjoint-titre-sejour",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/mariage-etranger-france-2026-papiers-visa-conjoint-titre-sejour",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-03"
     },
     "https://www.testciviquefrance.fr/articles/mariage-sous-oqtf": {
@@ -1358,7 +1370,7 @@
       "derniereExploration": "2026-12-04T14:40:23Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/mariage-sous-oqtf",
       "canoniqueDeclaree": null,
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-04"
     },
     "https://www.testciviquefrance.fr/articles/medecin-traitant-secu-sociale-etranger-france-2026-ameli-carte-vitale": {
@@ -1370,7 +1382,7 @@
       "derniereExploration": "2026-11-23T00:40:06Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/medecin-traitant-secu-sociale-etranger-france-2026-ameli-carte-vitale",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/medecin-traitant-secu-sociale-etranger-france-2026-ameli-carte-vitale",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-31"
     },
     "https://www.testciviquefrance.fr/articles/mutuelle-sante-etranger-france-2026-css-comparer-choisir-obligation": {
@@ -1382,7 +1394,7 @@
       "derniereExploration": "2026-12-02T03:20:29Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/mutuelle-sante-etranger-france-2026-css-comparer-choisir-obligation",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/mutuelle-sante-etranger-france-2026-css-comparer-choisir-obligation",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-01"
     },
     "https://www.testciviquefrance.fr/articles/nationalite-francaise-par-declaration": {
@@ -1394,7 +1406,7 @@
       "derniereExploration": "2026-12-12T11:50:13Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/nationalite-francaise-par-declaration",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/nationalite-francaise-par-declaration",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-27"
     },
     "https://www.testciviquefrance.fr/articles/nationalite-francaise-par-mariage-2026-conditions-delai-4-ans-dossier": {
@@ -1465,7 +1477,7 @@
       "derniereExploration": "2026-12-10T05:37:47Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/naturalisation-francaise-refusee-2026-raisons-cachees-contester-recours",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/naturalisation-francaise-refusee-2026-raisons-cachees-contester-recours",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-25"
     },
     "https://www.testciviquefrance.fr/articles/niveau-francais-a2-b1-b2-2026-titre-sejour-naturalisation": {
@@ -1514,7 +1526,7 @@
       "derniereExploration": "2026-12-09T05:53:31Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-09"
     },
     "https://www.testciviquefrance.fr/articles/oqtf-enfants-france-2026-expulsion-enfants-francais-scolarises": {
@@ -1786,7 +1798,7 @@
       "derniereExploration": "2026-11-14T06:07:13Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/recepisse-titre-de-sejour-droits-duree-voyage",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/recepisse-titre-de-sejour-droits-duree-voyage",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-14"
     },
     "https://www.testciviquefrance.fr/articles/reconnaissance-diplomes-etrangers-france-2026-enic-naric-equivalences": {
@@ -1802,15 +1814,15 @@
       "demandeLe": "2026-12-17"
     },
     "https://www.testciviquefrance.fr/articles/recuperer-titre-de-sejour": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Google ne reconnaît pas cette URL",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "derniereExploration": null,
-      "canoniqueGoogle": null,
-      "canoniqueDeclaree": null,
-      "inspecteLe": "2026-12-13 06:45",
+      "verdict": "PASS",
+      "coverageState": "Envoyée et indexée",
+      "indexingState": "INDEXING_ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "robotsTxtState": "ALLOWED",
+      "derniereExploration": "2026-12-13T06:00:34Z",
+      "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/recuperer-titre-de-sejour",
+      "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/recuperer-titre-de-sejour",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-12-13"
     },
     "https://www.testciviquefrance.fr/articles/reforme-test-civique-50-questions-juin-2026": {
@@ -1822,7 +1834,7 @@
       "derniereExploration": "2026-10-28T06:11:16Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/reforme-test-civique-50-questions-juin-2026",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/reforme-test-civique-50-questions-juin-2026",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-28"
     },
     "https://www.testciviquefrance.fr/articles/refus-naturalisation-7-erreurs-90-pourcent-candidats": {
@@ -1834,7 +1846,7 @@
       "derniereExploration": "2026-11-24T06:00:03Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/refus-naturalisation-7-erreurs-90-pourcent-candidats",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/refus-naturalisation-7-erreurs-90-pourcent-candidats",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-24"
     },
     "https://www.testciviquefrance.fr/articles/refus-titre-sejour-oqtf-recours-2026-guide-etrangers-france": {
@@ -1846,7 +1858,7 @@
       "derniereExploration": "2026-11-14T06:07:13Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/refus-titre-sejour-oqtf-recours-2026-guide-etrangers-france",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/refus-titre-sejour-oqtf-recours-2026-guide-etrangers-france",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-14"
     },
     "https://www.testciviquefrance.fr/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais": {
@@ -1855,10 +1867,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-06T21:10:32Z",
+      "derniereExploration": "2026-12-15T14:42:50Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-23"
     },
     "https://www.testciviquefrance.fr/articles/regularisation-metiers-en-tension": {
@@ -1867,10 +1879,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-11T06:35:03Z",
+      "derniereExploration": "2026-12-18T02:37:27Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/regularisation-metiers-en-tension",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/regularisation-metiers-en-tension",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-30"
     },
     "https://www.testciviquefrance.fr/articles/regularisation-sans-papiers-france-2026-methode-demarches-circulaire-valls": {
@@ -1882,7 +1894,7 @@
       "derniereExploration": "2026-11-23T17:01:28Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/regularisation-sans-papiers-france-2026-methode-demarches-circulaire-valls",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/regularisation-sans-papiers-france-2026-methode-demarches-circulaire-valls",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-30"
     },
     "https://www.testciviquefrance.fr/articles/renouvellement-carte-resident-10-ans-2026-conditions-documents-anef": {
@@ -1894,7 +1906,7 @@
       "derniereExploration": "2026-11-22T07:45:37Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/renouvellement-carte-resident-10-ans-2026-conditions-documents-anef",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/renouvellement-carte-resident-10-ans-2026-conditions-documents-anef",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-30"
     },
     "https://www.testciviquefrance.fr/articles/renouvellement-titre-sejour-2026-anef-prefecture-documents-delais": {
@@ -1921,16 +1933,16 @@
       "inspecteLe": "2026-12-17 02:36"
     },
     "https://www.testciviquefrance.fr/articles/residance-fiscale-france-etranger-imposabilite-test-2026": {
-      "verdict": "PASS",
-      "coverageState": "Envoyée et indexée",
+      "verdict": "NEUTRAL",
+      "coverageState": "Explorée, actuellement non indexée",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
       "derniereExploration": "2026-11-06T05:58:43Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/residance-fiscale-france-etranger-imposabilite-test-2026",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/residance-fiscale-france-etranger-imposabilite-test-2026",
-      "inspecteLe": "2026-12-13 06:45",
-      "demandeLe": "2026-11-06"
+      "inspecteLe": "2026-12-18 06:55",
+      "demandeLe": "2026-12-18"
     },
     "https://www.testciviquefrance.fr/articles/ressources-utiles-etrangers-france-2026-outils-associations-aides": {
       "verdict": "PASS",
@@ -1941,7 +1953,7 @@
       "derniereExploration": "2026-10-30T06:04:44Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/ressources-utiles-etrangers-france-2026-outils-associations-aides",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/ressources-utiles-etrangers-france-2026-outils-associations-aides",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-10-30"
     },
     "https://www.testciviquefrance.fr/articles/resultat-examen-civique": {
@@ -2272,19 +2284,19 @@
       "derniereExploration": "2026-11-25T01:11:25Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/tout-savoir-examen-civique-2026",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/tout-savoir-examen-civique-2026",
-      "inspecteLe": "2026-12-13 06:45"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/articles/travailler-france-etranger-autorisation-droits": {
-      "verdict": "PASS",
-      "coverageState": "Envoyée et indexée",
+      "verdict": "NEUTRAL",
+      "coverageState": "Explorée, actuellement non indexée",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
       "derniereExploration": "2026-10-24T06:16:01Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/travailler-france-etranger-autorisation-droits",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/travailler-france-etranger-autorisation-droits",
-      "inspecteLe": "2026-12-13 06:45",
-      "demandeLe": "2026-10-24"
+      "inspecteLe": "2026-12-18 06:55",
+      "demandeLe": "2026-12-18"
     },
     "https://www.testciviquefrance.fr/articles/travailler-sans-papiers-france-2026-risques-regularisation": {
       "verdict": "PASS",
@@ -2307,7 +2319,7 @@
       "derniereExploration": "2026-11-18T06:15:40Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/union-europeenne-france-institutions-citoyennete",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/union-europeenne-france-institutions-citoyennete",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-18"
     },
     "https://www.testciviquefrance.fr/articles/valeurs-republique-francaise-liberte-egalite-fraternite": {
@@ -2331,7 +2343,7 @@
       "derniereExploration": "2026-11-22T06:03:42Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/visa-long-sejour-vls-ts-validation-ofii-2026",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/visa-long-sejour-vls-ts-validation-ofii-2026",
-      "inspecteLe": "2026-12-13 06:45",
+      "inspecteLe": "2026-12-18 06:55",
       "demandeLe": "2026-11-22"
     },
     "https://www.testciviquefrance.fr/articles/voyager-titre-sejour-francais-2026-pays-sans-visa-schengen": {
@@ -2340,10 +2352,10 @@
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
-      "derniereExploration": "2026-12-01T13:45:26Z",
+      "derniereExploration": "2026-12-08T14:49:33Z",
       "canoniqueGoogle": "https://www.testciviquefrance.fr/articles/voyager-titre-sejour-francais-2026-pays-sans-visa-schengen",
       "canoniqueDeclaree": "https://www.testciviquefrance.fr/articles/voyager-titre-sejour-francais-2026-pays-sans-visa-schengen",
-      "inspecteLe": "2026-12-13 06:45"
+      "inspecteLe": "2026-12-18 06:55"
     },
     "https://www.testciviquefrance.fr/auteurs/brian-biendou": {
       "verdict": "PASS",
