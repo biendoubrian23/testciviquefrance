@@ -622,3 +622,9 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-19 | corrige | carte-sejour-visiteur | libellé du lien « Les cartes dispensées de l'examen civique » → « Les cartes qui demandent l'examen civique » | fait
 2026-12-19 | experience | prime-de-noel-etranger | verdict à 7 jours : confirmée (431 impressions, 13 clics, position 4,4) | fait
 2026-12-19 | banc | - | port 3210 toujours tenu par le serveur d'un autre projet : banc et maillage passés sur 3211 (copie temporaire de banc.mjs, effacée), 8 205/8 205, minimum 7 liens entrants | fait
+2026-12-19 | publication | carte-bleue-europeenne-3-ans-experience ; passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir ; titre-sejour-etudiant-france-guide-2025 ; carte-sejour-visiteur | push accepté (a33564a) ; seo:publie : 4/4 en ligne, IndexNow 200 | fait
+2026-12-19 | indexation | - | seo:indexation : 202 adresses indexées sur 209, 7 non indexées (4 « Google ne reconnaît pas cette URL », 3 « Explorée ») ; quatre adresses proposées ; Search Console sur /u/3/ | fait
+2026-12-19 | indexation | carte-bleue-europeenne-3-ans-experience | nouvelle page du jour, « Google ne reconnaît pas cette URL » | demandée
+2026-12-19 | indexation | passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir | réécrite le 19/12, pas encore relue par Google (indexée) | demandée
+2026-12-19 | indexation | titre-sejour-etudiant-france-guide-2025 | corrigée le 19/12, pas encore relue par Google (indexée) | demandée
+2026-12-19 | indexation | carte-sejour-visiteur | retouchée le 19/12, pas encore relue par Google (indexée) | demandée
