@@ -147,6 +147,7 @@ import revolutionFrancaise from "./articles/revolution-francaise";
 import secondeGuerreMondiale from "./articles/seconde-guerre-mondiale";
 import demandeAdmissionPrealableDapDateLimite from "./articles/demande-admission-prealable-dap-date-limite";
 import changementAdresseTitreDeSejour from "./articles/changement-adresse-titre-de-sejour";
+import carteBleueEuropeenne3AnsExperience from "./articles/carte-bleue-europeenne-3-ans-experience";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
@@ -545,6 +546,7 @@ export const ARTICLES: readonly Article[] = [
   secondeGuerreMondiale,
   demandeAdmissionPrealableDapDateLimite,
   changementAdresseTitreDeSejour,
+  carteBleueEuropeenne3AnsExperience,
   mariageSousOqtf,
   eesTitreDeSejour,
   abolitionDeLEsclavage,

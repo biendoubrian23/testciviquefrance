@@ -20,7 +20,7 @@ const article: Article = {
   resume: "Carte de séjour visiteur : 18 023,34 € de ressources par an depuis la hausse du SMIC, une assurance maladie, pas de travail. Le prix et les étapes.",
   chapo: "Pour obtenir la carte de séjour « visiteur », vous devez prouver au moins ==18 023,34 € de ressources par an== si vous vivez seul. Ce montant suit le SMIC, relevé le 1er décembre 2026. Il faut aussi une assurance maladie, et ne pas travailler en France.",
   publieLe: "2026-12-08",
-  modifieLe: "2026-12-08",
+  modifieLe: "2026-12-19",
   minutes: 4,
   theme: "La carte de séjour temporaire « visiteur » : les ressources (SMIC net annuel), l'assurance maladie, l'interdiction de travailler, le prix, le renouvellement et la suite vers la carte de résident",
   motsCles: [
@@ -151,7 +151,7 @@ const article: Article = {
       items: [
         "[La carte de résident de 10 ans](/articles/carte-resident-10-ans-france-2026-conditions-obtention-refus-prefecture)",
         "[L'examen civique pour la carte de résident](/articles/examen-civique-carte-de-resident)",
-        "[Les cartes dispensées de l'examen civique](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir)",
+        "[Les cartes qui demandent l'examen civique](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir)",
         "[Le délai de réponse de la préfecture](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours)",
       ],
     },

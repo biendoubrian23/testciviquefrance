@@ -9,8 +9,8 @@ import type { Article } from "@/contenu/articles";
  * Chaque règle et chaque montant ont été relus sur service-public le 20/10/2026.
  * Corrigé à cette occasion : les ressources (877,5 € par mois, et non 615 €),
  * les taxes (barème du 1er mai 2026), le délai de renouvellement (de 4 à 2 mois
- * avant la fin du titre, en ligne), l'examen civique (il ne vise pas la carte
- * « étudiant »), le seuil de 2 800,53 € (et non « 1,5 Smic ») et la
+ * avant la fin du titre, en ligne), l'examen civique (corrigé le 19/12/2026 :
+ * F2231 le demande à la première carte pluriannuelle étudiant), le seuil de 2 800,53 € (et non « 1,5 Smic ») et la
  * naturalisation (2 ans de résidence avec un diplôme, et non « 2 ans comptent
  * pour 5 »). L'ancienne couverture Unsplash ne répondait plus (404) : elle est
  * remplacée par celle d'un des articles fusionnés.
@@ -22,7 +22,7 @@ const article: Article = {
   resume: "VLS-TS à valider en 3 mois, carte pluriannuelle, 964 heures de travail par an, carte recherche d'emploi : les règles du titre de séjour étudiant en 2026.",
   chapo: "Pour faire vos études en France, il vous faut un titre de séjour (la carte qui vous autorise à vivre en France) avec la mention « étudiant ». La première année, c'est un visa VLS-TS, à valider en ligne dans les 3 mois après votre arrivée. Ensuite viennent la carte, son renouvellement et, après le diplôme, le choix de rester.",
   publieLe: "2025-12-15",
-  modifieLe: "2026-12-17",
+  modifieLe: "2026-12-19",
   minutes: 10,
   theme: "titre séjour étudiant",
   motsCles: [
@@ -149,13 +149,13 @@ const article: Article = {
     },
     {
       type: "encadre",
-      titre: "L'examen civique ne vise pas la carte « étudiant »",
-      texte: "Depuis le 1er janvier 2026, une première carte pluriannuelle demande la réussite à l'examen civique, sauf pour les titres qui ne passent pas par le CIR ([F39530](https://www.service-public.gouv.fr/particuliers/vosdroits/F39530)). Le CIR (contrat d'intégration républicaine) est signé avec l'État par les étrangers qui s'installent. La carte « étudiant » n'y est pas soumise ([F17048](https://www.service-public.gouv.fr/particuliers/vosdroits/F17048)). L'examen peut revenir plus tard, avec un autre titre.",
+      titre: "L'examen civique, à la première carte pluriannuelle",
+      texte: "Depuis le 1er janvier 2026, une première carte pluriannuelle demande la réussite à l'examen civique ([F39530](https://www.service-public.gouv.fr/particuliers/vosdroits/F39530)). Pour la carte « étudiant », service-public demande l'attestation à la première carte pluriannuelle, après un an de séjour ([F2231](https://www.service-public.gouv.fr/particuliers/vosdroits/F2231), vérifiée le 18/12/2026). La première carte d'un an n'est pas concernée.",
       ton: "bleu",
     },
     {
       type: "p",
-      texte: "Notre article sur les [titres sans examen civique](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir) liste les cas où la règle change.",
+      texte: "Notre article sur les [titres qui demandent l'examen civique](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir) donne les trois cartes dispensées.",
     },
     { type: "h2", texte: "Combien d'heures pouvez-vous travailler ?", id: "droit-travail" },
     {
@@ -250,7 +250,7 @@ const article: Article = {
     },
     {
       question: "Un étudiant étranger doit-il passer l'examen civique ?",
-      reponse: "Pas pour son titre « étudiant ». L'examen civique vise une première carte pluriannuelle ou une première carte de résident (la carte de 10 ans), sauf pour les titres non soumis au contrat d'intégration républicaine. La carte « étudiant » en fait partie. L'examen peut devenir nécessaire plus tard, par exemple avec un autre titre de séjour.",
+      reponse: "Pas pour la première carte « étudiant » d'un an. Pour la première carte pluriannuelle étudiant, demandée après un an de séjour, service-public (F2231, vérifiée le 18/12/2026) demande l'attestation de réussite à l'examen civique. Seules trois cartes pluriannuelles en sont dispensées (F39530).",
     },
     {
       question: "Que faire après son master pour rester en France ?",

@@ -613,3 +613,12 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-18 | indexation | anef-erreurs-courantes-2026-page-blanche-session-expiree-500 | réécrite le 18/12, pas encore relue par Google (indexée) | demandée
 2026-12-18 | indexation | residance-fiscale-france-etranger-imposabilite-test-2026 | « Explorée, actuellement non indexée », 36 impressions | demandée
 2026-12-18 | indexation | travailler-france-etranger-autorisation-droits | « Explorée, actuellement non indexée » | demandée
+2026-12-19 | mesure | - | seo:donnees : PostHog en 403 (clé refusée) ; Search Console 1 491 clics et 61 449 impressions sur 28 jours ; Supabase 35 comptes sur 7 jours, 20 ventes sur 28 jours ; Stripe 6 paiements sur 7 jours | noté
+2026-12-19 | veille | - | JORF n° 0296 du 19/12 : arrêté du 11/12/2026 (INTV2626805A), liste des 6 professions où 3 ans d'expérience suffisent pour la carte « talent-carte bleue européenne » ; flux officiels : rien ; Google Actualités en partie en 429 ; Reddit en 404 ; 1 suggestion nouvelle (« anef titre de séjour se connecter ») | règle des 24 heures
+2026-12-19 | volume | - | pas de Planificateur : règle officielle de moins de 72 h (le Planificateur ne la voit pas) | noté
+2026-12-19 | publie | carte-bleue-europeenne-3-ans-experience | règle des 24 heures : arrêté du 11/12/2026 lu en entier (archive DILA) ; en vigueur le 20/12 (lendemain de la publication) ; Saint-Barthélemy et Saint-Martin compris ; autres conditions sur F16922 (18/12) | fait
+2026-12-19 | optimise | passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir | erreur de fond : la page disait talent, étudiant, visiteur dispensés de l'examen civique ; F39530, F16922, F2231 (18/12) disent le contraire ; réécriture complète au format court | fait
+2026-12-19 | corrige | titre-sejour-etudiant-france-guide-2025 | même erreur : encadré et FAQ « l'examen ne vise pas la carte étudiant » remplacés par F2231 (examen à la première carte pluriannuelle) | fait
+2026-12-19 | corrige | carte-sejour-visiteur | libellé du lien « Les cartes dispensées de l'examen civique » → « Les cartes qui demandent l'examen civique » | fait
+2026-12-19 | experience | prime-de-noel-etranger | verdict à 7 jours : confirmée (431 impressions, 13 clics, position 4,4) | fait
+2026-12-19 | banc | - | port 3210 toujours tenu par le serveur d'un autre projet : banc et maillage passés sur 3211 (copie temporaire de banc.mjs, effacée), 8 205/8 205, minimum 7 liens entrants | fait
