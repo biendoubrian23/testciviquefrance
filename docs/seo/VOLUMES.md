@@ -565,3 +565,17 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 | dap 2027 ; dap campus france ; date limite campus france ; dossier blanc campus france | 10 à 100 | Sujet du jour ; « dap 2027 » est neuve sur un an |
 | campus france 2027 | 10 à 100 | - 90 % sur trois mois |
 | demande d'admission préalable | 10 à 100 | - 90 % sur un an |
+
+## 20/12/2026 (France, French) : « Trouver de nouveaux mots clés », famille Test Civique pratique
+
+« Trouver de nouveaux mots clés », zone **France** seule (les territoires d'outre-mer ne sont pas ajoutés pour une recherche d'idées), langue **French**. Période : décembre 2025 à novembre 2026. Dix mots de départ sur la famille la moins fournie (Test Civique pratique, 0 sur les dix derniers). Le Planificateur n'a rendu **aucune idée en plus** des dix mots (« 10 idées de mots clés disponibles ») : les requêtes de préparation sont encore étroites.
+
+| Requête | Volume mensuel | Note |
+|---|---|---|
+| qcm examen civique | 1 k à 10 k | La plus forte ; servie par `examen-civique-2026-exemples-questions-corrigees` et `test-civique-gratuit-…` |
+| entrainement examen civique ; examen blanc civique ; réviser examen civique ; examen civique en ligne ; simulateur examen civique | 100 à 1 k | Famille Test Civique pratique : un article « s'entraîner en ligne : par où commencer » possible |
+| application examen civique ; cours examen civique | 10 à 100 | Section, pas d'article |
+| questions examen civique corrigées ; test de niveau examen civique | 0 à 10 | - |
+
+Sujet du jour (arrêté du 16/12/2026, Sécurité sociale) : règle officielle de moins de 72 heures, non mesurée. « attestation de prolongation d'instruction » : 1 k à 10 k (24/10/2026, moins de 60 jours).
+

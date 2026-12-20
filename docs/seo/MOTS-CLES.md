@@ -49,7 +49,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | /articles/simulateur-eligibilite-examen-civique-2026-suis-je-concerne | **Même erreur** : « le passeport talent est dispensé de contrat d'intégration républicaine, et l'obligation ne vise que les titres qui y sont soumis » (bloc 87, FAQ). Service-public (F39530, F16922, F2231, 18/12/2026) dit le contraire. Le simulateur lui-même (`lib/data/eligibilite-examen-civique.ts`, option `dispensee_cir`) répond « pas concerné » : code, proposition à l'humain |
 | /articles/rentree-septembre-2026-etrangers-france-calendrier-demarches-delais | Même erreur (bloc 180 : « titres dispensés de CIR (passeport talent, étudiant, visiteur…) n'ont pas à passer l'examen ») |
 | /articles/contrat-engagement-republicain-2026-obligations-formation-civique | FAQ : « Les étrangers en VLS-TS étudiant et certains passeport talent de courte durée sont dispensés » (du CIR) : à relire sur F17048 |
-| /articles/passeport-talent-2026-conditions-metiers-demarches | Montants liés au SMIC (22 404,20 €, 67 212,60 €, 1 306,91 €) d'avant le relèvement du 01/12/2026 ; carte bleue : ajouter les 3 ans d'expérience pour 6 métiers (arrêté du 11/12/2026) ; examen civique de la carte talent (F16922 du 18/12 le demande) |
+| /articles/passeport-talent-2026-conditions-metiers-demarches | **Prochaine optimisation (20/12)** : Copilot cite le site sur « passeport talent salaire minimum 2026 » (1 100 citations sur 3 mois) et « passeport talent salaire » (791), Bing Webmaster le 20/12 ; une erreur de montant y voyage loin. Montants liés au SMIC (22 404,20 €, 67 212,60 €, 1 306,91 €) d'avant le relèvement du 01/12/2026 ; carte bleue : ajouter les 3 ans d'expérience pour 6 métiers (arrêté du 11/12/2026) ; examen civique de la carte talent (F16922 du 18/12 le demande) |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -867,3 +867,12 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | SMIC à Mayotte (décret n° 2026-1196 du 17/12/2026) | smic mayotte | à mesurer | JORF n° 0295 du 18/12. Pas une règle pour les étrangers ; à vérifier si une page cite un seuil de ressources calé sur le SMIC de Mayotte |
 | Duplicata du titre de séjour (perte, vol) | duplicata titre de séjour | à mesurer | FAQ de l'ANEF, question 25 : « Je signale la perte, le vol ou la détérioration » ; renouvellement proposé si la carte expire dans moins de 90 jours. `titre-sejour-perdu-vole-expire-2026-…` (migré) à revérifier sur ce point |
 | Suggestion nouvelle « anef ofii » | anef ofii | pas mesuré | Suggestion du 18/12 |
+
+## Ajouts du 20/12/2026
+
+| Sujet | Requêtes | Volume | Note |
+|---|---|---|---|
+| ~~Sécurité sociale : l'attestation de prolongation d'instruction sur la liste~~ → attestation-prolongation-instruction-securite-sociale, 20/12/2026 | attestation de prolongation d'instruction sécurité sociale / CPAM | règle de moins de 72 h | Arrêté du 16/12/2026 |
+| La CAF et l'attestation de prolongation d'instruction (quand le texte sur l'article D. 512-1 paraîtra) | attestation de prolongation d'instruction CAF | à mesurer | Le Conseil d'État l'exige (décision n° 502860, points 38 et 49) ; surveiller le JO, mettre à jour les deux pages |
+| S'entraîner en ligne à l'examen civique : par où commencer (Test Civique pratique) | entrainement examen civique ; examen civique en ligne ; simulateur examen civique ; examen blanc civique | 100 à 1 k chacune | Famille à 0 sur dix ; ne pas doublonner `test-civique-gratuit-…` : angle « plan de révision avec les outils officiels et la plateforme » |
+

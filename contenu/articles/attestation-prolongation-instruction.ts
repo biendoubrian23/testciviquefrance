@@ -18,7 +18,7 @@ const article: Article = {
   resume: "Attestation de prolongation d'instruction : quand l'ANEF la délivre, sa durée, le travail, la CAF, et que faire si elle n'arrive pas avant la fin du titre.",
   chapo: "Votre titre expire et la préfecture (l'administration de l'État qui délivre les titres) étudie encore votre demande ? L'attestation de prolongation d'instruction prouve alors que votre séjour reste régulier. Elle vaut ==3 mois au plus== et doit être renouvelée tant qu'aucune décision n'est prise. Voici quand vous y avez droit, ce qu'elle permet, et que faire si elle n'arrive pas.",
   publieLe: "2026-10-26",
-  modifieLe: "2026-10-26",
+  modifieLe: "2026-12-20",
   minutes: 7,
   theme: "attestation de prolongation d'instruction",
   motsCles: [
@@ -130,7 +130,11 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Mais la liste officielle des documents acceptés par la **CAF**, la caisse qui verse les allocations familiales et les aides au logement, ne cite pas encore l'attestation. Il en va de même pour la Sécurité sociale. Le Conseil d'État a constaté que certains organismes la refusaient. Il a ordonné à l'État de corriger ces textes ==dans un délai de six mois== (points 37, 38 et 49 de la décision du 5 mai 2026).",
+      texte: "Le Conseil d'État a constaté que certains organismes la refusaient. Il a ordonné à l'État de corriger leurs listes (points 37, 38 et 49 de la décision du 5 mai 2026). Pour la **Sécurité sociale**, c'est fait : depuis le ==21 décembre 2026==, l'attestation figure sur la liste officielle ([arrêté du 16 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297966)). Notre article sur [ce que change cet arrêté](/articles/attestation-prolongation-instruction-securite-sociale) détaille la nouvelle liste.",
+    },
+    {
+      type: "p",
+      texte: "Pour la **CAF**, la caisse qui verse les allocations familiales et les aides au logement, une autre liste s'applique. Le 20 décembre 2026, elle ne citait toujours pas l'attestation, d'après Légifrance.",
     },
     {
       type: "liste",
@@ -143,8 +147,8 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Une première carte de séjour pluriannuelle (une carte valable plusieurs années) ou une première carte de résident demande aussi l'examen civique. Profitez de l'attente pour vous tester sur 40 questions types, gratuitement.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Une première carte de séjour pluriannuelle (une carte valable plusieurs années) ou une première carte de résident demande aussi l'examen civique. Profitez de l'attente pour réviser les cours des 5 thématiques officielles, gratuitement.",
+      bouton: "Essayer gratuitement",
     },
     {
       type: "h2",
@@ -179,8 +183,8 @@ const article: Article = {
     },
     {
       type: "encadre",
-      titre: "Ce qui peut changer d'ici quelques mois",
-      texte: "Le Conseil d'État a donné à l'État ==six mois== à partir de la notification de sa décision du 5 mai 2026. Dans ce délai, l'État doit faire délivrer l'attestation à temps et la faire reconnaître par la CAF et la Sécurité sociale. Il doit aussi inscrire les droits sur l'attestation de décision favorable. Tant qu'aucun texte n'est publié au Journal officiel (le journal où paraissent les lois et les décrets), les règles décrites ici restent celles en vigueur. Nous mettrons cet article à jour à chaque nouveau texte.",
+      titre: "Ce qui a changé, ce qui reste à venir",
+      texte: "Le Conseil d'État a donné à l'État ==six mois== à partir de la notification de sa décision du 5 mai 2026. L'État devait faire délivrer l'attestation à temps et la faire reconnaître par la CAF et la Sécurité sociale. Le texte pour la Sécurité sociale est paru au Journal officiel (le journal où paraissent les lois et les décrets) le 20 décembre 2026. Celui pour la CAF n'est pas encore paru. Nous mettrons cet article à jour à chaque nouveau texte.",
       ton: "ambre",
     },
   ],
@@ -215,6 +219,12 @@ const article: Article = {
       type: "juridique",
       description: "Cite le texte en vigueur des articles L. 431-3, R. 431-5, R. 431-15-1 et R. 431-15-2 du CESEDA ; injonctions à six et douze mois",
       luLe: "2026-10-26",
+    },
+    {
+      titre: "Journal officiel du 20/12/2026 : arrêté du 16 décembre 2026 modifiant l'arrêté du 10 mai 2017 fixant la liste des titres de séjour prévu au I de l'article R. 111-3 du code de la sécurité sociale",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297966",
+      type: "officiel",
+      luLe: "2026-12-20",
     },
     {
       titre: "Défenseur des droits",
