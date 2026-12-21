@@ -49,7 +49,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | /articles/simulateur-eligibilite-examen-civique-2026-suis-je-concerne | **Même erreur** : « le passeport talent est dispensé de contrat d'intégration républicaine, et l'obligation ne vise que les titres qui y sont soumis » (bloc 87, FAQ). Service-public (F39530, F16922, F2231, 18/12/2026) dit le contraire. Le simulateur lui-même (`lib/data/eligibilite-examen-civique.ts`, option `dispensee_cir`) répond « pas concerné » : code, proposition à l'humain |
 | /articles/rentree-septembre-2026-etrangers-france-calendrier-demarches-delais | Même erreur (bloc 180 : « titres dispensés de CIR (passeport talent, étudiant, visiteur…) n'ont pas à passer l'examen ») |
 | /articles/contrat-engagement-republicain-2026-obligations-formation-civique | FAQ : « Les étrangers en VLS-TS étudiant et certains passeport talent de courte durée sont dispensés » (du CIR) : à relire sur F17048 |
-| /articles/passeport-talent-2026-conditions-metiers-demarches | **Prochaine optimisation (20/12)** : Copilot cite le site sur « passeport talent salaire minimum 2026 » (1 100 citations sur 3 mois) et « passeport talent salaire » (791), Bing Webmaster le 20/12 ; une erreur de montant y voyage loin. Montants liés au SMIC (22 404,20 €, 67 212,60 €, 1 306,91 €) d'avant le relèvement du 01/12/2026 ; carte bleue : ajouter les 3 ans d'expérience pour 6 métiers (arrêté du 11/12/2026) ; examen civique de la carte talent (F16922 du 18/12 le demande) |
+| ~~/articles/passeport-talent-2026-conditions-metiers-demarches~~ | Corrigé le 21/12/2026 sur F16922 (vérifiée le 18/12) : seuils au SMIC du 01/12 (22 768,20 €, 68 304,60 €, 1 328,14 €), 90 / 120 / 60 jours, examen civique, carte bleue à 3 ans pour 6 métiers. `passeport-talent-creation-entreprise-…` corrigé le même jour (montant, et « pas d'examen civique » faux). Prochain seuil SMIC : 01/01/2027 ? à vérifier, puis repasser les pages talent, visiteur et étudiant |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
 
@@ -863,7 +863,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Sujet | Requêtes | Volume | Note |
 |---|---|---|---|
 | Budget 2027 : adoption définitive attendue le 18/12, puis Conseil constitutionnel (saisine annoncée) | naturalisation 1000 euros ; prix naturalisation 2027 | 10 à 100 (11/12), mais 8 821 impressions Search Console | **Mise à jour, pas d'article** : `timbre-naturalisation-1000-euros-senat` à l'adoption définitive (lire le texte adopté), à la décision du Conseil constitutionnel et à la publication au JO |
-| Le Conseil constitutionnel | conseil constitutionnel | 10 k à 100 k (15/12) | Candidat du 18/12 (13 points) ; la saisine sur le budget 2027 lui donne une actualité fin décembre |
+| ~~Le Conseil constitutionnel~~ → `conseil-constitutionnel`, 21/12/2026 | conseil constitutionnel | 10 k à 100 k (15/12) | Publié avec la QPC n° 2026-1246 (CESEDA L. 432-12) : **à mettre à jour le jour de la décision** (et `retrait-titre-de-sejour`, qui cite L. 432-12) |
 | SMIC à Mayotte (décret n° 2026-1196 du 17/12/2026) | smic mayotte | à mesurer | JORF n° 0295 du 18/12. Pas une règle pour les étrangers ; à vérifier si une page cite un seuil de ressources calé sur le SMIC de Mayotte |
 | Duplicata du titre de séjour (perte, vol) | duplicata titre de séjour | à mesurer | FAQ de l'ANEF, question 25 : « Je signale la perte, le vol ou la détérioration » ; renouvellement proposé si la carte expire dans moins de 90 jours. `titre-sejour-perdu-vole-expire-2026-…` (migré) à revérifier sur ce point |
 | Suggestion nouvelle « anef ofii » | anef ofii | pas mesuré | Suggestion du 18/12 |
@@ -876,3 +876,11 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | La CAF et l'attestation de prolongation d'instruction (quand le texte sur l'article D. 512-1 paraîtra) | attestation de prolongation d'instruction CAF | à mesurer | Le Conseil d'État l'exige (décision n° 502860, points 38 et 49) ; surveiller le JO, mettre à jour les deux pages |
 | S'entraîner en ligne à l'examen civique : par où commencer (Test Civique pratique) | entrainement examen civique ; examen civique en ligne ; simulateur examen civique ; examen blanc civique | 100 à 1 k chacune | Famille à 0 sur dix ; ne pas doublonner `test-civique-gratuit-…` : angle « plan de révision avec les outils officiels et la plateforme » |
 
+## Ajouts du 21/12/2026
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| QPC n° 2026-1246 : retrait de la carte de résident et autorisation provisoire de séjour (CESEDA L. 432-12) | carte de résident retirée ; autorisation provisoire de séjour | à mesurer | Décision du Conseil constitutionnel à venir (date non publiée). Le jour de la décision : règle des 24 heures possible (abrogation ou conformité), mettre à jour `conseil-constitutionnel` et `retrait-titre-de-sejour` |
+| Durée de validité de l'attestation de réussite à l'examen civique | examen civique date d'expiration ; attestation examen civique validité | à mesurer (« attestation de réussite examen civique » 10 à 100) | Suggestion nouvelle du 21/12. Aucune source officielle trouvée sur une durée : ne pas écrire sans texte |
+| Résultat de l'examen civique dans l'espace candidat | résultat examen civique espace candidat ; examen civique resultat delai | à mesurer | Suggestions nouvelles du 21/12 : section de `resultat-examen-civique` plutôt qu'un article |
+| L'e-mail du ministère sur la double authentification ANEF | (texte de l'e-mail collé dans Google) | - | 457 impressions sur 28 jours pour `anef-code-connexion` sur des requêtes qui recopient l'e-mail : citer ses phrases mot pour mot dans la page lors de la prochaine retouche (après le 04/01/2027) |

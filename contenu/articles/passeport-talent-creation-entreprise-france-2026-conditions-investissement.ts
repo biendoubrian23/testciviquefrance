@@ -26,7 +26,7 @@ const article: Article = {
   resume: "Carte talent création d'entreprise : diplôme ou 5 ans d'expérience, 30 000 € de financement, ressources au Smic, avis du ministère, prix et démarches.",
   chapo: "Pour créer une entreprise en France avec une carte « talent », il faut remplir ==4 conditions==. Les deux plus concrètes : un diplôme de niveau master ou 5 ans d'expérience, et un financement d'au moins ==30 000 €==. Depuis l'étranger, vous devez d'abord obtenir l'avis du ministère chargé de l'économie sur votre projet. La carte coûte ==350 €==.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-11-17",
+  modifieLe: "2026-12-21",
   minutes: 7,
   theme: "La carte de séjour talent, parcours création d'entreprise : conditions, avis du ministère, pièces, prix et suite du parcours",
   motsCles: [
@@ -81,7 +81,7 @@ const article: Article = {
       items: [
         "**Un diplôme au moins équivalent au master**, comme un diplôme d'ingénieur ou un DESS, **ou 5 années d'expérience professionnelle** de niveau comparable.",
         "**Un projet réel et sérieux** de création d'entreprise en France.",
-        "**Des ressources au moins égales au Smic** pour vous et votre famille. Le Smic est le salaire minimum. Service-public l'indique à 22 404,20 € brut par an.",
+        "**Des ressources au moins égales au Smic** pour vous et votre famille. Le Smic est le salaire minimum. Service-public l'indique à 22 768,20 € brut par an depuis la hausse du 1er décembre 2026.",
         "**Un financement du projet d'au moins 30 000 €**, en ressources propres ou empruntées.",
       ],
     },
@@ -157,7 +157,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour le délai de réponse, la fiche F16922 indique encore 4 mois, mais elle est « en cours de mise à jour ». Depuis le 30 octobre 2026, le décret n° 2026-1001 a ramené le délai de refus implicite à ==90 jours==. Un refus implicite, c'est un refus sans lettre, quand la préfecture ne répond pas. Notre article sur le [délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) explique ce changement et les recours.",
+      texte: "Depuis le 30 octobre 2026, le décret n° 2026-1001 a ramené le délai de refus implicite à ==90 jours== après un dossier complet (F16922, vérifiée le 18/12/2026). Un refus implicite, c'est un refus sans lettre, quand la préfecture ne répond pas. Notre article sur le [délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) explique ce changement et les recours.",
     },
     {
       type: "h2",
@@ -190,7 +190,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La liste des pièces de la carte talent ne demande pas l'examen civique : seulement l'engagement signé à respecter les principes de la République. L'examen arrive plus tard, si vous demandez la nationalité française.",
+      texte: "Pour une première carte pluriannuelle, la liste des pièces demande l'attestation de réussite à l'**examen civique**, sauf après 65 ans (F16922, vérifiée le 18/12/2026). L'examen revient ensuite si vous demandez la nationalité française.",
     },
     {
       type: "p",
@@ -232,10 +232,10 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Service-public : Carte talent, carte de séjour pluriannuelle d'un étranger en France, onglet « Porteur de projet » (F16922, vérifiée le 1er juin 2026, en cours de mise à jour)",
+      titre: "Service-public : Carte talent, carte de séjour pluriannuelle d'un étranger en France, onglet « Porteur de projet » (F16922, vérifiée le 18/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
       type: "officiel",
-      luLe: "2026-11-17",
+      luLe: "2026-12-21",
     },
     {
       titre: "Service-public : Titres de séjour, augmentation du montant des taxes à compter du 1er mai (A18881, mise à jour le 12 mai 2026)",

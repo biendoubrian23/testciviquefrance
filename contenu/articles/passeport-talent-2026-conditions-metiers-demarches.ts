@@ -25,15 +25,24 @@ import type { Article } from "@/contenu/articles";
  * implicite « au bout de 4 mois » (90 jours après le dépôt d'une demande
  * complète, décret n° 2026-1001 du 26/10/2026, CESEDA R. 432-2). Couverture
  * Unsplash (un portrait) remplacée par une photo libre locale.
+ *
+ * Corrigé le 21/12/2026 par le robot éditorial (liste « à revérifier », page
+ * citée par Copilot sur « passeport talent salaire minimum ») : F16922
+ * vérifiée le 18/12/2026, lue le 21/12/2026. Seuils liés au SMIC relevé le
+ * 01/12/2026 : 22 404,20 € → 22 768,20 €, 67 212,60 € → 68 304,60 €,
+ * 1 306,91 € → 1 328,14 € ; refus implicite à 90 jours (120 si prolongé,
+ * 60 pour le chercheur) ; 250 € avec un titre en cours ; examen civique pour
+ * une première carte pluriannuelle ; carte bleue avec 3 ans d'expérience
+ * pour 6 métiers (arrêté du 11/12/2026).
  */
 const article: Article = {
   slug: "passeport-talent-2026-conditions-metiers-demarches",
   titre: "Passeport talent 2026 : les 8 cartes « talent », leurs salaires minimum et les démarches",
-  titreSeo: "Passeport talent 2026 : conditions et salaires",
-  resume: "Carte talent (ex-passeport talent) : les 8 cartes, le salaire minimum de chacune, la durée de 4 ans, la famille, la carte de résident et la naturalisation.",
-  chapo: "Le passeport talent s'appelle désormais **carte talent** : c'est un titre de séjour (la carte qui vous autorise à vivre en France) pour les profils qualifiés, valable jusqu'à ==4 ans==. Il existe 8 cartes « talent », chacune avec son seuil de salaire. Pour le salarié qualifié, c'est ==39 582 € brut par an== en 2026, selon service-public.",
+  titreSeo: "Passeport talent : salaire minimum de chaque carte",
+  resume: "Carte talent (ex-passeport talent) : le salaire minimum de chacune des 8 cartes à jour du SMIC de décembre 2026, la durée, le prix et l'examen civique.",
+  chapo: "Le passeport talent s'appelle désormais **carte talent** : c'est un titre de séjour (la carte qui vous autorise à vivre en France) pour les profils qualifiés, valable jusqu'à ==4 ans==. Il existe 8 cartes « talent », chacune avec son seuil de salaire. Pour le salarié qualifié, c'est ==39 582 € brut par an==, selon service-public. Les seuils liés au SMIC ont augmenté le 1er décembre 2026.",
   publieLe: "2026-03-31",
-  modifieLe: "2026-11-08",
+  modifieLe: "2026-12-21",
   minutes: 10,
   theme: "passeport talent 2026",
   motsCles: [
@@ -94,26 +103,26 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Voici les cartes et les seuils publiés par [service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F16922) (fiche vérifiée le 1er juin 2026, relue le 08/11/2026). Les montants sont bruts, avant les cotisations.",
+      texte: "Voici les cartes et les seuils publiés par [service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F16922) (fiche vérifiée le 18 décembre 2026, lue le 21/12/2026). Les montants sont bruts, avant les cotisations. Ceux qui suivent le SMIC (le salaire minimum) ont augmenté avec lui le 1er décembre 2026.",
     },
     {
       type: "tableau",
       entetes: ["Carte", "Pour qui", "Seuil de revenus"],
       lignes: [
         ["Talent-salarié qualifié", "Trois parcours. Diplôme de niveau master. Ou recrutement par une entreprise innovante. Ou salarié en mission dans un groupe (3 mois d'ancienneté).", "39 582 € brut par an."],
-        ["Talent-carte bleue européenne", "Bac+3 ou 5 ans d'expérience utile, contrat d'au moins 6 mois", "59 373 € brut par an (1,5 fois le salaire moyen de référence)."],
+        ["Talent-carte bleue européenne", "Bac+3 ou 5 ans d'expérience utile (3 ans pour 6 métiers du numérique depuis le 20/12/2026), contrat d'au moins 6 mois", "59 373 € brut par an (1,5 fois le salaire moyen de référence)."],
         ["Talent-profession médicale et de la pharmacie", "Autorisation d'exercer ou décision d'affectation", "41 386,48 € brut par an."],
         ["Talent-chercheur", "Master et convention d'accueil d'un organisme de recherche", "2 200 € brut pour le chercheur qui a signé une convention."],
-        ["Talent-porteur de projet", "Création d'entreprise (au moins 30 000 € de financement), projet innovant reconnu, ou investissement d'au moins 300 000 €", "Ressources au moins égales au SMIC brut annuel : 22 404,20 €."],
-        ["Talent-mandataire social", "Dirigeant d'une société en France, 3 mois d'ancienneté dans le groupe", "3 fois le SMIC : 67 212,60 € brut par an."],
-        ["Talent-profession artistique et culturelle", "Artiste-interprète ou auteur d'œuvres", "70 % du SMIC par mois : 1 306,91 €, dont 51 % au moins venus de l'activité artistique."],
-        ["Talent-renommée nationale ou internationale", "Renommée établie dans son domaine", "SMIC brut annuel : 22 404,20 €."],
+        ["Talent-porteur de projet", "Création d'entreprise (au moins 30 000 € de financement), projet innovant reconnu, ou investissement d'au moins 300 000 €", "Ressources au moins égales au SMIC brut annuel : 22 768,20 € (rien pour l'investisseur)."],
+        ["Talent-mandataire social", "Dirigeant d'une société en France, 3 mois d'ancienneté dans le groupe", "3 fois le SMIC : 68 304,60 € brut par an."],
+        ["Talent-profession artistique et culturelle", "Artiste-interprète ou auteur d'œuvres", "70 % du SMIC par mois de séjour : 1 328,14 €, dont 51 % au moins venus de l'activité artistique."],
+        ["Talent-renommée nationale ou internationale", "Renommée établie dans son domaine", "SMIC brut annuel : 22 768,20 €."],
       ],
-      legende: "Source : service-public, fiche F16922, relue le 08/11/2026. Base légale : CESEDA, articles L. 421-9 à L. 421-21.",
+      legende: "Source : service-public, fiche F16922 (vérifiée le 18/12/2026), lue le 21/12/2026. Base légale : CESEDA, articles L. 421-9 à L. 421-21.",
     },
     {
       type: "p",
-      texte: "Un piège revient souvent : les seuils se lisent en salaire **brut annuel**. Le chiffre de « 2 fois le SMIC » ou de « 1,5 fois le SMIC » que l'on trouve encore en ligne ne correspond pas au seuil actuel du salarié qualifié. Depuis 2025, ce seuil suit un salaire moyen de référence fixé par un arrêté (un texte signé par un ou plusieurs ministres).",
+      texte: "Un piège revient souvent : les seuils se lisent en salaire **brut annuel**. Le chiffre de « 2 fois le SMIC » ou de « 1,5 fois le SMIC » que l'on trouve encore en ligne ne correspond pas au seuil actuel du salarié qualifié. Depuis 2025, ce seuil suit un salaire moyen de référence fixé par un arrêté (un texte signé par un ou plusieurs ministres). Pour la carte bleue, un [arrêté du 11 décembre 2026](/articles/carte-bleue-europeenne-3-ans-experience) accepte 3 ans d'expérience au lieu de 5 pour 6 métiers.",
     },
     {
       type: "p",
@@ -153,16 +162,16 @@ const article: Article = {
       items: [
         "**Depuis l'étranger** : vous demandez un visa de long séjour mention « talent » au consulat de France. Si votre séjour dure moins d'un an, un VLS-TS (visa de long séjour qui vaut titre de séjour) suffit. Pour un an ou plus, vous demandez ensuite la carte talent.",
         "**Depuis la France** : vous déposez la demande en ligne sur l'ANEF, le site du ministère de l'Intérieur pour les titres de séjour.",
-        "**Quand la carte est prête** : vous payez 350 € en timbre fiscal (une somme due à l'État, achetée en ligne ou au bureau de tabac). Ce montant se compose de 50 € de droit de timbre et de 300 € de taxe.",
+        "**Quand la carte est prête** : vous payez 350 € en timbre fiscal (une somme due à l'État, achetée en ligne ou au bureau de tabac). Ce montant se compose de 50 € de droit de timbre et de 300 € de taxe. Si vous avez déjà un titre de séjour valide, c'est 250 €.",
       ],
     },
     {
       type: "p",
-      texte: "La préfecture, c'est le service de l'État qui gère les titres de séjour dans votre département. Depuis le 30 octobre 2026, elle doit répondre ==au plus tard 90 jours== après le dépôt d'une demande complète, et non plus 4 mois. Sans réponse, c'est un refus implicite, c'est-à-dire un refus sans lettre. Vous avez alors 2 mois pour faire un recours (décret n° 2026-1001, article R. 432-2 du CESEDA). Notre article sur [le délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) explique ce changement.",
+      texte: "La préfecture, c'est le service de l'État qui gère les titres de séjour dans votre département. Depuis le 30 octobre 2026, elle doit répondre ==au plus tard 90 jours== après le dépôt d'une demande complète. C'est 120 jours si elle prolonge le délai, et 60 jours pour le chercheur. Sans réponse, c'est un refus implicite, c'est-à-dire un refus sans lettre. Vous avez alors 2 mois pour faire un recours (décret n° 2026-1001, article R. 432-2 du CESEDA). Notre article sur [le délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) explique ce changement.",
     },
     {
       type: "p",
-      texte: "Attention : la fiche F16922 de service-public est « en cours de mise à jour » et affiche encore 4 mois pour plusieurs cartes. Le décret est en vigueur depuis le 30 octobre 2026. Pour un cas précis, renseignez-vous auprès d'un avocat ou d'une association comme La Cimade.",
+      texte: "Pour une première carte pluriannuelle, la liste des pièces comprend aussi l'attestation de réussite à l'**examen civique**, sauf après 65 ans (F16922, vérifiée le 18/12/2026). Notre page sur [la carte talent et l'examen civique](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir) fait le point. Pour un cas précis, renseignez-vous auprès d'un avocat ou d'une association comme La Cimade.",
     },
     {
       type: "p",
@@ -254,7 +263,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le chercheur, l'artiste ou le titulaire d'une carte talent se demande souvent s'il doit passer l'examen civique pour sa propre carte. Notre article sur les [titres sans examen civique](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir) fait le point. Pour un autre titre de travail, lisez notre guide sur [travailler en France](/articles/travailler-france-etranger-autorisation-droits).",
+      texte: "Pour un autre titre de travail, lisez notre guide sur [travailler en France](/articles/travailler-france-etranger-autorisation-droits).",
     },
     {
       type: "encadre",
@@ -266,7 +275,7 @@ const article: Article = {
   faq: [
     {
       question: "Quel salaire minimum pour le passeport talent en 2026 ?",
-      reponse: "Pour la carte talent-salarié qualifié, le contrat doit prévoir au moins 39 582 € brut par an, selon service-public. Le seuil est de 59 373 € pour la carte bleue européenne et de 67 212,60 € pour le mandataire social. Les autres cartes ont leurs propres seuils, souvent liés au SMIC.",
+      reponse: "Pour la carte talent-salarié qualifié, le contrat doit prévoir au moins 39 582 € brut par an, selon service-public. Le seuil est de 59 373 € pour la carte bleue européenne et de 68 304,60 € pour le mandataire social. Les autres cartes ont leurs propres seuils, souvent liés au SMIC, relevé le 1er décembre 2026.",
     },
     {
       question: "Combien de temps dure le passeport talent ?",
@@ -283,10 +292,10 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Service-public : carte talent, carte de séjour pluriannuelle d'un étranger en France (F16922), vérifiée le 01/06/2026",
+      titre: "Service-public : carte talent, carte de séjour pluriannuelle d'un étranger en France (F16922), vérifiée le 18/12/2026",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
       type: "officiel",
-      luLe: "2026-11-08",
+      luLe: "2026-12-21",
     },
     {
       titre: "Service-public : carte de séjour pluriannuelle « talent-famille » (F35792), vérifiée le 01/05/2026",
