@@ -661,3 +661,7 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-23 | optimise | allocations-familiales-etrangers-delai-un-an | page périmée : adoption définitive le 18/12 et saisine du Conseil constitutionnel le 21/12 (dossier du Sénat) ; article 37 relu dans le texte n° 33 (conforme dans le texte n° 281) ; titre, résumé, chapo, frise, encadré, étapes, ligne Mayotte, FAQ, sources | fait
 2026-12-23 | experience | seconde-guerre-mondiale ; anef-code-connexion ; anef-mon-compte-connexion-probleme-solution-2026 | verdicts : confirmée (86 impressions, position 10,2) ; confirmée (1 955, 16 clics, position 6,5) ; confirmée (162, 3 clics, position 8) | fait
 2026-12-23 | banc | - | port 3210 libre : banc et maillage sur 3210, 8 317/8 317, minimum 7 liens entrants | fait
+2026-12-23 | publication | parlement ; allocations-familiales-etrangers-delai-un-an | push accepté (e3e5c83) ; seo:publie : 2/2 en ligne, IndexNow 200 | fait
+2026-12-23 | indexation | - | seo:indexation : 208 adresses indexées sur 212, 4 non indexées (3 « Google ne reconnaît pas cette URL », 1 « Explorée ») ; deux adresses proposées ; Search Console sur /u/3/ | fait
+2026-12-23 | indexation | parlement | nouvelle page du jour, « Google ne reconnaît pas cette URL » | demandée
+2026-12-23 | indexation | allocations-familiales-etrangers-delai-un-an | retouchée le 23/12, pas encore relue par Google (indexée) | demandée
