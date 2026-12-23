@@ -24,15 +24,23 @@ import type { Article } from "@/contenu/articles";
  * (404) : le droit en vigueur est pris dans le rapport du Sénat ; le détail de
  * la coordination à Mayotte (II de l'article), que le rapport présente comme
  * une coordination.
+ * Mis à jour le 23/12/2026 (page périmée) : le texte a été adopté
+ * définitivement le 18/12/2026 (Assemblée nationale, lecture définitive,
+ * texte n° 412) et le Conseil constitutionnel a été saisi le 21/12/2026 par
+ * au moins 60 députés et 60 sénateurs (dossier législatif du Sénat, page du
+ * 23/12). L'article 37 est « conforme » dans le texte n° 281 (nouvelle
+ * lecture) : sa rédaction est celle du texte n° 33 adopté par le Sénat le
+ * 18/11/2026, lu en entier le 23/12. La numérotation de l'article dans la
+ * loi promulguée peut changer.
  */
 const article: Article = {
   slug: "allocations-familiales-etrangers-delai-un-an",
-  titre: "Allocations familiales et APL : le Sénat vote un an de résidence pour certains étrangers, qui serait concerné ?",
+  titre: "Allocations familiales et APL : un an de résidence pour certains étrangers, la loi adoptée attend le Conseil constitutionnel",
   titreSeo: "Allocations familiales étrangers : délai d'un an",
-  resume: "Le Sénat a voté l'article 37 du budget de la Sécu 2027 : un an de résidence avant certaines aides de la CAF. Qui serait concerné, et à partir de quand.",
-  chapo: "Le 17 novembre 2026, le Sénat a adopté l'article 37 du budget de la Sécurité sociale pour 2027. Il prévoit ==un an de résidence régulière== en France avant la plupart des prestations familiales et l'APL. Il viserait une partie des étrangers non européens. **Ce n'est pas encore la loi** : rien ne change aujourd'hui, et le texte prévoit une entrée en vigueur au plus tard le 1er juillet 2027.",
+  resume: "Le budget de la Sécu 2027 est adopté : un an de résidence avant certaines aides de la CAF. Le Conseil constitutionnel doit juger. Qui est concerné.",
+  chapo: "Le Parlement a adopté le 18 décembre 2026 le budget de la Sécurité sociale pour 2027. Son article 37 prévoit ==un an de résidence== en France avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. **Rien ne change aujourd'hui** : le Conseil constitutionnel a été saisi le 21 décembre. Et la règle ne s'appliquerait qu'à une date fixée par décret, au plus tard le 1er juillet 2027.",
   publieLe: "2026-11-18",
-  modifieLe: "2026-11-18",
+  modifieLe: "2026-12-23",
   minutes: 7,
   theme: "Article 37 du PLFSS 2027 : la condition d'un an de résidence pour les prestations familiales des étrangers",
   motsCles: [
@@ -59,24 +67,32 @@ const article: Article = {
   blocs: [
     {
       type: "h2",
-      texte: "Qu'est-ce que le Sénat a voté le 17 novembre ?",
+      texte: "Qu'est-ce que le Parlement a adopté ?",
     },
     {
       type: "p",
-      texte: "Chaque automne, le Parlement examine le budget de la Sécurité sociale pour l'année suivante. Son nom officiel est le projet de loi de financement de la sécurité sociale (PLFSS). Celui pour 2027 a été déposé par le gouvernement le 1er octobre 2026 ([dossier législatif du Sénat](https://www.senat.fr/dossier-legislatif/plfss2027.html)).",
+      texte: "Chaque automne, le Parlement examine le budget de la Sécurité sociale pour l'année suivante. Son nom officiel est la loi de financement de la sécurité sociale. Celle pour 2027 a été ==adoptée définitivement le 18 décembre 2026== par l'Assemblée nationale ([dossier législatif du Sénat](https://www.senat.fr/dossier-legislatif/plfss2027.html), lu le 23/12/2026).",
     },
     {
       type: "p",
-      texte: "Son ==article 37== crée une condition nouvelle. Pour toucher la plupart des prestations familiales, certains étrangers devraient résider en France ==depuis au moins un an==. Les prestations familiales sont les aides versées par la CAF (la caisse d'allocations familiales) pour les enfants et le logement.",
+      texte: "Son ==article 37== crée une condition nouvelle. Pour toucher la plupart des prestations familiales, certains étrangers devront résider en France ==depuis au moins un an==. Les prestations familiales sont les aides versées par la CAF (la caisse d'allocations familiales) pour les enfants et le logement. Cet article n'a plus changé depuis le vote du Sénat du 18 novembre ([texte n° 33](https://www.senat.fr/leg/tas26-033.html)).",
     },
     {
-      type: "p",
-      texte: "Le Sénat a adopté cet article en séance le 17 novembre 2026. Les amendements qui voulaient porter la durée à trois ou cinq ans ont été rejetés, selon [Public Sénat](https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-secu-apres-des-debats-houleux-le-senat-adopte-le-delai-de-carence-dun-an-pour-lacces-aux-prestations-familiales-des-etrangers) (17/11/2026). La commission des affaires sociales du Sénat avait proposé de l'adopter, avec deux amendements de rédaction ([rapport n° 144, tome II](https://www.senat.fr/rap/l26-144-2/l26-144-2_mono.html)).",
+      type: "frise",
+      titre: "Le parcours du texte",
+      dates: [
+        { date: "1er octobre 2026", texte: "Le gouvernement dépose le projet à l'Assemblée nationale." },
+        { date: "17 et 18 novembre 2026", texte: "Le Sénat vote l'article 37, puis l'ensemble du texte." },
+        { date: "26 novembre 2026", texte: "Députés et sénateurs ne trouvent pas de texte commun." },
+        { date: "18 décembre 2026", texte: "Adoption définitive par l'Assemblée nationale." },
+        { date: "21 décembre 2026", texte: "Le Conseil constitutionnel est saisi.", fort: true },
+        { date: "1er juillet 2027 au plus tard", texte: "Entrée en vigueur, à une date fixée par décret, si l'article est validé." },
+      ],
     },
     {
       type: "encadre",
       titre: "Ce qui change aujourd'hui : rien",
-      texte: "Un article voté par le Sénat n'est pas une loi. Le texte doit encore finir son parcours au Parlement, puis être publié au Journal officiel. Et même adopté, l'article 37 ne s'appliquerait qu'à une date fixée par décret (un texte du gouvernement), ==au plus tard le 1er juillet 2027==. D'ici là, la CAF applique les règles actuelles.",
+      texte: "Une loi adoptée ne s'applique pas tout de suite. Le Conseil constitutionnel doit d'abord juger si elle respecte la Constitution. Puis elle est publiée au Journal officiel. Et l'article 37 ne s'appliquera qu'à une date fixée par décret (un texte du gouvernement), ==au plus tard le 1er juillet 2027==. D'ici là, la CAF applique les règles actuelles.",
       ton: "bleu",
     },
     {
@@ -85,7 +101,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La loi range neuf aides parmi les prestations familiales (article L. 511-1 du code de la sécurité sociale, cité par le [rapport du Sénat](https://www.senat.fr/rap/l26-144-2/l26-144-2_mono.html)). Le texte de l'article 37 en garde trois hors de la nouvelle condition ([texte n° 138](https://www.senat.fr/leg/pjl26-138.html)).",
+      texte: "La loi range neuf aides parmi les prestations familiales (article L. 511-1 du code de la sécurité sociale, cité par le [rapport du Sénat](https://www.senat.fr/rap/l26-144-2/l26-144-2_mono.html)). Le texte de l'article 37 en garde trois hors de la nouvelle condition ([texte n° 33](https://www.senat.fr/leg/tas26-033.html)).",
     },
     {
       type: "tableau",
@@ -133,6 +149,7 @@ const article: Article = {
       items: [
         "Le texte vise les droits ==ouverts à partir== de la date d'entrée en vigueur. Les règles de passage pour les droits déjà ouverts seraient à lire dans le décret.",
         "L'article 37 change aussi les papiers à fournir pour les enfants. Seuls les étrangers dont le titre ne permet pas de travailler devraient encore prouver la naissance en France ou l'entrée par le regroupement familial.",
+        "À Mayotte, l'article modifie aussi l'ordonnance du 22 juillet 2026 sur la sécurité sociale de Mayotte. Pour une question précise, adressez-vous à la caisse de sécurité sociale de Mayotte.",
       ],
     },
     {
@@ -175,7 +192,11 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "L'Assemblée nationale n'a pas adopté le texte en première lecture : il a été « considéré comme rejeté » le 23 octobre 2026, puis transmis au Sénat, selon le dossier législatif. Le Sénat vote sur l'ensemble du texte le 18 novembre. Les députés et les sénateurs doivent ensuite trouver un texte commun, et le Conseil constitutionnel peut être saisi avant la publication.",
+      texte: "Le 21 décembre 2026, au moins 60 députés et 60 sénateurs ont saisi le Conseil constitutionnel, selon le dossier législatif du Sénat. Le Conseil a ==un mois== pour juger, et la loi ne peut pas être promulguée avant sa décision ([Constitution, article 61](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). Il peut valider l'article 37, le censurer, ou le valider sous réserves.",
+    },
+    {
+      type: "p",
+      texte: "Pour comprendre ce parcours, lisez nos pages sur le [Parlement](/articles/parlement) et le [Conseil constitutionnel](/articles/conseil-constitutionnel). Nous mettrons cette page à jour le jour de la décision.",
     },
     {
       type: "liste",
@@ -183,7 +204,7 @@ const article: Article = {
       items: [
         "Ne changez rien à vos démarches auprès de la CAF : les règles actuelles s'appliquent.",
         "Gardez vos papiers à jour, et surtout votre titre de séjour : un titre expiré coupe déjà les droits aujourd'hui. Pensez au [délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) de la préfecture pour un renouvellement.",
-        "Si la loi est publiée, nous mettrons cette page à jour avec la date exacte et le décret.",
+        "Surveillez la date du décret : la règle ne s'appliquera qu'aux droits ouverts à partir de cette date.",
       ],
     },
     {
@@ -193,22 +214,22 @@ const article: Article = {
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Le Sénat a voté le 17 novembre 2026 ==un an de résidence régulière== avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Réfugiés, apatrides, titulaires d'une carte de résident ou d'un titre qui permet de travailler ne seraient pas concernés. Le texte n'est pas encore une loi, et il ne s'appliquerait qu'aux droits ouverts ==au plus tard à partir du 1er juillet 2027==.",
+      texte: "Le Parlement a adopté le 18 décembre 2026 ==un an de résidence== avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Réfugiés, apatrides, titulaires d'une carte de résident ou d'un titre qui permet de travailler ne seraient pas concernés. Le Conseil constitutionnel doit d'abord juger, et la règle ne viserait que les droits ouverts à une date fixée par décret, ==au plus tard le 1er juillet 2027==.",
       ton: "vert",
     },
   ],
   faq: [
     {
       question: "Les étrangers ont-ils droit aux allocations familiales ?",
-      reponse: "Oui, aujourd'hui, un étranger en situation régulière qui vit en France de façon stable peut toucher les prestations familiales, sans durée minimale de résidence. Il doit avoir un titre de séjour valable et prouver la situation de ses enfants. L'article 37 du budget de la Sécu 2027, voté par le Sénat, ajouterait un an de résidence pour certains.",
+      reponse: "Oui, aujourd'hui, un étranger en situation régulière qui vit en France de façon stable peut toucher les prestations familiales, sans durée minimale de résidence. Il doit avoir un titre de séjour valable et prouver la situation de ses enfants. La loi de financement de la sécurité sociale pour 2027, adoptée le 18 décembre 2026, ajouterait un an de résidence pour certains.",
     },
     {
       question: "Quand le délai d'un an s'appliquerait-il ?",
-      reponse: "Pas avant que la loi soit adoptée et publiée au Journal officiel. Le texte prévoit ensuite une date fixée par décret, au plus tard le 1er juillet 2027, pour les droits ouverts à partir de cette date. Le 18 novembre 2026, rien n'a changé : la CAF applique toujours les règles actuelles.",
+      reponse: "Pas avant la décision du Conseil constitutionnel, saisi le 21 décembre 2026, et la publication de la loi. Le texte prévoit ensuite une date fixée par décret, au plus tard le 1er juillet 2027, pour les droits ouverts à partir de cette date. Aujourd'hui, la CAF applique les règles actuelles.",
     },
     {
       question: "L'APL est-elle concernée par le délai de carence ?",
-      reponse: "Oui, selon le texte voté par le Sénat. L'aide personnelle au logement fait partie des prestations familiales du code de la sécurité sociale. Seules trois aides resteraient hors de la condition : l'allocation d'éducation de l'enfant handicapé, l'allocation journalière de présence parentale et l'allocation versée en cas de décès d'un enfant.",
+      reponse: "Oui, selon le texte adopté par le Parlement. L'aide personnelle au logement fait partie des prestations familiales du code de la sécurité sociale. Seules trois aides resteraient hors de la condition : l'allocation d'éducation de l'enfant handicapé, l'allocation journalière de présence parentale et l'allocation versée en cas de décès d'un enfant.",
     },
     {
       question: "Les titulaires d'une carte de résident seraient-ils concernés ?",
@@ -216,6 +237,30 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Sénat : dossier législatif du projet de loi de financement de la sécurité sociale pour 2027 (adoption définitive le 18/12/2026, saisine du Conseil constitutionnel le 21/12/2026)",
+      url: "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+      type: "officiel",
+      luLe: "2026-12-23",
+    },
+    {
+      titre: "Sénat : texte n° 33 (2026-2027) adopté par le Sénat le 18 novembre 2026 (article 37)",
+      url: "https://www.senat.fr/leg/tas26-033.html",
+      type: "officiel",
+      luLe: "2026-12-23",
+    },
+    {
+      titre: "Sénat : texte n° 281 (2026-2027) transmis au Sénat le 16 décembre 2026, nouvelle lecture (article 37 « conforme »)",
+      url: "https://www.senat.fr/leg/pjl26-281.html",
+      type: "officiel",
+      luLe: "2026-12-23",
+    },
+    {
+      titre: "Conseil constitutionnel : texte intégral de la Constitution en vigueur (article 61)",
+      url: "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      type: "juridique",
+      luLe: "2026-12-23",
+    },
     {
       titre: "Sénat : projet de loi de financement de la sécurité sociale pour 2027, texte n° 138 transmis au Sénat (article 37)",
       url: "https://www.senat.fr/leg/pjl26-138.html",
@@ -231,12 +276,6 @@ const article: Article = {
     {
       titre: "Sénat : rapport n° 144 (2026-2027), tome II, examen des articles, article 37 (4 novembre 2026)",
       url: "https://www.senat.fr/rap/l26-144-2/l26-144-2_mono.html",
-      type: "officiel",
-      luLe: "2026-11-18",
-    },
-    {
-      titre: "Sénat : dossier législatif du projet de loi de financement de la sécurité sociale pour 2027 (page du 18 novembre 2026)",
-      url: "https://www.senat.fr/dossier-legislatif/plfss2027.html",
       type: "officiel",
       luLe: "2026-11-18",
     },

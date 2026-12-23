@@ -154,8 +154,8 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | Thème « système institutionnel et politique » : la fiche de révision | institutions françaises examen civique ; questions institutions naturalisation ; système politique français | à mesurer | Mise à jour de /articles/institutions-francaises-president-assemblee-senat |
 | Président de la République : élection, mandat et pouvoirs en 10 questions | président de la République pouvoirs ; durée mandat président ; article 16 constitution | à mesurer | Constitution de 1958, conseil-constitutionnel.fr |
 | Premier ministre et gouvernement : qui fait quoi | rôle du Premier ministre ; différence président Premier ministre ; gouvernement composition | à mesurer | Constitution, gouvernement.fr. Ne citer aucun nom de titulaire actuel |
-| Assemblée nationale et Sénat : les différences à retenir | différence Assemblée nationale Sénat ; combien de députés ; élection sénateurs | à mesurer | assemblee-nationale.fr, senat.fr |
-| Comment une loi est votée en France : la navette parlementaire | comment est votée une loi ; navette parlementaire ; 49.3 explication | à mesurer | vie-publique.fr. Neutre sur l'usage politique du 49.3 |
+| ~~Assemblée nationale et Sénat : les différences à retenir~~ → `parlement`, 23/12/2026 | différence Assemblée nationale Sénat ; combien de députés ; élection sénateurs | à mesurer | assemblee-nationale.fr, senat.fr |
+| ~~Comment une loi est votée en France : la navette parlementaire~~ → section de `parlement`, 23/12/2026 | comment est votée une loi ; navette parlementaire ; 49.3 explication | à mesurer | vie-publique.fr. Neutre sur l'usage politique du 49.3 |
 | Le Conseil constitutionnel en questions d'examen | rôle conseil constitutionnel ; QPC simple ; membres conseil constitutionnel | à mesurer | conseil-constitutionnel.fr |
 | Justice judiciaire et justice administrative : ne plus les confondre | ordre judiciaire administratif ; tribunal administratif rôle ; différence cour d'appel conseil d'état | à mesurer | justice.fr, vie-publique.fr |
 | Commune, département, région : les collectivités territoriales pour l'examen | collectivités territoriales examen civique ; rôle du maire ; compétences région département | à mesurer | collectivites-locales.gouv.fr |
@@ -884,3 +884,12 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Durée de validité de l'attestation de réussite à l'examen civique | examen civique date d'expiration ; attestation examen civique validité | à mesurer (« attestation de réussite examen civique » 10 à 100) | Suggestion nouvelle du 21/12. Aucune source officielle trouvée sur une durée : ne pas écrire sans texte |
 | Résultat de l'examen civique dans l'espace candidat | résultat examen civique espace candidat ; examen civique resultat delai | à mesurer | Suggestions nouvelles du 21/12 : section de `resultat-examen-civique` plutôt qu'un article |
 | L'e-mail du ministère sur la double authentification ANEF | (texte de l'e-mail collé dans Google) | - | 457 impressions sur 28 jours pour `anef-code-connexion` sur des requêtes qui recopient l'e-mail : citer ses phrases mot pour mot dans la page lors de la prochaine retouche (après le 04/01/2027) |
+
+## Vu le 23/12/2026 (veille, sans Planificateur : « le parlement » mesuré le 15/12)
+
+- **Loi de financement de la sécurité sociale pour 2027** : adoptée définitivement le 18/12 (texte n° 412), Conseil constitutionnel saisi le 21/12 par au moins 60 députés et 60 sénateurs (dossier du Sénat, lu le 23/12 ; la presse donne le n° 2026-918 DC, à confirmer sur conseil-constitutionnel.fr). Article 37 (un an de résidence, prestations familiales et APL) « conforme » depuis le texte du Sénat du 18/11. **Le jour de la décision** : mettre à jour `allocations-familiales-etrangers-delai-un-an` et `parlement` (encadré), et vérifier `aides-sociales-etrangers-…`.
+- **Loi de finances pour 2027** : saisie du Conseil constitutionnel selon la presse (n° 2026-919 DC, non vérifié). `timbre-naturalisation-1000-euros-senat` dit déjà que l'article du timbre à 1 000 € a été retiré par le 49.3 du 11/12 : à relire le jour de la décision.
+- Suggestion nouvelle : « titre de séjour salarié 4 ans changement d'employeur » (à mesurer ; recoupe `titre-de-sejour-salarie`).
+- Presse : propositions de candidats à la présidentielle 2027 sur les étudiants étrangers et le droit du sol (aucun texte : ne pas écrire).
+- Restent dans la famille examen : le Président de la République (rôle, 100 à 1 k), la loi de 1905 (1 k à 10 k, recoupe `laicite-definition`), le suffrage universel (1 k à 10 k).
+

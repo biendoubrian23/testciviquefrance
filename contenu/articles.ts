@@ -150,6 +150,7 @@ import changementAdresseTitreDeSejour from "./articles/changement-adresse-titre-
 import carteBleueEuropeenne3AnsExperience from "./articles/carte-bleue-europeenne-3-ans-experience";
 import attestationProlongationInstructionSecuriteSociale from "./articles/attestation-prolongation-instruction-securite-sociale";
 import conseilConstitutionnel from "./articles/conseil-constitutionnel";
+import parlement from "./articles/parlement";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
@@ -551,6 +552,7 @@ export const ARTICLES: readonly Article[] = [
   carteBleueEuropeenne3AnsExperience,
   attestationProlongationInstructionSecuriteSociale,
   conseilConstitutionnel,
+  parlement,
   mariageSousOqtf,
   eesTitreDeSejour,
   abolitionDeLEsclavage,
