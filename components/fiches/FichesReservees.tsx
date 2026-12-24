@@ -6,36 +6,31 @@ import RappelEssai from '@/components/offres/RappelEssai';
 import { FICHES, nombreDeFiches, THEMES_FICHES } from '@/lib/data/fiches';
 import FicheRevision from './FicheRevision';
 
-const TOTAL = nombreDeFiches(THEMES_FICHES);
+export const TOTAL_FICHES = nombreDeFiches(THEMES_FICHES);
 
-/** Sans accès : une vraie fiche à essayer, l'essai gratuit, puis les fiches seules. */
-export default function FichesReservees() {
+/** Sans accès : une vraie fiche à essayer, et l'essai gratuit à côté. */
+export function FicheAEssayer() {
   const [visible, setVisible] = useState(false);
   return (
-    <div className="space-y-6">
-      <div>
-        <FicheRevision fiche={FICHES.institutions[1]} visible={visible} className="sm:min-h-[12rem]" />
-        <button type="button" onClick={() => setVisible(!visible)} className="bouton-discret mt-3 w-full">
+    <div className="grid gap-3 lg:grid-cols-[3fr_2fr] lg:gap-4">
+      <div className="flex flex-col">
+        <FicheRevision fiche={FICHES.institutions[1]} theme="institutions" visible={visible} className="flex-1" />
+        <button type="button" onClick={() => setVisible(!visible)} className="bouton-discret mt-3 w-full py-3">
           {visible ? 'Cacher la réponse' : 'Voir la réponse'}
         </button>
       </div>
-      <RappelEssai source="fiches" titre={`Ouvrez les ${TOTAL} fiches`} texte="Avec tous les niveaux et les examens blancs." />
-      <SeulementLesFiches deux={false} />
+      <RappelEssai
+        source="fiches"
+        titre={`Ouvrez les ${TOTAL_FICHES} fiches`}
+        texte="Avec tous les niveaux et les examens blancs."
+        className="lg:flex lg:flex-col lg:justify-center lg:p-8"
+      />
     </div>
   );
 }
 
-/** Il a le petit pack, et touche un thème qui n'y est pas. */
-export function ThemeReserve() {
-  return (
-    <div className="space-y-6">
-      <RappelEssai source="fiches" titre="Ce thème n’est pas dans votre pack" texte={`L’essai ouvre les ${TOTAL} fiches, tous les niveaux et les examens blancs.`} />
-      <SeulementLesFiches deux />
-    </div>
-  );
-}
-
-function SeulementLesFiches({ deux }: { deux: boolean }) {
+/** Les packs de fiches, sans abonnement. `deux` : il a déjà le petit. */
+export function SeulementLesFiches({ deux }: { deux: boolean }) {
   return (
     <section>
       <h2 className="text-lg font-bold text-gray-900">Seulement les fiches</h2>

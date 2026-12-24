@@ -40,7 +40,7 @@ function TraitsNiveaux({ categorie, reussis, className }: { categorie: Categorie
 }
 
 export const enCouleur = (c: Categorie) => ({ backgroundColor: c.couleur, color: c.encre });
-const CARRE =
+export const CARRE =
   'flex aspect-square flex-col rounded-xl transition-[filter] hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900';
 
 type Props = {
