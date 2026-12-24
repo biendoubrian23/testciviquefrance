@@ -290,7 +290,7 @@ Nous faisons appel à des prestataires de confiance pour assurer le fonctionneme
 
 - **Supabase** : Hébergement de la base de données (serveurs en Europe)
 - **Stripe** : Traitement sécurisé des paiements (certifié PCI-DSS)
-- **Vercel** : Hébergement de l'application web (serveurs en Europe)
+- **Cloudflare** : Hébergement de l'application web
 - **Google Analytics** : Analyse d'audience (données anonymisées)
 
 Tous nos sous-traitants sont **contractuellement tenus** de respecter la confidentialité et la sécurité de vos données conformément au RGPD.

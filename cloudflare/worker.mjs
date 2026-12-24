@@ -51,7 +51,10 @@ export default {
     return habiller(request, reponse);
   },
 
-  /** Le cron de vercel.json : IndexNow, une fois par jour (`triggers.crons` de wrangler.jsonc). */
+  /**
+   * IndexNow, une fois par jour (`triggers.crons` de wrangler.jsonc). IndexNow refuse parfois les adresses de sortie
+   * partagées de Cloudflare (429) : l'envoi sûr est celui du robot SEO, depuis le PC (`npm run indexnow`).
+   */
   async scheduled(_evenement, env, ctx) {
     const reponse = await siteNext.fetch(
       new Request('https://www.testciviquefrance.fr/api/indexnow', { headers: { authorization: `Bearer ${env.CRON_SECRET}` } }),

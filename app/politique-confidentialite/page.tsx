@@ -285,10 +285,10 @@ export default function PolitiqueConfidentialitePage() {
                   </li>
 
                   <li>
-                    <strong>Vercel Inc. (hébergement et Vercel Analytics) :</strong> hébergement de la plateforme et mesure de performance agrégée (temps de chargement, Core Web Vitals, pages vues). Vercel Analytics est un outil <em>sans cookie</em> qui collecte uniquement des données agrégées et anonymisées (aucun identifiant individuel, aucun cookie déposé sur votre appareil). Il est conforme au RGPD par conception et ne nécessite pas de consentement préalable.
+                    <strong>Cloudflare, Inc. (hébergement) :</strong> hébergement de la plateforme, diffusion des pages et protection contre les attaques. Pour vous répondre, Cloudflare traite les données techniques de votre connexion (adresse IP, page demandée, type de navigateur).
                     <br />
                     <span className="text-sm text-gray-600">
-                      Politique de confidentialité : <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">vercel.com/legal/privacy-policy</a>
+                      Politique de confidentialité : <a href="https://www.cloudflare.com/fr-fr/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">cloudflare.com/privacypolicy</a>
                     </span>
                   </li>
 
@@ -567,9 +567,6 @@ export default function PolitiqueConfidentialitePage() {
                   <li><strong>PostHog</strong> : analyse comportementale et expérience utilisateur (sans votre consentement, PostHog ne dépose aucun cookie et ne fait qu&apos;une mesure d&apos;audience anonyme, voir la section des sous-traitants)</li>
                   <li><strong>Ahrefs Analytics</strong> : analyse du référencement naturel et du trafic organique</li>
                 </ul>
-                <p className="ml-4 mt-2 text-xs text-gray-500">
-                  Note : Vercel Analytics est un outil sans cookie qui collecte des données agrégées et anonymisées. Il ne dépose aucun cookie sur votre appareil et ne nécessite pas de consentement préalable.
-                </p>
 
                 <h4 className="font-semibold mt-4">d) Cookies publicitaires :</h4>
                 <p className="ml-4">

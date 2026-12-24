@@ -123,9 +123,9 @@ export default function MentionsLegalesPage() {
                 4. Hébergeur
               </h2>
               <div className="text-gray-700 space-y-3">
-                <p><strong>Raison sociale :</strong> Vercel Inc.</p>
-                <p><strong>Adresse :</strong> 340 Pine Street, Suite 701, San Francisco, CA 94104, États-Unis</p>
-                <p><strong>Site web :</strong> <a href="https://vercel.com" className="text-blue-600 hover:underline" target="_blank" rel="noopener noreferrer">vercel.com</a></p>
+                <p><strong>Raison sociale :</strong> Cloudflare, Inc.</p>
+                <p><strong>Adresse :</strong> 101 Townsend Street, San Francisco, CA 94107, États-Unis</p>
+                <p><strong>Site web :</strong> <a href="https://www.cloudflare.com/fr-fr/" className="text-blue-600 hover:underline" target="_blank" rel="noopener noreferrer">cloudflare.com</a></p>
               </div>
             </section>
 
@@ -141,7 +141,7 @@ export default function MentionsLegalesPage() {
                 <h3 className="font-semibold mt-4 mb-2">Types de cookies utilisés :</h3>
                 <ul className="list-disc list-inside space-y-2 ml-4">
                   <li><strong>Cookies essentiels</strong> : nécessaires pour l'authentification, la sécurité et le fonctionnement de la plateforme (Supabase). Ils ne nécessitent pas votre consentement.</li>
-                  <li><strong>Cookies analytiques</strong> : mesurent l'audience et l'utilisation du site (Google Analytics via Google Tag Manager, PostHog, Ahrefs). Déposés uniquement après votre consentement. Vercel Analytics (mesure de performance sans cookie, données agrégées) ne nécessite pas de consentement préalable.</li>
+                  <li><strong>Cookies analytiques</strong> : mesurent l'audience et l'utilisation du site (Google Analytics via Google Tag Manager, PostHog, Ahrefs). Déposés uniquement après votre consentement.</li>
                   <li><strong>Cookies publicitaires</strong> : permettent l'affichage de publicités personnalisées ou contextuelles via Google AdSense (identifiant éditeur : ca-pub-3632266086082682). Déposés uniquement après votre consentement. En cas de refus, des publicités non personnalisées continuent d'être affichées.{' '}
                     <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Politique publicitaire Google</a>.
                   </li>

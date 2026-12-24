@@ -45,16 +45,18 @@ async function submitToIndexNow() {
     }
   }
 
+  // Aucun moteur n'a accepté la liste (429, panne) : le dire, sinon le cron se croit réussi.
+  const accepte = results.some((r) => r.ok);
   return NextResponse.json({
-    submitted: urls.length,
+    submitted: accepte ? urls.length : 0,
     results,
     timestamp: new Date().toISOString(),
-  });
+  }, { status: accepte ? 200 : 502 });
 }
 
 /**
- * GET — appelé automatiquement chaque jour par le Cron Vercel (voir `vercel.json`).
- * Vercel ajoute l'en-tête `Authorization: Bearer ${CRON_SECRET}` à la requête.
+ * GET — appelé automatiquement chaque jour par le cron du Worker (`cloudflare/worker.mjs`).
+ * Le Worker ajoute l'en-tête `Authorization: Bearer ${CRON_SECRET}` à la requête.
  */
 export async function GET(request: NextRequest) {
   const authHeader = request.headers.get('authorization');

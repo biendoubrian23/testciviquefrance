@@ -90,7 +90,7 @@ const DOSSIER = path.join(RACINE, 'docs', 'seo', 'donnees');
 
 /**
  * Seuls les evenements du site en production comptent. Le projet PostHog
- * recevra aussi ceux du developpement local et des preversions Vercel : sans
+ * recevra aussi ceux du developpement local et des adresses de test : sans
  * ce filtre, une seance de test ferait croire au robot qu'un article marche.
  */
 const HOTES = ['testciviquefrance.fr', 'www.testciviquefrance.fr'];

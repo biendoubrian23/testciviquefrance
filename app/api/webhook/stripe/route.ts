@@ -125,7 +125,9 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ received: true });
   } catch (error) {
     console.error('❌ Erreur critique traitement webhook:', error);
-    return NextResponse.json({ received: true, warning: 'Handler had errors' });
+    // Stripe renverra l'événement (pendant 3 jours) : on l'oublie d'abord, sinon il serait pris pour un doublon.
+    await supabase.from('stripe_events').delete().eq('id', event.id);
+    return NextResponse.json({ error: 'Handler failed' }, { status: 500 });
   }
 }
 
@@ -463,8 +465,13 @@ async function handleSubscriptionDeleted(subscription: Stripe.Subscription, supa
   console.log(`✅ Accès révoqué pour ${profile.id}`);
 }
 
-async function handleInvoicePaid(invoice: Stripe.Invoice, supabase: ReturnType<typeof getSupabaseClient>) {
-  console.log('💳 Invoice paid:', invoice.id);
+async function handleInvoicePaid(recue: Stripe.Invoice, supabase: ReturnType<typeof getSupabaseClient>) {
+  console.log('💳 Invoice paid:', recue.id);
+  // Le webhook parle la version 2025-11-17 de Stripe, où la facture n'a plus ni `price` ni `payment_intent`.
+  // Relue par ce client (2024-06-20), elle les a.
+  const invoice = recue.lines?.data?.[0]?.price?.id && recue.payment_intent
+    ? recue
+    : await stripe.invoices.retrieve(recue.id).catch(() => recue);
   const invoiceSubscriptionId = getInvoiceSubscriptionId(invoice);
   if (!invoiceSubscriptionId) return;
 
@@ -587,10 +594,9 @@ async function handleChargeRefunded(charge: Stripe.Charge, supabase: ReturnType<
   }
 
   // 2) Fallback via invoice (couvre les renouvellements d'abonnement)
-  const invoiceId =
-    typeof charge.invoice === 'string'
-      ? charge.invoice
-      : (charge.invoice as Stripe.Invoice | null)?.id || null;
+  // `charge.invoice` a disparu de la version du webhook : la charge relue par ce client (2024-06-20) l'a encore.
+  const facture = charge.invoice ?? (await stripe.charges.retrieve(charge.id)).invoice;
+  const invoiceId = typeof facture === 'string' ? facture : facture?.id || null;
 
   if (invoiceId) {
     const { data, error } = await supabase

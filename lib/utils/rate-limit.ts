@@ -1,6 +1,6 @@
 /**
  * Rate Limiting simple pour les API routes
- * Utilise un Map en mémoire (compatible Vercel serverless)
+ * Utilise un Map en mémoire (un par instance du Worker)
  */
 
 interface RateLimitEntry {

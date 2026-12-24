@@ -26,7 +26,10 @@ export async function POST(request: NextRequest) {
   }
 
   try {
-    const body = await request.json();
+    const body = await request.json().catch(() => null);
+    if (!body || typeof body !== 'object') {
+      return NextResponse.json({ success: false, message: 'Requête illisible' }, { status: 400 });
+    }
     const { nom, email, sujet, message } = body;
 
     // Validation côté serveur

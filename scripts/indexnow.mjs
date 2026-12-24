@@ -10,7 +10,7 @@
  * ⚠️ **La clé est publique par construction.** Le protocole vérifie qu'on
  * possède le domaine en allant lire `https://www.testciviquefrance.fr/<clé>.txt`
  * (`public/70856d61c94c4fbb84426195ce988ff5.txt`, la même que
- * `app/api/indexnow/route.ts`, appelée chaque jour par le cron Vercel), donc la
+ * `app/api/indexnow/route.ts`, appelée chaque jour par le cron du Worker), donc la
  * poser dans `public/` n'expose rien. Il n'y a rien à cacher, il n'y a qu'à la
  * garder stable : la changer, c'est repartir de zéro chez chaque moteur.
  *
