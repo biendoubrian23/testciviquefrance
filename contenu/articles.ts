@@ -151,6 +151,7 @@ import carteBleueEuropeenne3AnsExperience from "./articles/carte-bleue-europeenn
 import attestationProlongationInstructionSecuriteSociale from "./articles/attestation-prolongation-instruction-securite-sociale";
 import conseilConstitutionnel from "./articles/conseil-constitutionnel";
 import parlement from "./articles/parlement";
+import charlesDeGaulle from "./articles/charles-de-gaulle";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
@@ -553,6 +554,7 @@ export const ARTICLES: readonly Article[] = [
   attestationProlongationInstructionSecuriteSociale,
   conseilConstitutionnel,
   parlement,
+  charlesDeGaulle,
   mariageSousOqtf,
   eesTitreDeSejour,
   abolitionDeLEsclavage,
