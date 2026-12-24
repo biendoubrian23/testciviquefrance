@@ -1,98 +1,56 @@
-import { createClient } from '@/lib/supabase/server';
 import { NextResponse } from 'next/server';
+import type { User } from '@supabase/supabase-js';
+import { accueilAFaire } from '@/lib/accueil';
+import { createClient } from '@/lib/supabase/server';
 
-// Fonction pour ajouter le contact à Brevo
-async function addToBrevo(email: string, prenom: string, nom: string, origin: string) {
-  try {
-    const response = await fetch(`${origin}/api/brevo/subscribe`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        email,
-        prenom,
-        nom,
-      }),
-    });
+const NOUVEAU_MOT_DE_PASSE = '/reinitialiser-mot-de-passe';
+/** Au-delà, une nouvelle connexion du même compte n'est plus comptée comme une inscription. */
+const INSCRIPTION = 10 * 60 * 1000;
 
-    if (!response.ok) {
-      console.error('❌ Erreur Brevo (Google OAuth):', response.status);
-    } else {
-      console.log('✅ Contact Google ajouté à Brevo:', email);
-    }
-  } catch (error) {
-    console.warn('⚠️ Erreur Brevo (Google OAuth):', error);
-  }
-}
-
+/** Retour de Google, et des liens de mot de passe reçus par e-mail. */
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
   const code = searchParams.get('code');
-  const next = searchParams.get('next') ?? '/dashboard';
+  const suite = cheminLocal(searchParams.get('next'));
+  const vers = (chemin: string) => NextResponse.redirect(`${origin}${chemin}`);
+  const motDePasse = suite.startsWith(NOUVEAU_MOT_DE_PASSE);
 
-  if (code) {
-    const supabase = await createClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
-    
-    if (!error) {
-      // Si c'est une réinitialisation de mot de passe, rediriger directement
-      if (next.includes('reinitialiser-mot-de-passe')) {
-        return NextResponse.redirect(`${origin}${next}`);
-      }
-      
-      // Récupérer l'utilisateur
-      const { data: { user } } = await supabase.auth.getUser();
-      
-      if (user) {
-        // Attendre un peu pour laisser le trigger créer le profil si nécessaire
-        await new Promise(resolve => setTimeout(resolve, 500));
-        
-        const { data: profile } = await supabase
-          .from('profiles')
-          .select('has_completed_onboarding, prenom, created_at')
-          .eq('id', user.id)
-          .single();
+  // La page du mot de passe dit elle-même que le lien a expiré ; la connexion, que Google n'a pas abouti.
+  const echec = () => vers(motDePasse ? NOUVEAU_MOT_DE_PASSE : '/login?error=auth');
+  if (!code) return echec();
 
-        // Si pas de profil trouvé, c'est un TOUT NOUVEAU utilisateur -> onboarding
-        if (!profile) {
-          // Ajouter à Brevo pour les nouveaux utilisateurs Google
-          const fullName = user.user_metadata?.full_name || user.user_metadata?.name || '';
-          const nameParts = fullName.split(' ');
-          const prenom = nameParts[0] || '';
-          const nom = nameParts.slice(1).join(' ') || '';
-          
-          await addToBrevo(user.email || '', prenom, nom, origin);
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+  if (error || !data.user) return echec();
+  if (motDePasse) return vers(suite);
 
-          return NextResponse.redirect(`${origin}/onboarding/quiz?ph=google_signup`);
-        }
+  const { data: profil } = await supabase.from('profiles').select('has_completed_onboarding').eq('id', data.user.id).maybeSingle();
 
-        // Vérifier si le profil vient d'être créé (moins de 10 secondes) = nouveau compte
-        const createdAt = new Date(profile.created_at);
-        const now = new Date();
-        const secondsSinceCreation = (now.getTime() - createdAt.getTime()) / 1000;
-        
-        // Nouveau compte Google (créé il y a moins de 10 sec) ET pas encore d'onboarding
-        if (secondsSinceCreation < 10 && profile.has_completed_onboarding === false) {
-          // Ajouter à Brevo pour les nouveaux utilisateurs Google
-          const fullName = user.user_metadata?.full_name || user.user_metadata?.name || '';
-          const nameParts = fullName.split(' ');
-          const prenom = nameParts[0] || '';
-          const nom = nameParts.slice(1).join(' ') || '';
-          
-          await addToBrevo(user.email || '', prenom, nom, origin);
+  // L'âge vient du compte et non du profil : un téléphone lent met plus de dix
+  // secondes à revenir de Google, et tombait sur un tableau de bord vide.
+  if (!accueilAFaire(data.user.created_at, profil?.has_completed_onboarding)) return vers('/dashboard?ph=google_login');
 
-          return NextResponse.redirect(`${origin}/onboarding/quiz?ph=google_signup`);
-        }
+  const inscription = Date.now() - new Date(data.user.created_at).getTime() < INSCRIPTION;
+  if (inscription) await ajouterABrevo(data.user, origin);
+  return vers(`/onboarding/quiz?ph=${inscription ? 'google_signup' : 'google_login'}`);
+}
 
-        // Compte existant (créé il y a plus de 10 secondes) -> toujours dashboard
-        return NextResponse.redirect(`${origin}/dashboard?ph=google_login`);
-      }
-      
-      return NextResponse.redirect(`${origin}${next}`);
-    }
+/** Seulement une adresse du site : `//ailleurs.com` ou `@ailleurs.com` enverrait un membre connecté chez un autre. */
+function cheminLocal(chemin: string | null): string {
+  return chemin && /^\/(?![/\\])/.test(chemin) ? chemin : '/dashboard';
+}
+
+/** Un échec chez Brevo ne retient jamais une inscription. */
+async function ajouterABrevo(user: User, origin: string): Promise<void> {
+  const [prenom = '', ...reste] = String(user.user_metadata?.full_name || user.user_metadata?.name || '').split(' ');
+  try {
+    const reponse = await fetch(`${origin}/api/brevo/subscribe`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: user.email ?? '', prenom, nom: reste.join(' ') }),
+    });
+    if (!reponse.ok) console.error('Brevo (inscription Google) :', reponse.status);
+  } catch (e) {
+    console.error('Brevo (inscription Google) :', e);
   }
-
-  // Rediriger vers une page d'erreur en cas de problème
-  return NextResponse.redirect(`${origin}/login?error=auth`);
 }

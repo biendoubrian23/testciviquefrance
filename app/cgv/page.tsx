@@ -22,7 +22,7 @@ export default function CGVPage() {
           </h1>
           
           <p className="text-gray-600 mb-8">
-            Dernière mise à jour : Janvier 2026
+            Dernière mise à jour : Décembre 2026
           </p>
 
           <div className="space-y-8">
@@ -86,10 +86,9 @@ export default function CGVPage() {
                   <li>
                     <p><strong>« Formules d'Abonnement »</strong> : désigne les différents niveaux de services payants proposés :</p>
                     <ul className="list-disc list-inside ml-6 mt-2 space-y-1">
-                      <li><strong>Formule Standard :</strong> accès aux fonctionnalités premium de base (examens blancs illimités, 
-                      mode sans chronomètre, progression illimitée)</li>
-                      <li><strong>Formule Premium :</strong> accès à l'ensemble des fonctionnalités avancées 
-                      (Standard + flashcards, révisions avancées, support prioritaire)</li>
+                      <li><strong>Formule Standard :</strong> accès à tous les niveaux de tous les thèmes, aux 
+                      fiches de révision et à 1 examen blanc par semaine</li>
+                      <li><strong>Formule Premium :</strong> la formule Standard, avec 3 examens blancs par semaine</li>
                     </ul>
                   </li>
                   
@@ -132,8 +131,7 @@ export default function CGVPage() {
                   <li>Examens blancs conformes au format officiel (40 questions, 45 minutes)</li>
                   <li>Ressources documentaires et cours</li>
                   <li>Statistiques de progression personnalisées</li>
-                  <li>Flashcards de révision (formule Premium)</li>
-                  <li>Mode révision avancé (formule Premium)</li>
+                  <li>Fiches de révision (formules Standard et Premium)</li>
                 </ul>
                 
                 <h3 className="font-semibold mt-6 mb-3">2.2. Formules d'Abonnement disponibles :</h3>
@@ -144,36 +142,30 @@ export default function CGVPage() {
                     
                     <p className="mb-3"><strong>Fonctionnalités incluses :</strong></p>
                     <ul className="list-disc list-inside space-y-1 ml-4 text-sm">
-                      <li>Accès illimité aux quiz d'entraînement</li>
-                      <li>Progression illimitée sur tous les niveaux de difficulté</li>
-                      <li>Sessions d'examen blanc illimitées (40 questions, 45 min)</li>
-                      <li>Mode sans chronomètre pour s'entraîner sans pression de temps</li>
-                      <li>Statistiques détaillées et historique complet</li>
+                      <li>Quiz d'entraînement, sans limite de temps ni de nombre</li>
+                      <li>Tous les niveaux de tous les thèmes</li>
+                      <li>1 examen blanc par semaine (40 questions, 45 min)</li>
+                      <li>Toutes les fiches de révision</li>
+                      <li>Historique des résultats</li>
                       <li>Suivi de progression par thématique</li>
                       <li>Accès depuis tous vos appareils (ordinateur, tablette, smartphone)</li>
                     </ul>
                     
                     <p className="mt-4 text-sm"><strong>Tarif :</strong> Voir page <Link prefetch={false} href="/tarifs" className="text-blue-600 hover:underline">Tarifs</Link></p>
-                    <p className="text-sm"><strong>Durée :</strong> Abonnement mensuel renouvelable automatiquement</p>
+                    <p className="text-sm"><strong>Durée :</strong> Abonnement à la semaine, renouvelé automatiquement</p>
                   </div>
                   
-                  <div className="bg-purple-50 p-5 rounded border border-purple-200">
-                    <p className="font-semibold text-purple-900 text-lg mb-3">Abonnement Premium</p>
+                  <div className="bg-gray-50 p-5 rounded border border-gray-200">
+                    <p className="font-semibold text-gray-900 text-lg mb-3">Abonnement Premium</p>
                     
                     <p className="mb-3"><strong>Fonctionnalités incluses :</strong></p>
                     <ul className="list-disc list-inside space-y-1 ml-4 text-sm">
                       <li>Toutes les fonctionnalités de la formule Standard</li>
-                      <li>Flashcards personnalisées pour réviser efficacement</li>
-                      <li>Mode révision avancé avec algorithme de répétition espacée</li>
-                      <li>Analyses statistiques approfondies</li>
-                      <li>Recommandations personnalisées basées sur vos performances</li>
-                      <li>Accès prioritaire aux nouvelles fonctionnalités</li>
-                      <li>Support client prioritaire par email</li>
-                      <li>Badge Premium visible sur votre profil</li>
+                      <li>3 examens blancs par semaine au lieu d'un</li>
                     </ul>
                     
                     <p className="mt-4 text-sm"><strong>Tarif :</strong> Voir page <Link prefetch={false} href="/tarifs" className="text-blue-600 hover:underline">Tarifs</Link></p>
-                    <p className="text-sm"><strong>Durée :</strong> Abonnement mensuel renouvelable automatiquement</p>
+                    <p className="text-sm"><strong>Durée :</strong> Abonnement à la semaine, renouvelé automatiquement</p>
                   </div>
                 </div>
                 
@@ -241,7 +233,7 @@ export default function CGVPage() {
                 
                 <h3 className="font-semibold mt-6 mb-3">3.4. Facturation et renouvellement automatique :</h3>
                 <p>
-                  Les abonnements sont facturés mensuellement à la date anniversaire de la souscription initiale. 
+                  Les abonnements sont facturés chaque semaine, à partir de la fin de l'essai gratuit. 
                   Le renouvellement est automatique jusqu'à résiliation explicite par le Client.
                 </p>
                 
@@ -249,10 +241,9 @@ export default function CGVPage() {
                   <strong>Fonctionnement du renouvellement automatique :</strong>
                 </p>
                 <ul className="list-disc list-inside space-y-2 ml-4 mt-2">
-                  <li>À chaque échéance mensuelle, le montant de l'abonnement est automatiquement prélevé 
+                  <li>À chaque échéance hebdomadaire, le montant de l'abonnement est automatiquement prélevé 
                   sur la carte bancaire enregistrée</li>
                   <li>Un email de confirmation de paiement est envoyé après chaque prélèvement</li>
-                  <li>Un rappel est envoyé 7 jours avant la date de renouvellement</li>
                   <li>Le Client peut résilier son abonnement à tout moment depuis son Espace Client 
                   (voir Article 7 - Résiliation)</li>
                 </ul>
@@ -412,30 +403,28 @@ export default function CGVPage() {
               <div className="text-gray-700 space-y-3">
                 <h3 className="font-semibold mt-6 mb-3">6.1. Durée initiale :</h3>
                 <p>
-                  Les abonnements (Standard et Premium) sont souscrits pour une durée initiale d'un mois (30 jours) 
-                  à compter de la date de validation du paiement initial.
+                  Les abonnements (Standard et Premium) commencent par la période d'essai gratuite indiquée au moment
+                  de la souscription, puis sont souscrits pour une durée initiale d'une semaine (7 jours).
+                  Si l'abonnement est résilié avant la fin de l'essai, rien n'est prélevé.
                 </p>
                 
                 <h3 className="font-semibold mt-6 mb-3">6.2. Renouvellement automatique :</h3>
                 <p>
                   Sauf résiliation par le Client (voir Article 7), l'abonnement est automatiquement renouvelé 
-                  pour des périodes successives d'un mois, aux mêmes conditions tarifaires (sous réserve 
+                  pour des périodes successives d'une semaine, aux mêmes conditions tarifaires (sous réserve 
                   d'éventuelles modifications de prix notifiées au préalable).
                 </p>
                 
                 <p className="mt-4">
-                  <strong>Date de renouvellement :</strong> L'abonnement est renouvelé chaque mois à la date anniversaire 
-                  de la souscription initiale. Par exemple, un abonnement souscrit le 15 janvier sera renouvelé le 15 de chaque mois.
+                  <strong>Date de renouvellement :</strong> L'abonnement est renouvelé chaque semaine, le jour du premier
+                  prélèvement. Par exemple, si le premier prélèvement a lieu un lundi, les suivants ont lieu chaque lundi.
                 </p>
                 
-                <h3 className="font-semibold mt-6 mb-3">6.3. Notifications de renouvellement :</h3>
+                <h3 className="font-semibold mt-6 mb-3">6.3. Suivi des renouvellements :</h3>
                 <p>
-                  Le Client reçoit :
+                  La date du prochain prélèvement et la facture de chaque renouvellement sont consultables à tout
+                  moment depuis l'Espace Client.
                 </p>
-                <ul className="list-disc list-inside space-y-1 ml-4 mt-2">
-                  <li>Un rappel par email <strong>7 jours avant</strong> la date de renouvellement</li>
-                  <li>Une confirmation de paiement par email <strong>immédiatement après</strong> chaque renouvellement</li>
-                </ul>
                 
                 <h3 className="font-semibold mt-6 mb-3">6.4. Gestion de l'abonnement :</h3>
                 <p>
@@ -489,9 +478,8 @@ export default function CGVPage() {
                   Aucun nouveau prélèvement ne sera effectué.</li>
                   
                   <li><strong>Accès aux Services Premium :</strong> Le Client conserve l'accès aux Services Premium 
-                  jusqu'à la fin de la période d'abonnement en cours (déjà payée). Par exemple, si la résiliation 
-                  intervient le 10 du mois et que le dernier paiement couvre la période du 1er au 30, l'accès reste 
-                  actif jusqu'au 30.</li>
+                  jusqu'à la fin de la période d'abonnement en cours (déjà payée). Par exemple, si la semaine payée
+                  va du lundi au dimanche et que la résiliation intervient le mercredi, l'accès reste actif jusqu'au dimanche.</li>
                   
                   <li><strong>Fin de période :</strong> À l'échéance de la période payée, l'accès aux Services Premium 
                   est automatiquement désactivé. Le compte redevient un compte gratuit avec accès aux services de base.</li>
@@ -762,14 +750,14 @@ export default function CGVPage() {
               </div>
             </section>
 
-            <div className="bg-purple-50 p-6 rounded-lg border border-purple-200 mt-8">
-              <h3 className="font-semibold text-purple-900 mb-3">Résumé des points essentiels :</h3>
-              <ul className="space-y-2 text-purple-800 text-sm">
-                <li>✓ Les abonnements sont mensuels et renouvelables automatiquement</li>
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 mt-8">
+              <h3 className="font-semibold text-gray-900 mb-3">Résumé des points essentiels :</h3>
+              <ul className="space-y-2 text-gray-700 text-sm">
+                <li>✓ Les abonnements sont à la semaine et renouvelés automatiquement</li>
                 <li>✓ Vous pouvez résilier à tout moment sans pénalité (effet à la fin de la période en cours)</li>
                 <li>✓ Accès immédiat aux Services Premium dès validation du paiement</li>
                 <li>✓ Paiement 100% sécurisé via Stripe (certification PCI-DSS niveau 1)</li>
-                <li>✓ Facturation mensuelle à date anniversaire avec rappels automatiques</li>
+                <li>✓ Facturation chaque semaine, à partir de la fin de l'essai gratuit</li>
                 <li>✓ Droit de rétractation de 14 jours (sauf si utilisation des Services Premium)</li>
                 <li>✓ Modification tarifaire possible avec préavis de 30 jours</li>
                 <li>✓ Service client réactif et médiation de la consommation disponible</li>
@@ -779,7 +767,7 @@ export default function CGVPage() {
 
             <div className="bg-gray-50 p-4 rounded mt-6 text-center text-sm text-gray-600">
               <p>
-                Ces CGV ont été mises à jour en janvier 2026. Vous acceptez les présentes CGV lors de la souscription 
+                Ces CGV ont été mises à jour en décembre 2026. Vous acceptez les présentes CGV lors de la souscription 
                 de votre abonnement. Pour toute question : <a href="mailto:notification@testciviquefrance.fr" className="text-blue-600 hover:underline">notification@testciviquefrance.fr</a>
               </p>
             </div>

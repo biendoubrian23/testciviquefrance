@@ -101,7 +101,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const refreshProfile = useCallback(async () => {
     if (user) {
       const profileData = await fetchProfile(user.id);
-      setProfile(profileData);
+      // Une lecture ratée garde l'ancien profil : un abonné ne doit pas perdre l'écran.
+      if (profileData) setProfile(profileData);
     }
   }, [user, fetchProfile]);
 
@@ -111,33 +112,37 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setAuthError(null);
 
     try {
-      // Récupérer la session avec TIMEOUT
-      // On utilise getUser() pour vérifier que l'utilisateur existe toujours côté serveur
-      // (cas où la DB a été formatée mais le token local est encore valide)
-      const sessionResult = await Promise.race([
+      // `getUser` demande au serveur si le compte existe encore. Sur un réseau
+      // lent, on n'attend pas plus de cinq secondes : la session gardée dans le
+      // navigateur suffit pour continuer. Une attente trop longue ne déconnecte
+      // donc jamais personne ; seul un refus du serveur le fait.
+      const reponse = await Promise.race([
         supabase.auth.getUser(),
-        new Promise<{ data: { user: User | null }, error: any }>((resolve) =>
-          setTimeout(() => resolve({ data: { user: null }, error: { message: 'Timeout' } }), AUTH_TIMEOUT_MS)
-        )
+        new Promise<null>((resolve) => setTimeout(() => resolve(null), AUTH_TIMEOUT_MS)),
       ]);
+      const refuse = !!reponse?.error && [401, 403, 404].includes(reponse.error.status ?? 0);
 
-      const currentUser = sessionResult.data?.user;
-
-      if (currentUser) {
-        // Si l'utilisateur existe, on récupère la session complète
-        const { data: { session } } = await supabase.auth.getSession();
-        setSession(session);
-        setUser(currentUser);
-        // Charger le profil en arrière-plan (NE PAS BLOQUER)
-        fetchProfile(currentUser.id).then(profileData => {
-          setProfile(profileData);
-        });
-      } else {
-        // Pas d'utilisateur valide côté serveur
-        // On nettoie tout pour éviter les états incohérents
+      if (refuse) {
+        // Compte supprimé ou jeton refusé : on nettoie pour éviter un état bancal.
         await supabase.auth.signOut();
         setSession(null);
         setUser(null);
+        setProfile(null);
+        return;
+      }
+
+      const locale = await withTimeout<Session | null>(
+        supabase.auth.getSession().then((r: { data: { session: Session | null } }) => r.data.session),
+        3000,
+        null
+      );
+      const compte = reponse?.data.user ?? locale?.user ?? null;
+      setSession(locale);
+      setUser(compte);
+      if (compte) {
+        // Charger le profil en arrière-plan (NE PAS BLOQUER)
+        fetchProfile(compte.id).then(setProfile);
+      } else {
         setProfile(null);
       }
     } catch (err) {
@@ -169,7 +174,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       async (event: string, newSession: Session | null) => {
         if (!mounted) return;
 
-        console.log('Auth event:', event);
         setAuthError(null); // Reset erreur sur nouvel event
 
         if (newSession?.user) {

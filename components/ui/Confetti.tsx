@@ -1,116 +1,55 @@
-'use client'
+'use client';
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react';
 
-interface ConfettiPiece {
-  id: number
-  x: number
-  y: number
-  rotation: number
-  color: string
-  size: number
-  speedX: number
-  speedY: number
-  rotationSpeed: number
-}
+const BLEUS = ['#1D4ED8', '#2563EB', '#60A5FA', '#BFDBFE'];
+const DUREE = 1800;
 
-interface ConfettiProps {
-  isActive: boolean
-  duration?: number
-}
+const tirer = () =>
+  Array.from({ length: 28 }, (_, i) => ({
+    gauche: 4 + (i / 27) * 92 + (Math.random() - 0.5) * 4,
+    chute: 90 + Math.random() * 110,
+    derive: (Math.random() - 0.5) * 50,
+    tour: 120 + Math.random() * 240,
+    retard: Math.random() * 250,
+    couleur: BLEUS[i % BLEUS.length],
+  }));
 
-const COLORS = [
-  '#FF6B6B', // Rouge
-  '#4ECDC4', // Turquoise
-  '#45B7D1', // Bleu clair
-  '#96CEB4', // Vert menthe
-  '#FFEAA7', // Jaune
-  '#DDA0DD', // Violet clair
-  '#98D8C8', // Vert eau
-  '#F7DC6F', // Or
-  '#BB8FCE', // Lavande
-  '#85C1E9', // Bleu ciel
-  '#F8B500', // Orange
-  '#00CED1', // Cyan
-]
-
-export default function Confetti({ isActive, duration = 4000 }: ConfettiProps) {
-  const [pieces, setPieces] = useState<ConfettiPiece[]>([])
-  const [isVisible, setIsVisible] = useState(false)
+/**
+ * Quelques papiers bleus qui tombent une fois en haut de l'écran, pour un niveau
+ * réussi. Rien du tout si l'utilisateur demande moins de mouvement.
+ */
+export default function Confetti() {
+  const [papiers, setPapiers] = useState<ReturnType<typeof tirer>>([]);
 
   useEffect(() => {
-    if (isActive) {
-      setIsVisible(true)
-      
-      // Créer les confettis
-      const newPieces: ConfettiPiece[] = []
-      const pieceCount = 150 // Nombre de confettis
-      
-      for (let i = 0; i < pieceCount; i++) {
-        newPieces.push({
-          id: i,
-          x: Math.random() * 100, // Position X en %
-          y: -10 - Math.random() * 20, // Commence au-dessus de l'écran
-          rotation: Math.random() * 360,
-          color: COLORS[Math.floor(Math.random() * COLORS.length)],
-          size: 8 + Math.random() * 8, // Taille entre 8 et 16px
-          speedX: (Math.random() - 0.5) * 3, // Vitesse horizontale
-          speedY: 2 + Math.random() * 3, // Vitesse verticale
-          rotationSpeed: (Math.random() - 0.5) * 10, // Vitesse de rotation
-        })
-      }
-      
-      setPieces(newPieces)
-      
-      // Cacher après la durée
-      const timer = setTimeout(() => {
-        setIsVisible(false)
-        setPieces([])
-      }, duration)
-      
-      return () => clearTimeout(timer)
-    }
-  }, [isActive, duration])
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setPapiers(tirer());
+    const fin = setTimeout(() => setPapiers([]), DUREE + 400);
+    return () => clearTimeout(fin);
+  }, []);
 
-  if (!isVisible || pieces.length === 0) return null
+  if (!papiers.length) return null;
 
   return (
-    <div className="fixed inset-0 pointer-events-none z-50 overflow-hidden">
-      {pieces.map((piece) => (
-        <div
-          key={piece.id}
-          className="absolute animate-confetti-fall"
-          style={{
-            left: `${piece.x}%`,
-            top: `${piece.y}%`,
-            width: `${piece.size}px`,
-            height: `${piece.size * 0.6}px`,
-            backgroundColor: piece.color,
-            transform: `rotate(${piece.rotation}deg)`,
-            animationDuration: `${2 + Math.random() * 2}s`,
-            animationDelay: `${Math.random() * 0.5}s`,
-            borderRadius: Math.random() > 0.5 ? '50%' : '2px',
-          }}
+    <div className="pointer-events-none fixed inset-x-0 top-0 z-40 h-80 overflow-hidden" aria-hidden="true">
+      <style>{`@keyframes papier { 0% { opacity: 0; transform: translate3d(0, -12px, 0) } 15% { opacity: 1 } 70% { opacity: 1 } 100% { opacity: 0; transform: translate3d(var(--derive), var(--chute), 0) rotate(var(--tour)) } }`}</style>
+      {papiers.map((p, i) => (
+        <span
+          key={i}
+          className="absolute top-0 block h-2.5 w-1.5"
+          style={
+            {
+              left: `${p.gauche}%`,
+              backgroundColor: p.couleur,
+              animation: `papier ${DUREE}ms cubic-bezier(0.25, 0.6, 0.45, 1) ${p.retard}ms both`,
+              '--derive': `${p.derive}px`,
+              '--chute': `${p.chute}px`,
+              '--tour': `${p.tour}deg`,
+            } as React.CSSProperties
+          }
         />
       ))}
-      
-      {/* Styles CSS pour l'animation */}
-      <style jsx>{`
-        @keyframes confetti-fall {
-          0% {
-            transform: translateY(0) rotate(0deg);
-            opacity: 1;
-          }
-          100% {
-            transform: translateY(100vh) rotate(720deg);
-            opacity: 0;
-          }
-        }
-        
-        .animate-confetti-fall {
-          animation: confetti-fall ease-out forwards;
-        }
-      `}</style>
     </div>
-  )
+  );
 }

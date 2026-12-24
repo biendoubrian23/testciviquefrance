@@ -1,237 +1,108 @@
 'use client';
 
-import Link from 'next/link';
+import { BookOpen, CreditCard, FileText, HelpCircle, History, Home, Layers, Settings, X, type LucideIcon } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useEffect } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
-import { 
-  LayoutDashboard, 
-  BookOpen, 
-  FileQuestion, 
-  Trophy, 
-  Settings,
-  LogOut,
-  CreditCard,
-  HelpCircle,
-  ChevronRight,
-  X,
-  Layers
-} from 'lucide-react';
+import { useAcces } from '@/hooks/useAcces';
+import { cn } from '@/lib/utils/cn';
 
-const menuItems = [
-  {
-    title: 'Tableau de bord',
-    icon: LayoutDashboard,
-    href: '/dashboard',
-  },
-  {
-    title: 'S\'entraîner',
-    icon: BookOpen,
-    href: '/dashboard/entrainement',
-  },
-  {
-    title: 'Examens blancs',
-    icon: FileQuestion,
-    href: '/dashboard/examens',
-  },
-  {
-    title: 'Flashcards',
-    icon: Layers,
-    href: '/dashboard/flashcards',
-  },
+type Entree = { nom: string; href: string; icone: LucideIcon };
+
+const REVISER: Entree[] = [
+  { nom: 'Tableau de bord', href: '/dashboard', icone: Home },
+  { nom: "S'entraîner", href: '/dashboard/entrainement', icone: BookOpen },
+  { nom: 'Examens blancs', href: '/dashboard/examens', icone: FileText },
+  { nom: 'Fiches de révision', href: '/dashboard/flashcards', icone: Layers },
+  { nom: 'Mes résultats', href: '/dashboard/resultats', icone: History },
 ];
 
-const bottomMenuItems = [
-  {
-    title: 'Offres',
-    icon: CreditCard,
-    href: '/dashboard/credits',
-    badge: '🎁 Essai gratuit',
-  },
-  {
-    title: 'Aide',
-    icon: HelpCircle,
-    href: '/dashboard/aide',
-  },
-  {
-    title: 'Paramètres',
-    icon: Settings,
-    href: '/dashboard/parametres',
-  },
-];
-
-interface SidebarProps {
-  isOpen?: boolean;
-  onClose?: () => void;
-}
-
-export default function Sidebar({ isOpen = true, onClose }: SidebarProps) {
+/** Le menu : toujours là sur ordinateur, tiroir sur téléphone. */
+export default function Sidebar({ ouverte, onFermer }: { ouverte: boolean; onFermer: () => void }) {
   const pathname = usePathname();
-  const { profile, signOut } = useAuth();
+  const { profile, user, signOut } = useAuth();
+  const { pret, abonne } = useAcces();
+  const compte: Entree[] = [
+    { nom: !pret ? 'Offres' : abonne ? 'Mon abonnement' : 'Essai gratuit', href: '/dashboard/credits', icone: CreditCard },
+    { nom: 'Aide', href: '/dashboard/aide', icone: HelpCircle },
+    { nom: 'Paramètres', href: '/dashboard/parametres', icone: Settings },
+  ];
+  const nom = [profile?.prenom, profile?.nom].filter(Boolean).join(' ');
 
-  const isActive = (href: string) => {
-    if (href === '/dashboard') {
-      return pathname === '/dashboard';
-    }
-    return pathname.startsWith(href);
-  };
+  // Tiroir ouvert : la page derrière ne défile plus, Échap le ferme.
+  useEffect(() => {
+    if (!ouverte) return;
+    const defilement = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const touche = (e: KeyboardEvent) => e.key === 'Escape' && onFermer();
+    const ecran = () => window.innerWidth >= 1024 && onFermer();
+    document.addEventListener('keydown', touche);
+    window.addEventListener('resize', ecran);
+    return () => {
+      document.body.style.overflow = defilement;
+      document.removeEventListener('keydown', touche);
+      window.removeEventListener('resize', ecran);
+    };
+  }, [ouverte, onFermer]);
 
-  // Fermer la sidebar quand on clique sur un lien (mobile)
-  const handleLinkClick = () => {
-    if (onClose) {
-      onClose();
-    }
-  };
+  const liste = (entrees: Entree[]) => (
+    <ul className="space-y-1">
+      {entrees.map(({ nom: titre, href, icone: Icone }) => {
+        const actif = href === '/dashboard' ? pathname === href : pathname.startsWith(href);
+        return (
+          <li key={href}>
+            <Link
+              prefetch={false}
+              href={href}
+              onClick={onFermer}
+              aria-current={actif ? 'page' : undefined}
+              className={cn(
+                'flex min-h-11 items-center gap-3 rounded-lg px-3 font-medium transition-colors',
+                actif ? 'nav-active' : 'text-gray-700 hover:bg-gray-100',
+              )}
+            >
+              <Icone className="h-5 w-5 flex-none" aria-hidden="true" />
+              {titre}
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
+  );
 
   return (
     <>
-      {/* Overlay pour mobile - ferme la sidebar quand on clique dessus */}
-      {isOpen && onClose && (
-        <div 
-          className="fixed inset-0 bg-black bg-opacity-50 z-40 lg:hidden"
-          onClick={onClose}
-          style={{ WebkitTapHighlightColor: 'transparent' }}
-        />
-      )}
-      
-      {/* Sidebar - Liquid Glass */}
+      {ouverte && <div className="fixed inset-0 z-[10000] bg-gray-900/60 lg:hidden" onClick={onFermer} aria-hidden="true" />}
       <aside
-        className={`
-          fixed left-0 top-0 h-[100dvh] w-64 flex flex-col z-50
-          transition-transform duration-300 ease-in-out
-          ${isOpen ? 'translate-x-0' : '-translate-x-full'}
-          lg:!translate-x-0 lg:h-screen
-          glass-bg
-        `}
-        style={{
-          borderRight: '1px solid rgba(255, 255, 255, 0.5)',
-          boxShadow: '0 8px 32px rgba(0, 0, 0, 0.06), inset -1px 0 0 rgba(255, 255, 255, 0.6)',
-        }}
+        className={cn(
+          'fixed inset-y-0 left-0 z-[10001] flex h-[100dvh] w-72 flex-col border-r border-gray-200 bg-white transition-[transform,visibility] duration-200',
+          'lg:visible lg:sticky lg:top-0 lg:z-20 lg:h-screen lg:w-64 lg:flex-none lg:translate-x-0',
+          ouverte ? 'visible translate-x-0' : 'invisible -translate-x-full',
+        )}
       >
-        {/* Header mobile avec bouton fermer */}
-        <div className="lg:hidden flex items-center justify-between p-4">
-          <span className="font-semibold text-gray-900">Menu</span>
-          <button
-            onClick={onClose}
-            className="glass-pill !p-2 text-gray-700"
-            aria-label="Fermer le menu"
-          >
-            <X className="w-5 h-5" />
+        <div className="flex items-center justify-between pl-3 pr-1 pt-2">
+          <Link prefetch={false} href="/" onClick={onFermer} aria-label="Page d'accueil du site">
+            <Image src="/logo.png" alt="Test Civique France" width={585} height={287} className="h-[4.5rem] w-auto" />
+          </Link>
+          <button type="button" onClick={onFermer} aria-label="Fermer le menu" className="p-3 text-gray-700 lg:hidden">
+            <X className="h-6 w-6" />
           </button>
         </div>
 
-        {/* Logo - visible uniquement sur desktop */}
-        <div className="hidden lg:flex -mt-6 justify-center">
-          <Link prefetch={false} href="/" onClick={handleLinkClick}>
-            <Image
-              src="/logo.png"
-              alt="Test Civique France"
-              width={132}
-              height={132}
-              className="w-32 h-32 object-contain"
-            />
-          </Link>
-        </div>
-
-        {/* Menu principal */}
-        <nav className="flex-1 pt-4 pb-3 overflow-y-auto min-h-0" style={{ WebkitOverflowScrolling: 'touch' }}>
-          <ul className="space-y-2 px-3">
-            {menuItems.map((item) => {
-              const Icon = item.icon;
-              const active = isActive(item.href);
-
-              return (
-                <li key={item.href}>
-                  <Link prefetch={false}
-                    href={item.href}
-                    onClick={handleLinkClick}
-                    className={`flex items-center justify-between px-4 py-3 rounded-2xl transition-all duration-200 active:scale-95 ${
-                      active
-                        ? 'glass-nav-active text-primary-700'
-                        : 'text-gray-700 hover:bg-white/40'
-                    }`}
-                    style={{ WebkitTapHighlightColor: 'transparent' }}
-                  >
-                    <div className="flex items-center gap-3">
-                      <Icon className="w-5 h-5 flex-shrink-0" />
-                      <span className="font-medium">{item.title}</span>
-                    </div>
-                    {active && <ChevronRight className="w-4 h-4" />}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-
-          {/* Séparateur */}
-          <div className="my-6 mx-6 border-t border-white/40" />
-
-          {/* Menu secondaire */}
-          <div className="px-4 mb-2">
-            <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">Compte</span>
-          </div>
-          <ul className="space-y-2 px-3">
-            {bottomMenuItems.map((item) => {
-              const Icon = item.icon;
-              const active = isActive(item.href);
-
-              return (
-                <li key={item.href}>
-                  <Link prefetch={false}
-                    href={item.href}
-                    onClick={handleLinkClick}
-                    className={`flex items-center justify-between px-4 py-3 rounded-2xl transition-all duration-200 active:scale-95 ${
-                      active
-                        ? 'glass-nav-active text-primary-700'
-                        : 'text-gray-700 hover:bg-white/40'
-                    }`}
-                    style={{ WebkitTapHighlightColor: 'transparent' }}
-                  >
-                    <div className="flex items-center gap-2 min-w-0">
-                      <Icon className="w-5 h-5 flex-shrink-0" />
-                      <span className="font-medium truncate">{item.title}</span>
-                      {item.badge && (
-                        <span className="text-[10px] bg-emerald-100/80 text-emerald-700 px-1.5 py-0.5 rounded-full font-medium whitespace-nowrap border border-emerald-200/60">
-                          {item.badge}
-                        </span>
-                      )}
-                    </div>
-                    {active && <ChevronRight className="w-4 h-4" />}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
+        <nav aria-label="Menu" className="min-h-0 flex-1 overflow-y-auto px-3 py-3">
+          {liste(REVISER)}
+          <div className="my-4 border-t border-gray-200" />
+          {liste(compte)}
         </nav>
 
-        {/* Profil utilisateur - toujours visible en bas */}
-        <div className="p-4 flex-shrink-0">
-          <div className="glass-card p-3">
-            <button
-              onClick={() => {
-                signOut();
-                if (onClose) onClose();
-              }}
-              className="glass-cta-red w-full mb-3"
-              style={{ WebkitTapHighlightColor: 'transparent' }}
-            >
-              <LogOut className="w-5 h-5" />
-              <span>Déconnexion</span>
-            </button>
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-primary-100/80 flex items-center justify-center text-primary-700 font-semibold flex-shrink-0 border border-white/60">
-                {profile?.prenom?.[0]?.toUpperCase() || profile?.email?.[0]?.toUpperCase() || 'U'}
-              </div>
-              <div className="flex-1 min-w-0">
-                <p className="font-medium text-gray-900 truncate">
-                  {profile?.prenom ? `${profile.prenom} ${profile.nom || ''}`.trim() : 'Utilisateur'}
-                </p>
-                <p className="text-sm text-gray-600 truncate">
-                  {profile?.email}
-                </p>
-              </div>
-            </div>
-          </div>
+        <div className="border-t border-gray-200 px-6 py-3">
+          {nom && <p className="truncate text-sm font-medium text-gray-900">{nom}</p>}
+          <p className="truncate text-sm text-gray-600">{user?.email}</p>
+          <button type="button" onClick={signOut} className="-ml-1 mt-1 px-1 py-2 text-sm font-medium text-gray-600 underline-offset-4 hover:text-gray-900 hover:underline">
+            Se déconnecter
+          </button>
         </div>
       </aside>
     </>

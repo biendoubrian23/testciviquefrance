@@ -111,41 +111,41 @@ export default async function PageRubrique({ params }: Params) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c").replace(/>/g, "\\u003e") }}
       />
       <Header />
-      <main className="min-h-screen bg-gray-50/60 pb-24">
-        <section className="bg-gradient-to-br from-primary-800 to-primary-600 px-5 pb-12 pt-28 text-white sm:px-8">
-          <div className="mx-auto max-w-5xl">
-            <nav aria-label="Fil d'Ariane" className="text-[13px] text-white/80">
-              <Link prefetch={false} href="/" className="hover:text-white">
+      <main className="min-h-screen bg-white pb-24">
+        <section>
+          <div className="mx-auto max-w-5xl px-5 pt-6 sm:px-8 sm:pt-10">
+            <nav aria-label="Fil d'Ariane" className="text-[13px] text-gray-500">
+              <Link prefetch={false} href="/" className="hover:text-gray-900">
                 Accueil
               </Link>
-              <span aria-hidden className="mx-2 text-white/50">›</span>
-              <Link prefetch={false} href="/articles" className="hover:text-white">
+              <span aria-hidden className="mx-2 text-gray-300">›</span>
+              <Link prefetch={false} href="/articles" className="hover:text-gray-900">
                 Articles
               </Link>
-              <span aria-hidden className="mx-2 text-white/50">›</span>
-              <span className="text-white/90">{NOM_RUBRIQUE[r]}</span>
+              <span aria-hidden className="mx-2 text-gray-300">›</span>
+              <span className="text-gray-700">{NOM_RUBRIQUE[r]}</span>
             </nav>
-            <h1 className="mt-3 text-[30px] font-bold leading-tight tracking-tight sm:text-[42px]">{NOM_RUBRIQUE[r]}</h1>
-            <p className="mt-4 max-w-3xl text-[16.5px] leading-relaxed text-blue-50">{insecables(page.intro)}</p>
-            <p className="mt-4 text-[13px] text-white/75">
+            <h1 className="mt-3 text-[28px] font-bold leading-tight tracking-tight text-gray-900 sm:text-[38px]">{NOM_RUBRIQUE[r]}</h1>
+            <p className="mt-3 max-w-3xl text-[16px] leading-relaxed text-gray-700">{insecables(page.intro)}</p>
+            <p className="mt-3 text-[13px] text-gray-500">
               {articles.length} article{articles.length > 1 ? "s" : ""}
               {modifie ? `, dernière mise à jour le ${dateLongue(modifie)}` : ""}
             </p>
           </div>
         </section>
 
-        <div className="mx-auto mt-10 max-w-5xl px-5 sm:px-8">
+        <div className="mx-auto mt-6 max-w-5xl px-5 sm:px-8">
           <nav aria-label="Les autres rubriques" className="flex flex-wrap gap-2">
             {RUBRIQUES.filter((x) => x !== r).map((x) => (
               <Link prefetch={false}
                 key={x}
                 href={cheminRubrique(x)}
-                className="rounded-full bg-white px-3.5 py-1.5 text-[13px] font-medium text-gray-700 ring-1 ring-gray-200 transition hover:text-primary-700 hover:ring-primary-300"
+                className="rounded-md border border-gray-200 px-3 py-1.5 text-[13px] font-medium text-gray-700 transition hover:border-gray-400 hover:text-gray-900"
               >
                 {NOM_RUBRIQUE[x]}
               </Link>
             ))}
-            <Link prefetch={false} href="/articles" className="rounded-full px-3.5 py-1.5 text-[13px] font-semibold text-primary-700 hover:underline">
+            <Link prefetch={false} href="/articles" className="rounded-md px-3 py-1.5 text-[13px] font-semibold text-primary-700 hover:underline">
               Tous les articles →
             </Link>
           </nav>
@@ -156,13 +156,16 @@ export default async function PageRubrique({ params }: Params) {
               <li key={a.slug}>
                 <Link prefetch={false}
                   href={`/articles/${a.slug}`}
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-gray-200 transition hover:ring-primary-300"
+                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-gray-200 bg-white transition hover:border-gray-400"
                 >
-                  {/* Un fond, comme sur la page d'article : une photo disparue laisse un aplat. */}
-                  <span
-                    aria-hidden
-                    className="block aspect-[16/9] w-full bg-gradient-to-br from-primary-100 to-primary-50 bg-cover bg-center"
-                    style={{ backgroundImage: `url("${petiteImage(a.couverture.src)}")` }}
+                  {/* Chargée seulement à l'approche : une rubrique compte jusqu'à cent images. */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={petiteImage(a.couverture.src)}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    className="block aspect-[16/9] w-full bg-gray-100 object-cover"
                   />
                   <span className="flex flex-1 flex-col p-4">
                     <span className="text-balance text-[15.5px] font-semibold leading-snug text-gray-900 group-hover:text-primary-700">

@@ -106,7 +106,7 @@ export async function POST(request: NextRequest) {
     });
 
     if (response.ok) {
-      console.log(`✅ Message de contact envoyé de ${email} à ${CONTACT_EMAIL}`);
+      console.log('Message de contact envoyé');
       return NextResponse.json({ success: true, message: 'Message envoyé avec succès' });
     }
 

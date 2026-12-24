@@ -191,8 +191,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "L'examen civique compte 40 questions sur cinq thématiques. Pour savoir où vous en êtes avant de déposer un dossier de naturalisation, testez-vous sur des questions types : l'inscription est gratuite.",
-      bouton: "Me tester gratuitement",
+      texte: "L'examen civique compte 40 questions sur cinq thématiques. Pour savoir où vous en êtes avant de déposer un dossier de naturalisation, testez-vous sur 10 questions, sans inscription.",
     },
     {
       type: "encadre",

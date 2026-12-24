@@ -1,10 +1,12 @@
-﻿import type { Metadata, Viewport } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Montserrat } from 'next/font/google';
 import './globals.css';
 import { AuthProvider } from '@/contexts/AuthContext';
 import Script from 'next/script';
 import AnnouncementBanner from '@/components/layout/AnnouncementBanner';
+import { SCRIPT_ANNONCE } from '@/components/layout/annonce';
 import { PostHogProvider } from '@/components/analytics/PostHogProvider';
+import PublicitesArticles from '@/components/analytics/PublicitesArticles';
 import CookieBanner from '@/components/consent/CookieBanner';
 
 const montserrat = Montserrat({
@@ -30,7 +32,7 @@ export const metadata: Metadata = {
     default: 'Test Civique 2026 - Entraînement Gratuit Examen Civique | Test Civique France',
     template: '%s | Test Civique France 2026',
   },
-  description: 'Test civique 2026 : entraînement gratuit à l\'examen civique pour naturalisation française, carte de séjour et titre de séjour 10 ans. 800+ questions QCM officielles, examens blancs. Conforme décret 2025-647.',
+  description: 'Test civique 2026 : un test gratuit de 10 questions, puis 600 questions corrigées et 5 examens blancs pour préparer l\'examen civique. Naturalisation, carte de séjour pluriannuelle, carte de résident.',
   keywords: [
     'test civique',
     'test civique 2026',
@@ -79,13 +81,13 @@ export const metadata: Metadata = {
     locale: 'fr_FR',
     url: 'https://www.testciviquefrance.fr',
     title: 'Test Civique France 2026 - Préparation Examen Naturalisation & Titre de Séjour',
-    description: 'Préparez le test civique 2026 pour la naturalisation, carte de séjour pluriannuelle, titre de séjour étudiant. 800+ questions QCM conformes nouvelle loi immigration. Gratuit.',
+    description: 'Préparez l\'examen civique 2026 pour la naturalisation, la carte de séjour pluriannuelle ou la carte de résident. Un test gratuit de 10 questions, sans inscription.',
     siteName: 'Test Civique France',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Test Civique France 2026 - Naturalisation & Titre de Séjour',
-    description: 'Préparation test civique obligatoire. 800+ questions officielles, examens blancs. Conforme décret 2025-647 et nouvelle loi immigration.',
+    description: 'Préparez l\'examen civique : un test gratuit de 10 questions, puis 600 questions corrigées et 5 examens blancs, sur le programme officiel.',
     creator: '@testciviquefr',
     site: '@testciviquefr',
   },
@@ -124,11 +126,11 @@ export const metadata: Metadata = {
     'doc-type': 'Web Page',
     'doc-class': 'Published',
     'resource-type': 'document',
-    // Meta tags additionnels pour SEO immigration et étudiants
-    'subject': 'Test civique France, naturalisation française, titre de séjour, carte de séjour, immigration France, loi immigration 2024, étudiant étranger France',
+    // Meta tags additionnels pour SEO immigration
+    'subject': 'Test civique France, naturalisation française, titre de séjour, carte de séjour, immigration France, loi immigration 2024',
     'abstract': 'Plateforme de préparation au test civique obligatoire pour la naturalisation française, la carte de séjour pluriannuelle et le titre de séjour. Conforme à la nouvelle loi immigration 2024-2026.',
-    'topic': 'Immigration France, Naturalisation, Titre de séjour, Test civique, Examen civique, Carte de séjour pluriannuelle, Étudiant étranger',
-    'summary': 'Test Civique France est la plateforme n°1 de préparation au test civique obligatoire. Préparation complète pour naturalisation, carte de séjour pluriannuelle (4 ans, 10 ans), titre de séjour étudiant, regroupement familial.',
+    'topic': 'Immigration France, Naturalisation, Titre de séjour, Test civique, Examen civique, Carte de séjour pluriannuelle',
+    'summary': 'Test Civique France aide à préparer l\'examen civique obligatoire pour la naturalisation, une première carte de séjour pluriannuelle ou une première carte de résident.',
   },
 };
 
@@ -141,7 +143,7 @@ const jsonLd = {
       '@id': 'https://www.testciviquefrance.fr/#website',
       url: 'https://www.testciviquefrance.fr',
       name: 'Test Civique France',
-      description: 'Préparation au test civique obligatoire 2026 pour la naturalisation française, carte de séjour pluriannuelle et titre de séjour étudiant. Conforme nouvelle loi immigration.',
+      description: 'Préparation à l\'examen civique obligatoire en 2026 pour la naturalisation française, la carte de séjour pluriannuelle et la carte de résident.',
       publisher: {
         '@id': 'https://www.testciviquefrance.fr/#organization',
       },
@@ -191,7 +193,7 @@ const jsonLd = {
       '@type': 'EducationalOrganization',
       '@id': 'https://www.testciviquefrance.fr/#educationalorg',
       name: 'Test Civique France',
-      description: 'Plateforme de préparation au test civique pour la naturalisation française, la carte de séjour pluriannuelle et le titre de séjour étudiant',
+      description: 'Site privé de préparation à l\'examen civique pour la naturalisation française, la carte de séjour pluriannuelle et la carte de résident',
       url: 'https://www.testciviquefrance.fr',
       educationalCredentialAwarded: 'Préparation au test civique de naturalisation et titre de séjour',
       teaches: [
@@ -202,16 +204,13 @@ const jsonLd = {
         'Géographie de France',
         'Culture française',
         'Vie en société en France',
-        'Procédures immigration France',
-        'Titre de séjour étudiant',
-        'Nouvelle loi immigration 2024',
       ],
     },
     {
       '@type': 'Course',
       '@id': 'https://www.testciviquefrance.fr/#course',
       name: 'Préparation au Test Civique Français 2026',
-      description: 'Formation complète pour réussir le test civique obligatoire à 80% (32/40 bonnes réponses) pour la naturalisation française, la carte de séjour pluriannuelle, la carte de résident ou le titre de séjour étudiant. Conforme à la nouvelle loi immigration 2024.',
+      description: 'Préparation à l\'examen civique, réussi à partir de 32 bonnes réponses sur 40 (80 %) : 600 questions corrigées et 5 examens blancs, pour la naturalisation française, la carte de séjour pluriannuelle ou la carte de résident.',
       provider: {
         '@id': 'https://www.testciviquefrance.fr/#organization',
       },
@@ -253,8 +252,9 @@ const jsonLd = {
     {
       '@type': 'SiteNavigationElement',
       '@id': 'https://www.testciviquefrance.fr/#navigation',
-      name: ['Connexion', 'Inscription', 'Tarifs', 'Articles', 'FAQ'],
+      name: ['Test gratuit', 'Connexion', 'Inscription', 'Tarifs', 'Articles', 'FAQ'],
       url: [
+        'https://www.testciviquefrance.fr/test-gratuit',
         'https://www.testciviquefrance.fr/login',
         'https://www.testciviquefrance.fr/signup',
         'https://www.testciviquefrance.fr/tarifs',
@@ -271,8 +271,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className={montserrat.variable}>
+    // `SCRIPT_ANNONCE` pose un attribut sur <html> avant React : pas d'alerte pour cette différence voulue.
+    <html lang="fr" className={montserrat.variable} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_ANNONCE }} />
         {/* DNS prefetch — différés car les scripts se chargent après 5s */}
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
@@ -344,13 +346,7 @@ export default function RootLayout({
           <AuthProvider>{children}</AuthProvider>
         </PostHogProvider>
 
-        {/* AdSense auto-ads — charge après interactivité, respecte Consent Mode v2 */}
-        <Script
-          id="adsense-auto-ads"
-          strategy="afterInteractive"
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3632266086082682"
-          crossOrigin="anonymous"
-        />
+        <PublicitesArticles />
 
         {/* Scripts tiers différés de 5s pour ne pas bloquer LCP/TBT */}
         <Script id="deferred-analytics" strategy="lazyOnload">

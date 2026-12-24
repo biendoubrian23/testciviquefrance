@@ -188,8 +188,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Préparez dès maintenant l'examen civique de votre future carte pluriannuelle : testez-vous sur 40 questions types.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Préparez dès maintenant l'examen civique de votre future carte pluriannuelle : testez-vous sur 10 questions.",
     },
     {
       type: "encadre",

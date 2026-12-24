@@ -171,8 +171,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Avant de payer un nouveau passage, faites un examen blanc de 40 questions types et relisez la correction de chaque question : sa thématique vous montre où retravailler. L'inscription est gratuite.",
-      bouton: "Voir où je perds des points",
+      texte: "Avant de payer un nouveau passage, testez-vous sur 10 questions, sans inscription : le résultat vous montre quelle thématique retravailler.",
     },
     {
       type: "p",

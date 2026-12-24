@@ -143,7 +143,6 @@ const article: Article = {
     {
       type: "cta",
       texte: "Testez-vous sur des questions types avant de vous inscrire à l'examen.",
-      bouton: "Commencer gratuitement",
     },
     {
       type: "h2",

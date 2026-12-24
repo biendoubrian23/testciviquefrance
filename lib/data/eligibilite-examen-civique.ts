@@ -157,10 +157,10 @@ export const DISPENSES: { id: 'age65' | 'protection' | 'santeEmpeche'; label: st
 // ---------------------------------------------------------------------------
 
 const REF_SEJOUR =
-  'Service-Public, fiche F39530 — décret n° 2025-648 du 15 juillet 2025';
-const REF_CIR = 'CESEDA, art. L. 413-5 — dispenses de contrat d\'intégration républicaine';
+  'Service-Public, fiche F39530, et décret n° 2025-648 du 15 juillet 2025';
+const REF_CIR = 'CESEDA, art. L. 413-5, dispenses de contrat d\'intégration républicaine';
 const REF_ALGERIE = 'Accord franco-algérien du 27 décembre 1968';
-const REF_NATIONALITE = 'Code civil — décret n° 2025-648 du 15 juillet 2025';
+const REF_NATIONALITE = 'Code civil et décret n° 2025-648 du 15 juillet 2025';
 
 export function evaluer(reponses: Reponses): Resultat | null {
   const { nationalite, demarche, mentionCsp, protection, age65, santeEmpeche } = reponses;
@@ -236,7 +236,7 @@ export function evaluer(reponses: Reponses): Resultat | null {
       verdict: 'concerne',
       titre: "Oui, vous devez passer l'examen civique",
       resume:
-        "Toute demande de naturalisation — par décret comme par mariage — suppose la réussite de l'examen civique depuis le 1er janvier 2026.",
+        "Toute demande de naturalisation, par décret comme par mariage, suppose la réussite de l'examen civique depuis le 1er janvier 2026.",
       motifs,
       avertissement:
         "Anticipez : entre l'inscription et le créneau disponible, comptez souvent 4 à 8 semaines. Un dossier déposé sans attestation est déclaré incomplet.",
@@ -286,7 +286,7 @@ export function evaluer(reponses: Reponses): Resultat | null {
         "L'accord franco-algérien du 27 décembre 1968 crée un régime autonome, séparé du CESEDA. Il ne prévoit pas d'examen civique pour le certificat de résidence.",
       motifs: [
         'Votre séjour est régi par l\'accord de 1968, et non par le droit commun des étrangers.',
-        "Le CESEDA ne s'applique aux ressortissants algériens que si l'accord le prévoit expressément — ce qui n'est pas le cas de l'examen civique.",
+        "Le CESEDA ne s'applique aux ressortissants algériens que si l'accord le prévoit expressément, ce qui n'est pas le cas de l'examen civique.",
         'Vous recevez un certificat de résidence algérien, et non une carte de séjour de droit commun.',
       ],
       avertissement:
@@ -327,7 +327,7 @@ export function evaluer(reponses: Reponses): Resultat | null {
         'Vos conditions d\'intégration sont appréciées séparément.',
       ],
       avertissement:
-        "Cette dispense ne vaut PAS pour la naturalisation. Si vous visez la nationalité française, l'examen civique redevient obligatoire — c'est l'erreur la plus fréquente dans les dossiers.",
+        "Cette dispense ne vaut PAS pour la naturalisation. Si vous visez la nationalité française, l'examen civique redevient obligatoire : c'est l'erreur la plus fréquente dans les dossiers.",
       reference: REF_SEJOUR,
     };
   }
@@ -384,7 +384,7 @@ export function evaluer(reponses: Reponses): Resultat | null {
       'Il vous faut 32 bonnes réponses sur 40 (80 %) pour obtenir l\'attestation.',
     ],
     avertissement:
-      "Bonne nouvelle : l'attestation n'a pas de durée de validité. Obtenue une fois, elle vaut pour vos démarches futures — une attestation « carte de résident » vaut aussi pour la carte pluriannuelle.",
+      "Bonne nouvelle : l'attestation n'a pas de durée de validité. Obtenue une fois, elle vaut pour vos démarches futures : une attestation « carte de résident » vaut aussi pour la carte pluriannuelle.",
     reference: REF_SEJOUR,
   };
 }

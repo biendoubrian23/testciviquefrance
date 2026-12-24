@@ -210,8 +210,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Ces semaines d'attente peuvent servir : testez-vous sur 40 questions types et voyez quelle thématique travailler.",
-      bouton: "Faire un test gratuit",
+      texte: "Ces semaines d'attente peuvent servir : testez-vous sur 10 questions et voyez quelle thématique travailler.",
     },
   ],
   faq: [

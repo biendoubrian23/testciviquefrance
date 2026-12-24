@@ -77,6 +77,11 @@ export async function POST(req: NextRequest) {
     // Règles d'abonnement (lib/stripe/abonnements.ts) : pas deux fois la même
     // formule, pas de Standard pendant un Premium. Lues chez Stripe, sur tous
     // les clients du compte, et non dans le profil, qui peut être en retard.
+    // Le prix est relu en même temps : le bouton attend une réponse de Stripe, pas deux.
+    const prixLu = stripe.prices.retrieve(plan.priceId).then(
+      () => null,
+      (e: Error) => e,
+    );
     const niveau = niveauDuPrix(plan.priceId);
     if (niveau) {
       const { data: profile } = await supabase
@@ -95,9 +100,8 @@ export async function POST(req: NextRequest) {
     }
 
     // Test de connexion Stripe : vérifier que le price_id existe
-    try {
-      await stripe.prices.retrieve(plan.priceId);
-    } catch (stripeError: any) {
+    const stripeError = await prixLu;
+    if (stripeError) {
       console.error('❌ Erreur connexion Stripe:', stripeError.message);
 
       return NextResponse.json(

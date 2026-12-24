@@ -71,6 +71,9 @@ export default function ArticleViews({
     };
   }, [fallbackViews, incrementOnMount, slug]);
 
+  // Un petit nombre n'apprend rien et décourage : le compteur se montre à partir de 100 lectures.
+  if (views < 100) return null;
+
   const suffix = label === 'long' ? ' vues' : label === 'short' ? ' vues' : '';
 
   return (

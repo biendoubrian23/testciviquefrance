@@ -16,7 +16,7 @@
  * | pages | chaque article repond 200, dont les 154 adresses d'avant la migration (`scripts/seo/anciennes-adresses.json`) |
  * | referencement | titre, description, canonique absolue, un seul h1, pas de tiret cadratin visible |
  * | donnees structurees | JSON-LD valide ; `NewsArticle` et `BreadcrumbList` ; `FAQPage` avec autant de questions que l'article |
- * | appels | les cinq emplacements, chacun vers `/signup?c=<slug>&m=blog&e=<emplacement>` |
+ * | appels | les cinq emplacements : `fin` vers `/signup`, les autres vers `/test-gratuit`, avec `?c=<slug>&m=blog&e=<emplacement>` |
  * | rubriques | chaque page `/articles/rubrique/<rubrique>` en 200, `CollectionPage` et `BreadcrumbList`, tous ses articles lies ; chaque article lie sa rubrique et porte « Dans la meme rubrique » |
  * | redirections | les adresses fusionnees (`anciennes-adresses.json > redirigees`) repondent 301 vers leur cible |
  * | plan du site, flux | chaque article dans `/sitemap.xml` (avec sa date), les rubriques aussi, et dans `/feed.xml` ; `/sitemap-news.xml` porte les articles de moins de 48 heures, et eux seuls |
@@ -194,7 +194,7 @@ for (const a of ARTICLES) {
   for (const e of attendus) {
     verifier(
       `${chemin} porte l'appel « ${e} »`,
-      liensAppel.some(([emp, balise]) => emp === e && balise.includes(`href="/signup?c=${a.slug}&amp;m=blog&amp;e=${e}"`)),
+      liensAppel.some(([emp, balise]) => emp === e && balise.includes(`href="/${e === 'fin' ? 'signup' : 'test-gratuit'}?c=${a.slug}&amp;m=blog&amp;e=${e}"`)),
     );
   }
   for (const id of ancres(a.blocs).filter(Boolean)) verifier(`${chemin} porte l'ancre #${id}`, html.includes(`id="${id}"`));
@@ -260,7 +260,7 @@ console.log('\nla mesure');
   verifier('les appels envoient cta_clic avec source et destination', /"cta_clic"/.test(appel) && /source: `\$\{slug\}-\$\{emplacement\}`/.test(appel));
   verifier('la lecture envoie section_atteinte', /"section_atteinte"/.test(lecture));
   verifier("lib/mesure ne parle a PostHog que s'il est charge", /__loaded/.test(mesure));
-  verifier("l'inscription porte la campagne de l'article", /signup_completed', \{ method: 'email', \.\.\.campagneDeLAdresse\(\)/.test(inscription));
+  verifier("l'inscription porte la campagne de l'article", /signup_completed', \{ method: 'email',[^}]*\.\.\.campagneDeLAdresse\(\)/.test(inscription));
 }
 
 console.log(`\n${verifs - echecs}/${verifs} verifications passees` + (echecs ? `, ${echecs} en echec\n` : '\n'));

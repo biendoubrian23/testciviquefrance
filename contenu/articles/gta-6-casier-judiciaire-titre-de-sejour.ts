@@ -180,8 +180,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Les droits et devoirs sont une des cinq thématiques de l'examen civique. Testez-vous sur 40 questions types : l'inscription à Test Civique France est gratuite.",
-      bouton: "Tester mes connaissances",
+      texte: "Les droits et devoirs sont une des cinq thématiques de l'examen civique. Testez-vous sur 10 questions, sans inscription.",
     },
     {
       type: "encadre",

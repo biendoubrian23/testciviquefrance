@@ -437,7 +437,7 @@ export type Bloc =
    * moitié des titres, avec une phrase générique. En écrire un sert à choisir
    * l'endroit **et** la phrase, liée à ce que l'article vient de dire
    * (« Testez-vous sur les 40 questions types avant le jour J »). Un seul par
-   * article. Le bouton mène toujours à l'inscription gratuite.
+   * article. Le bouton mène au test gratuit de 10 questions, sans inscription.
    */
   | { type: "cta"; texte?: string; bouton?: string }
   /** Une démarche dans l'ordre : 2 à 6 étapes. `quand` dit le moment ou le délai (« sous 2 mois »). */

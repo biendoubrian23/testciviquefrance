@@ -198,8 +198,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "L'examen civique de la naturalisation se prépare à l'avance. Testez-vous sur 40 questions types : l'inscription à Test Civique France est gratuite.",
-      bouton: "Tester mon niveau",
+      texte: "L'examen civique de la naturalisation se prépare à l'avance. Testez-vous sur 10 questions, sans inscription.",
     },
     {
       type: "p",

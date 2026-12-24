@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import EligibiliteSimulateur from '@/components/eligibilite/EligibiliteSimulateur';
-import { ShieldCheck, Clock, FileCheck, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: "Suis-je concerné par l'examen civique ? Simulateur gratuit 2026 | Test Civique France",
@@ -30,24 +29,6 @@ export const metadata: Metadata = {
     type: 'website',
   },
 };
-
-const reperes = [
-  {
-    icon: Clock,
-    titre: 'Moins d\'une minute',
-    texte: 'Un formulaire court : 3 à 4 champs à renseigner.',
-  },
-  {
-    icon: ShieldCheck,
-    titre: 'Critères officiels',
-    texte: 'Décret du 15 juillet 2025, CESEDA et fiche Service-Public F39530.',
-  },
-  {
-    icon: FileCheck,
-    titre: 'Réponse motivée',
-    texte: 'Chaque résultat cite les règles qui le fondent.',
-  },
-];
 
 export default function EligibilitePage() {
   const breadcrumb = {
@@ -147,66 +128,35 @@ export default function EligibilitePage() {
       ))}
       <Header />
 
-      <main className="min-h-screen bg-gray-50">
+      <main className="min-h-screen bg-white">
         {/* En-tête */}
-        <section className="bg-white border-b border-gray-200">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 text-center">
-            <span className="inline-block px-3 py-1 bg-primary-50 text-primary-700 text-sm font-semibold mb-6">
-              Simulateur gratuit — mis à jour pour 2026
-            </span>
-            <h1 className="text-3xl sm:text-5xl font-bold text-gray-900 mb-5 leading-tight animate-fade-in-up">
-              Suis-je concerné par l&apos;examen civique&nbsp;?
-            </h1>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed animate-fade-in-up delay-100">
-              Depuis le 1<sup>er</sup> janvier 2026, l&apos;examen civique conditionne la
-              carte de séjour pluriannuelle, la carte de résident et la naturalisation.
-              Mais tout le monde n&apos;est pas concerné. Remplissez le formulaire
-              ci-dessous pour obtenir une réponse motivée.
-            </p>
-          </div>
+        <section className="mx-auto max-w-3xl px-4 pt-6 sm:px-6 lg:pt-12">
+          <h1 className="text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
+            Suis-je concerné par l&apos;examen civique&nbsp;?
+          </h1>
+          <p className="mt-3 text-gray-600 sm:text-lg">
+            Répondez à 3 ou 4 questions. La réponse s&apos;appuie sur les textes en vigueur en 2026.
+          </p>
         </section>
 
         {/* Simulateur */}
-        <section className="py-10 sm:py-14">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-6 sm:py-8">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6">
             <EligibiliteSimulateur />
           </div>
         </section>
 
-        {/* Repères */}
-        <section className="pb-10 sm:pb-14">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid sm:grid-cols-3 gap-4">
-              {reperes.map((repere) => {
-                const Icone = repere.icon;
-                return (
-                  <div
-                    key={repere.titre}
-                    className="bg-white border border-gray-200 p-6"
-                  >
-                    <Icone className="w-6 h-6 text-primary-600 mb-3" />
-                    <p className="font-semibold text-gray-900 mb-1">{repere.titre}</p>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      {repere.texte}
-                    </p>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
         {/* Contexte + liens internes */}
-        <section className="pb-16 sm:pb-24">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-white border border-gray-200 p-6 sm:p-10">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
+        <section className="pb-16 pt-4 sm:pb-24">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+            <div>
+              <h2 className="mb-4 text-2xl font-bold text-gray-900">
                 Ce que le simulateur prend en compte
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
                 L&apos;obligation d&apos;examen civique dépend de quatre facteurs, et
                 l&apos;ordre dans lequel on les examine change la réponse. Votre{' '}
-                <strong>nationalité</strong> d&apos;abord — les ressortissants européens
+                <strong>nationalité</strong> d&apos;abord : les ressortissants européens
                 sont hors champ, les Algériens relèvent de l&apos;accord de 1968. Votre{' '}
                 <strong>démarche</strong> ensuite : le séjour et la nationalité obéissent
                 à des règles opposées. La <strong>mention de votre titre</strong> pour
@@ -225,10 +175,10 @@ export default function EligibilitePage() {
                 l&apos;accord franco-algérien ne font échapper.
               </p>
 
-              <h3 className="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-4">
-                Pour aller plus loin
+              <h3 className="mb-2 text-lg font-bold text-gray-900">
+                À lire ensuite
               </h3>
-              <div className="grid sm:grid-cols-2 gap-3">
+              <div className="divide-y divide-gray-200 border-y border-gray-200">
                 {[
                   {
                     href: '/articles/dispense-examen-civique-2026-qui-est-exempte-age-refugie-accords',
@@ -250,12 +200,9 @@ export default function EligibilitePage() {
                   <Link prefetch={false}
                     key={lien.href}
                     href={lien.href}
-                    className="group flex items-center justify-between gap-3 p-4 border border-gray-200 hover:border-primary-500 hover:bg-primary-50 transition-all"
+                    className="block py-3 font-medium text-gray-900 underline-offset-4 hover:underline"
                   >
-                    <span className="text-sm font-medium text-gray-900">
-                      {lien.titre}
-                    </span>
-                    <ArrowRight className="w-4 h-4 text-gray-300 group-hover:text-primary-600 group-hover:translate-x-1 transition-all shrink-0" />
+                    {lien.titre}
                   </Link>
                 ))}
               </div>

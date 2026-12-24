@@ -38,7 +38,6 @@ export function getOrganizationSchema() {
     },
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: SEO_CONFIG.phone,
       contactType: 'customer service',
       email: SEO_CONFIG.email,
       areaServed: 'FR',

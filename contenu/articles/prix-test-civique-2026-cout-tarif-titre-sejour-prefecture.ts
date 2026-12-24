@@ -96,8 +96,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Chaque échec se paie : testez-vous d'abord sur 40 questions types, et voyez quelle thématique vous fait perdre des points.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Chaque échec se paie : testez-vous d'abord sur 10 questions, et voyez quelle thématique vous fait perdre des points.",
     },
     {
       type: "h2",

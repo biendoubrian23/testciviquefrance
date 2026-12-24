@@ -1,153 +1,108 @@
-'use client'
+'use client';
 
-import { useState } from 'react'
-import Link from 'next/link'
-import Image from 'next/image'
-import { Mail, ArrowLeft, Loader2, CheckCircle } from 'lucide-react'
-import { createClient } from '@/lib/supabase/client'
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { Loader2 } from 'lucide-react';
+import BoutonGoogle from '@/components/auth/BoutonGoogle';
+import CadreAuth, { LIEN } from '@/components/auth/CadreAuth';
+import { Champ } from '@/components/auth/Champ';
+import { useGoogle } from '@/hooks/useGoogle';
+import { createClient } from '@/lib/supabase/client';
+import { emailValide, lireEmail } from '@/lib/utils/identifiants';
 
 export default function MotDePasseOubliePage() {
-  const [email, setEmail] = useState('')
-  const [isLoading, setIsLoading] = useState(false)
-  const [isSuccess, setIsSuccess] = useState(false)
-  const [error, setError] = useState('')
+  const google = useGoogle();
+  const [email, setEmail] = useState('');
+  const [erreurEmail, setErreurEmail] = useState<string | null>(null);
+  const [erreur, setErreur] = useState<string | null>(null);
+  const [envoi, setEnvoi] = useState(false);
+  const [envoye, setEnvoye] = useState(false);
 
-  const supabase = createClient()
+  useEffect(() => setEmail(lireEmail()), []);
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    setError('')
-    setIsLoading(true)
+  const avecGoogle = async () => {
+    if (!(await google.ouvrir())) setErreur('Google ne répond pas. Réessayez dans un instant.');
+  };
 
-    try {
-      // Déterminer l'URL de redirection selon l'environnement
-      const redirectUrl = typeof window !== 'undefined' 
-        ? `${window.location.origin}/auth/callback?next=/reinitialiser-mot-de-passe`
-        : `${process.env.NEXT_PUBLIC_APP_URL}/auth/callback?next=/reinitialiser-mot-de-passe`
-
-      const { error } = await supabase.auth.resetPasswordForEmail(email, {
-        redirectTo: redirectUrl,
-      })
-
-      if (error) {
-        setError('Une erreur est survenue. Veuillez réessayer.')
-        console.error('Reset password error:', error)
-      } else {
-        setIsSuccess(true)
-      }
-    } catch (err) {
-      setError('Une erreur inattendue est survenue.')
-      console.error('Unexpected error:', err)
-    } finally {
-      setIsLoading(false)
+  const envoyer = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!emailValide(email)) {
+      setErreurEmail('Écrivez votre adresse e-mail en entier.');
+      return;
     }
+    setErreur(null);
+    setEnvoi(true);
+    const { error } = await createClient().auth.resetPasswordForEmail(email.trim(), {
+      redirectTo: `${window.location.origin}/auth/callback?next=/reinitialiser-mot-de-passe`,
+    });
+    setEnvoi(false);
+    if (error) {
+      setErreur(
+        /rate limit|seconds/i.test(error.message)
+          ? 'Un e-mail vient déjà de partir. Attendez une minute avant d’en demander un autre.'
+          : 'L’e-mail n’est pas parti. Vérifiez votre connexion internet, puis réessayez.',
+      );
+      return;
+    }
+    setEnvoye(true);
+  };
+
+  const retour = (
+    <Link prefetch={false} href="/login" className={LIEN}>
+      Revenir à la connexion
+    </Link>
+  );
+
+  if (envoye) {
+    return (
+      <CadreAuth
+        titre="Regardez vos e-mails"
+        texte={
+          <>
+            <p>
+              Si un compte existe avec <strong className="break-words text-gray-900">{email.trim()}</strong>, un lien vient de partir à cette adresse.
+            </p>
+            <p className="mt-3">Rien après 5 minutes&nbsp;? Regardez dans les courriers indésirables (spam).</p>
+            <p className="mt-3">Ouvrez le lien sur cet appareil, dans ce même navigateur.</p>
+          </>
+        }
+        pied={retour}
+      >
+        <button type="button" onClick={() => setEnvoye(false)} className="bouton-discret w-full">
+          Corriger l’adresse ou renvoyer
+        </button>
+      </CadreAuth>
+    );
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-gray-100 flex items-center justify-center py-12 px-4">
-      <div className="max-w-md w-full">
-        {/* Logo */}
-        <div className="text-center mb-8">
-          <Link prefetch={false} href="/" className="inline-block">
-            <Image
-              src="/images/logo.png"
-              alt="Test Civique France"
-              width={60}
-              height={60}
-              className="mx-auto"
-            />
-          </Link>
-        </div>
-
-        <div className="bg-white shadow-xl border border-gray-200 p-8">
-          {!isSuccess ? (
-            <>
-              <div className="text-center mb-6">
-                <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Mail className="w-8 h-8 text-primary-600" />
-                </div>
-                <h1 className="text-2xl font-bold text-gray-900">
-                  Mot de passe oublié
-                </h1>
-                <p className="text-gray-600 mt-2">
-                  Entrez votre adresse email et nous vous enverrons un lien pour réinitialiser votre mot de passe.
-                </p>
-              </div>
-
-              {error && (
-                <div className="mb-4 p-3 bg-red-50 border border-red-200 text-red-700 text-sm rounded">
-                  {error}
-                </div>
-              )}
-
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Adresse email
-                  </label>
-                  <input
-                    type="email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    className="w-full px-4 py-3 border border-gray-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 outline-none transition-all"
-                    placeholder="votre@email.com"
-                    required
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  disabled={isLoading || !email}
-                  className="w-full py-3 bg-primary-600 text-white font-medium hover:bg-primary-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
-                >
-                  {isLoading ? (
-                    <>
-                      <Loader2 className="w-5 h-5 animate-spin" />
-                      Envoi en cours...
-                    </>
-                  ) : (
-                    'Envoyer le lien de réinitialisation'
-                  )}
-                </button>
-              </form>
-            </>
-          ) : (
-            <div className="text-center">
-              <div className="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <CheckCircle className="w-8 h-8 text-emerald-600" />
-              </div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-2">
-                Email envoyé !
-              </h2>
-              <p className="text-gray-600 mb-6">
-                Si un compte existe avec l&apos;adresse <strong>{email}</strong>, vous recevrez un email avec un lien pour réinitialiser votre mot de passe.
-              </p>
-              <p className="text-sm text-gray-500 mb-6">
-                Vérifiez votre boîte de réception et vos spams.
-              </p>
-              <Link prefetch={false}
-                href="/login"
-                className="inline-flex items-center gap-2 text-primary-600 hover:text-primary-700 font-medium"
-              >
-                <ArrowLeft className="w-4 h-4" />
-                Retour à la connexion
-              </Link>
-            </div>
-          )}
-        </div>
-
-        {!isSuccess && (
-          <div className="mt-6 text-center">
-            <Link prefetch={false}
-              href="/login"
-              className="inline-flex items-center gap-2 text-gray-600 hover:text-gray-900 text-sm transition-colors"
-            >
-              <ArrowLeft className="w-4 h-4" />
-              Retour à la connexion
-            </Link>
-          </div>
-        )}
+    <CadreAuth titre="Mot de passe oublié" texte="Nous vous envoyons un lien pour en choisir un nouveau." pied={retour}>
+      {erreur && (
+        <p role="alert" className="mb-4 rounded-lg border border-red-700 p-4 text-gray-900">
+          {erreur}
+        </p>
+      )}
+      <form onSubmit={envoyer} noValidate className="space-y-4">
+        <Champ
+          libelle="E-mail"
+          type="email"
+          autoComplete="email"
+          value={email}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            setErreurEmail(null);
+          }}
+          erreur={erreurEmail}
+        />
+        <button type="submit" disabled={envoi} className="bouton-plein w-full py-3.5 text-base">
+          {envoi && <Loader2 className="h-5 w-5 animate-spin" />}
+          Recevoir le lien
+        </button>
+      </form>
+      <div className="mt-6 border-t border-gray-200 pt-5">
+        <p className="mb-3 text-gray-700">Compte créé avec Google&nbsp;? Vous n’avez pas de mot de passe.</p>
+        <BoutonGoogle onClick={avecGoogle} enCours={google.enCours} principal={false} />
       </div>
-    </div>
-  )
+    </CadreAuth>
+  );
 }

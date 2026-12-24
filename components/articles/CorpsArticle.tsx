@@ -55,58 +55,40 @@ export function CorpsArticle({
 
 const t = insecables;
 
+/** Un encadré est gris, quel que soit son ton : seul un avertissement change de bord. */
 const TONS: Record<TonEncadre, string> = {
-  bleu: "border-primary-500 bg-primary-50/70 text-primary-800",
-  vert: "border-green-500 bg-green-50/70 text-green-800",
-  ambre: "border-amber-500 bg-amber-50/70 text-amber-800",
-  rouge: "border-red-500 bg-red-50/70 text-red-800",
-  violet: "border-violet-500 bg-violet-50/70 text-violet-800",
+  bleu: "border-gray-200 bg-gray-50",
+  vert: "border-gray-200 bg-gray-50",
+  ambre: "border-gray-300 bg-gray-50",
+  rouge: "border-red-300 bg-white",
+  violet: "border-gray-200 bg-gray-50",
 };
 
 const PASTILLES = {
-  coches: { signe: "✓", classe: "bg-green-100 text-[12px] text-green-700" },
-  alertes: { signe: "!", classe: "bg-red-100 text-[11px] text-red-700" },
+  coches: { signe: "✓", classe: "text-[15px] text-green-700" },
+  alertes: { signe: "!", classe: "text-[15px] text-red-700" },
 } as const;
 
 /**
- * Les colonnes d'une `comparaison` : un en-tête plein (texte blanc sur une
- * teinte 700, contraste AA), et le signe de chaque ligne. Le signe double la
- * couleur : la différence se lit aussi sans la voir.
+ * Les colonnes d'une `comparaison` : le signe de chaque ligne double la couleur,
+ * la différence se lit donc aussi sans la voir.
  */
-const COLONNES: Record<TonColonne, { entete: string; cadre: string; signe: string; pastille: string }> = {
-  vert: { entete: "bg-green-700", cadre: "ring-green-200", signe: "✓", pastille: "bg-green-100 text-green-700" },
-  rouge: { entete: "bg-red-700", cadre: "ring-red-200", signe: "✕", pastille: "bg-red-100 text-red-700" },
-  bleu: { entete: "bg-primary-700", cadre: "ring-primary-200", signe: "•", pastille: "bg-primary-100 text-primary-700" },
-  ambre: { entete: "bg-amber-700", cadre: "ring-amber-200", signe: "•", pastille: "bg-amber-100 text-amber-800" },
-  violet: { entete: "bg-violet-700", cadre: "ring-violet-200", signe: "•", pastille: "bg-violet-100 text-violet-700" },
-  gris: { entete: "bg-gray-700", cadre: "ring-gray-200", signe: "•", pastille: "bg-gray-100 text-gray-700" },
+const COLONNES: Record<TonColonne, { signe: string; classe: string }> = {
+  vert: { signe: "✓", classe: "text-green-700" },
+  rouge: { signe: "✕", classe: "text-red-700" },
+  bleu: { signe: "•", classe: "text-gray-500" },
+  ambre: { signe: "•", classe: "text-gray-500" },
+  violet: { signe: "•", classe: "text-gray-500" },
+  gris: { signe: "•", classe: "text-gray-500" },
 };
 
 /** Le petit titre d'un schéma, au-dessus de lui (comme celui d'un encadré). */
 function Libelle({ texte }: { texte?: string }) {
   if (!texte) return null;
   return (
-    <figcaption className="flex items-center gap-2 text-[12px] font-semibold uppercase tracking-wider text-primary-700">
-      <span aria-hidden className="h-px w-4 shrink-0 bg-primary-400" />
+    <figcaption className="flex items-center gap-2 text-sm font-semibold text-gray-900">
       <span>{t(texte)}</span>
     </figcaption>
-  );
-}
-
-/** Une flèche entre deux étapes : vers le bas en colonne, vers la droite en ligne. */
-function Fleche({ enLigne }: { enLigne: boolean }) {
-  const cercle = "absolute z-10 h-7 w-7 items-center justify-center rounded-full bg-white text-[13px] font-bold text-primary-600 shadow-sm ring-1 ring-primary-200";
-  return (
-    <>
-      <span aria-hidden className={`${cercle} -bottom-[26px] left-[18px] flex ${enLigne ? "sm:hidden" : ""}`}>
-        ↓
-      </span>
-      {enLigne && (
-        <span aria-hidden className={`${cercle} -right-[26px] top-1/2 hidden -translate-y-1/2 sm:flex`}>
-          →
-        </span>
-      )}
-    </>
   );
 }
 
@@ -162,7 +144,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
         <ul className="mt-4 space-y-2.5 text-[16.5px] leading-relaxed text-gray-800">
           {bloc.items.map((item, k) => (
             <li key={k} className="flex gap-2.5">
-              <span aria-hidden className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full font-bold ${p.classe}`}>
+              <span aria-hidden className={`mt-0.5 inline-flex w-4 shrink-0 justify-center font-bold ${p.classe}`}>
                 {p.signe}
               </span>
               <span>
@@ -175,7 +157,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
     }
     case "citation":
       return (
-        <blockquote className="my-8 border-l-4 border-primary-300 pl-5 text-[19px] font-medium leading-relaxed text-gray-900">
+        <blockquote className="my-8 text-[19px] font-semibold leading-relaxed text-gray-900">
           <TexteRiche texte={t(bloc.texte)} />
           {bloc.source && (
             <cite className="mt-2 block text-[13px] font-normal not-italic text-gray-500">
@@ -186,8 +168,8 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
       );
     case "encadre":
       return (
-        <aside className={`mt-6 rounded-xl border-l-4 p-4 sm:p-5 ${TONS[bloc.ton ?? "bleu"]}`}>
-          {bloc.titre && <p className="text-[12px] font-semibold uppercase tracking-wider">{t(bloc.titre)}</p>}
+        <aside className={`mt-6 rounded-lg border p-4 text-gray-900 sm:p-5 ${TONS[bloc.ton ?? "bleu"]}`}>
+          {bloc.titre && <p className="text-sm font-semibold">{t(bloc.titre)}</p>}
           {bloc.texte.split("\n").map((ligne, k) => (
             <p key={k} className={`${bloc.titre || k > 0 ? "mt-1.5" : ""} text-[16px] leading-relaxed text-gray-800`}>
               <TexteRiche texte={t(ligne)} />
@@ -198,14 +180,14 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
     case "tableau":
       return (
         <figure className="mt-5">
-          {/* Le défilement horizontal reste dans le tableau : sur un téléphone,
-              quatre colonnes ne doivent jamais élargir la page entière. */}
-          <div className="overflow-x-auto rounded-2xl ring-1 ring-gray-200">
-            <table className="w-full min-w-[480px] text-[15px]">
-              <thead className="bg-primary-50 text-left">
+          {/* Jusqu'à trois colonnes, le tableau tient dans l'écran d'un téléphone.
+              Au-delà, il défile dans son cadre, jamais la page entière. */}
+          <div className="overflow-x-auto rounded-lg ring-1 ring-gray-200">
+            <table className={`w-full hyphens-auto text-[14px] sm:text-[15px] ${bloc.entetes.length > 3 ? "min-w-[560px]" : ""}`}>
+              <thead className="bg-gray-50 text-left">
                 <tr>
                   {bloc.entetes.map((e, k) => (
-                    <th key={k} scope="col" className="px-4 py-3 font-semibold text-gray-900">
+                    <th key={k} scope="col" className="px-3 py-3 font-semibold text-gray-900 sm:px-4">
                       <TexteRiche texte={t(e)} />
                     </th>
                   ))}
@@ -215,7 +197,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
                 {bloc.lignes.map((ligne, k) => (
                   <tr key={k}>
                     {ligne.map((cellule, j) => (
-                      <td key={j} className="px-4 py-3 align-top text-gray-800">
+                      <td key={j} className="px-3 py-3 align-top text-gray-800 sm:px-4">
                         <TexteRiche texte={t(cellule)} />
                       </td>
                     ))}
@@ -256,7 +238,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
             height={bloc.hauteur}
             loading="lazy"
             decoding="async"
-            className="h-auto w-full rounded-2xl bg-gray-100 ring-1 ring-gray-200"
+            className="h-auto w-full rounded-lg bg-gray-100 ring-1 ring-gray-200"
           />
           <figcaption className="mt-3 text-center text-[13px] text-gray-500">
             {bloc.legende && (
@@ -271,16 +253,15 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
     case "etapes": {
       const n = bloc.etapes.length;
       // En ligne à partir de `sm` jusqu'à 3 étapes ; 4 étapes en carré ; au-delà, en colonne.
-      const enLigne = n <= 3;
       const grille = n <= 1 ? "" : n === 2 ? "sm:grid-cols-2" : n === 3 ? "sm:grid-cols-3" : n === 4 ? "sm:grid-cols-2" : "";
       return (
         <figure className="mt-8">
           <Libelle texte={bloc.titre} />
-          <ol className={`mt-3 grid gap-6 ${grille}`}>
+          <ol className={`mt-3 grid gap-3 ${grille}`}>
             {bloc.etapes.map((e, k) => (
               // Trois étapes en ligne : le numéro passe au-dessus du texte, qui garde toute la largeur de sa colonne.
-              <li key={k} className={`schema-apparait relative flex gap-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-gray-200 ${n === 3 ? "sm:flex-col sm:gap-2.5" : ""}`}>
-                <span aria-hidden className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-600 text-[14px] font-bold text-white">
+              <li key={k} className={`schema-apparait relative flex gap-3 rounded-lg bg-white p-4 ring-1 ring-gray-200 ${n === 3 ? "sm:flex-col sm:gap-2.5" : ""}`}>
+                <span aria-hidden className="w-5 shrink-0 text-[20px] font-bold leading-snug text-primary-600">
                   {k + 1}
                 </span>
                 <div className="min-w-0">
@@ -294,12 +275,11 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
                     </p>
                   )}
                   {e.quand && (
-                    <p className="mt-2 inline-flex rounded-md bg-primary-50 px-2 py-0.5 text-[12.5px] font-semibold text-primary-700">
+                    <p className="mt-1.5 text-[13.5px] font-semibold text-primary-700">
                       <TexteRiche texte={t(e.quand)} />
                     </p>
                   )}
                 </div>
-                {k < n - 1 && n !== 4 && <Fleche enLigne={enLigne} />}
               </li>
             ))}
           </ol>
@@ -310,14 +290,14 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
       return (
         <figure className="mt-8">
           <Libelle texte={bloc.titre} />
-          <ol className="relative ml-2 mt-4 space-y-5 border-l-2 border-primary-200 pl-6">
+          <ol className="relative ml-2 mt-4 space-y-5 border-l border-gray-200 pl-6">
             {bloc.dates.map((d, k) => (
-              <li key={k} className={`schema-apparait relative ${d.fort ? "rounded-xl bg-primary-50 p-3 ring-1 ring-primary-100" : ""}`}>
+              <li key={k} className="schema-apparait relative">
                 <span
                   aria-hidden
-                  className={`absolute -left-[33px] h-4 w-4 rounded-full ring-4 ring-white ${d.fort ? "top-[18px] bg-primary-600" : "top-1.5 bg-primary-300"}`}
+                  className={`absolute -left-[30px] top-1.5 h-2.5 w-2.5 rounded-full ring-4 ring-white ${d.fort ? "bg-primary-600" : "bg-gray-300"}`}
                 />
-                <p className={`text-[13px] font-bold uppercase tracking-wide ${d.fort ? "text-primary-800" : "text-primary-700"}`}>
+                <p className={`text-sm font-semibold ${d.fort ? "text-primary-700" : "text-gray-500"}`}>
                   <TexteRiche texte={t(d.date)} />
                 </p>
                 <p className={`mt-0.5 text-[15.5px] leading-snug ${d.fort ? "font-semibold text-gray-900" : "text-gray-800"}`}>
@@ -336,12 +316,12 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
             {bloc.colonnes.map((c, k) => {
               const ton = COLONNES[c.ton ?? "bleu"];
               return (
-                <div key={k} className={`schema-apparait overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ${ton.cadre}`}>
-                  <p className={`px-4 py-2.5 text-[15px] font-bold leading-snug text-white ${ton.entete}`}>{t(c.titre)}</p>
+                <div key={k} className={`schema-apparait overflow-hidden rounded-lg bg-white ring-1 ring-gray-200`}>
+                  <p className="border-b border-gray-200 bg-gray-50 px-4 py-2.5 text-[15px] font-bold leading-snug text-gray-900">{t(c.titre)}</p>
                   <ul className="space-y-2.5 p-4 text-[15px] leading-snug text-gray-800">
                     {c.items.map((item, j) => (
                       <li key={j} className="flex gap-2.5">
-                        <span aria-hidden className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${ton.pastille}`}>
+                        <span aria-hidden className={`mt-0.5 inline-flex w-4 shrink-0 justify-center text-[15px] font-bold ${ton.classe}`}>
                           {ton.signe}
                         </span>
                         <span>
@@ -368,7 +348,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
           <Libelle texte={bloc.titre} />
           <div className={`mt-3 grid grid-cols-2 gap-3 ${n === 3 ? "sm:grid-cols-3" : n >= 4 ? "sm:grid-cols-4" : ""}`}>
             {bloc.chiffres.map((c, k) => (
-              <div key={k} className="schema-apparait rounded-2xl bg-white p-4 shadow-sm ring-1 ring-gray-200">
+              <div key={k} className="schema-apparait rounded-lg bg-white p-4 ring-1 ring-gray-200">
                 <p className="text-[26px] font-extrabold leading-none tracking-tight text-primary-700 sm:text-[30px]">{t(c.valeur)}</p>
                 <p className="mt-2 text-[13.5px] leading-snug text-gray-700">
                   <TexteRiche texte={t(c.libelle)} />
@@ -386,7 +366,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
     }
     case "vraiFaux":
       return (
-        <figure className="mt-8 rounded-2xl bg-primary-50/60 p-4 ring-1 ring-primary-100 sm:p-5">
+        <figure className="mt-8 rounded-lg bg-gray-50 p-4 ring-1 ring-gray-200 sm:p-5">
           <Libelle texte={bloc.titre ?? "Vrai ou faux ?"} />
           <ul className="mt-3 space-y-3">
             {bloc.affirmations.map((x, k) => (
@@ -400,7 +380,7 @@ function Rendu({ bloc, id }: { bloc: Exclude<Bloc, { type: "cta" } | { type: "ap
 
 /** Le bouton des appels, le même que celui de la page. */
 const BOUTON =
-  "inline-flex items-center justify-center gap-2 rounded-lg bg-primary-600 px-5 py-2.5 text-[14.5px] font-semibold text-white shadow-sm transition hover:bg-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-300";
+  "inline-flex items-center justify-center gap-2 rounded-lg bg-primary-600 px-5 py-2.5 text-[14.5px] font-semibold text-white transition hover:bg-primary-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-300";
 
 /** Les liens du bloc `appli` qui ne demandent pas d'inscription. */
 const LIENS_APPLI = {
@@ -432,20 +412,19 @@ function BlocAppli({ bloc, slug }: { bloc: Extract<Bloc, { type: "appli" }>; slu
   return (
     <aside
       aria-label="Ce que Test Civique France fait pour vous"
-      className="mt-10 overflow-hidden rounded-3xl bg-gradient-to-br from-primary-50 via-white to-blue-50 p-5 shadow-sm ring-1 ring-primary-100 sm:p-7"
+      className="mt-10 overflow-hidden rounded-xl border border-gray-200 bg-gray-50 p-5 sm:p-7"
     >
       {/* Sur téléphone : le texte, l'aperçu, puis le bouton. À partir de `sm` : le texte et le bouton à gauche, l'aperçu à droite. */}
       <div className="grid items-center gap-x-7 gap-y-6 sm:grid-cols-[minmax(0,1fr)_200px]">
         <div className="min-w-0 sm:col-start-1 sm:row-start-1">
-          <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-primary-700">
-            <span aria-hidden className="h-px w-6 bg-primary-400" />
+          <p className="flex items-center gap-2 text-sm font-semibold text-gray-900">
             Ce que Test Civique France fait pour vous
           </p>
           <p className="mt-3 text-balance text-[21px] font-bold leading-tight tracking-tight text-gray-900 sm:text-[23px]">{t(bloc.titre)}</p>
           <ul className="mt-4 space-y-2.5 text-[15.5px] leading-snug text-gray-800">
             {bloc.points.map((p, k) => (
               <li key={k} className="flex gap-2.5">
-                <span aria-hidden className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-100 text-[12px] font-bold text-green-700">
+                <span aria-hidden className="mt-0.5 inline-flex w-4 shrink-0 justify-center text-[15px] font-bold text-green-700">
                   ✓
                 </span>
                 <span>
@@ -469,7 +448,7 @@ function BlocAppli({ bloc, slug }: { bloc: Extract<Bloc, { type: "appli" }>; slu
               </Link>
             )}
           </div>
-          <p className="mt-2.5 text-[12.5px] text-gray-500">Inscription gratuite, sans carte bancaire.</p>
+          <p className="mt-2.5 text-[12.5px] text-gray-500">10 questions, gratuites, sans inscription.</p>
         </div>
       </div>
     </aside>

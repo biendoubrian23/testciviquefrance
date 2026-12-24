@@ -4,6 +4,7 @@ import posthog from 'posthog-js';
 import { PostHogProvider as PHProvider, usePostHog } from 'posthog-js/react';
 import { useEffect, useState, Suspense } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
+import { envoyerLAttente, reprendreCampagne, suivre } from '@/lib/mesure';
 
 const CONSENT_KEY = 'tcf_cookie_consent_v1';
 
@@ -55,7 +56,7 @@ function PostHogPageView() {
         const ph = searchParams.get('ph');
         if (!ph) return;
         if (ph === 'google_signup') {
-            posthogInstance.capture('signup_completed', { method: 'google' });
+            posthogInstance.capture('signup_completed', { method: 'google', ...reprendreCampagne() });
         } else if (ph === 'google_login') {
             posthogInstance.capture('login_completed', { method: 'google' });
         }
@@ -102,6 +103,8 @@ export function PostHogProvider({ children }: PostHogProviderProps) {
                     autocapture: true,
                     loaded: () => {
                         setReady(true);
+                        // `loaded` est appelé avant que PostHog se dise prêt.
+                        setTimeout(envoyerLAttente, 0);
                     },
                 };
                 posthog.init(
@@ -183,15 +186,8 @@ export function usePostHogIdentify(userId: string | null, userEmail?: string | n
 
 // Hook pour tracker des events custom
 export function usePostHogEvent() {
-    const posthogInstance = usePostHog();
-
-    return {
-        capture: (eventName: string, properties?: Record<string, unknown>) => {
-            if (posthogInstance) {
-                posthogInstance.capture(eventName, properties);
-            }
-        },
-    };
+    // Passe par `suivre` : un événement plus rapide que PostHog attend au lieu d'être perdu.
+    return { capture: (eventName: string, properties?: Record<string, unknown>) => suivre(eventName, properties) };
 }
 
 // Export PostHog pour usage direct

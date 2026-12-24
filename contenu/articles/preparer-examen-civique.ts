@@ -171,7 +171,6 @@ const article: Article = {
     {
       type: "cta",
       texte: "Les listes officielles n'ont ni réponses ni mises en situation. Sur Test Civique France, les cours des 5 thématiques sont gratuits. Les examens blancs de 40 questions vous donnent votre score et la correction de chaque question, avec sa thématique. L'inscription est gratuite.",
-      bouton: "Commencer ma préparation",
     },
     {
       type: "p",

@@ -30,11 +30,10 @@ export const STRIPE_PLANS = {
     price: 6.99,
     interval: 'week' as const,
     features: [
-      'Tests illimités',
+      'Tous les niveaux',
       "3 sessions d'examen blanc",
-      'Statistiques avancées',
-      'Révision intelligente',
-      'Support prioritaire'
+      'Fiches de révision',
+      'Corrigés expliqués'
     ]
   },
   examen: {

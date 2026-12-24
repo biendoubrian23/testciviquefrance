@@ -33,7 +33,8 @@ export async function POST(request: NextRequest) {
       : [BREVO_LIST_INSCRIPTION]; // Liste 4 uniquement
 
     // Log pour debugging
-    console.log(`📝 Tentative d'ajout Brevo. Email: ${email}, Marketing: ${acceptMarketing}, ListIDs: ${listIds.join(', ')}`);
+    // Jamais l'adresse e-mail dans les journaux : ils sont conservés par l'hébergeur.
+    console.log(`Ajout Brevo. Marketing : ${acceptMarketing}, listes : ${listIds.join(', ')}`);
 
     // Validation de l'email
     if (!email) {
@@ -64,7 +65,7 @@ export async function POST(request: NextRequest) {
 
     // Brevo renvoie 201 pour création, 204 pour mise à jour
     if (brevoResponse.ok || brevoResponse.status === 201 || brevoResponse.status === 204) {
-      console.log(`✅ Contact ajouté à Brevo: ${email}`);
+      console.log('Contact ajouté à Brevo');
       return NextResponse.json({ success: true });
     }
 
@@ -74,7 +75,7 @@ export async function POST(request: NextRequest) {
 
       // Si c'est juste un doublon, on considère que c'est un succès
       if (errorData.code === 'duplicate_parameter') {
-        console.log(`ℹ️ Contact déjà existant sur Brevo: ${email}`);
+        console.log('Contact déjà présent dans Brevo');
         return NextResponse.json({ success: true, message: 'Contact déjà existant' });
       }
 

@@ -116,7 +116,7 @@ export default function CGUPage() {
                   
                   <li>
                     <p><strong>« Formule Standard »</strong> : désigne l'abonnement payant offrant un accès étendu aux services, incluant 
-                    des fonctionnalités premium comme les examens blancs illimités et le mode sans chronomètre.</p>
+                    tous les niveaux d'entraînement, les fiches de révision et 1 examen blanc par semaine.</p>
                   </li>
                   
                   <li>
@@ -210,7 +210,7 @@ export default function CGUPage() {
                       <li>Accès aux quiz d'entraînement par thématique</li>
                       <li>Progression limitée (niveau 1 uniquement)</li>
                       <li>Statistiques de base</li>
-                      <li>Un examen blanc gratuit</li>
+                      <li>Un mini examen de 10 questions</li>
                     </ul>
                   </div>
                   
@@ -218,10 +218,10 @@ export default function CGUPage() {
                     <p className="font-semibold">Formule Standard (payante) :</p>
                     <ul className="list-disc list-inside space-y-1 ml-4 mt-2 text-sm">
                       <li>Tous les avantages de la formule gratuite</li>
-                      <li>Accès au mode sans chronomètre</li>
-                      <li>Progression illimitée (tous les niveaux)</li>
-                      <li>Sessions d'examen blanc illimitées</li>
-                      <li>Statistiques détaillées et historique complet</li>
+                      <li>Tous les niveaux de tous les thèmes</li>
+                      <li>1 examen blanc par semaine</li>
+                      <li>Toutes les fiches de révision</li>
+                      <li>Historique des résultats</li>
                     </ul>
                   </div>
                   
@@ -229,10 +229,7 @@ export default function CGUPage() {
                     <p className="font-semibold">Formule Premium (payante) :</p>
                     <ul className="list-disc list-inside space-y-1 ml-4 mt-2 text-sm">
                       <li>Tous les avantages de la formule Standard</li>
-                      <li>Flashcards personnalisées</li>
-                      <li>Mode révision avancé</li>
-                      <li>Accès prioritaire aux nouvelles fonctionnalités</li>
-                      <li>Support client prioritaire</li>
+                      <li>3 examens blancs par semaine au lieu d'un</li>
                     </ul>
                   </div>
                 </div>

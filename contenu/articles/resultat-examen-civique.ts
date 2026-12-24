@@ -178,8 +178,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Avant de vous réinscrire, testez-vous sur 40 questions types, mises en situation comprises, et voyez quelle thématique vous coûte des points.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Avant de vous réinscrire, testez-vous sur 10 questions, et voyez quelle thématique vous coûte des points.",
     },
     {
       type: "encadre",

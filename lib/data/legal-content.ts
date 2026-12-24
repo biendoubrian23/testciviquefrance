@@ -11,7 +11,7 @@ export const conditionsUtilisation = {
 Le Site met à disposition des utilisateurs :
 - Des questions d'entraînement conformes au référentiel officiel
 - Des examens blancs chronométrés
-- Des flashcards de révision (réservées aux abonnés)
+- Des fiches de révision (réservées aux abonnés)
 - Un suivi de progression personnalisé
 - Des statistiques détaillées par thématique
 
@@ -40,7 +40,7 @@ Le Site se réserve le droit de suspendre ou de résilier votre compte en cas de
       content: `**3.1 Formules d'abonnement**
 Le Site propose plusieurs formules donnant accès à différents niveaux de fonctionnalités :
 - **Formule Gratuite** : Accès au niveau 1 de toutes les thématiques uniquement. Cette formule permet de découvrir le service mais ne donne pas accès aux niveaux supérieurs ni aux fonctionnalités avancées.
-- **Formule Abonnement Hebdomadaire** : Accès complet à tous les niveaux de toutes les thématiques, flashcards de révision, statistiques avancées et suivi de progression détaillé.
+- **Formule Abonnement Hebdomadaire** : Accès complet à tous les niveaux de toutes les thématiques, fiches de révision, examens blancs (1 par semaine en Standard, 3 en Premium) et historique des résultats.
 - **Pack Examen** : Achat unique donnant accès aux examens blancs chronométrés (non lié à l'abonnement).
 
 **3.2 Durée et renouvellement**
@@ -49,10 +49,8 @@ L'abonnement hebdomadaire se renouvelle automatiquement chaque semaine sauf rés
 **3.3 Accès aux fonctionnalités liées à l'abonnement**
 Les fonctionnalités suivantes sont **strictement liées à l'abonnement hebdomadaire actif** :
 - Accès à tous les niveaux (2 à 10) de toutes les thématiques
-- Flashcards de révision interactives (microservice)
-- Statistiques détaillées avancées (microservice)
-- Suivi de progression par thématique et par niveau (microservice)
-- Temps illimité pour les quiz et tests (microservice)
+- Fiches de révision
+- Examens blancs compris dans la formule
 
 **IMPORTANT** : En cas d'expiration ou de non-renouvellement de votre abonnement hebdomadaire, **l'accès à ces fonctionnalités sera immédiatement désactivé** et vous serez rebasculé sur la formule gratuite (accès niveau 1 uniquement). Vos données de progression seront conservées pendant 12 mois, et vous pourrez y accéder à nouveau en renouvelant votre abonnement.
 

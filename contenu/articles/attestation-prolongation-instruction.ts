@@ -148,7 +148,6 @@ const article: Article = {
     {
       type: "cta",
       texte: "Une première carte de séjour pluriannuelle (une carte valable plusieurs années) ou une première carte de résident demande aussi l'examen civique. Profitez de l'attente pour réviser les cours des 5 thématiques officielles, gratuitement.",
-      bouton: "Essayer gratuitement",
     },
     {
       type: "h2",

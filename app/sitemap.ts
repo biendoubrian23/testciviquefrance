@@ -64,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...articleEntries,
     ...authorEntries,
     fixe('/a-propos', 'monthly', 0.7),
+    fixe('/test-gratuit', 'monthly', 0.9),
     fixe('/tarifs', 'weekly', 0.85),
     fixe('/faq', 'weekly', 0.85),
     fixe('/contact', 'monthly', 0.6),

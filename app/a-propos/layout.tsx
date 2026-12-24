@@ -2,16 +2,14 @@ import { Metadata } from 'next';
 import { IMAGE_PARTAGE } from '@/lib/seo/constants';
 
 export const metadata: Metadata = {
-  title: 'À Propos - Test Civique France 2026 | Préparation Naturalisation & Titre de Séjour',
-  description: 'Découvrez Test Civique France : plateforme de préparation au test civique 2026. Conforme nouvelle loi immigration, aide étudiants étrangers, naturalisation, titre de séjour. 95% de réussite, décret 2025-647.',
+  title: { absolute: 'À Propos - Test Civique France 2026 | Préparation Naturalisation & Titre de Séjour' },
+  description: "Test Civique France, site privé de préparation à l'examen civique 2026 : qui nous sommes, nos sources, notre financement. Naturalisation, carte de séjour pluriannuelle, carte de résident.",
   keywords: [
     'à propos test civique france', 'qui sommes nous', 'plateforme test civique',
-    'préparation naturalisation', 'équipe test civique', 'taux réussite test civique',
+    'préparation naturalisation', 'équipe test civique',
     'formation test civique', 'cours naturalisation française',
     // Nouvelle loi immigration
     'loi immigration 2024', 'nouvelle loi immigration', 'réforme immigration france',
-    // Étudiants
-    'préparation étudiant étranger', 'aide étudiant étranger', 'accompagnement étudiant',
     // Titres de séjour
     'préparation titre séjour', 'aide carte séjour', 'accompagnement naturalisation',
   ],
@@ -20,7 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'À Propos - Test Civique France 2026',
-    description: 'Plateforme de référence pour la préparation au test civique. 95% de taux de réussite. Conforme nouvelle loi immigration.',
+    description: "Qui nous sommes, nos sources et notre financement : un site privé pour préparer l'examen civique.",
     url: 'https://www.testciviquefrance.fr/a-propos',
     type: 'website',
     siteName: 'Test Civique France',

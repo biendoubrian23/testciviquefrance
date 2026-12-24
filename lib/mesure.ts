@@ -52,20 +52,51 @@ export function consentementAnalytique(): boolean {
 }
 
 /**
- * Envoie un événement nommé, si PostHog tourne.
+ * Le parcours d'un visiteur, dans l'ordre (24/12/2026). Un nouvel écran qui
+ * compte ajoute son événement ici, sinon personne ne saura où les gens partent.
+ *
+ * | étape | événements |
+ * |---|---|
+ * | page publique | `cta_clic` { source: `accueil-haut`, destination: `test-gratuit` } |
+ * | test sans compte | `test_gratuit_debut`, `test_gratuit_reponse` { numero, theme, juste }, `test_gratuit_fini` { score, total }, `test_gratuit_inscription` { score }, `test_partage` { score } |
+ * | inscription | `signup_form_started`, `signup_submitted`, `signup_failed` { error }, `signup_completed` { method, test_fait } |
+ * | connexion | `login_failed` { error }, `login_aide` { choix } |
+ * | accueil | `quiz_started`, `quiz_question_answered`, `quiz_completed`, `accueil_resultat` { score, total }, `accueil_profil` { question, reponse }, `accueil_offre` { test_deadline }, `accueil_suite` { choix: essai, gratuit } |
+ * | entraînement | `niveau_debut`, `training_quiz_completed` { niveau, score, percentage, reussi }, `niveau_suite` { choix }, `niveau_bloque` { niveau } |
+ * | examen | `extrait_debut`, `extrait_fini` { score }, `exam_started`, `exam_completed`, `examen_bloque` { numero } |
+ * | offre | `offre_vue` { source }, `offre_choisie` { source, plan }, `offre_clic` { source }, `checkout_started` { source, plan, price }, `checkout_erreur` { source, message }, `checkout_retour` { source } (« Précédent » depuis Stripe), `reprise_refusee` { plan } |
+ * | paiement | `paiement_confirme` { plan, source }, `paiement_tarde` { plan } (le webhook n'est pas arrivé en 30 s) |
+ * | simulateur | `eligibilite_simulee` { verdict, nationalite, demarche }, `cta_clic` { source: `eligibilite-<verdict>` } |
+ */
+type Attente = { nom: string; proprietes: Record<string, unknown> };
+const attente: Attente[] = [];
+
+/**
+ * Envoie un événement nommé. PostHog démarre jusqu'à trois secondes après la
+ * page (`PostHogProvider`) : un événement plus rapide attend son tour au lieu
+ * d'être perdu.
  *
  * `immediat` sert aux clics qui quittent la page : le navigateur coupe les
  * requêtes en cours à la navigation, et `sendBeacon` est le seul transport
  * qui survit.
  */
 export function suivre(nom: string, proprietes: Record<string, unknown> = {}, immediat = false): void {
-  // `__loaded` : sans clé PostHog (développement, préversion), rien n'est initialisé.
-  if (typeof window === "undefined" || !(posthog as unknown as { __loaded?: boolean }).__loaded) return;
+  // Sans clé PostHog (développement, préversion), rien n'est initialisé.
+  if (typeof window === "undefined" || !process.env.NEXT_PUBLIC_POSTHOG_KEY) return;
+  if (!(posthog as unknown as { __loaded?: boolean }).__loaded) {
+    if (attente.length < 50) attente.push({ nom, proprietes });
+    return;
+  }
   try {
     posthog.capture(nom, proprietes, immediat ? { send_instantly: true, transport: "sendBeacon" } : undefined);
   } catch {
     // La mesure ne casse jamais une page.
   }
+}
+
+/** Appelé par `PostHogProvider` quand PostHog est prêt. */
+export function envoyerLAttente(): void {
+  for (const { nom, proprietes } of attente.splice(0)) suivre(nom, proprietes);
 }
 
 /**
@@ -74,6 +105,28 @@ export function suivre(nom: string, proprietes: Record<string, unknown> = {}, im
  * `signup_completed` pour relier une inscription à l'article et à
  * l'emplacement qui l'ont amenée.
  */
+const CLE_CAMPAGNE = "tcf_campagne_v1";
+
+/** La campagne de l'adresse, gardée le temps d'un aller-retour chez Google. */
+export function garderCampagne(plus: Record<string, unknown> = {}): void {
+  try {
+    sessionStorage.setItem(CLE_CAMPAGNE, JSON.stringify({ ...campagneDeLAdresse(), ...plus }));
+  } catch {
+    // Stockage refusé : l'inscription Google sera comptée sans sa campagne.
+  }
+}
+
+/** Lue une seule fois, au retour de Google. */
+export function reprendreCampagne(): Record<string, unknown> {
+  try {
+    const c = JSON.parse(sessionStorage.getItem(CLE_CAMPAGNE) ?? "{}") as Record<string, unknown>;
+    sessionStorage.removeItem(CLE_CAMPAGNE);
+    return c;
+  } catch {
+    return {};
+  }
+}
+
 export function campagneDeLAdresse(): Record<string, string> {
   if (typeof window === "undefined") return {};
   const p = new URLSearchParams(window.location.search);

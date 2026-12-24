@@ -246,7 +246,6 @@ const article: Article = {
     {
       type: "cta",
       texte: "Les questions de l'examen civique sont en français : vous entraîner sur les questions types fait aussi travailler votre langue.",
-      bouton: "Essayer gratuitement",
     },
     {
       type: "h2",

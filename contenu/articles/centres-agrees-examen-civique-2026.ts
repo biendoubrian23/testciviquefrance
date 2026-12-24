@@ -201,8 +201,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Testez-vous sur 40 questions types, en 45 minutes, avant de réserver votre session.",
-      bouton: "Faire un examen blanc",
+      texte: "Testez-vous sur 10 questions avant de réserver votre session.",
     },
     { type: "h2", texte: "Où se faire aider ?", id: "aide" },
     {

@@ -1,169 +1,154 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
-import Header from '@/components/layout/Header';
+import BoutonTest from '@/components/landing/BoutonTest';
 import Footer from '@/components/layout/Footer';
-import ArticleCard from '@/components/blog/ArticleCard';
-import BlogSidebar from '@/components/blog/BlogSidebar';
+import Header from '@/components/layout/Header';
 import type { Article, Category } from '@/lib/data/articles';
 import { createClient } from '@/lib/supabase/client';
+import { cn } from '@/lib/utils/cn';
 
-type SortMode = 'recent' | 'popular';
+type Tri = 'recent' | 'popular';
+
+/** Ce qui s'affiche avant « Voir plus ». Les autres liens restent dans la page, cachés, pour Google. */
+const PAR_PAGE = 24;
+
+/** Sans accents ni majuscules : « francais » trouve « Français ». */
+const simple = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+const jour = (date: string) => new Date(date.split('/').reverse().join('-')).getTime();
 
 /**
- * La liste filtrable des articles (rubrique, tri récent ou populaire).
+ * La liste des articles : recherche, sujet et tri.
  *
- * Composant client : il ne reçoit que les cartes (sans le texte des
- * articles), calculées par la page serveur . Les vues
- * viennent de la table Supabase `article_views`.
+ * Composant client : il ne reçoit que les cartes (sans le texte des articles),
+ * calculées par la page serveur. Les vues viennent de la table Supabase
+ * `article_views`. Pas d'image : les 195 photos se chargeaient d'un coup.
  */
 export default function ListeArticles({ allArticles, categories }: { allArticles: Article[]; categories: Category[] }) {
-  const [selectedCategory, setSelectedCategory] = useState('tous');
-  const [sortMode, setSortMode] = useState<SortMode>('recent');
-  const [viewCounts, setViewCounts] = useState<Record<string, number>>({});
+  const [sujet, setSujet] = useState('tous');
+  const [tri, setTri] = useState<Tri>('recent');
+  const [recherche, setRecherche] = useState('');
+  const [limite, setLimite] = useState(PAR_PAGE);
+  const [vues, setVues] = useState<Record<string, number>>({});
 
   useEffect(() => {
-    let cancelled = false;
-
-    async function loadViewCounts() {
-      const supabase = createClient();
-      const { data, error } = await supabase
-        .from('article_views')
-        .select('slug, views');
-
-      if (cancelled || error || !data) return;
-
-      const counts: Record<string, number> = {};
-      data.forEach((row: { slug: string; views: number | string }) => {
-        counts[row.slug] = Number(row.views) || 0;
+    let parti = false;
+    createClient()
+      .from('article_views')
+      .select('slug, views')
+      .then(({ data }: { data: { slug: string; views: number | string }[] | null }) => {
+        if (!parti && data) setVues(Object.fromEntries(data.map((l) => [l.slug, Number(l.views) || 0])));
       });
-      setViewCounts(counts);
-    }
-
-    loadViewCounts();
-
     return () => {
-      cancelled = true;
+      parti = true;
     };
   }, []);
 
-  // Filtrage réactif des articles basé sur la catégorie sélectionnée
-  const sortedArticles = useMemo(() => {
-    const filteredArticles = selectedCategory === 'tous'
-      ? allArticles
-      : allArticles.filter((article) => article.categorySlug === selectedCategory);
+  const articles = useMemo(() => {
+    const mots = simple(recherche).split(/\s+/).filter(Boolean);
+    return allArticles
+      .filter((a) => sujet === 'tous' || a.categorySlug === sujet)
+      .filter((a) => {
+        const texte = simple(`${a.title} ${a.excerpt}`);
+        return mots.every((m) => texte.includes(m));
+      })
+      .sort((a, b) =>
+        tri === 'popular' ? (vues[b.slug] ?? b.views) - (vues[a.slug] ?? a.views) : jour(b.date) - jour(a.date),
+      );
+  }, [allArticles, sujet, recherche, tri, vues]);
 
-    return [...filteredArticles].sort((a, b) => {
-      if (sortMode === 'popular') {
-        return (viewCounts[b.slug] ?? b.views) - (viewCounts[a.slug] ?? a.views);
-      }
+  const changer = (faire: () => void) => {
+    faire();
+    setLimite(PAR_PAGE);
+  };
 
-      const dateA = new Date(a.date.split('/').reverse().join('-'));
-      const dateB = new Date(b.date.split('/').reverse().join('-'));
-      return dateB.getTime() - dateA.getTime();
-    });
-  }, [allArticles, selectedCategory, sortMode, viewCounts]);
+  const champ =
+    'h-12 w-full rounded-lg border border-gray-300 bg-white px-3 text-gray-900 focus:border-primary-600 focus:outline-none focus:ring-1 focus:ring-primary-600';
 
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-gradient-to-b from-primary-50/30 to-white">
-        {/* Hero Section */}
-        <section className="relative pt-24 pb-16 px-4 overflow-hidden">
-          {/* Background Image */}
-          <div 
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{
-              backgroundImage: `url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')`,
-            }}
+      <main className="mx-auto max-w-4xl px-4 pb-16 pt-6 sm:px-6 lg:pt-12">
+        <h1 className="text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">Tout savoir sur l&apos;examen civique</h1>
+        <p className="mt-3 text-gray-600 sm:text-lg">Démarches, inscription, thèmes de l&apos;examen et actualités.</p>
+
+        <div className="mt-6 grid gap-3 sm:grid-cols-[1fr_auto_auto]">
+          <input
+            type="search"
+            value={recherche}
+            onChange={(e) => changer(() => setRecherche(e.target.value))}
+            placeholder="Chercher un article"
+            aria-label="Chercher un article"
+            className={champ}
           />
-          {/* Overlay gradient */}
-          <div className="absolute inset-0 bg-black/50" />
-          
-          <div className="relative max-w-6xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 animate-fade-in-up">
-              Actualités & Démarches
-            </h1>
-            <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto leading-relaxed animate-fade-in-up delay-100">
-              Restez informé des dernières actualités sur la naturalisation française,
-              le renouvellement des titres de séjour et les évolutions des démarches administratives.
-            </p>
-            
-            {/* Stats */}
-            <div className="flex items-center justify-center gap-8 mt-8 animate-fade-in-up delay-200">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-white">2026</div>
-                <div className="text-sm text-white/70">Actualités</div>
-              </div>
-              <div className="w-px h-10 bg-white/20" />
-              <div className="text-center">
-                <div className="text-3xl font-bold text-white">Décret</div>
-                <div className="text-sm text-white/70">2025-647</div>
-              </div>
-              <div className="w-px h-10 bg-white/20" />
-              <div className="text-center">
-                <div className="text-3xl font-bold text-white">Mise à jour</div>
-                <div className="text-sm text-white/70">Permanente</div>
-              </div>
-            </div>
+          <select value={sujet} onChange={(e) => changer(() => setSujet(e.target.value))} aria-label="Sujet" className={champ}>
+            {categories.map((c) => (
+              <option key={c.id} value={c.slug}>
+                {c.name} ({c.count})
+              </option>
+            ))}
+          </select>
+          <select value={tri} onChange={(e) => changer(() => setTri(e.target.value as Tri))} aria-label="Trier" className={champ}>
+            <option value="recent">Les plus récents</option>
+            <option value="popular">Les plus lus</option>
+          </select>
+        </div>
+
+        {articles.length === 0 ? (
+          <p className="mt-8 text-gray-600">Aucun article ne correspond. Essayez avec un seul mot.</p>
+        ) : (
+          <ul className="mt-6 divide-y divide-gray-200 border-y border-gray-200">
+            {articles.map((a, i) => (
+              <li key={a.slug} className={cn(i >= limite && 'hidden')}>
+                <Link prefetch={false} href={`/articles/${a.slug}`} className="group block py-4">
+                  <span className="text-sm text-gray-600">
+                    {a.category}, {a.date}
+                  </span>
+                  <h2 className="mt-1 text-lg font-semibold leading-snug text-gray-900 underline-offset-4 group-hover:underline">
+                    {a.title}
+                  </h2>
+                  <p className="mt-1 line-clamp-2 text-gray-600">{a.excerpt}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {articles.length > limite && (
+          <button type="button" onClick={() => setLimite(limite + PAR_PAGE)} className="bouton-discret mt-6 w-full sm:w-auto">
+            Voir plus d&apos;articles
+          </button>
+        )}
+
+        <section className="carte mt-12 p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
+          <div>
+            <h2 className="text-lg font-bold text-gray-900">Auriez-vous l&apos;examen aujourd&apos;hui&nbsp;?</h2>
+            <p className="mt-1 text-gray-600">10 questions, 2 minutes, sans inscription.</p>
           </div>
+          <BoutonTest source="articles" className="mt-4 w-full sm:mt-0 sm:w-auto sm:flex-none" />
         </section>
 
-        {/* Main Content */}
-        <section className="px-4 pb-20 mt-8">
-          <div className="max-w-7xl mx-auto">
-            <div className="flex flex-col lg:flex-row gap-8">
-              {/* Sidebar */}
-              <div className="lg:w-72 flex-shrink-0 animate-fade-in-left delay-100">
-                <BlogSidebar
-                  categories={categories}
-                  selectedCategory={selectedCategory}
-                  onCategoryChange={setSelectedCategory}
-                />
-              </div>
-
-              {/* Articles Content */}
-              <div className="flex-1 animate-fade-in-right delay-200">
-                {/* Tous les articles */}
-                <div>
-                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-                    <h2 className="text-2xl font-bold text-gray-900">
-                      Tous les articles{' '}
-                      <span className="text-gray-400 font-normal">
-                        ({sortedArticles.length})
-                      </span>
-                    </h2>
-                    <label className="inline-flex items-center gap-2 text-sm text-gray-600">
-                      <span className="font-medium">Trier</span>
-                      <select
-                        value={sortMode}
-                        onChange={(event) => setSortMode(event.target.value as SortMode)}
-                        className="h-10 border border-gray-200 bg-white px-3 text-sm font-medium text-gray-800 shadow-sm outline-none transition-colors hover:border-primary-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-100"
-                      >
-                        <option value="recent">Récent</option>
-                        <option value="popular">Populaire</option>
-                      </select>
-                    </label>
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
-                    {sortedArticles.map((article) => (
-                      <ArticleCard key={article.id} article={article} />
-                    ))}
-                  </div>
-
-                  {sortedArticles.length === 0 && (
-                    <div className="text-center py-12">
-                      <p className="text-gray-500">
-                        Aucun article trouvé dans cette catégorie.
-                      </p>
-                    </div>
-                  )}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* Les pages des rubriques : le filtre ci-dessus ne change que l'affichage, ces pages-là s'indexent (`lib/maillage.ts`). */}
+        <nav aria-label="Articles par sujet" className="mt-12">
+          <h2 className="text-lg font-bold text-gray-900">Par sujet</h2>
+          <ul className="mt-2 grid sm:grid-cols-2 sm:gap-x-10">
+            {categories
+              .filter((c) => c.slug !== 'tous')
+              .map((c) => (
+                <li key={c.id}>
+                  <Link
+                    prefetch={false}
+                    href={`/articles/rubrique/${c.slug}`}
+                    className="block py-2.5 text-gray-700 underline underline-offset-4 hover:text-gray-900"
+                  >
+                    {c.name}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </nav>
       </main>
       <Footer />
     </>

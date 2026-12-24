@@ -112,7 +112,7 @@ export function BarreAppel({ children }: { children: ReactNode }) {
 
   return (
     <div
-      className={`fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-8px_24px_-12px_rgba(17,17,17,0.18)] backdrop-blur transition-transform duration-300 print:hidden xl:hidden ${
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 transition-transform duration-300 print:hidden xl:hidden ${
         visible ? "translate-y-0" : "invisible translate-y-full"
       }`}
       // `invisible` en plus d'`aria-hidden` : cachée, la barre ne reçoit pas non plus le focus clavier.
@@ -243,7 +243,7 @@ export function QuestionEntrainement({
   const [choisi, setChoisi] = useState<number | null>(null);
   return (
     <div className="mt-6 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-gray-200 sm:p-6">
-      <p className="text-[11px] font-semibold uppercase tracking-wider text-primary-700">Question d&apos;entraînement · {thematique}</p>
+      <p className="text-sm font-semibold text-gray-700">Question d&apos;entraînement · {thematique}</p>
       <p className="mt-2 text-[17px] font-semibold leading-snug text-gray-900">{question}</p>
       <ul className="mt-4 space-y-2">
         {choix.map((c, i) => {

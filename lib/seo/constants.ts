@@ -7,7 +7,7 @@ export const SEO_CONFIG = {
   siteName: 'Test Civique France',
   siteUrl: 'https://www.testciviquefrance.fr',
   defaultTitle: 'Test Civique France 2026 - Préparation Examen Naturalisation & Titre de Séjour',
-  defaultDescription: 'Préparez le test civique obligatoire 2026 pour la naturalisation française, carte de séjour pluriannuelle et titre de séjour étudiant. 800+ questions QCM officielles. Taux de réussite 95%.',
+  defaultDescription: 'Préparez le test civique obligatoire 2026 pour la naturalisation française, carte de séjour pluriannuelle et titre de séjour étudiant. 800+ questions d\'après la liste officielle.',
   defaultImage: '/images/og-default.jpg',
   locale: 'fr_FR',
   twitterHandle: '@testciviquefr',
@@ -15,7 +15,6 @@ export const SEO_CONFIG = {
   
   // Contact
   email: 'notification@testciviquefrance.fr',
-  phone: '+33-1-XX-XX-XX-XX',
   
   // Social media
   social: {
@@ -136,15 +135,11 @@ export const FAQ_RICH_SNIPPETS = [
   },
   {
     question: "Combien coûte le test civique ?",
-    answer: "Le test civique officiel coûte environ 50€. La préparation sur Test Civique France est gratuite pour les cours, avec des options payantes pour les examens blancs.",
+    answer: "Un passage de l'examen civique coûte 60 à 80 €. La préparation sur Test Civique France est gratuite pour les cours, avec des options payantes pour les examens blancs.",
   },
   {
     question: "Où passer le test civique en France ?",
     answer: "Le test civique se passe dans des centres agréés répartis dans toute la France. Consultez notre liste des centres pour trouver celui le plus proche de chez vous.",
-  },
-  {
-    question: "Quel est le taux de réussite au test civique ?",
-    answer: "Avec une bonne préparation, le taux de réussite est d'environ 95%. Sur Test Civique France, nos utilisateurs atteignent ce taux grâce à nos 800+ questions d'entraînement.",
   },
 ];
 

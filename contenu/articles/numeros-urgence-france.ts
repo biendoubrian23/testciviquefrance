@@ -191,8 +191,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Les questions sur la vie quotidienne en France font partie de l'examen. Testez-vous sur 40 questions types, avec la correction.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Les questions sur la vie quotidienne en France font partie de l'examen. Testez-vous sur 10 questions, avec la correction.",
     },
     {
       type: "p",

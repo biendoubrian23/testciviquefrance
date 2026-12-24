@@ -187,8 +187,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Testez-vous sur 40 questions types avant le jour J, et voyez quelle thématique vous fait perdre des points.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Testez-vous sur 10 questions avant le jour J, et voyez quelle thématique vous fait perdre des points.",
     },
     {
       type: "h2",

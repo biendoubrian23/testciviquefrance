@@ -180,7 +180,6 @@ const article: Article = {
     {
       type: "cta",
       texte: "Le meilleur entraînement au jour J, c'est le jour J en conditions réelles. Sur Test Civique France, les examens blancs de 40 questions se passent en temps limité, puis vous donnent votre score et la correction de chaque question. L'inscription est gratuite.",
-      bouton: "Passer un examen blanc",
     },
     {
       type: "h2",

@@ -1,214 +1,74 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { useAuth } from '@/contexts/AuthContext';
-import { createClient } from '@/lib/supabase/client';
-import {
-  AlertTriangle,
-  XCircle,
-  CheckCircle,
-  ChevronRight,
-  BarChart3
-} from 'lucide-react';
-import { usePostHogEvent } from '@/components/analytics/PostHogProvider';
+import { useEffect, useMemo, useRef } from 'react';
+import Corrections from '@/components/questions/Corrections';
+import ScoreSeuil from '@/components/questions/ScoreSeuil';
+import { attribuerTest } from '@/lib/accueil';
+import { suivre } from '@/lib/mesure';
+import { EXAMEN } from '@/lib/offres';
+import { estReussi } from '@/lib/progression';
+import { enregistrerTest } from '../_accueil/base';
+import { Attente, BarreAction, Cadre } from '../_accueil/Cadre';
+import { noterFil } from '../_accueil/memoire';
+import { useAccueil, useTest } from '../_accueil/useAccueil';
 
-interface QuizResults {
-  score: number;
-  totalQuestions: number;
-  answers: {
-    questionId: string;
-    domaine: string;
-    selectedOption: string;
-    isCorrect: boolean;
-  }[];
-  strengths: string[];
-  weaknesses: string[];
-}
-
-export default function OnboardingResultsPage() {
+export default function OnboardingResultatsPage() {
   const router = useRouter();
-  const { user } = useAuth();
-  const [results, setResults] = useState<QuizResults | null>(null);
-  const { capture } = usePostHogEvent();
+  const { compte } = useAccueil();
+  const { pret, test, questions } = useTest(compte);
 
   useEffect(() => {
-    const stored = sessionStorage.getItem('onboardingResults');
-    if (stored) {
-      const parsed = JSON.parse(stored);
-      setResults(parsed);
-      capture('quiz_results_viewed', {
-        score: parsed.score,
-        totalQuestions: parsed.totalQuestions,
-        percentage: Math.round((parsed.score / parsed.totalQuestions) * 100),
-      });
-      
-      // Marquer l'onboarding comme complété dès qu'on voit les résultats
-      const markOnboardingComplete = async () => {
-        if (user) {
-          const supabase = createClient();
-          await supabase
-            .from('profiles')
-            .update({ has_completed_onboarding: true })
-            .eq('id', user.id);
-        }
-      };
-      markOnboardingComplete();
-    } else {
-      router.push('/onboarding/quiz');
-    }
-  }, [router, user]);
+    if (pret && !test) router.replace(`/onboarding/quiz${window.location.search}`);
+  }, [pret, test, router]);
 
-  if (!results) {
-    return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <div className="animate-pulse text-gray-500">Chargement...</div>
-      </div>
-    );
-  }
+  const note = useRef(false);
+  useEffect(() => {
+    if (!compte || !test || note.current) return;
+    note.current = true;
+    suivre('accueil_resultat', { score: test.score, total: test.total });
+    noterFil(compte, { test });
+    attribuerTest(compte, test);
+    enregistrerTest(compte, test, questions);
+  }, [compte, test, questions]);
 
-  const percentage = Math.round((results.score / results.totalQuestions) * 100);
-  const isPassing = percentage >= 80;
+  const erreurs = useMemo(() => {
+    const parId = new Map(questions.map((q) => [q.id, q]));
+    return (test?.reponses ?? []).flatMap((r) => {
+      const question = parId.get(r.id);
+      return question && !r.juste ? [{ question, choix: r.choix }] : [];
+    });
+  }, [test, questions]);
 
-  // Calculer les scores par domaine
-  const domainScores: { [key: string]: { correct: number; total: number } } = {};
-  results.answers.forEach(answer => {
-    if (!domainScores[answer.domaine]) {
-      domainScores[answer.domaine] = { correct: 0, total: 0 };
-    }
-    domainScores[answer.domaine].total++;
-    if (answer.isCorrect) {
-      domainScores[answer.domaine].correct++;
-    }
-  });
+  if (!compte || !test) return <Attente />;
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white border-b border-gray-200">
-        <div className="max-w-4xl mx-auto px-4 py-6">
-          <h1 className="text-2xl font-bold text-gray-900">Vos résultats</h1>
-          <p className="text-gray-500">Découvrez votre niveau et les domaines à améliorer</p>
-        </div>
-      </header>
+    <Cadre>
+      <h1 className="mb-3 text-xl font-bold text-gray-900">Votre résultat</h1>
+      <ScoreSeuil score={test.score} total={test.total} />
+      <p className="mt-4 text-gray-700">{verdict(test.score, test.total)}</p>
 
-      {/* Main content */}
-      <main className="max-w-4xl mx-auto px-4 py-8">
-        {/* Score principal */}
-        <div className={`p-8 mb-8 ${isPassing ? 'bg-emerald-50 border-emerald-200' : 'bg-amber-50 border-amber-200'} border`}>
-          <div className="flex items-center justify-between">
-            <div>
-              <div className="flex items-center gap-3 mb-2">
-                <BarChart3 className={`w-8 h-8 ${isPassing ? 'text-emerald-600' : 'text-amber-600'}`} />
-                <h2 className="text-3xl font-bold text-gray-900">
-                  {results.score}/{results.totalQuestions}
-                </h2>
-              </div>
-              <p className={`text-lg ${isPassing ? 'text-emerald-700' : 'text-amber-700'}`}>
-                {isPassing
-                  ? 'Excellent ! Vous avez un bon niveau de base.'
-                  : 'Vous avez besoin de vous préparer davantage.'}
-              </p>
-            </div>
-            <div className={`text-6xl font-bold ${isPassing ? 'text-emerald-600' : 'text-amber-600'}`}>
-              {percentage}%
-            </div>
-          </div>
+      {erreurs.length > 0 && (
+        <section className="mb-6 mt-6 border-t border-gray-200 pt-6">
+          <h2 className="mb-4 text-lg font-bold text-gray-900">{erreurs.length > 1 ? `Vos ${erreurs.length} erreurs, corrigées` : 'Votre erreur, corrigée'}</h2>
+          <Corrections erreurs={erreurs} />
+        </section>
+      )}
 
-          {/* Barre de progression */}
-          <div className="mt-6 h-3 bg-gray-200">
-            <div
-              className={`h-full transition-all duration-500 ${isPassing ? 'bg-emerald-500' : 'bg-amber-500'}`}
-              style={{ width: `${percentage}%` }}
-            />
-          </div>
-          <div className="mt-2 flex justify-between text-sm text-gray-500">
-            <span>0%</span>
-            <span className="font-medium text-primary-600">Objectif: 80%</span>
-            <span>100%</span>
-          </div>
-        </div>
-
-        {/* Message de motivation + CTA */}
-        <div className="bg-primary-50 border border-primary-200 p-6 mb-8">
-          <h3 className="font-bold text-primary-900 mb-2">
-            {isPassing
-              ? 'Vous êtes sur la bonne voie !'
-              : 'Ne vous découragez pas !'}
-          </h3>
-          <p className="text-primary-800 mb-4">
-            {isPassing
-              ? 'Avec un entraînement régulier sur notre plateforme, vous maximiserez vos chances de réussir l\'examen civique officiel (80% requis).'
-              : 'L\'examen civique nécessite 80% de bonnes réponses. Avec notre plateforme de préparation complète, vous pourrez progresser rapidement dans tous les domaines.'}
-          </p>
-          <div className="flex">
-            <button
-              onClick={() => router.push('/onboarding/profil')}
-              className="inline-flex justify-center items-center gap-2 px-6 py-3 bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-all duration-200 shadow-md hover:shadow-lg"
-            >
-              Continuer
-              <ChevronRight className="w-5 h-5" />
-            </button>
-          </div>
-        </div>
-
-        {/* Détail par domaine */}
-        <div className="bg-white border border-gray-200 p-6 mb-8">
-          <div className="flex items-center gap-2 mb-6">
-            <BarChart3 className="w-5 h-5 text-primary-600" />
-            <h3 className="text-lg font-bold text-gray-900">Performance par domaine</h3>
-          </div>
-
-          <div className="space-y-4">
-            {Object.entries(domainScores).map(([domain, score]) => {
-              const domainPercentage = Math.round((score.correct / score.total) * 100);
-              const isGood = domainPercentage >= 50;
-
-              return (
-                <div key={domain} className="border-b border-gray-100 pb-4 last:border-0 last:pb-0">
-                  <div className="flex items-center justify-between mb-2">
-                    <div className="flex items-center gap-2">
-                      {isGood ? (
-                        <CheckCircle className="w-4 h-4 text-emerald-500" />
-                      ) : (
-                        <XCircle className="w-4 h-4 text-red-500" />
-                      )}
-                      <span className="font-medium text-gray-900">{domain}</span>
-                    </div>
-                    <span className={`font-bold ${isGood ? 'text-emerald-600' : 'text-red-600'}`}>
-                      {score.correct}/{score.total}
-                    </span>
-                  </div>
-                  <div className="h-2 bg-gray-100">
-                    <div
-                      className={`h-full ${isGood ? 'bg-emerald-500' : 'bg-red-500'}`}
-                      style={{ width: `${domainPercentage}%` }}
-                    />
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Domaines à améliorer - Liste simple */}
-        {results.weaknesses.length > 0 && (
-          <div className="mb-8">
-            <div className="flex items-center gap-2 mb-4">
-              <AlertTriangle className="w-5 h-5 text-amber-600" />
-              <h3 className="font-bold text-gray-900">Domaines à améliorer</h3>
-            </div>
-            <ul className="space-y-2">
-              {results.weaknesses.map((weakness, index) => (
-                <li key={index} className="flex items-center gap-2 text-amber-800">
-                  <XCircle className="w-4 h-4 text-amber-600 flex-shrink-0" />
-                  <span>{weakness}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-      </main>
-    </div>
+      <BarreAction>
+        <Link href="/onboarding/profil" className="bouton-plein w-full py-3.5 text-base">
+          Préparer mon plan
+        </Link>
+      </BarreAction>
+    </Cadre>
   );
+}
+
+/** Son score rapporté au vrai examen. Un très petit score n'est jamais converti : ça n'apprend rien et ça décourage. */
+function verdict(score: number, total: number): string {
+  const { seuil, questions } = EXAMEN;
+  if (estReussi(score, total)) return `Vous avez le niveau demandé. L’examen compte ${questions} questions : il faut tenir ce score jusqu’au bout.`;
+  if (score / total < 0.3) return `Ces questions s’apprennent. Le jour de l’examen, il faut ${seuil} bonnes réponses sur ${questions}.`;
+  return `À ce rythme, vous auriez environ ${Math.round((score / total) * questions)} sur ${questions} à l’examen. Il en faut ${seuil}.`;
 }

@@ -187,8 +187,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "La liste officielle ne contient pas les mises en situation. Testez-vous sur 40 questions types, mises en situation comprises, et voyez quelle thématique vous fait perdre des points.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "La liste officielle ne contient pas les mises en situation. Testez-vous sur 10 questions, et voyez quelle thématique vous fait perdre des points.",
     },
     {
       type: "h2",

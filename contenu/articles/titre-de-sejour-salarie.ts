@@ -167,8 +167,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "La carte de 4 ans demande la réussite à l'examen civique. Testez-vous sur 40 questions types avant de vous inscrire à l'examen : l'inscription à Test Civique France est gratuite.",
-      bouton: "Tester mon niveau",
+      texte: "La carte de 4 ans demande la réussite à l'examen civique. Testez-vous d'abord sur 10 questions, sans créer de compte.",
     },
     {
       type: "h2",

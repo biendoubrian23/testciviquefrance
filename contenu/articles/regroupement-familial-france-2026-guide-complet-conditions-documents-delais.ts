@@ -244,8 +244,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Votre conjoint devra un jour passer l'examen civique ? Vérifiez en une minute si l'examen le concerne.",
-      bouton: "Tester l'éligibilité",
+      texte: "Votre conjoint devra un jour passer l'examen civique ? Il peut se tester dès maintenant sur 10 questions, sans inscription.",
     },
   ],
   faq: [

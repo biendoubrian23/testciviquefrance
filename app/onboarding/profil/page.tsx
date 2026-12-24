@@ -1,208 +1,152 @@
 'use client';
 
-import { useState } from 'react';
-import { useRouter } from 'next/navigation';
-import { useSupabase } from '@/hooks/useSupabase';
+import { useRouter, useSearchParams } from 'next/navigation';
+import { Suspense, useEffect, useState } from 'react';
+import Avancement from '@/components/questions/Avancement';
 import { useAuth } from '@/contexts/AuthContext';
-import { ChevronRight, Loader2 } from 'lucide-react';
+import { suivre } from '@/lib/mesure';
+import { cn } from '@/lib/utils/cn';
+import { insecable } from '@/lib/utils/typo';
+import { enregistrerProfil } from '../_accueil/base';
+import { Attente, Cadre } from '../_accueil/Cadre';
+import { lireFil, noterFil, type Demarche, type Echeance } from '../_accueil/memoire';
+import { useAccueil } from '../_accueil/useAccueil';
 
-// Configuration des étapes
-const STEPS = [
-  {
-    id: 'deadline',
-    step: 1,
-    total: 2,
-    title: 'Votre objectif',
-    question: 'Quand devez-vous passer votre test civique ?',
-    field: 'test_deadline',
-    options: [
-      { label: 'Moins d\'1 mois', value: 'urgent' },
-      { label: '1 à 3 mois', value: 'soon' },
-      { label: 'Plus de 3 mois', value: 'relaxed' },
-      { label: 'Pas encore de date', value: 'no_date' },
-      { label: 'Simple curiosité', value: 'exploration' },
-    ],
-  },
-  {
-    id: 'procedure',
-    step: 2,
-    total: 2,
-    title: 'Votre démarche',
-    question: 'Quelle est votre démarche administrative ?',
-    field: 'procedure_type',
-    options: [
-      { label: 'Naturalisation', value: 'naturalization' },
-      { label: 'Titre de séjour', value: 'residence_permit' },
-      { label: 'Carte de résident', value: 'resident_card' },
-      { label: 'Autre / Je ne sais pas', value: 'other' },
-    ],
-  },
+const ECHEANCES: { valeur: Echeance; texte: string }[] = [
+  { valeur: 'urgent', texte: 'Dans moins d’un mois' },
+  { valeur: 'soon', texte: 'Dans 1 à 3 mois' },
+  { valeur: 'relaxed', texte: 'Dans plus de 3 mois' },
+  { valeur: 'no_date', texte: 'Je n’ai pas encore de date' },
+  { valeur: 'exploration', texte: 'Je veux juste me tester' },
 ];
 
+const DEMARCHES: { valeur: Demarche; texte: string }[] = [
+  { valeur: 'naturalization', texte: 'La naturalisation' },
+  { valeur: 'residence_permit', texte: 'Une carte de séjour pluriannuelle' },
+  { valeur: 'resident_card', texte: 'Une carte de résident' },
+  { valeur: 'other', texte: 'Autre, ou je ne sais pas' },
+];
+
+/** Le temps de voir son choix se marquer avant l'écran suivant. */
+const PAUSE = 180;
+
 export default function OnboardingProfilPage() {
+  return (
+    <Suspense fallback={<Attente />}>
+      <Profil />
+    </Suspense>
+  );
+}
+
+function Profil() {
   const router = useRouter();
-  const { user } = useAuth();
-  const supabase = useSupabase();
+  const { compte } = useAccueil();
+  const { refreshProfile } = useAuth();
+  // Le numéro est dans l'adresse : le bouton retour du téléphone revient à la question d'avant.
+  const deuxieme = useSearchParams().get('q') === '2';
 
-  const [currentStep, setCurrentStep] = useState(0);
-  const [selectedOption, setSelectedOption] = useState<string | null>(null);
-  const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [isSaving, setIsSaving] = useState(false);
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, [deuxieme]);
 
-  const step = STEPS[currentStep];
-  const progress = ((currentStep + 1) / STEPS.length) * 100;
-  const isLastStep = currentStep === STEPS.length - 1;
+  if (!compte) return <Attente />;
+  const fil = lireFil(compte);
 
-  const handleSelectOption = (value: string) => {
-    setSelectedOption(value);
-  };
-
-  const handleNext = async () => {
-    // Sauvegarder la réponse
-    const newAnswers = { ...answers };
-    if (selectedOption) {
-      newAnswers[step.field] = selectedOption;
-    }
-    setAnswers(newAnswers);
-
-    if (isLastStep) {
-      // Sauvegarder dans la base de données
-      await saveProfile(newAnswers);
-    } else {
-      // Passer à l'étape suivante
-      setCurrentStep(currentStep + 1);
-      setSelectedOption(null);
-    }
-  };
-
-  const handleSkip = async () => {
-    if (isLastStep) {
-      // Sauvegarder ce qu'on a et continuer
-      await saveProfile(answers);
-    } else {
-      // Passer à l'étape suivante sans sauvegarder cette réponse
-      setCurrentStep(currentStep + 1);
-      setSelectedOption(null);
-    }
-  };
-
-  const saveProfile = async (data: Record<string, string>) => {
-    setIsSaving(true);
-
-    try {
-      if (user) {
-        await supabase
-          .from('profiles')
-          .update({
-            test_deadline: data.test_deadline || null,
-            procedure_type: data.procedure_type || null,
-            profile_completed_at: new Date().toISOString(),
-          })
-          .eq('id', user.id);
-      }
-    } catch (error) {
-      console.error('Erreur sauvegarde profil:', error);
-    }
-
-    // Profil désormais posé APRÈS le quiz/score → aller au tableau de bord
-    router.push('/dashboard');
+  const versLaDeuxieme = () => window.history.pushState(null, '', '/onboarding/profil?q=2');
+  const finir = async (demarche?: Demarche) => {
+    router.push('/onboarding/offres');
+    await enregistrerProfil(compte, { ...(demarche && { procedure_type: demarche }), profile_completed_at: new Date().toISOString() });
+    // Le reste du site lit l'échéance dans le profil déjà chargé (`useAcces().presse`).
+    await refreshProfile();
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white border-b border-gray-200">
-        <div className="max-w-3xl mx-auto px-4 py-3">
-          <div className="flex items-center justify-between">
-            <div>
-              <h1 className="text-lg font-bold text-gray-900">
-                Étape {step.step}/{step.total} • {step.title}
-              </h1>
-            </div>
-            <div className="text-right">
-              <span className="text-sm font-medium text-primary-600">
-                {Math.round(progress)}%
-              </span>
-            </div>
-          </div>
-          {/* Progress bar */}
-          <div className="mt-2 h-1 bg-gray-200">
-            <div
-              className="h-full bg-primary-600 transition-all duration-300"
-              style={{ width: `${progress}%` }}
-            />
-          </div>
-        </div>
-      </header>
+    <Cadre>
+      {deuxieme ? (
+        <Question
+          key="demarche"
+          numero={2}
+          titre="Pour quelle démarche ?"
+          choix={DEMARCHES}
+          actuel={fil?.demarche}
+          onChoisir={(demarche) => {
+            suivre('accueil_profil', { question: 'demarche', reponse: demarche });
+            noterFil(compte, { demarche });
+            finir(demarche);
+          }}
+          onPasser={() => {
+            suivre('accueil_profil', { question: 'demarche', reponse: 'passe' });
+            finir();
+          }}
+        />
+      ) : (
+        <Question
+          key="echeance"
+          numero={1}
+          titre="Quand passez-vous l’examen ?"
+          choix={ECHEANCES}
+          actuel={fil?.echeance}
+          onChoisir={(echeance) => {
+            suivre('accueil_profil', { question: 'echeance', reponse: echeance });
+            noterFil(compte, { echeance });
+            enregistrerProfil(compte, { test_deadline: echeance });
+            versLaDeuxieme();
+          }}
+          onPasser={() => {
+            suivre('accueil_profil', { question: 'echeance', reponse: 'passe' });
+            versLaDeuxieme();
+          }}
+        />
+      )}
+    </Cadre>
+  );
+}
 
-      {/* Main content */}
-      <main className="max-w-3xl mx-auto px-4 py-6">
-        {/* Question */}
-        <h2 className="text-lg font-bold text-gray-900 mb-6">
-          {step.question}
-        </h2>
+type QuestionProps<T extends string> = {
+  numero: 1 | 2;
+  titre: string;
+  choix: { valeur: T; texte: string }[];
+  actuel?: T;
+  onChoisir: (valeur: T) => void;
+  onPasser: () => void;
+};
 
-        {/* Options - Liste verticale */}
-        <div className="flex flex-col space-y-2 mb-6">
-          {step.options.map((option) => {
-            const isSelected = selectedOption === option.value;
-
-            return (
-              <button
-                key={option.value}
-                onClick={() => handleSelectOption(option.value)}
-                className={`w-full p-3 text-left border-2 transition-all duration-200 text-sm ${
-                  isSelected
-                    ? 'border-primary-600 bg-primary-50 text-primary-900'
-                    : 'border-gray-200 bg-white text-gray-700 hover:border-gray-300 hover:bg-gray-50'
-                }`}
-              >
-                <span className="font-medium">{option.label}</span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Actions */}
-        <div className="flex items-center justify-between">
-          {/* Skip link */}
-          <button
-            onClick={handleSkip}
-            disabled={isSaving}
-            className="text-sm text-gray-500 hover:text-gray-700 transition-colors"
-          >
-            Passer cette étape →
+/** Un appui choisit et passe à la suite. */
+function Question<T extends string>({ numero, titre, choix, actuel, onChoisir, onPasser }: QuestionProps<T>) {
+  const [touche, setTouche] = useState<T | null>(null);
+  const marque = touche ?? actuel;
+  return (
+    <>
+      <Avancement
+        numero={numero}
+        total={2}
+        droite={
+          <button type="button" onClick={onPasser} disabled={touche !== null} className="-my-2 -mr-3 px-3 py-2.5 font-semibold text-gray-600 hover:text-gray-900">
+            Passer
           </button>
-
-          {/* Continue button */}
+        }
+      />
+      <h1 className="mt-6 text-2xl font-bold text-gray-900">{insecable(titre)}</h1>
+      <div className="mb-6 mt-5 space-y-2.5">
+        {choix.map(({ valeur, texte }) => (
           <button
-            onClick={handleNext}
-            disabled={selectedOption === null || isSaving}
-            className={`px-6 py-2.5 font-semibold text-sm transition-all duration-200 flex items-center gap-2 ${
-              selectedOption !== null && !isSaving
-                ? 'bg-primary-600 text-white hover:bg-primary-700'
-                : 'bg-gray-200 text-gray-400 cursor-not-allowed'
-            }`}
-          >
-            {isSaving ? (
-              <>
-                <Loader2 className="w-4 h-4 animate-spin" />
-                Chargement...
-              </>
-            ) : isLastStep ? (
-              <>
-                Accéder à mon tableau de bord
-                <ChevronRight className="w-4 h-4" />
-              </>
-            ) : (
-              <>
-                Continuer
-                <ChevronRight className="w-4 h-4" />
-              </>
+            key={valeur}
+            type="button"
+            aria-pressed={marque === valeur}
+            disabled={touche !== null}
+            onClick={() => {
+              setTouche(valeur);
+              setTimeout(() => onChoisir(valeur), PAUSE);
+            }}
+            className={cn(
+              'block w-full rounded-lg border bg-white px-4 py-4 text-left text-base text-gray-900 transition-colors',
+              marque === valeur ? 'border-primary-600 bg-primary-50 ring-1 ring-primary-600' : 'border-gray-300 hover:border-gray-500',
             )}
+          >
+            {texte}
           </button>
-        </div>
-      </main>
-    </div>
+        ))}
+      </div>
+    </>
   );
 }

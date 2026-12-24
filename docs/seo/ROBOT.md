@@ -192,7 +192,7 @@ Ne touchez pas un article retouché il y a moins de `REGLAGES.json > jours_avant
 - le « vous » ;
 - un enjeu concret (« avant votre rendez-vous », « le jour de l'examen »).
 
-**Mais jamais d'alarmisme faux.** Aucun titre ne fait croire qu'un droit disparaît, qu'une loi s'applique, qu'un délai change ou qu'une sanction tombe si ce n'est pas **vrai, en vigueur ou daté, et sourcé à la date du jour**. Un texte annoncé n'est pas un texte en vigueur : « Le Sénat vote… », « Ce que prévoit le projet de loi… », jamais « C'est fini : … ». `seo:verifier` bloque un titre qui annonce un changement (fin, supprimé, interdit, nouvelle loi, hausse, délai…) sans source officielle lue dans les trois derniers jours. Le test : est-ce que le lecteur, une fois l'article lu, trouverait le titre **juste** ?
+**Mais jamais d'alarmisme faux.** Aucun titre ne fait croire qu'un droit disparaît, qu'une loi s'applique, qu'un délai change ou qu'une sanction tombe si ce n'est pas **vrai, en vigueur ou daté, et sourcé à la date du jour**. Un texte annoncé n'est pas un texte en vigueur : « Le Sénat vote… », « Ce que prévoit le projet de loi… », jamais « C'est fini : … ». Le texte au-dessus d'un bouton annonce ce que le bouton ouvre : 10 questions sans inscription, jamais « 40 questions types » ni « un examen blanc ». `seo:verifier` bloque un titre qui annonce un changement (fin, supprimé, interdit, nouvelle loi, hausse, délai…) sans source officielle lue dans les trois derniers jours. Le test : est-ce que le lecteur, une fois l'article lu, trouverait le titre **juste** ?
 
 - « Titre de séjour : ce qui change au 1er janvier pour le renouvellement » (seulement si un texte publié le dit, avec sa date)
 - « Examen civique : les 5 questions de laïcité qui piègent le plus, corrigées »
@@ -250,24 +250,24 @@ Le bloc `appli` (un par article) :
 
 - **`titre`** : ce que la plateforme fait pour le lecteur **sur ce sujet**, au « vous » (« Votre prochaine carte demandera peut-être l'examen civique », « La laïcité tombe souvent à l'examen : entraînez-vous dessus », « Testez-vous sur les dates de l'histoire avant le jour J ») ;
 - **`points`** : 2 ou 3 phrases courtes, prises dans la liste ci-dessus et tournées vers le sujet (« Vérifiez en une minute si l'examen vous concerne, sans créer de compte », « Révisez gratuitement les cours des 5 thématiques officielles », « Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse ») ;
-- **`bouton`** (facultatif) : « Essayer gratuitement » par défaut, ou « M'entraîner gratuitement », « Me tester gratuitement », « Commencer gratuitement » ;
+- **`bouton`** (facultatif) : « Essayer gratuitement » par défaut, ou « Faire le test gratuit », « Me tester gratuitement » ;
 - **`lien`** (facultatif) : `"eligibilite"` dans un guide de démarche, `"cours"` dans un article de culture civique ;
 - **`ecran`** (facultatif) : la question dessinée dans le téléphone. Dans les familles examen et culture civique, une question type **du sujet de l'article** (thématique officielle, 3 choix au plus, fidèle au référentiel, jamais présentée comme une question de l'examen) ; ailleurs, laissez l'écran par défaut (la devise, article 2 de la Constitution).
 
 Où le poser : **après la section « que faire »**, là où la préparation devient la suite logique, en général avant le dernier `h2` ; jamais avant le premier `h2` (l'appel du haut y est déjà). Il prend la place de l'appel du milieu. Un bloc `cta` reste permis (un au plus) seulement dans les familles examen et Test Civique pratique, à une section au moins du bloc `appli` : jamais deux appels de suite. Le bouton du bloc se mesure à part (`cta_clic`, emplacement `appli`).
 
-**Ce qui est gratuit, et comment le dire.** « Gratuit » ne s'écrit que de ce qui l'est (relu dans le code le 30/11/2026 : `app/tarifs/page.tsx`, `lib/utils/examCredits.ts`, `app/dashboard/entrainement/[categorieId]/page.tsx`, `app/signup/page.tsx` ; relisez-les en cas de doute) :
+**Ce qui est gratuit, et comment le dire.** « Gratuit » ne s'écrit que de ce qui l'est (relu dans le code le 24/12/2026 : `app/tarifs/page.tsx`, `lib/utils/examCredits.ts`, `app/dashboard/entrainement/[categorieId]/page.tsx`, `app/signup/page.tsx` ; relisez-les en cas de doute) :
 
 | Gratuit (vous pouvez l'écrire) | Pas gratuit (jamais « gratuit », jamais de prix) |
 |---|---|
-| l'inscription, **sans carte bancaire** | les examens blancs |
-| le test de niveau qui suit l'inscription | les niveaux 2 à 10 de l'entraînement |
+| **le test de 10 questions, sans inscription** (`/test-gratuit`, avec le score par thématique) : c'est là que mènent tous les boutons d'article, sauf `fin` | les examens blancs de 40 questions |
+| l'inscription, **sans carte bancaire** ; elle ouvre les corrections du test et un mini examen de 10 questions | les niveaux 2 à 10 de l'entraînement |
 | les cours des 5 thématiques | les fiches de révision (flashcards) |
-| le premier niveau de chaque thème d'entraînement (10 questions, avec l'explication de chaque réponse) | les statistiques avancées |
+| le premier niveau de chaque thème d'entraînement (10 questions, avec l'explication de chaque réponse) | |
 | le simulateur d'éligibilité, sans compte | « l'essai gratuit » des formules payantes : ses conditions ne sont pas vérifiées, ne l'écrivez pas |
 | les questions des articles (`qcm`, `vraiFaux`) | |
 
-Formules permises, au vouvoiement (le site ne tutoie jamais) : « Testez-vous », « Entraînez-vous chez vous », « Essayez gratuitement, sans carte bancaire », « Révisez gratuitement les cours », « Faites le test de niveau gratuit », « Vérifiez en une minute si l'examen vous concerne ». Interdits dans un appel : un prix, une formule (Standard, Premium, Pack Examen), un abonnement, une promotion, « débloquer », « illimité », « payant », « examen blanc gratuit », « essai gratuit ». Les examens blancs se nomment sans adjectif de prix (« des examens blancs de 40 questions, corrigés ») ; `/tarifs` dit le reste. `seo:verifier` bloque « examen blanc gratuit », « essai gratuit » et tout mot de paiement dans un bloc `appli` ou `cta`.
+Formules permises, au vouvoiement (le site ne tutoie jamais) : « Testez-vous », « Entraînez-vous chez vous », « Essayez gratuitement, sans carte bancaire », « Révisez gratuitement les cours », « Faites le test gratuit : 10 questions, sans inscription », « Vérifiez en une minute si l'examen vous concerne ». Interdits dans un appel : un prix, une formule (Standard, Premium, Pack Examen), un abonnement, une promotion, « débloquer », « illimité », « payant », « examen blanc gratuit », « essai gratuit ». Les examens blancs se nomment sans adjectif de prix (« des examens blancs de 40 questions, corrigés ») ; `/tarifs` dit le reste. `seo:verifier` bloque « examen blanc gratuit », « essai gratuit » et tout mot de paiement dans un bloc `appli` ou `cta`.
 
 **Le modèle d'article** (format court et visuel ; 4 sections, environ 450 mots de texte courant) :
 

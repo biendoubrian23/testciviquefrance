@@ -290,5 +290,8 @@ export function dateCourte(iso: string): string {
  * les rend insécables.
  */
 export function insecables(texte: string): string {
-  return texte.replace(/ ([:;!?»])/g, " $1").replace(/« /g, "« ");
+  return texte
+    .replace(/ ([:;!?»%€])/g, "\u00a0$1")
+    .replace(/« /g, "«\u00a0")
+    .replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0");
 }

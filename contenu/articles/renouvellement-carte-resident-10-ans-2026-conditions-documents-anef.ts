@@ -189,8 +189,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Pour la carte de résident permanent, l'examen civique est demandé : testez-vous sur 40 questions types, avec la correction.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Pour la carte de résident permanent, l'examen civique est demandé : testez-vous sur 10 questions, avec la correction.",
     },
     {
       type: "encadre",

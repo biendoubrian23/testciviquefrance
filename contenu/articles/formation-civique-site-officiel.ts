@@ -149,8 +149,7 @@ const article: Article = {
     },
     {
       type: "cta",
-      texte: "Les listes officielles n'ont ni réponses ni mises en situation. Pour vous tester sur 40 questions types, mises en situation comprises, puis lire la correction de chaque question avec sa thématique, l'inscription est gratuite.",
-      bouton: "Faire un examen blanc gratuit",
+      texte: "Les listes officielles n'ont ni réponses ni mises en situation. Testez-vous sur 10 questions, sans inscription, et voyez quelle thématique travailler.",
     },
     {
       type: "image",

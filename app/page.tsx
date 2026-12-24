@@ -1,26 +1,25 @@
 import { Metadata } from 'next';
-import dynamic from 'next/dynamic';
-import Header from '@/components/layout/Header';
-import Footer from '@/components/layout/Footer';
+import Link from 'next/link';
+import Enjeu from '@/components/landing/Enjeu';
+import EnTroisEtapes from '@/components/landing/EnTroisEtapes';
+import Formules from '@/components/landing/Formules';
 import Hero from '@/components/landing/Hero';
-import { 
-  getCourseSchema, 
-  getFAQSchema 
-} from '@/lib/seo/schemas';
-import { SEO_CONFIG, FAQ_RICH_SNIPPETS } from '@/lib/seo/constants';
-
-// Lazy load des composants below-the-fold pour améliorer LCP/TBT
-const ProgressSection = dynamic(() => import('@/components/landing/ProgressSection'), { ssr: true });
-const EligibiliteSection = dynamic(() => import('@/components/landing/EligibiliteSection'), { ssr: true });
-const Features = dynamic(() => import('@/components/landing/Features'), { ssr: true });
-const Pricing = dynamic(() => import('@/components/landing/Pricing'), { ssr: true });
-const SEOContent = dynamic(() => import('@/components/seo/SEOContent'), { ssr: true });
-// Composant serveur (texte des articles lu au build, rien dans le navigateur) : import direct.
+import { QUESTIONS_ACCUEIL } from '@/components/landing/questions';
+import QuestionsReponses, { schemaQuestions } from '@/components/landing/QuestionsReponses';
 import RecentArticles from '@/components/landing/RecentArticles';
+import Footer from '@/components/layout/Footer';
+import Header from '@/components/layout/Header';
+import StructuredData from '@/components/seo/StructuredData';
+import { ESSAI } from '@/lib/offres';
+import { getCourseSchema } from '@/lib/seo/schemas';
+
+const SITE = 'https://www.testciviquefrance.fr';
+const DESCRIPTION =
+  "Test civique 2026 : faites le test gratuit de 10 questions, puis préparez l'examen civique avec 600 questions corrigées et 5 examens blancs. Naturalisation, carte de séjour pluriannuelle, carte de résident.";
 
 export const metadata: Metadata = {
   title: 'Test Civique 2026 - Entraînement Gratuit Examen Civique Naturalisation | Test Civique France',
-  description: 'Test civique 2026 : entraînement gratuit à l\'examen civique pour naturalisation française, carte de séjour et titre de séjour 10 ans. 800+ questions QCM officielles, examens blancs illimités. Conforme décret 2025-647.',
+  description: DESCRIPTION,
   keywords: [
     'test civique',
     'test civique 2026',
@@ -44,110 +43,86 @@ export const metadata: Metadata = {
     'où passer le test civique',
   ],
   alternates: {
-    canonical: 'https://www.testciviquefrance.fr',
+    canonical: SITE,
   },
   openGraph: {
     title: 'Test Civique 2026 - Entraînement Gratuit Examen Civique Naturalisation',
-    description: 'Test civique 2026 : entraînement gratuit. 800+ questions QCM officielles, examens blancs. Carte de séjour, naturalisation, titre de séjour 10 ans. Conforme décret 2025-647.',
-    url: 'https://www.testciviquefrance.fr',
+    description: DESCRIPTION,
+    url: SITE,
     type: 'website',
   },
 };
 
-// JSON-LD pour la page d'accueil - ENRICHI
-const homeJsonLd = {
+const PAGES = [
+  { nom: 'Test civique gratuit', description: '10 questions corrigées, sans inscription', chemin: '/test-gratuit' },
+  { nom: 'Connexion', description: 'Accéder à votre compte et vos tests', chemin: '/login' },
+  { nom: 'Inscription gratuite', description: "Créer un compte pour s'entraîner", chemin: '/signup' },
+  { nom: 'Nos tarifs', description: 'Les formules Standard, Premium et Pack Examen', chemin: '/tarifs' },
+  { nom: 'Guides et articles', description: "L'actualité de l'examen civique et de la naturalisation", chemin: '/articles' },
+];
+
+const PAGE_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  '@id': 'https://www.testciviquefrance.fr/#webpage',
-  url: 'https://www.testciviquefrance.fr',
+  '@id': `${SITE}/#webpage`,
+  url: SITE,
   name: 'Test Civique France 2026 - Préparation Examen Naturalisation & Titre de Séjour',
-  description: 'Plateforme de préparation au test civique obligatoire pour la naturalisation française, carte de séjour pluriannuelle et titre de séjour étudiant. Conforme nouvelle loi immigration 2026.',
-  isPartOf: {
-    '@id': 'https://www.testciviquefrance.fr/#website',
-  },
+  description: DESCRIPTION,
+  isPartOf: { '@id': `${SITE}/#website` },
   about: {
     '@type': 'Thing',
-    name: 'Test civique français 2026',
-    description: 'Examen obligatoire de 40 questions QCM pour la naturalisation française, la carte de séjour pluriannuelle et le titre de séjour. Conforme à la nouvelle loi immigration 2026.',
+    name: 'Examen civique français 2026',
+    description:
+      'Examen de 40 questions à choix multiples, obligatoire pour la naturalisation française, une première carte de séjour pluriannuelle ou une première carte de résident.',
   },
-  mainEntity: [
-    {
-      '@type': 'Course',
-      name: 'Préparation Test Civique Français 2026',
-      description: 'Formation complète pour réussir le test civique à 80% (32/40). Naturalisation, carte de séjour, titre de séjour étudiant. Conforme nouvelle loi immigration.',
-      provider: {
-        '@type': 'Organization',
-        name: 'Test Civique France',
-      },
-    },
-    {
-      '@type': 'ItemList',
-      itemListElement: [
-        {
-          '@type': 'SiteNavigationElement',
-          position: 1,
-          name: 'Connexion',
-          description: 'Accéder à votre compte et vos tests',
-          url: 'https://www.testciviquefrance.fr/login',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 2,
-          name: 'Inscription Gratuit',
-          description: 'Créer un compte pour commencer les tests gratuits',
-          url: 'https://www.testciviquefrance.fr/signup',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 3,
-          name: 'Nos Tarifs',
-          description: 'Voir les offres Premium et Pack Examen',
-          url: 'https://www.testciviquefrance.fr/tarifs',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 4,
-          name: 'Guides & Articles',
-          description: 'Toute l\'actualité sur l\'examen civique et la naturalisation',
-          url: 'https://www.testciviquefrance.fr/articles',
-        },
-      ],
-    },
-  ],
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: PAGES.map((p, i) => ({
+      '@type': 'SiteNavigationElement',
+      position: i + 1,
+      name: p.nom,
+      description: p.description,
+      url: `${SITE}${p.chemin}`,
+    })),
+  },
 };
 
-// Schémas JSON-LD spécifiques à la page d'accueil (Organisation/WebSite déjà dans layout.tsx)
-const courseSchema = getCourseSchema({
-  name: 'Préparation Complète au Test Civique Français 2026',
-  description: 'Formation complète pour réussir le test civique à 80% (32/40). Plus de 800 questions QCM, cours complets, examens blancs. Préparation pour la naturalisation, carte de séjour pluriannuelle et titre de séjour étudiant.',
-  url: 'https://www.testciviquefrance.fr/cours',
+const COURS_SCHEMA = getCourseSchema({
+  name: 'Préparation au Test Civique Français 2026',
+  description:
+    "Préparation à l'examen civique, réussi à partir de 32 bonnes réponses sur 40 : 6 thèmes, 600 questions corrigées et 5 examens blancs de 40 questions, sur le programme officiel.",
+  url: `${SITE}/cours`,
   duration: 'P4W',
   level: 'Beginner',
 });
-const faqSchema = getFAQSchema(FAQ_RICH_SNIPPETS);
-
-// Schémas spécifiques à l'accueil uniquement
-const allHomeSchemas = [homeJsonLd, courseSchema, faqSchema];
 
 export default function HomePage() {
   return (
     <>
-      {allHomeSchemas.map((schema, index) => (
-        <script
-          key={index}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
-      ))}
+      <StructuredData donnees={PAGE_SCHEMA} />
+      <StructuredData donnees={COURS_SCHEMA} />
+      <StructuredData donnees={schemaQuestions(QUESTIONS_ACCUEIL)} />
       <Header />
       <main>
         <Hero />
-        <ProgressSection />
-        <EligibiliteSection />
-        <Features />
+        <Enjeu />
+        <EnTroisEtapes />
+        <section className="fond-page border-y border-gray-200">
+          <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+            <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">Essayez tout avec {ESSAI}</h2>
+            <div className="mt-6">
+              <Formules source="accueil" />
+            </div>
+            <Link prefetch={false} href="/tarifs" className="mt-6 inline-block text-primary-700 underline underline-offset-4">
+              Comment marche le jour gratuit
+            </Link>
+          </div>
+        </section>
         <RecentArticles />
-        <Pricing />
-        <SEOContent />
+        <section className="mx-auto max-w-3xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-20">
+          <h2 className="mb-6 text-2xl font-bold text-gray-900 sm:text-3xl">Questions fréquentes sur le test civique</h2>
+          <QuestionsReponses questions={QUESTIONS_ACCUEIL} />
+        </section>
       </main>
       <Footer />
     </>

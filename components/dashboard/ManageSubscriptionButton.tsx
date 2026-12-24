@@ -1,78 +1,49 @@
 'use client';
 
-import { useState } from 'react';
+import { Loader2 } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
-import { ExternalLink, Loader2 } from 'lucide-react';
 
-interface ManageSubscriptionButtonProps {
-  variant?: 'default' | 'discrete';
-}
-
-export default function ManageSubscriptionButton({ variant = 'default' }: ManageSubscriptionButtonProps) {
+/** Ouvre l'espace Stripe du membre : carte, factures, arrêt de l'abonnement. Rien à montrer à qui n'a jamais payé. */
+export default function ManageSubscriptionButton({ texte = 'Gérer mon abonnement' }: { texte?: string }) {
   const { profile } = useAuth();
-  const [isLoading, setIsLoading] = useState(false);
+  const [enCours, setEnCours] = useState(false);
+  const [erreur, setErreur] = useState(false);
 
-  const handleManageSubscription = async () => {
-    setIsLoading(true);
+  // Revenir de Stripe par « Précédent » rend la page telle quelle, bouton encore occupé.
+  useEffect(() => {
+    const revenir = (e: PageTransitionEvent) => e.persisted && setEnCours(false);
+    window.addEventListener('pageshow', revenir);
+    return () => window.removeEventListener('pageshow', revenir);
+  }, []);
 
+  if (!profile?.stripe_customer_id) return null;
+
+  const ouvrir = async () => {
+    setEnCours(true);
+    setErreur(false);
     try {
-      // Le serveur récupère le customerId depuis la session (sécurisé)
-      const response = await fetch('/api/create-portal-session', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({}),
-      });
-
-      const { url } = await response.json();
-
-      if (url) {
-        window.location.href = url;
-      }
-    } catch (error) {
-      console.error('Erreur ouverture portail:', error);
-      alert('Impossible d\'ouvrir le portail client');
-    } finally {
-      setIsLoading(false);
+      const reponse = await fetch('/api/create-portal-session', { method: 'POST' });
+      const { url } = (await reponse.json()) as { url?: string };
+      if (!url) throw new Error();
+      window.location.href = url;
+    } catch {
+      setErreur(true);
+      setEnCours(false);
     }
   };
 
-  if (!(profile as any)?.stripe_customer_id) {
-    return null;
-  }
-
-  // Style discret : petit texte gris
-  if (variant === 'discrete') {
-    return (
-      <button
-        onClick={handleManageSubscription}
-        disabled={isLoading}
-        className="text-xs text-gray-400 hover:text-gray-500 hover:underline transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-      >
-        {isLoading ? 'Chargement...' : 'Gérer mon abonnement'}
-      </button>
-    );
-  }
-
-  // Style par défaut
   return (
-    <button
-      onClick={handleManageSubscription}
-      disabled={isLoading}
-      className="inline-flex items-center gap-2 px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-    >
-      {isLoading ? (
-        <>
-          <Loader2 className="w-4 h-4 animate-spin" />
-          Chargement...
-        </>
-      ) : (
-        <>
-          <ExternalLink className="w-4 h-4" />
-          Gérer mon abonnement
-        </>
+    <div>
+      <button type="button" onClick={ouvrir} disabled={enCours} className="bouton-discret w-full sm:w-auto">
+        {enCours && <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" />}
+        {texte}
+      </button>
+      {erreur && (
+        <p role="alert" className="mt-2 text-sm font-medium text-red-700">
+          La page ne s’ouvre pas. Réessayez dans un instant.
+        </p>
       )}
-    </button>
+    </div>
   );
 }

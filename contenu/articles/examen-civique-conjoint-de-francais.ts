@@ -171,7 +171,6 @@ const article: Article = {
     {
       type: "cta",
       texte: "Le niveau « carte de résident » couvre aussi la carte pluriannuelle. Sur Test Civique France, les cours des 5 thématiques sont gratuits. Les examens blancs de 40 questions vous donnent votre score et la correction de chaque question, avec sa thématique. L'inscription est gratuite.",
-      bouton: "Tester mon niveau",
     },
     {
       type: "h2",
