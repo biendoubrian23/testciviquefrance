@@ -82,6 +82,18 @@ export async function envoyerMessage(m: Message, a: { id: string; jeton: string;
   });
 }
 
+/** Le serveur arrive-t-il à joindre Brevo ? Un vrai appel, à notre propre adresse, que Brevo vérifie sans rien envoyer. */
+export async function verifierBrevo() {
+  const [refusees, questions] = await Promise.all([adressesRefusees(), questionsDesRappels()]);
+  const personne: Personne = {
+    accepteLe: new Date(), prenom: null, echeance: 'urgent', demarche: null, examenLe: null, examenRate: false, paiementLe: null,
+    test: null, faibles: [], niveauxReussis: 0, derniereActivite: null, envois: [],
+  };
+  const id = crypto.randomUUID();
+  const reponse = await envoyerMessage(ecrire('question-1', personne, new Date(), questions), { id, jeton: id, email: ADRESSE.email, prenom: null, modele: 'essai' }, true);
+  return { ok: reponse.ok, brevo: reponse.status, adressesRefusees: refusees.size };
+}
+
 export type Bilan = { heure: number; suivis: number; envoyes: Record<string, number>; erreurs: number; refuses: number };
 
 /**
