@@ -30,6 +30,19 @@ export const SEO_CONFIG = {
   logoHeight: 512,
 };
 
+/**
+ * L'image de partage générée par `app/opengraph-image.tsx`, pour les pages qui déclarent leur propre
+ * `openGraph`. Next 14 la leur donnait d'office ; depuis Next 15 il faut l'écrire, sinon elles
+ * perdent `og:image` et `twitter:image`.
+ */
+export const IMAGE_PARTAGE = {
+  url: '/opengraph-image',
+  width: 1200,
+  height: 630,
+  type: 'image/png',
+  alt: 'Test Civique France - Préparation Examen Naturalisation et Titre de Séjour 2026',
+};
+
 // Mots-clés principaux organisés par catégorie
 export const PRIMARY_KEYWORDS = {
   main: [

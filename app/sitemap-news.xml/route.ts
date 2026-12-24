@@ -8,11 +8,11 @@ import { instantDePublication, recentPourActualites } from '@/lib/article';
  * La règle vit dans `lib/article.ts` (`recentPourActualites`), lue aussi par
  * le banc.
  *
- * Régénéré toutes les heures (`revalidate`) : rendu une seule fois au build,
- * il garderait un article plus de 48 heures les jours sans publication. Un
- * article publié par le robot y entre au build de son push.
+ * Rendu au build : un article publié par le robot y entre au build de son push.
+ * Entre deux builds, `cloudflare/worker.mjs` retire à chaque lecture ceux qui
+ * ont dépassé 48 heures, sinon ils resteraient les jours sans publication.
  */
-export const revalidate = 3600;
+export const dynamic = 'force-static';
 
 export async function GET() {
   const baseUrl = 'https://www.testciviquefrance.fr';

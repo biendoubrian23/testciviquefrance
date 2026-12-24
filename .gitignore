@@ -82,3 +82,8 @@ docs/*-result.json
 # Robot editorial SEO : donnees brutes regenerables chaque matin (docs/seo/ROBOT.md)
 docs/seo/veille/*.json
 docs/seo/PUSH-BLOQUE.txt
+
+# Cloudflare (OpenNext, wrangler)
+.open-next
+.wrangler
+.dev.vars*

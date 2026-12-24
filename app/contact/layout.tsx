@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { IMAGE_PARTAGE } from '@/lib/seo/constants';
 
 export const metadata: Metadata = {
   title: 'Contact - Test Civique France 2026 | Assistance Naturalisation & Immigration',
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
     url: 'https://www.testciviquefrance.fr/contact',
     type: 'website',
     siteName: 'Test Civique France',
+    images: [IMAGE_PARTAGE],
   },
 };
 

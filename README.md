@@ -29,11 +29,11 @@ Toute la documentation est disponible dans le dossier **[`docs/`](docs/)** :
 
 ## 🛠️ Stack technique
 
-- **Framework** : Next.js 14.2.33 (App Router, TypeScript)
+- **Framework** : Next.js 16 (App Router, TypeScript), React 19
 - **Base de données** : Supabase (PostgreSQL)
 - **Paiement** : Stripe
 - **Styling** : Tailwind CSS
-- **Déploiement** : Vercel
+- **Déploiement** : Cloudflare Workers, avec OpenNext
 
 ## 🔑 Variables d'environnement
 
@@ -63,11 +63,14 @@ testciviquefrance/
 
 ## 🚀 Déploiement
 
-Le projet se déploie automatiquement sur Vercel à chaque push sur `main`.
+Chaque push sur `main` met en ligne deux Workers Cloudflare par GitHub Actions :
 
-Configuration requise sur Vercel :
-- Ajouter toutes les variables d'environnement
-- Configurer le webhook Stripe en production
+- le site (`wrangler.jsonc`, Worker `testcivique`) : `.github/workflows/cloudflare.yml` ;
+- l'admin (`admin-dashboard/wrangler.jsonc`, Worker `testcivique-admin`), quand il change : `.github/workflows/cloudflare-admin.yml`.
+
+Les `NEXT_PUBLIC_*` sont lues au build (secrets GitHub), toutes les autres clés sont des secrets du Worker (`wrangler secret put NOM`).
+Ce que Cloudflare ne fait pas seul (en-têtes, images, sitemap des actualités, cron IndexNow) est dans `cloudflare/`.
+Construire depuis le PC : `npm run cf:build -- --env <chemin d'un .env hors du dossier>`, puis `npm run cf:deploy`.
 
 ## 📝 Licence
 

@@ -3,6 +3,9 @@ import { allArticles } from '@/lib/data/articles';
 import { imageAbsolue } from '@/lib/articleJsonLd';
 import { SEO_CONFIG } from '@/lib/seo/constants';
 
+/** Rendu au build : c'était le défaut de Next 14, Next 16 le demande par écrit. */
+export const dynamic = 'force-static';
+
 /**
  * Génère un flux RSS optimisé pour Google News
  * Inclut le namespace Google News pour la soumission Publisher Center

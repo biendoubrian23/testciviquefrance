@@ -1,0 +1,32 @@
+{
+  // Le Worker du site. Construire : `npm run cf:build`, déployer : `npm run cf:deploy`.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "testcivique",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  // `global_fetch_strictly_public` : le retour de connexion Google appelle /api/brevo/subscribe sur le site lui-même.
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  // /_next/image (redimensionnement et AVIF/WebP)
+  "images": { "binding": "IMAGES" },
+  "version_metadata": { "binding": "VERSION" },
+  // Un garde-fou : une page demande quelques millisecondes, le plan payant en laisserait 30 000 à une boucle folle.
+  "limits": { "cpu_ms": 5000 },
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+
+  // ---------------------------------------------------------------- BASCULE
+  // À activer le jour du passage en production, pas avant :
+  // "routes": [
+  //   { "pattern": "www.testciviquefrance.fr", "custom_domain": true },
+  //   { "pattern": "testciviquefrance.fr", "custom_domain": true }
+  // ],
+  // "triggers": { "crons": ["0 7 * * *"] }
+  "triggers": { "crons": [] }
+}

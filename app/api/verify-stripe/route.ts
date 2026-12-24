@@ -6,6 +6,8 @@ import { abonnementsDuCompte, niveauDuPrix, refusAchat } from '@/lib/stripe/abon
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY || 'sk_test_placeholder', {
   apiVersion: '2024-06-20' as any,
+  // Le client par défaut (node:https) reste bloqué dans Cloudflare Workers : la requête ne part jamais.
+  httpClient: Stripe.createFetchHttpClient(),
 });
 
 export async function POST(req: NextRequest) {

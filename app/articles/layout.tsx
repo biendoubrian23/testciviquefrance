@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { IMAGE_PARTAGE } from '@/lib/seo/constants';
 
 export const metadata: Metadata = {
   title: 'Articles Test Civique 2026 - Guide Immigration, Naturalisation, Titre de Séjour & Prix',
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
     url: 'https://www.testciviquefrance.fr/articles',
     type: 'website',
     siteName: 'Test Civique France',
+    images: [IMAGE_PARTAGE],
   },
   twitter: {
     card: 'summary_large_image',

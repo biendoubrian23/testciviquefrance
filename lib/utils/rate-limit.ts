@@ -124,13 +124,13 @@ export function rateLimitResponse(resetTime: number): Response {
  */
 export function getIdentifier(request: Request, userId?: string): string {
   // ⚠️ `x-forwarded-for` (leftmost) est SPOOFABLE par le client : un attaquant
-  // le fait tourner pour contourner le rate-limit. Sur Vercel, on privilégie les
-  // en-têtes positionnés par la plateforme (non spoofables côté client).
-  const vercelIp = request.headers.get('x-vercel-forwarded-for');
+  // le fait tourner pour contourner le rate-limit. On privilégie l'en-tête posé par
+  // la plateforme (non spoofable côté client) : `cf-connecting-ip` sur Cloudflare.
+  const cloudflareIp = request.headers.get('cf-connecting-ip');
   const realIp = request.headers.get('x-real-ip');
   const xff = request.headers.get('x-forwarded-for');
   const ip =
-    vercelIp?.split(',')[0]?.trim() ||
+    cloudflareIp?.trim() ||
     realIp?.trim() ||
     xff?.split(',')[0]?.trim() ||
     'unknown';

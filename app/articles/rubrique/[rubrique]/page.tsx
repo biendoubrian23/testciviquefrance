@@ -10,7 +10,7 @@ import { dateLongue, insecables, petiteImage, texteBrut } from "@/lib/article";
 import { articlesDeRubrique, cheminRubrique, derniereRetouche } from "@/lib/maillage";
 import { SEO_CONFIG } from "@/lib/seo/constants";
 
-type Params = { params: { rubrique: string } };
+type Params = { params: Promise<{ rubrique: string }> };
 
 const SITE = SEO_CONFIG.siteUrl;
 
@@ -34,12 +34,13 @@ export function generateStaticParams() {
   return RUBRIQUES.map((rubrique) => ({ rubrique }));
 }
 
-function rubriqueDe(params: Params["params"]): Rubrique | undefined {
+async function rubriqueDe(parametres: Params["params"]): Promise<Rubrique | undefined> {
+  const params = await parametres;
   return (RUBRIQUES as readonly string[]).includes(params.rubrique) ? (params.rubrique as Rubrique) : undefined;
 }
 
-export function generateMetadata({ params }: Params): Metadata {
-  const r = rubriqueDe(params);
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const r = await rubriqueDe(params);
   if (!r) return { title: "Rubrique introuvable" };
   const page = PAGE_RUBRIQUE[r];
   const url = `${SITE}${cheminRubrique(r)}`;
@@ -60,8 +61,8 @@ export function generateMetadata({ params }: Params): Metadata {
   };
 }
 
-export default function PageRubrique({ params }: Params) {
-  const r = rubriqueDe(params);
+export default async function PageRubrique({ params }: Params) {
+  const r = await rubriqueDe(params);
   if (!r) notFound();
   const page = PAGE_RUBRIQUE[r];
   const articles = articlesDeRubrique(r, ARTICLES_RECENTS);

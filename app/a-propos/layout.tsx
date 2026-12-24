@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { IMAGE_PARTAGE } from '@/lib/seo/constants';
 
 export const metadata: Metadata = {
   title: 'À Propos - Test Civique France 2026 | Préparation Naturalisation & Titre de Séjour',
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     url: 'https://www.testciviquefrance.fr/a-propos',
     type: 'website',
     siteName: 'Test Civique France',
+    images: [IMAGE_PARTAGE],
   },
 };
 

@@ -7,7 +7,7 @@ import { NOM_RUBRIQUE } from "@/contenu/rubriques";
 import { imageAbsolue } from "@/lib/articleJsonLd";
 import { SEO_CONFIG } from "@/lib/seo/constants";
 
-type Params = { params: { slug: string } };
+type Params = { params: Promise<{ slug: string }> };
 
 /**
  * Les articles sont connus au build : chacun devient une page statique servie
@@ -24,8 +24,8 @@ export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }));
 }
 
-export function generateMetadata({ params }: Params): Metadata {
-  const a = articleParSlug(params.slug);
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const a = articleParSlug((await params).slug);
   if (!a) return { title: "Article non trouvé" };
   const url = `${SEO_CONFIG.siteUrl}/articles/${a.slug}`;
   const image = imageAbsolue(a.couverture.src);
@@ -61,8 +61,8 @@ export function generateMetadata({ params }: Params): Metadata {
   };
 }
 
-export default function PageArticleTestCivique({ params }: Params) {
-  const article = articleParSlug(params.slug);
+export default async function PageArticleTestCivique({ params }: Params) {
+  const article = articleParSlug((await params).slug);
   if (!article) notFound();
   return <PageArticle article={article} liste={ARTICLES_RECENTS} />;
 }

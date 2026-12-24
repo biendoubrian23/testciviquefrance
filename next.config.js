@@ -6,7 +6,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
+  poweredByHeader: false,
   compress: true, // Activer la compression gzip
 
   // Optimisation des images
@@ -28,6 +28,8 @@ const nextConfig = {
     formats: ['image/avif', 'image/webp'],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    // Next 16 n'accepte plus que les qualités déclarées (80 : components/ui/OptimizedBackgroundImage.tsx).
+    qualities: [75, 80],
     minimumCacheTTL: 31536000, // 1 an
     contentDispositionType: 'attachment',
   },
@@ -265,10 +267,6 @@ const nextConfig = {
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production',
   },
-  eslint: {
-    // Ignorer les erreurs ESLint pendant le build (apostrophes non échappées)
-    ignoreDuringBuilds: true,
-  },
   typescript: {
     // Ignorer les erreurs TypeScript pendant le build si nécessaire
     ignoreBuildErrors: false,
@@ -276,7 +274,6 @@ const nextConfig = {
 
   // Optimisations de performance
   experimental: {
-    optimizeCss: true,
     optimizePackageImports: ['lucide-react', '@heroicons/react', 'posthog-js', '@supabase/ssr', '@supabase/supabase-js'],
   },
 };
