@@ -2,11 +2,8 @@ name: Site sur Cloudflare
 
 # Chaque push sur main construit le site et le met en ligne sur le Worker `testcivique`,
 # comme le faisait Vercel. Les secrets du site sont sur le Worker, jamais ici.
+# Lancé à la main seulement : la mise en ligne au push est faite par la tâche Windows « Hermes\sites ».
 on:
-  push:
-    branches: [main]
-    paths-ignore:
-      - 'admin-dashboard/**'
   workflow_dispatch:
 
 # Deux pushs rapprochés : le dernier attend la fin du premier, rien n'est coupé en pleine mise en ligne.

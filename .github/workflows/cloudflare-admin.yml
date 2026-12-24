@@ -1,14 +1,8 @@
 name: Admin sur Cloudflare
 
 # Le tableau de bord (`admin-dashboard/`) sur le Worker `testcivique-admin`, seulement quand il change.
+# Lancé à la main seulement : la mise en ligne au push est faite par la tâche Windows « Hermes\sites ».
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'admin-dashboard/**'
-      - 'cloudflare/commun.mjs'
-      - 'cloudflare/construire.mjs'
-      - '.github/workflows/cloudflare-admin.yml'
   workflow_dispatch:
 
 concurrency:
