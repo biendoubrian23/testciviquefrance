@@ -4,6 +4,7 @@ import { getAllUsers, getUserActivityStats, getUserSubscriptionStats } from '@/l
 import { Users, UserCheck, UserPlus, Crown, Star, User } from 'lucide-react';
 import Link from 'next/link';
 import { UsersTableClient } from './UsersTableClient';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,6 +13,7 @@ export default async function UsersPage({
 }: {
   searchParams: Promise<{ page?: string; search?: string; filter?: string }>;
 }) {
+  await exigerSession();
   const params = await searchParams;
   const page = parseInt(params.page || '1');
   const search = params.search || '';

@@ -32,7 +32,8 @@ function checkRateLimit(ip: string): boolean {
 
 export async function POST(req: NextRequest) {
   const supabase = createAdminClient();
-  const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
+  // `cf-connecting-ip` : posé par Cloudflare, le client ne peut pas l'inventer.
+  const ip = req.headers.get('cf-connecting-ip') || req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
   const userAgent = req.headers.get('user-agent') || '';
   
   try {

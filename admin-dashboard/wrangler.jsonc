@@ -1,0 +1,24 @@
+{
+  // Le Worker du tableau de bord. Construire : `npm run cf:build`, déployer : `npm run cf:deploy`.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "testcivique-admin",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  // Un garde-fou : bcrypt et les tableaux demandent quelques centaines de millisecondes au plus.
+  "limits": { "cpu_ms": 10000 },
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+
+  // ---------------------------------------------------------------- BASCULE
+  // À activer le jour du passage en production, pas avant :
+  // "routes": [{ "pattern": "admin.testciviquefrance.fr", "custom_domain": true }],
+  "triggers": { "crons": [] }
+}

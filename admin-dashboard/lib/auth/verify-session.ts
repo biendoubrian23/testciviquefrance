@@ -1,4 +1,6 @@
 import { NextRequest } from 'next/server';
+import { cookies } from 'next/headers';
+import { redirect } from 'next/navigation';
 import crypto from 'crypto';
 import { createAdminClient } from '@/lib/supabase/admin';
 
@@ -14,8 +16,21 @@ export interface AdminSession {
  * Retourne null si non authentifié
  */
 export async function verifyAdminSession(req: NextRequest): Promise<AdminSession | null> {
-  const sessionToken = req.cookies.get('admin_session')?.value;
+  return lireSession(req.cookies.get('admin_session')?.value);
+}
 
+/**
+ * À appeler en tête de chaque page serveur qui lit la base avec la clé de service :
+ * sans session valide, renvoie vers /login. Le middleware le fait déjà ; ce second
+ * contrôle évite qu'une page s'ouvre si le middleware est un jour contourné.
+ */
+export async function exigerSession(): Promise<AdminSession> {
+  const session = await lireSession((await cookies()).get('admin_session')?.value);
+  if (!session) redirect('/login');
+  return session;
+}
+
+async function lireSession(sessionToken: string | undefined): Promise<AdminSession | null> {
   if (!sessionToken) {
     return null;
   }

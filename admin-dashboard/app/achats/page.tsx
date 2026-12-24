@@ -1,6 +1,7 @@
 import { Header } from '@/components/layout';
 import { getAchats, getRevenueStats } from '@/lib/actions/revenue';
 import { AchatsClient } from './AchatsClient';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,6 +10,7 @@ export default async function AchatsPage({
 }: {
   searchParams: Promise<{ page?: string; status?: string }>;
 }) {
+  await exigerSession();
   const params = await searchParams;
   const page = parseInt(params.page || '1');
   const status = params.status || 'all';

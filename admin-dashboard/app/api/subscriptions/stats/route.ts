@@ -1,7 +1,10 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import { getSubscriptionStats } from '@/lib/actions/subscriptions';
+import { verifyAdminSession, unauthorizedResponse } from '@/lib/auth/verify-session';
 
-export async function GET() {
+export async function GET(request: NextRequest) {
+  if (!(await verifyAdminSession(request))) return unauthorizedResponse();
+
   try {
     const stats = await getSubscriptionStats();
     return NextResponse.json({ stats });

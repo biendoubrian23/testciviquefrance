@@ -1,10 +1,12 @@
 import { Header } from '@/components/layout';
 import { getPremiumUsers, getPaidUsersStats } from '@/lib/actions/users';
 import { PremiumClient } from './PremiumClient';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
 export default async function PremiumUsersPage() {
+  await exigerSession();
   const [users, stats] = await Promise.all([
     getPremiumUsers('all'),
     getPaidUsersStats(),

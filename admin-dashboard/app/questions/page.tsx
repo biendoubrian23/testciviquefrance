@@ -4,6 +4,7 @@ import { getQuestionsStats, getQuestions, getCategoriesForSelect } from '@/lib/a
 import { HelpCircle, Lock, Unlock, AlertCircle } from 'lucide-react';
 import { Question } from '@/types';
 import Link from 'next/link';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,6 +18,7 @@ export default async function QuestionsPage({
 }: {
   searchParams: Promise<{ page?: string; category?: string; difficulty?: string }>;
 }) {
+  await exigerSession();
   const params = await searchParams;
   const page = parseInt(params.page || '1');
   const category = params.category || '';

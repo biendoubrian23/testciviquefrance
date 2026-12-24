@@ -2,6 +2,7 @@ import { Header } from '@/components/layout';
 import { StatCard, Card, Badge, DataTable, ProgressBar } from '@/components/ui';
 import { getUsersWithProgression } from '@/lib/actions/users';
 import { TrendingUp, Target, Award, BarChart3 } from 'lucide-react';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,6 +20,7 @@ interface UserWithProgression {
 }
 
 export default async function ProgressionPage() {
+  await exigerSession();
   const users = await getUsersWithProgression();
 
   // Stats globales

@@ -56,3 +56,8 @@ supabase/admin-auth-tables.sql
 **/secrets*
 *.secret
 *.key
+
+# Cloudflare (OpenNext, wrangler)
+.open-next
+.wrangler
+.dev.vars*

@@ -3,11 +3,13 @@ import { RefreshBanner } from '@/components/ui/RefreshBanner';
 import { ActivityClient } from './ActivityClient';
 import { getActivityStats, getRecentSessions, getRecentExamens, getRecentSignups } from '@/lib/actions/activity';
 import { getActivityData } from '@/lib/actions/dashboard';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 export default async function ActivityPage() {
+  await exigerSession();
   // Charger les données initiales (période par défaut: 2 semaines)
   const [stats, sessions, examens, signups, chartData] = await Promise.all([
     getActivityStats('1w'),

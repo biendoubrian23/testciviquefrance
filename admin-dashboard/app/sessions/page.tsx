@@ -1,10 +1,12 @@
 import { Header } from '@/components/layout';
 import { getSessionsStats, getRecentSessions, getSessionsByCategory } from '@/lib/actions/examens';
 import { SessionsClient } from './SessionsClient';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
 export default async function SessionsPage() {
+  await exigerSession();
   const [stats, recentSessions, sessionsByCategory] = await Promise.all([
     getSessionsStats('all'),
     getRecentSessions(50, 'all'),

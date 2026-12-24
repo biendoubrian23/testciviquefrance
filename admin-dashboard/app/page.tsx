@@ -9,11 +9,13 @@ import {
 } from '@/lib/actions/dashboard';
 import { getTotalServicesRevenue, getServicesStats } from '@/lib/actions/services';
 import { DashboardClient } from './DashboardClient';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 export default async function DashboardPage() {
+  await exigerSession();
   const [
     stats,
     signupsData,

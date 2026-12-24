@@ -68,6 +68,58 @@ function getSubscriptionType(profile: { is_premium: boolean; stripe_price_id: st
   return 'premium';
 }
 
+type Ligne = Record<string, any>;
+
+/**
+ * Lit d'un coup, par lots de 100 utilisateurs, ce que le classement demandait en huit
+ * requêtes par utilisateur (8 000 appels à la base pour 1 000 comptes).
+ */
+async function lireDonnees(supabase: ReturnType<typeof createAdminClient>, ids: string[]) {
+  const LOT = 100;
+  const PAGE = 1000; // maximum de lignes rendues par Supabase en une réponse
+
+  const lireTable = async (table: string, colonnes: string, filtre?: string) => {
+    const parUtilisateur = new Map<string, Ligne[]>();
+    for (let i = 0; i < ids.length; i += LOT) {
+      const lot = ids.slice(i, i + LOT);
+      for (let de = 0; ; de += PAGE) {
+        let requete = supabase.from(table).select(colonnes).in('user_id', lot);
+        if (filtre) requete = requete.eq(filtre, true);
+        const { data } = await requete.order('id').range(de, de + PAGE - 1);
+        const lignes = (data ?? []) as unknown as Ligne[];
+        for (const ligne of lignes) {
+          const liste = parUtilisateur.get(ligne.user_id);
+          if (liste) liste.push(ligne);
+          else parUtilisateur.set(ligne.user_id, [ligne]);
+        }
+        if (lignes.length < PAGE) break;
+      }
+    }
+    return (id: string) => parUtilisateur.get(id) ?? [];
+  };
+
+  const [statistiques, gamification, examens, sessions, temps, progression] = await Promise.all([
+    lireTable('statistiques', '*'),
+    lireTable('gamification', '*'),
+    lireTable('examens_blancs', 'user_id, score, total_questions, is_completed, passed'),
+    lireTable('sessions_quiz', 'user_id', 'completed'),
+    lireTable('sessions_quiz', 'user_id, temps_total', 'completed'),
+    lireTable('progression_niveaux', 'user_id, niveau, is_completed'),
+  ]);
+
+  // Comme `.single()` : une ligne et une seule, sinon rien
+  const seule = (lignes: Ligne[]) => (lignes.length === 1 ? lignes[0] : null);
+
+  return (id: string) => ({
+    stats: seule(statistiques(id)),
+    gamification: seule(gamification(id)),
+    examens: examens(id),
+    sessionsTotal: sessions(id).length,
+    sessionsTimes: temps(id),
+    progression: progression(id),
+  });
+}
+
 export async function getUsersRanking(
   sortBy: SortCriteria = 'taux_reussite',
   filters: FilterCriteria = {},
@@ -95,28 +147,15 @@ export async function getUsersRanking(
 
   const rankings: UserRanking[] = [];
 
-  // Pour chaque utilisateur, récupérer toutes les stats
+  // Lire les données de tout le monde par lots, puis calculer chaque utilisateur
+  const donnees = await lireDonnees(supabase, profiles.map((p) => p.id));
+
   for (const profile of profiles) {
-    const [
-      { data: stats },
-      { data: gamification },
-      { count: examensTotal },
-      { count: examensReussis },
-      { data: meilleurExamen },
-      { count: sessionsTotal },
-      { data: sessionsTimes },
-      { data: progression },
-    ] = await Promise.all([
-      supabase.from('statistiques').select('*').eq('user_id', profile.id).single(),
-      supabase.from('gamification').select('*').eq('user_id', profile.id).single(),
-      supabase.from('examens_blancs').select('*', { count: 'exact', head: true }).eq('user_id', profile.id).eq('is_completed', true),
-      supabase.from('examens_blancs').select('*', { count: 'exact', head: true }).eq('user_id', profile.id).eq('passed', true),
-      // Récupérer score ET total_questions pour calculer le vrai pourcentage
-      supabase.from('examens_blancs').select('score, total_questions').eq('user_id', profile.id).eq('is_completed', true),
-      supabase.from('sessions_quiz').select('*', { count: 'exact', head: true }).eq('user_id', profile.id).eq('completed', true),
-      supabase.from('sessions_quiz').select('temps_total').eq('user_id', profile.id).eq('completed', true),
-      supabase.from('progression_niveaux').select('niveau, is_completed').eq('user_id', profile.id),
-    ]);
+    const { stats, gamification, examens, sessionsTotal, sessionsTimes, progression } = donnees(profile.id);
+    const examensTotal = examens.filter((e) => e.is_completed === true).length;
+    const examensReussis = examens.filter((e) => e.passed === true).length;
+    // Récupérer score ET total_questions pour calculer le vrai pourcentage
+    const meilleurExamen = examens.filter((e) => e.is_completed === true);
 
     const totalQuestions = stats?.total_questions_repondues || 0;
     const bonnesReponses = stats?.total_bonnes_reponses || 0;

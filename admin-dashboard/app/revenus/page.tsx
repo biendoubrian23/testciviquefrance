@@ -1,10 +1,12 @@
 import { Header } from '@/components/layout';
 import { getAllRevenueEvents } from '@/lib/actions/revenue-events';
 import { RevenusClient } from './RevenusClient';
+import { exigerSession } from '@/lib/auth/verify-session';
 
 export const dynamic = 'force-dynamic';
 
 export default async function RevenusPage() {
+  await exigerSession();
   const events = await getAllRevenueEvents();
 
   return (

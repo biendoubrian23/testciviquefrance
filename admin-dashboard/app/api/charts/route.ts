@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getActivityData, getRevenueData, getSignupsData } from '@/lib/actions/dashboard';
+import { verifyAdminSession, unauthorizedResponse } from '@/lib/auth/verify-session';
 
 // Mapping des périodes vers le nombre de jours
 const PERIOD_DAYS: Record<string, number> = {
@@ -12,6 +13,8 @@ const PERIOD_DAYS: Record<string, number> = {
 };
 
 export async function GET(request: NextRequest) {
+  if (!(await verifyAdminSession(request))) return unauthorizedResponse();
+
   const searchParams = request.nextUrl.searchParams;
   const type = searchParams.get('type') || 'activity'; // 'activity', 'revenue' ou 'signups'
   const period = searchParams.get('period') || '2w';
