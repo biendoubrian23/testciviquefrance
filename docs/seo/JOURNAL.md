@@ -672,3 +672,7 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-24 | optimise | contrat-engagement-republicain-2026-obligations-formation-civique | liste « à revérifier » : réécrit en entier sur L. 412-7 à L. 412-10 (Légifrance, lus par Chrome) et F17048 ; confusion avec le CIR, « 4 jours, 28 heures » (24 heures), dispenses étudiant et talent, examen « à la fin du CIR » et renouvellement d'1 an retirés ; couverture distante (Unsplash) remplacée | fait
 2026-12-24 | experience | demande-admission-prealable-dap-date-limite ; anef-franceconnect-bloque-2026-erreur-connexion-solutions | verdicts à 7 jours : confirmée (60 impressions, 3 clics, position 7) ; position tenue mais clic non (862, 3 clics, position 8,3) | fait
 2026-12-24 | banc | - | port 3210 libre : banc et maillage sur 3210, 8 353/8 353, minimum 7 liens entrants | fait
+2026-12-24 | publication | charles-de-gaulle ; contrat-engagement-republicain-2026-obligations-formation-civique | push accepté (f4786dc) ; seo:publie : 2/2 en ligne, IndexNow 200 | fait
+2026-12-24 | indexation | - | seo:indexation : 210 adresses indexées sur 213, 3 non indexées (« Google ne reconnaît pas cette URL ») ; deux adresses proposées ; Search Console sur /u/3/ | fait
+2026-12-24 | indexation | charles-de-gaulle | nouvelle page du jour, « Google ne reconnaît pas cette URL » | demandée
+2026-12-24 | indexation | contrat-engagement-republicain-2026-obligations-formation-civique | réécrite le 24/12, pas encore relue par Google (indexée) | demandée
