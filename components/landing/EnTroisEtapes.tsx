@@ -13,7 +13,7 @@ export default function EnTroisEtapes() {
         <div>
           <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">Comment ça marche</h2>
           <p className="mt-3 text-gray-600">
-            Plus de 800 questions, d&apos;après la liste officielle 2026&nbsp;: 600 pour s&apos;entraîner sur 6 thèmes, et 5 examens blancs
+            Plus de 1 000 questions, d&apos;après la liste officielle 2026&nbsp;: 600 pour s&apos;entraîner sur 6 thèmes, et 10 examens blancs
             de 40 questions.
           </p>
         </div>

@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import { CLE_ANNONCE } from './annonce';
 
 /** Les écrans où l'on fait quelque chose : rien ne doit y détourner l'attention. */
-const SANS_ANNONCE = ['/dashboard', '/onboarding', '/signup', '/login', '/test-gratuit', '/tarifs', '/mot-de-passe-oublie', '/reinitialiser-mot-de-passe'];
+const SANS_ANNONCE = ['/dashboard', '/onboarding', '/signup', '/login', '/test-gratuit', '/question', '/rappels', '/tarifs', '/mot-de-passe-oublie', '/reinitialiser-mot-de-passe'];
 
 export default function AnnouncementBanner() {
   const chemin = usePathname();

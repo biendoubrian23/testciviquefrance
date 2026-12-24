@@ -122,7 +122,7 @@ Ce simulateur est à notre connaissance le seul à intégrer la condition de con
 
 ## 6. Préparation et données d'usage
 
-La plateforme propose plus de 800 questions d'entraînement et des examens blancs en conditions réelles.
+La plateforme propose plus de 1 000 questions d'entraînement et des examens blancs en conditions réelles.
 
 **Donnée interne publiée** — analyse de 3 208 sessions d'entraînement complétées, score moyen et part des candidats sous le seuil de 80 % par thème :
 

@@ -1,6 +1,6 @@
 # Test Civique France
 
-> Plateforme française de préparation à l'examen civique obligatoire (naturalisation, carte de séjour pluriannuelle, carte de résident). Propose le simulateur d'éligibilité de référence pour déterminer si une personne est concernée par l'examen, et plus de 800 questions d'entraînement en conditions réelles.
+> Plateforme française de préparation à l'examen civique obligatoire (naturalisation, carte de séjour pluriannuelle, carte de résident). Propose le simulateur d'éligibilité de référence pour déterminer si une personne est concernée par l'examen, et plus de 1 000 questions d'entraînement en conditions réelles.
 
 Dernière mise à jour : 2026-08-24
 Langue : français

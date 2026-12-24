@@ -161,7 +161,7 @@ export const RUBRIQUES_FAQ: readonly Rubrique[] = [
       {
         question: "Vos examens blancs ressemblent-ils à l'examen réel ?",
         reponse:
-          "Ils suivent le même format : 40 questions, 4 réponses possibles, 45 minutes, les mêmes thèmes. Nous avons écrit plus de 800 questions d'après la liste officielle 2026. Le jour de l'examen, les vôtres peuvent être différentes.",
+          "Ils suivent le même format : 40 questions, 4 réponses possibles, 45 minutes, les mêmes thèmes. Nous avons écrit plus de 1 000 questions d'après la liste officielle 2026. Le jour de l'examen, les vôtres peuvent être différentes.",
       },
       {
         question: 'Quels sont les sujets les plus importants à réviser ?',

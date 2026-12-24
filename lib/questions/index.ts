@@ -27,6 +27,11 @@ const EXAMENS: Record<number, () => Promise<{ default: QuestionExamenSource[] }>
   3: () => import('./examens/examen3'),
   4: () => import('./examens/examen4'),
   5: () => import('./examens/examen5'),
+  6: () => import('./examens/examen6'),
+  7: () => import('./examens/examen7'),
+  8: () => import('./examens/examen8'),
+  9: () => import('./examens/examen9'),
+  10: () => import('./examens/examen10'),
 };
 export const NB_EXAMENS = Object.keys(EXAMENS).length;
 
@@ -112,4 +117,9 @@ export async function questionsDeLExtrait(): Promise<QuestionPrete[]> {
 /** Le test de 10 questions fait avant l'inscription. */
 export async function questionsDuTestGratuit(): Promise<QuestionPrete[]> {
   return lotFixe((await import('./test-gratuit')).default, 300000);
+}
+
+/** Les 10 questions des rappels par e-mail, corrigées sur `/question/<numéro>`. */
+export async function questionsDesRappels(): Promise<QuestionPrete[]> {
+  return lotFixe((await import('./rappels')).default, 400000);
 }

@@ -22,7 +22,7 @@ export default function PolitiqueConfidentialitePage() {
           </h1>
           
           <p className="text-gray-600 mb-8">
-            Dernière mise à jour : Mai 2026
+            Dernière mise à jour : Décembre 2026
           </p>
 
           <div className="space-y-8">
@@ -214,14 +214,18 @@ export default function PolitiqueConfidentialitePage() {
                 <h3 className="font-semibold mt-6 mb-3">3.7. Marketing et communication (avec votre consentement)</h3>
                 <p><strong>Base légale :</strong> Consentement (article 6.1.a du RGPD)</p>
                 <ul className="list-disc list-inside space-y-1 ml-4 mt-2">
+                  <li>
+                    Rappels par e-mail jusqu'à votre examen (questions, conseils et offres), seulement si vous les avez acceptés. Leur contenu et leur
+                    rythme suivent ce que vous avez fait sur le site : votre score au test, vos thèmes à revoir, votre date d'examen. Nous notons les liens que vous ouvrez.
+                  </li>
                   <li>Envoi de newsletters et informations sur nos services (uniquement si vous avez accepté)</li>
                   <li>Notifications de nouvelles fonctionnalités</li>
                   <li>Offres promotionnelles personnalisées</li>
                 </ul>
                 
                 <p className="mt-3 text-sm bg-green-50 p-3 rounded">
-                  Vous pouvez retirer votre consentement à tout moment en cliquant sur le lien de désinscription 
-                  présent dans chaque email ou en nous contactant directement.
+                  Vous pouvez retirer votre consentement à tout moment avec le lien « Arrêter ces e-mails » présent dans chaque message,
+                  dans les paramètres de votre compte ou en nous contactant directement.
                 </p>
               </div>
             </section>
@@ -258,7 +262,7 @@ export default function PolitiqueConfidentialitePage() {
                   </li>
 
                   <li>
-                    <strong>Brevo (prestataire d'envoi d'emails) :</strong> pour l'envoi d'emails transactionnels (confirmations d'inscription, rappels d'abonnement) et newsletters (uniquement avec votre consentement). Brevo est conforme au RGPD.
+                    <strong>Brevo (prestataire d'envoi d'emails) :</strong> pour l'envoi d'emails transactionnels (confirmations d'inscription, rappels d'abonnement), de rappels jusqu'à l'examen et de newsletters (uniquement avec votre consentement). Brevo est conforme au RGPD.
                     <br />
                     <span className="text-sm text-gray-600">
                       Politique de confidentialité : <a href="https://www.brevo.com/fr/legal/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">brevo.com/fr/legal/privacypolicy</a>

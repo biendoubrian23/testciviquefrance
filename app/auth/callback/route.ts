@@ -1,7 +1,9 @@
 import { NextResponse } from 'next/server';
+import { cookies } from 'next/headers';
 import type { User } from '@supabase/supabase-js';
 import { accueilAFaire } from '@/lib/accueil';
 import { createClient } from '@/lib/supabase/server';
+import { cheminLocal, COOKIE_SUITE } from '@/lib/suite';
 
 const NOUVEAU_MOT_DE_PASSE = '/reinitialiser-mot-de-passe';
 /** Au-delà, une nouvelle connexion du même compte n'est plus comptée comme une inscription. */
@@ -11,7 +13,7 @@ const INSCRIPTION = 10 * 60 * 1000;
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
   const code = searchParams.get('code');
-  const suite = cheminLocal(searchParams.get('next'));
+  const suite = cheminLocal(searchParams.get('next')) ?? '/dashboard';
   const vers = (chemin: string) => NextResponse.redirect(`${origin}${chemin}`);
   const motDePasse = suite.startsWith(NOUVEAU_MOT_DE_PASSE);
 
@@ -28,16 +30,17 @@ export async function GET(request: Request) {
 
   // L'âge vient du compte et non du profil : un téléphone lent met plus de dix
   // secondes à revenir de Google, et tombait sur un tableau de bord vide.
-  if (!accueilAFaire(data.user.created_at, profil?.has_completed_onboarding)) return vers('/dashboard?ph=google_login');
+  if (!accueilAFaire(data.user.created_at, profil?.has_completed_onboarding)) {
+    const temoin = await cookies();
+    const voulue = new URL(cheminLocal(temoin.get(COOKIE_SUITE)?.value) ?? '/dashboard', origin);
+    temoin.set(COOKIE_SUITE, '', { path: '/auth', maxAge: 0 });
+    voulue.searchParams.set('ph', 'google_login');
+    return NextResponse.redirect(voulue);
+  }
 
   const inscription = Date.now() - new Date(data.user.created_at).getTime() < INSCRIPTION;
   if (inscription) await ajouterABrevo(data.user, origin);
   return vers(`/onboarding/quiz?ph=${inscription ? 'google_signup' : 'google_login'}`);
-}
-
-/** Seulement une adresse du site : `//ailleurs.com` ou `@ailleurs.com` enverrait un membre connecté chez un autre. */
-function cheminLocal(chemin: string | null): string {
-  return chemin && /^\/(?![/\\])/.test(chemin) ? chemin : '/dashboard';
 }
 
 /** Un échec chez Brevo ne retient jamais une inscription. */

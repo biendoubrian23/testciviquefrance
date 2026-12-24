@@ -28,7 +28,6 @@ export default function SignupPage() {
   const [email, setEmail] = useState('');
   const [motDePasse, setMotDePasse] = useState('');
   const [prenom, setPrenom] = useState('');
-  const [nouvelles, setNouvelles] = useState(false);
   const [erreurs, setErreurs] = useState<Erreurs>({});
   const [envoi, setEnvoi] = useState(false);
   const formulaire = useRef<HTMLFormElement>(null);
@@ -71,7 +70,7 @@ export default function SignupPage() {
 
     setEnvoi(true);
     suivre('signup_submitted', { method: 'email', ...campagneDeLAdresse() });
-    const { error } = await signUp(email.trim(), motDePasse, prenom.trim(), '', nouvelles);
+    const { error } = await signUp(email.trim(), motDePasse, prenom.trim(), '');
     if (error) {
       const dejaInscrit = error.message.includes('already registered');
       suivre('signup_failed', { error: dejaInscrit ? 'already_registered' : error.message });
@@ -156,10 +155,6 @@ export default function SignupPage() {
             }}
             erreur={erreurs.prenom}
           />
-          <label className="flex cursor-pointer items-start gap-3 py-1 text-sm text-gray-700">
-            <input type="checkbox" checked={nouvelles} onChange={(e) => setNouvelles(e.target.checked)} className="mt-0.5 h-5 w-5 flex-none accent-primary-600" />
-            Recevoir des conseils et des offres par e-mail (facultatif)
-          </label>
           <Conditions />
           <button type="submit" disabled={envoi} className="bouton-plein w-full py-3.5 text-base">
             {envoi && <Loader2 className="h-5 w-5 animate-spin" />}

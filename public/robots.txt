@@ -14,6 +14,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # ---------------------------------------------------------------
 # Agents IA et moteurs de réponse — accès explicitement autorisé
@@ -40,6 +42,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # --- Anthropic ---
 User-agent: ClaudeBot
@@ -56,6 +60,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # --- Google (Gemini, AI Overviews) ---
 User-agent: Google-Extended
@@ -69,6 +75,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # --- Perplexity ---
 User-agent: PerplexityBot
@@ -82,6 +90,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # --- Microsoft Copilot ---
 User-agent: BingBot
@@ -95,6 +105,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # --- Apple, Meta, Amazon, DuckDuckGo, Mistral, Common Crawl, autres ---
 User-agent: Applebot
@@ -116,6 +128,8 @@ Disallow: /signup
 Disallow: /mot-de-passe-oublie
 Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
+Disallow: /r/
+Disallow: /rappels
 
 # ---------------------------------------------------------------
 # Ressources pour agents et moteurs de réponse

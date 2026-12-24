@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     default: 'Test Civique 2026 - Entraînement Gratuit Examen Civique | Test Civique France',
     template: '%s | Test Civique France 2026',
   },
-  description: 'Test civique 2026 : un test gratuit de 10 questions, puis 600 questions corrigées et 5 examens blancs pour préparer l\'examen civique. Naturalisation, carte de séjour pluriannuelle, carte de résident.',
+  description: 'Test civique 2026 : un test gratuit de 10 questions, puis 600 questions corrigées et 10 examens blancs pour préparer l\'examen civique. Naturalisation, carte de séjour pluriannuelle, carte de résident.',
   keywords: [
     'test civique',
     'test civique 2026',
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Test Civique France 2026 - Naturalisation & Titre de Séjour',
-    description: 'Préparez l\'examen civique : un test gratuit de 10 questions, puis 600 questions corrigées et 5 examens blancs, sur le programme officiel.',
+    description: 'Préparez l\'examen civique : un test gratuit de 10 questions, puis 600 questions corrigées et 10 examens blancs, sur le programme officiel.',
     creator: '@testciviquefr',
     site: '@testciviquefr',
   },
@@ -210,7 +210,7 @@ const jsonLd = {
       '@type': 'Course',
       '@id': 'https://www.testciviquefrance.fr/#course',
       name: 'Préparation au Test Civique Français 2026',
-      description: 'Préparation à l\'examen civique, réussi à partir de 32 bonnes réponses sur 40 (80 %) : 600 questions corrigées et 5 examens blancs, pour la naturalisation française, la carte de séjour pluriannuelle ou la carte de résident.',
+      description: 'Préparation à l\'examen civique, réussi à partir de 32 bonnes réponses sur 40 (80 %) : 600 questions corrigées et 10 examens blancs, pour la naturalisation française, la carte de séjour pluriannuelle ou la carte de résident.',
       provider: {
         '@id': 'https://www.testciviquefrance.fr/#organization',
       },

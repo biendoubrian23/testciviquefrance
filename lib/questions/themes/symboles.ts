@@ -4,10 +4,10 @@ import type { QuestionSource } from '../types';
 const NIVEAUX: QuestionSource[][] = [
   // 1. Les bases
   [
-    { q: 'Quelles sont les couleurs du drapeau français ?', r: ['Bleu, blanc, rouge', 'Vert, blanc, rouge', 'Noir, jaune, rouge', 'Bleu, jaune, rouge'], e: 'Le drapeau français a trois bandes : bleue, blanche et rouge.' },
+    { q: 'Quel pays a un drapeau bleu, blanc, rouge ?', r: ['La France', "L'Italie", "L'Allemagne", 'Le Brésil'], e: 'Le drapeau français a trois bandes : bleue, blanche et rouge.' },
     { q: "Comment s'appelle l'hymne national de la France ?", r: ['La Marseillaise', 'La Parisienne', "L'Ode à la joie", 'La Vie en rose'], e: 'La Marseillaise est le chant officiel de la France.' },
     { q: 'Quelle est la date de la fête nationale française ?', r: ['Le 14 juillet', 'Le 1er mai', 'Le 11 novembre', 'Le 25 décembre'], e: "Le 14 juillet, il y a un grand défilé à Paris et des feux d'artifice partout en France." },
-    { q: 'Quel animal est un symbole de la France ?', r: ['Le coq', 'Le lion', "L'aigle", "L'ours"], e: 'On voit le coq sur les maillots des équipes de France.' },
+    { q: '« Cocorico ! » est le cri de quel animal, symbole de la France ?', r: ['Le coq', 'Le chien', 'Le chat', 'Le canard'], e: 'On voit le coq sur les maillots des équipes de France. On dit parfois « Cocorico ! » quand la France gagne.' },
     { q: 'Quelle femme représente la République française ?', r: ['Marianne', "Jeanne d'Arc", 'Marie Curie', 'Édith Piaf'], e: 'On voit Marianne dans les mairies et sur les timbres.' },
     { q: 'Quels mots peut-on lire sur beaucoup de mairies ?', r: ['Liberté, Égalité, Fraternité', 'Travail, Honneur, Famille', 'Un pour tous, tous pour un', 'La loi, le roi, la foi'], e: "C'est la devise de la République française." },
     { q: 'Quel monument de Paris est connu dans le monde entier ?', r: ['La tour Eiffel', 'La tour de Pise', 'Big Ben', 'Le Colisée'], e: "La tour Eiffel est l'image de la France la plus connue à l'étranger." },
@@ -43,7 +43,7 @@ const NIVEAUX: QuestionSource[][] = [
   ],
   // 4. Marianne
   [
-    { q: 'Qui est Marianne ?', r: ['Un symbole de la République', 'Une ancienne reine de France', 'La première femme ministre', 'Une grande chanteuse'], e: 'Marianne est une femme imaginaire qui représente la République et la liberté.' },
+    { q: 'Quelles idées Marianne représente-t-elle ?', r: ['La République et la liberté', 'La beauté et la richesse', 'La famille et la maison', 'La guerre et la victoire'], e: 'Marianne est une femme imaginaire. Son visage est celui de la République française.' },
     { q: 'Que porte souvent Marianne sur la tête ?', r: ['Un bonnet rouge', "Un chapeau de paille", 'Un casque de soldat', 'Un chapeau noir'], e: "Ce bonnet s'appelle le bonnet phrygien. Les révolutionnaires le portaient." },
     { q: 'Que représente le bonnet de Marianne ?', r: ['La liberté', 'La richesse', 'La religion', 'Le travail'], e: "Dans l'Antiquité, les esclaves devenus libres portaient ce type de bonnet." },
     { q: 'Dans quel bâtiment public trouve-t-on une statue de Marianne ?', r: ['À la mairie', 'À la gare', 'À la piscine', "À l'aéroport"], e: 'Dans la salle des mariages, on voit souvent un buste de Marianne : la tête et les épaules.' },

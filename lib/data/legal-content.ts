@@ -164,7 +164,7 @@ Nous nous engageons à vous répondre dans les meilleurs délais.`
 
 export const politiqueConfidentialite = {
   title: "Politique de Confidentialité et Protection des Données",
-  lastUpdate: "9 décembre 2025",
+  lastUpdate: "24 décembre 2026",
   sections: [
     {
       title: "1. Introduction et principes généraux",
@@ -245,11 +245,12 @@ Vous pouvez gérer vos préférences de cookies via les paramètres de votre nav
 **Base légale** : Intérêt légitime
 
 **3.5 Communication marketing (avec votre consentement)**
+- Rappels par e-mail jusqu'à votre examen : questions, conseils et offres, d'après votre score, vos thèmes à revoir et votre date d'examen. Nous notons les liens que vous ouvrez
 - Envoi de newsletters avec conseils de préparation
 - Information sur les nouvelles fonctionnalités
 - Offres promotionnelles personnalisées
 
-**Base légale** : Consentement (vous pouvez vous désinscrire à tout moment)
+**Base légale** : Consentement (vous pouvez arrêter à tout moment, dans chaque e-mail ou dans vos paramètres)
 
 **3.6 Prévention de la fraude et sécurité**
 - Détection et prévention des utilisations frauduleuses
@@ -289,6 +290,7 @@ Nous faisons appel à des prestataires de confiance pour assurer le fonctionneme
 - **Supabase** : Hébergement de la base de données (serveurs en Europe)
 - **Stripe** : Traitement sécurisé des paiements (certifié PCI-DSS)
 - **Cloudflare** : Hébergement de l'application web
+- **Brevo** : Envoi des e-mails
 - **Google Analytics** : Analyse d'audience (données anonymisées)
 
 Tous nos sous-traitants sont **contractuellement tenus** de respecter la confidentialité et la sécurité de vos données conformément au RGPD.

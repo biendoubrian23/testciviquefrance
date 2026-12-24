@@ -1,10 +1,11 @@
 /**
  * Le banc des questions : `node scripts/verifier-questions.mjs [fichier…]`
  * Lit `lib/questions/themes/*.ts`, `lib/questions/examens/*.ts`,
- * `lib/questions/test-gratuit.ts` et `lib/questions/extrait.ts`, et refuse ce
+ * `lib/questions/test-gratuit.ts`, `extrait.ts` et `rappels.ts`, et refuse ce
  * qu'une relecture laisse passer : mauvais nombre de questions, réponses en
  * double, bonne réponse toujours la plus longue, phrases trop longues, tiret
- * cadratin, intitulé répété dans un même lot.
+ * cadratin, et tout intitulé présent deux fois sur le site : le site annonce
+ * « plus de 1 000 questions », elles doivent donc être toutes différentes.
  */
 import { readdirSync, existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -13,7 +14,7 @@ const R = new URL('../lib/questions/', import.meta.url);
 const demandes = process.argv.slice(2).map((x) => x.replace(/^.*[\\/]/, '').replace(/\.ts$/, ''));
 const lots = [
   ...['themes', 'examens'].flatMap((d) => (existsSync(new URL(d, R)) ? readdirSync(new URL(d, R)).filter((f) => f.endsWith('.ts')).map((f) => `${d}/${f}`) : [])),
-  ...['test-gratuit.ts', 'extrait.ts'].filter((f) => existsSync(new URL(f, R))),
+  ...['test-gratuit.ts', 'extrait.ts', 'rappels.ts'].filter((f) => existsSync(new URL(f, R))),
 ].filter((f) => !demandes.length || demandes.includes(f.replace(/^.*\//, '').replace(/\.ts$/, '')));
 
 const REPARTITION = { principes: 11, institutions: 6, droits: 11, histoire: 8, societe: 4 };
@@ -57,7 +58,8 @@ for (const f of lots) {
   }
   console.log(`${f} : ${total} questions`);
 }
-const doubles = [...partout.values()].filter((l) => l.length > 2);
-if (doubles.length) console.log(`${doubles.length} intitulés présents plus de deux fois, par exemple :\n  ${doubles.slice(0, 5).map((l) => l.join(' | ')).join('\n  ')}`);
+const doubles = [...partout.values()].filter((l) => l.length > 1);
+for (const l of doubles) { fautes++; console.log(`même intitulé : ${l.join(' | ')}`); }
+if (!demandes.length) console.log(`${partout.size} questions différentes`);
 console.log(fautes ? `${fautes} fautes` : 'tout est bon');
 process.exit(fautes ? 1 : 0);

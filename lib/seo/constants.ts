@@ -7,7 +7,7 @@ export const SEO_CONFIG = {
   siteName: 'Test Civique France',
   siteUrl: 'https://www.testciviquefrance.fr',
   defaultTitle: 'Test Civique France 2026 - Préparation Examen Naturalisation & Titre de Séjour',
-  defaultDescription: 'Préparez le test civique obligatoire 2026 pour la naturalisation française, carte de séjour pluriannuelle et titre de séjour étudiant. 800+ questions d\'après la liste officielle.',
+  defaultDescription: 'Préparez le test civique obligatoire 2026 pour la naturalisation française, carte de séjour pluriannuelle et titre de séjour étudiant. Plus de 1 000 questions d\'après la liste officielle.',
   defaultImage: '/images/og-default.jpg',
   locale: 'fr_FR',
   twitterHandle: '@testciviquefr',

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { suivre } from '@/lib/mesure';
 import { droitsDuCompte, noterPaiement, oublierPaiement } from '@/lib/paiementEnCours';
+import { reglerRappels } from '@/lib/rappels/client';
 import { ouvrirPaiement } from '@/lib/stripe/ouvrirPaiement';
 import { STRIPE_PLANS, type PlanType } from '@/lib/stripe/plans';
 
@@ -41,6 +42,8 @@ export function useAchat(source: string) {
       }
       setEnCours(plan);
       suivre('checkout_started', { plan, price: STRIPE_PLANS[plan].price, source }, true);
+      // Pour qui a accepté les rappels : un e-mail deux heures après s'il referme la page de paiement.
+      void reglerRappels({ action: 'paiement' });
       noterPaiement({ compte: user.id, plan, source, avant: droitsDuCompte(profile) });
       const message = await ouvrirPaiement(plan, user.email);
       if (message) {

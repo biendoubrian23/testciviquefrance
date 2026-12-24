@@ -82,7 +82,7 @@ export default function Image() {
               fontWeight: '600',
             }}
           >
-            800+ Questions
+            1 000+ questions
           </div>
           <div
             style={{

@@ -26,7 +26,7 @@ export default function AProposPage() {
               {[
                 'Un test gratuit de 10 questions, sans inscription',
                 "600 questions d'entraînement sur 6 thèmes, avec une explication à chaque réponse",
-                '5 examens blancs de 40 questions en 45 minutes, comme le vrai',
+                '10 examens blancs de 40 questions en 45 minutes, comme le vrai',
                 'Des articles gratuits sur l’examen et les démarches',
               ].map((t) => (
                 <li key={t} className="py-3">

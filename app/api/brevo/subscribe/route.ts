@@ -3,7 +3,7 @@ import { checkRateLimit, RATE_LIMITS, rateLimitResponse, getIdentifier } from '@
 
 const BREVO_API_KEY = process.env.BREVO_API_KEY;
 const BREVO_LIST_INSCRIPTION = 4; // Liste "inscription" - ID #4
-const BREVO_LIST_MARKETING = 7; // Liste "marketing test civique" - ID #7
+// La liste « marketing test civique » (7) suit l'accord donné pour les rappels : `lib/rappels/reglages.ts`.
 
 export async function POST(request: NextRequest) {
   // Rate limiting - 10 requêtes par minute (anti-spam)
@@ -25,16 +25,7 @@ export async function POST(request: NextRequest) {
     }
 
     const body = await request.json();
-    const { email, prenom, nom, acceptMarketing } = body;
-
-    // Construire la liste des IDs en fonction du consentement marketing
-    const listIds = acceptMarketing 
-      ? [BREVO_LIST_INSCRIPTION, BREVO_LIST_MARKETING] // Listes 4 et 7
-      : [BREVO_LIST_INSCRIPTION]; // Liste 4 uniquement
-
-    // Log pour debugging
-    // Jamais l'adresse e-mail dans les journaux : ils sont conservés par l'hébergeur.
-    console.log(`Ajout Brevo. Marketing : ${acceptMarketing}, listes : ${listIds.join(', ')}`);
+    const { email, prenom, nom } = body;
 
     // Validation de l'email
     if (!email) {
@@ -58,7 +49,7 @@ export async function POST(request: NextRequest) {
           PRENOM: prenom || '',
           NOM: nom || '',
         },
-        listIds: listIds,
+        listIds: [BREVO_LIST_INSCRIPTION],
         updateEnabled: true, // Met à jour si le contact existe déjà
       }),
     });

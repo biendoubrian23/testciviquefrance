@@ -30,7 +30,7 @@ const NIVEAUX: QuestionSource[][] = [
   ],
   // 3. Les démarches
   [
-    { q: 'Où faut-il déclarer la naissance d\'un enfant ?', r: ['À la mairie', 'À la préfecture', 'Au commissariat', "À l'école"], e: "On va à la mairie du lieu de naissance. Elle donne alors l'acte de naissance." },
+    { q: "Où un Français demande-t-il sa carte d'identité ?", r: ['À la mairie', 'À la banque', 'À France Travail', 'Au tribunal'], e: 'On dépose la demande à la mairie, comme pour le passeport. On y déclare aussi les naissances.' },
     { q: 'Quand faut-il déclarer la naissance d\'un bébé ?', r: ['Dans les 5 jours', 'Dans les 6 mois', 'Dans les 2 ans', "Avant l'entrée à l'école"], e: "Après 5 jours, il faut passer par un tribunal. C'est plus long et plus compliqué." },
     { q: 'Quelle administration s\'occupe des titres de séjour ?', r: ['La préfecture', 'La mairie', 'France Travail', 'La Poste'], e: "La préfecture étudie les demandes. Beaucoup de démarches se font maintenant sur Internet." },
     { q: 'À quoi sert un titre de séjour ?', r: ['À vivre en France légalement', 'À voter pour le président', 'À conduire une voiture', 'À voyager gratuitement'], e: "Le titre de séjour donne le droit de vivre en France. Il faut penser à le renouveler avant sa date de fin." },
@@ -48,7 +48,7 @@ const NIVEAUX: QuestionSource[][] = [
     { q: 'Quel est le rôle du médecin traitant ?', r: ['Il suit la santé du patient', 'Il vend les médicaments', 'Il rembourse les soins', "Il conduit l'ambulance"], e: "On choisit soi-même son médecin traitant. Avec lui, on est mieux remboursé." },
     { q: 'Quand doit-on aller aux urgences de l\'hôpital ?', r: ['Pour un problème grave', 'Pour un petit rhume', 'Pour un vaccin de voyage', 'Pour un certificat de sport'], e: "On y va par exemple pour une forte douleur à la poitrine ou une grosse blessure." },
     { q: 'Quel organisme rembourse une partie des frais de santé ?', r: ["L'Assurance maladie", 'France Travail', 'La préfecture', 'La mairie'], e: "L'Assurance maladie fait partie de la Sécurité sociale. Son site s'appelle ameli.fr." },
-    { q: 'À quoi sert une mutuelle santé ?', r: ['À mieux rembourser les soins', 'À trouver un logement', 'À payer ses impôts', 'À passer le permis'], e: "L'Assurance maladie ne paie pas tout. La mutuelle rembourse une partie du reste." },
+    { q: "L'Assurance maladie ne rembourse pas tout. Qui peut payer le reste ?", r: ['La mutuelle santé', 'La préfecture', 'France Travail', 'Le médecin traitant'], e: "On paie sa mutuelle chaque mois. Dans une entreprise privée, l'employeur en propose une et paie au moins la moitié." },
     { q: 'Pourquoi certains vaccins sont-ils obligatoires pour les enfants ?', r: ['Pour les protéger et protéger les autres', 'Pour les faire grandir plus vite', "Pour avoir de meilleures notes à l'école", 'Pour voyager sans passeport'], e: "Les vaccins évitent des maladies graves. L'école ou la crèche demande de prouver que l'enfant est vacciné." },
     { q: 'Votre médecin peut-il parler de votre maladie à votre patron ?', r: ["Non, c'est secret", "Oui, s'il le demande", 'Oui, par téléphone', "Oui, si c'est grave"], e: "C'est le secret médical. Le patron sait que vous êtes absent, mais pas pourquoi." },
     { q: 'Qui peut utiliser un moyen de contraception en France ?', r: ['Toute personne qui le souhaite', 'Seulement les femmes mariées', 'Seulement les plus de 30 ans', 'Seulement les Français'], e: "Une personne mineure peut aussi demander une contraception, sans l'accord de ses parents." },
@@ -56,7 +56,7 @@ const NIVEAUX: QuestionSource[][] = [
   ],
   // 5. Travailler
   [
-    { q: 'Qu\'est-ce que le SMIC ?', r: ['Le salaire minimum', 'Une aide au logement', 'Un impôt sur le revenu', 'Un contrat court'], e: "Un salarié adulte ne peut pas être payé moins que le SMIC." },
+    { q: 'Qui décide du montant du salaire minimum, le SMIC ?', r: ["L'État", 'Le maire', 'Chaque patron', 'La banque'], e: 'Le SMIC est le même pour tous les métiers. Un salarié adulte ne peut pas être payé moins.' },
     { q: 'Quelle est la durée légale du travail par semaine ?', r: ['35 heures', '20 heures', '45 heures', '60 heures'], e: "Pour un temps plein, la durée légale est de 35 heures. Au-delà, ce sont des heures supplémentaires." },
     { q: 'Travailler sans être déclaré, « au noir », est :', r: ['Interdit', 'Permis le week-end', 'Permis entre amis', 'Permis pour les étudiants'], e: "Sans déclaration, le salarié est mal protégé : ce travail ne compte ni pour le chômage, ni pour la retraite." },
     { q: 'Quelle est la mission de France Travail ?', r: ['Aider à trouver un emploi', 'Payer les retraites', 'Juger les employeurs', 'Donner des titres de séjour'], e: "France Travail aide aussi les entreprises à recruter et verse les allocations chômage." },
@@ -84,7 +84,7 @@ const NIVEAUX: QuestionSource[][] = [
   [
     { q: 'À partir de quel âge peut-on se marier en France ?', r: ['18 ans', '14 ans', '16 ans', '25 ans'], e: "Les deux personnes doivent avoir 18 ans. C'est la même règle pour les femmes et les hommes." },
     { q: 'Peut-on être marié à deux personnes en même temps ?', r: ["Non, c'est interdit", 'Oui, avec leur accord', 'Oui, après 40 ans', 'Oui, dans deux villes'], e: "La polygamie est interdite en France. Il faut divorcer avant de se remarier." },
-    { q: 'Des parents veulent obliger leur fille à se marier. Que dit la loi ?', r: ["C'est interdit", 'Les parents décident', "C'est permis dès 18 ans", "C'est permis en famille"], e: "Chacun choisit librement de se marier ou non. Le numéro 3919 aide les femmes victimes de violences." },
+    { q: "Que faut-il pour qu'un mariage à la mairie soit valable ?", r: ["L'accord libre des deux personnes", "L'accord écrit des parents", "La présence d'un religieux", 'Une fête avec la famille'], e: "Chacun doit dire oui sans être forcé. Le mariage forcé est interdit, et un juge peut l'annuler." },
     { q: 'Deux femmes peuvent-elles se marier ensemble en France ?', r: ['Oui, la loi le permet', 'Non, jamais', 'Seulement à Paris', "Seulement à l'étranger"], e: "Depuis 2013, deux femmes ou deux hommes peuvent se marier." },
     { q: 'Après un divorce, qui décide pour l\'enfant, en général ?', r: ['Les deux parents', 'Le père seul', 'La mère seule', 'Les grands-parents'], e: "Les parents gardent tous les deux l'autorité parentale : école, santé, éducation. Un juge peut décider autrement." },
     { q: 'Quelle est l\'obligation des parents envers leur enfant ?', r: ["Le protéger et l'éduquer", 'Lui choisir un mari', 'Lui donner une religion', 'Lui trouver un travail'], e: "C'est l'autorité parentale. Les parents s'occupent de la santé, de la sécurité et de l'éducation de l'enfant." },
@@ -96,10 +96,10 @@ const NIVEAUX: QuestionSource[][] = [
   // 8. L'école
   [
     { q: 'À quel âge commence l\'instruction obligatoire ?', r: ['3 ans', '5 ans', '7 ans', '8 ans'], e: "Depuis 2019, l'instruction est obligatoire dès 3 ans, à l'école maternelle." },
-    { q: 'Jusqu\'à quel âge l\'école est-elle obligatoire ?', r: ['16 ans', '10 ans', '12 ans', '21 ans'], e: "L'instruction est obligatoire jusqu'à 16 ans. Après, un jeune doit encore se former ou travailler jusqu'à 18 ans." },
+    { q: "Noé a 14 ans et veut arrêter l'école pour travailler. Que dit la loi ?", r: ["Il doit continuer jusqu'à 16 ans", 'Il peut arrêter dès maintenant', 'Son futur patron décide', 'Ses parents décident seuls'], e: "L'instruction est obligatoire de 3 à 16 ans. Ensuite, un jeune doit encore se former ou travailler jusqu'à 18 ans." },
     { q: 'Où inscrit-on son enfant à l\'école publique pour la première fois ?', r: ['À la mairie', 'À la préfecture', 'Au commissariat', 'À France Travail'], e: "La mairie indique l'école du quartier. Ensuite, on rencontre le directeur ou la directrice." },
     { q: 'Quel diplôme passe-t-on à la fin du collège ?', r: ['Le brevet', 'Le baccalauréat', 'La licence', 'Le master'], e: "Les élèves passent le brevet en classe de troisième, vers 14 ou 15 ans." },
-    { q: 'Quel diplôme obtient-on à la fin du lycée ?', r: ['Le baccalauréat', 'Le brevet', 'Le doctorat', 'Le code de la route'], e: "On dit souvent « le bac ». Il permet de continuer ses études à l'université." },
+    { q: 'À quoi sert le baccalauréat ?', r: ["À entrer à l'université", 'À conduire une voiture', 'À voter plus tôt', 'À entrer au collège'], e: 'On passe « le bac » à la fin du lycée, en général vers 18 ans.' },
     { q: 'Où vont les élèves juste après l\'école élémentaire ?', r: ['Au collège', 'Au lycée', "À l'université", 'À la crèche'], e: "L'ordre est : école maternelle, école élémentaire, collège, puis lycée." },
     { q: 'Un enfant ne parle pas encore français. Peut-il aller à l\'école ?', r: ['Oui, et il y sera aidé', "Non, il doit d'abord apprendre", "Non, pas avant 10 ans", 'Oui, si ses parents paient'], e: "L'école accueille tous les enfants. Des cours de français existent pour les élèves qui arrivent en France." },
     { q: 'Qui peut manger à la cantine de l\'école ?', r: ['Tous les élèves inscrits', 'Seulement les Français', 'Seulement les bons élèves', 'Seulement les plus grands'], e: "Dans beaucoup de villes, le prix dépend des revenus de la famille." },

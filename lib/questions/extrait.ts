@@ -1,6 +1,6 @@
 import type { QuestionExamenSource } from './types';
 
-/** Le mini examen de 10 questions offert aux inscrits : aucune de ces questions n'est dans les cinq examens. */
+/** Le mini examen de 10 questions offert aux inscrits : aucune de ces questions n'est dans les dix examens. */
 const EXTRAIT: QuestionExamenSource[] = [
   { theme: 'principes', q: 'Où peut-on voir la devise de la République ?', r: ['Sur les mairies et les écoles', 'Sur les restaurants', 'Sur les magasins', 'Sur les maisons'], e: '« Liberté, Égalité, Fraternité » est écrit sur beaucoup de bâtiments publics, et aussi sur des pièces de monnaie.' },
   { theme: 'principes', q: 'Que garantit la liberté de circulation ?', r: ['Le droit de se déplacer', 'Le droit de rouler sans permis', 'Le transport gratuit', "Le droit d'entrer chez les autres"], e: "Chacun peut voyager dans le pays et choisir la ville où il veut vivre, en respectant la loi." },

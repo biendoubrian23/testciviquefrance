@@ -15,7 +15,7 @@ import { getCourseSchema } from '@/lib/seo/schemas';
 
 const SITE = 'https://www.testciviquefrance.fr';
 const DESCRIPTION =
-  "Test civique 2026 : faites le test gratuit de 10 questions, puis préparez l'examen civique avec 600 questions corrigées et 5 examens blancs. Naturalisation, carte de séjour pluriannuelle, carte de résident.";
+  "Test civique 2026 : faites le test gratuit de 10 questions, puis préparez l'examen civique avec 600 questions corrigées et 10 examens blancs. Naturalisation, carte de séjour pluriannuelle, carte de résident.";
 
 export const metadata: Metadata = {
   title: 'Test Civique 2026 - Entraînement Gratuit Examen Civique Naturalisation | Test Civique France',
@@ -90,7 +90,7 @@ const PAGE_SCHEMA = {
 const COURS_SCHEMA = getCourseSchema({
   name: 'Préparation au Test Civique Français 2026',
   description:
-    "Préparation à l'examen civique, réussi à partir de 32 bonnes réponses sur 40 : 6 thèmes, 600 questions corrigées et 5 examens blancs de 40 questions, sur le programme officiel.",
+    "Préparation à l'examen civique, réussi à partir de 32 bonnes réponses sur 40 : 6 thèmes, 600 questions corrigées et 10 examens blancs de 40 questions, sur le programme officiel.",
   url: `${SITE}/cours`,
   duration: 'P4W',
   level: 'Beginner',

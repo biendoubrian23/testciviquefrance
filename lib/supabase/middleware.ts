@@ -61,6 +61,8 @@ export async function updateSession(request: NextRequest) {
   if (isProtectedRoute && !isAuthenticated) {
     const url = request.nextUrl.clone();
     url.pathname = '/login';
+    // La page demandée (un lien d'e-mail, un signet) s'ouvre après la connexion.
+    url.searchParams.set('suite', request.nextUrl.pathname + request.nextUrl.search);
     return NextResponse.redirect(url);
   }
 

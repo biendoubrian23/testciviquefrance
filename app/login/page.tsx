@@ -12,6 +12,7 @@ import { useGoogle } from '@/hooks/useGoogle';
 import { accueilAFaire } from '@/lib/accueil';
 import { suivre } from '@/lib/mesure';
 import { createClient } from '@/lib/supabase/client';
+import { garderSuite, suiteDeLAdresse } from '@/lib/suite';
 import { emailValide, garderEmail, lireEmail } from '@/lib/utils/identifiants';
 
 type Souci = 'identifiants' | 'reseau' | 'google';
@@ -44,6 +45,7 @@ export default function LoginPage() {
   const avecGoogle = async () => {
     if (souci === 'identifiants') suivre('login_aide', { choix: 'google' }, true);
     suivre('login_submitted', { method: 'google' }, true);
+    garderSuite();
     if (await google.ouvrir()) return;
     suivre('login_failed', { error: 'google_auth_error' });
     setSouci('google');
@@ -164,7 +166,7 @@ export default function LoginPage() {
   );
 }
 
-/** L'accueil pour un compte neuf qui ne l'a pas fini, sinon le tableau de bord. Deux secondes au plus : un réseau lent ne retient personne. */
+/** L'accueil pour un compte neuf qui ne l'a pas fini, sinon la page demandée ou le tableau de bord. Deux secondes au plus : un réseau lent ne retient personne. */
 async function destination(): Promise<string> {
   const supabase = createClient();
   const lecture = async () => {
@@ -175,5 +177,5 @@ async function destination(): Promise<string> {
     return accueilAFaire(compte.created_at, profil?.has_completed_onboarding);
   };
   const aFaire = await Promise.race([lecture().catch(() => false), new Promise<boolean>((r) => setTimeout(() => r(false), 2000))]);
-  return aFaire ? '/onboarding/quiz' : '/dashboard';
+  return aFaire ? '/onboarding/quiz' : (suiteDeLAdresse() ?? '/dashboard');
 }

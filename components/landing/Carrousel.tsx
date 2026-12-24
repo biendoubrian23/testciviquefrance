@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react';
 import { cn } from '@/lib/utils/cn';
 
 const VUES = [
-  { image: '/carousselle1_opt.webp', titre: 'Plus de 800 questions,', texte: 'd’après la liste officielle 2026' },
+  { image: '/carousselle1_opt.webp', titre: 'Plus de 1 000 questions,', texte: 'd’après la liste officielle 2026' },
   { image: '/carousselle2_opt.webp', titre: 'Comprenez vos erreurs', texte: 'Une explication à chaque réponse.' },
   { image: '/carousselle3_opt.webp', titre: 'Révisez où vous voulez', texte: 'Sur téléphone, à votre rythme.' },
   { image: '/carousselle4_opt.webp', titre: 'Avancez thème par thème', texte: '600 questions d’entraînement.' },

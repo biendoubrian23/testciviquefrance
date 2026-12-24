@@ -66,6 +66,7 @@ export function consentementAnalytique(): boolean {
  * | examen | `extrait_debut`, `extrait_fini` { score }, `exam_started`, `exam_completed`, `examen_bloque` { numero } |
  * | offre | `offre_vue` { source }, `offre_choisie` { source, plan }, `offre_clic` { source }, `checkout_started` { source, plan, price }, `checkout_erreur` { source, message }, `checkout_retour` { source } (« Précédent » depuis Stripe), `reprise_refusee` { plan } |
  * | paiement | `paiement_confirme` { plan, source }, `paiement_tarde` { plan } (le webhook n'est pas arrivé en 30 s) |
+ * | rappels par e-mail | `accueil_profil` { question: rappels, reponse: oui, non, date }, `question_email` { numero, theme, juste }, `examen_resultat` { resultat }, `examen_date`, `rappels_reglage` { actif, source }. Une visite venue d'un e-mail porte `utm_source=rappel` et `utm_campaign=<modèle>` ; les envois et les clics sont dans la vue `rappels_bilan` |
  * | simulateur | `eligibilite_simulee` { verdict, nationalite, demarche }, `cta_clic` { source: `eligibilite-<verdict>` } |
  */
 type Attente = { nom: string; proprietes: Record<string, unknown> };

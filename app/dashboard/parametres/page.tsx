@@ -4,6 +4,7 @@ import { Loader2 } from 'lucide-react';
 import Link from 'next/link';
 import { useState } from 'react';
 import ManageSubscriptionButton from '@/components/dashboard/ManageSubscriptionButton';
+import ReglageRappels from '@/components/dashboard/ReglageRappels';
 import SuppressionCompte from '@/components/dashboard/SuppressionCompte';
 import { useAuth } from '@/contexts/AuthContext';
 import { useAcces } from '@/hooks/useAcces';
@@ -12,7 +13,7 @@ import { FORMULES } from '@/lib/offres';
 
 export default function ParametresPage() {
   const { profile, signOut } = useAuth();
-  const { abonne, formule } = useAcces();
+  const { pret, abonne, formule } = useAcces();
 
   return (
     <div className="mx-auto max-w-3xl">
@@ -35,6 +36,9 @@ export default function ParametresPage() {
           <ManageSubscriptionButton />
         </section>
       )}
+
+      {/* Un abonné ne reçoit pas de rappels : ils servent à ceux qui préparent l'examen sans abonnement. */}
+      {pret && !abonne && <ReglageRappels />}
 
       <ul className="mt-6 text-sm font-medium text-gray-700">
         <li>

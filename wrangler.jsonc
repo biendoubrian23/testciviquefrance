@@ -26,5 +26,6 @@
     { "pattern": "www.testciviquefrance.fr/*", "zone_name": "testciviquefrance.fr" },
     { "pattern": "testciviquefrance.fr/*", "zone_name": "testciviquefrance.fr" }
   ],
-  "triggers": { "crons": ["0 7 * * *"] }
+  // 7 h : IndexNow. Chaque heure, à la minute 12 : les rappels par e-mail.
+  "triggers": { "crons": ["0 7 * * *", "12 * * * *"] }
 }

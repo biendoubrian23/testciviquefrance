@@ -36,6 +36,19 @@ async function imageOptimisee(request, env, ctx) {
   return image;
 }
 
+const CRON_INDEXNOW = '0 7 * * *';
+
+async function passerLesRappels(env, ctx) {
+  const reponse = await siteNext.fetch(
+    new Request('https://www.testciviquefrance.fr/api/rappels/envoyer', { method: 'POST', headers: { authorization: `Bearer ${env.CRON_SECRET}` } }),
+    env,
+    ctx,
+  );
+  const texte = await reponse.text();
+  if (!reponse.ok) throw new Error(`Rappels : HTTP ${reponse.status} ${texte.slice(0, 300)}`);
+  console.log(`Rappels : ${texte.slice(0, 500)}`);
+}
+
 export default {
   async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
@@ -52,10 +65,13 @@ export default {
   },
 
   /**
+   * Les rappels par e-mail, chaque heure (`lib/rappels/envoi.ts` : la route se tait la nuit).
+   *
    * IndexNow, une fois par jour (`triggers.crons` de wrangler.jsonc). IndexNow refuse parfois les adresses de sortie
    * partagées de Cloudflare (429) : l'envoi sûr est celui du robot SEO, depuis le PC (`npm run indexnow`).
    */
-  async scheduled(_evenement, env, ctx) {
+  async scheduled(evenement, env, ctx) {
+    if (evenement.cron !== CRON_INDEXNOW) return passerLesRappels(env, ctx);
     const reponse = await siteNext.fetch(
       new Request('https://www.testciviquefrance.fr/api/indexnow', { headers: { authorization: `Bearer ${env.CRON_SECRET}` } }),
       env,
