@@ -4,6 +4,7 @@ import { ChevronLeft } from 'lucide-react';
 import Link from 'next/link';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { TeteTheme } from '@/components/entrainement/CarresThemes';
 import ErreurChargement from '@/components/entrainement/ErreurChargement';
 import LigneNiveau from '@/components/entrainement/LigneNiveau';
 import ModaleOffre from '@/components/offres/ModaleOffre';
@@ -53,32 +54,35 @@ export default function ThemePage() {
   if (!categorie) return null;
 
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className="mx-auto max-w-5xl">
       <Link prefetch={false} href="/dashboard/entrainement" className="-ml-1 inline-flex items-center gap-1 py-2 text-sm font-medium text-gray-600 hover:text-gray-900">
         <ChevronLeft className="h-4 w-4" aria-hidden="true" />
         Tous les thèmes
       </Link>
-      <h1 className="text-2xl font-bold text-gray-900">{categorie.court}</h1>
-      <p className="mt-1 text-gray-600">{etat ? `${etat.reussis} niveau${etat.reussis > 1 ? 'x réussis' : ' réussi'} sur ${NIVEAUX_PAR_THEME}` : '\u00a0'}</p>
+      <TeteTheme categorie={categorie} etat={etat} />
 
       <div className="mt-4">
         {erreur ? (
           <ErreurChargement onReessayer={reessayer} />
         ) : etat ? (
-          <ol className="carte divide-y divide-gray-200 overflow-hidden">
-            {etat.niveaux.map((n) => (
-              <li key={n.niveau}>
-                <LigneNiveau
-                  categorieId={categorieId}
-                  etat={n}
-                  aFaire={n.niveau === etat.prochain}
-                  reserve={gratuit && !n.ouvert}
-                  proposerEssai={gratuit && etat.prochain === null && n.niveau === 2}
-                  onReserve={() => montrerOffre(n.niveau)}
-                />
-              </li>
+          <div className="grid items-start gap-3 lg:grid-cols-2 lg:gap-4">
+            {[etat.niveaux.slice(0, NIVEAUX_PAR_THEME / 2), etat.niveaux.slice(NIVEAUX_PAR_THEME / 2)].map((moitie) => (
+              <ol key={moitie[0].niveau} start={moitie[0].niveau} className="carte divide-y divide-gray-200 overflow-hidden">
+                {moitie.map((n) => (
+                  <li key={n.niveau}>
+                    <LigneNiveau
+                      categorieId={categorieId}
+                      etat={n}
+                      aFaire={n.niveau === etat.prochain}
+                      reserve={gratuit && !n.ouvert}
+                      proposerEssai={gratuit && etat.prochain === null && n.niveau === 2}
+                      onReserve={() => montrerOffre(n.niveau)}
+                    />
+                  </li>
+                ))}
+              </ol>
             ))}
-          </ol>
+          </div>
         ) : (
           <div className="carte h-[30.5rem]" role="status" aria-label="Chargement" />
         )}

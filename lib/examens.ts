@@ -46,7 +46,8 @@ export type Copie = EtatEpreuve & {
 export type EtatExamen = {
   numero: number;
   enCours: SessionExamen | null;
-  meilleur: { score: number; total: number; reussi: boolean } | null;
+  /** Son meilleur résultat ; `id` mène à ses corrections. */
+  meilleur: { id: string; score: number; total: number; reussi: boolean } | null;
 };
 
 /** Une copie qui a des réponses, mais sur des questions qui n'existent plus. Une copie vide vient d'être ouverte. */
@@ -73,7 +74,7 @@ export function etatDesExamens(sessions: SessionExamen[]): EtatExamen[] {
     return {
       numero,
       enCours: siennes.find((s) => !s.is_completed) ?? null,
-      meilleur: haut && { score: haut.score, total: haut.total_questions, reussi: estReussi(haut.score, haut.total_questions) },
+      meilleur: haut && { id: haut.id, score: haut.score, total: haut.total_questions, reussi: estReussi(haut.score, haut.total_questions) },
     };
   });
 }

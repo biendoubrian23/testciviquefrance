@@ -31,7 +31,7 @@ export default function TeteExamens({ droits, enCours, conseille, mini, onExamen
             : `Il vous reste ${formaterDuree(enCours.enCours.time_remaining ?? 0)}. Vos réponses sont gardées.`
         }
       >
-        <button type="button" onClick={() => onExamen(enCours.numero)} className="bouton-plein w-full sm:w-auto">
+        <button type="button" onClick={() => onExamen(enCours.numero)} className="bouton-discret w-full sm:w-auto">
           Reprendre l’examen {enCours.numero}
         </button>
       </Bloc>
@@ -41,7 +41,7 @@ export default function TeteExamens({ droits, enCours, conseille, mini, onExamen
   if (droits.disponibles > 0) {
     return (
       <Bloc titre={resteEcrit(droits)}>
-        <button type="button" onClick={() => onExamen(conseille)} className="bouton-plein w-full sm:w-auto">
+        <button type="button" onClick={() => onExamen(conseille)} className="bouton-discret w-full sm:w-auto">
           Commencer l’examen {conseille}
         </button>
       </Bloc>
@@ -52,7 +52,7 @@ export default function TeteExamens({ droits, enCours, conseille, mini, onExamen
     const periode = droits.enEssai ? 'de l’essai' : 'de la semaine';
     return (
       <Bloc titre={droits.premium ? `Vos examens ${periode} sont faits` : `Votre examen ${periode} est fait`} texte={retourDesExamens(droits)}>
-        <button type="button" onClick={onOffre} className="bouton-plein w-full sm:w-auto">
+        <button type="button" onClick={onOffre} className="bouton-discret w-full sm:w-auto">
           Passer un autre examen
         </button>
       </Bloc>
@@ -65,10 +65,10 @@ export default function TeteExamens({ droits, enCours, conseille, mini, onExamen
         titre={`Mini examen : ${mini.score} sur ${mini.total}`}
         texte={`Soit ${rapporteAuVrai(mini.score, mini.total)} sur ${EXAMEN.questions}. Il en faut ${EXAMEN.seuil} pour réussir.`}
       >
-        <button type="button" onClick={onOffre} className="bouton-plein w-full sm:w-auto">
+        <button type="button" onClick={onOffre} className="bouton-discret w-full sm:w-auto">
           Passer un examen complet
         </button>
-        <Link prefetch={false} href="/dashboard/examens/mini" className="bouton-discret w-full sm:w-auto">
+        <Link prefetch={false} href="/dashboard/examens/mini" className="px-3 py-3 text-center font-medium text-white underline-offset-4 hover:underline">
           Refaire le mini examen
         </Link>
       </Bloc>
@@ -77,7 +77,7 @@ export default function TeteExamens({ droits, enCours, conseille, mini, onExamen
 
   return (
     <Bloc titre="Où en êtes-vous ?" texte="10 questions comme à l’examen, gratuites et corrigées.">
-      <Link prefetch={false} href="/dashboard/examens/mini" className="bouton-plein w-full sm:w-auto">
+      <Link prefetch={false} href="/dashboard/examens/mini" className="bouton-discret w-full sm:w-auto">
         Essayer un mini examen
       </Link>
     </Bloc>
@@ -86,10 +86,10 @@ export default function TeteExamens({ droits, enCours, conseille, mini, onExamen
 
 function Bloc({ titre, texte, children }: { titre: string; texte?: string; children: ReactNode }) {
   return (
-    <section className="carte p-5">
-      <h2 className="text-lg font-bold text-gray-900">{titre}</h2>
-      {texte && <p className="mt-1 text-gray-600">{texte}</p>}
-      <div className="mt-4 flex flex-col gap-2 sm:flex-row">{children}</div>
+    <section className="flex flex-col rounded-xl bg-[#172554] p-5 text-white sm:p-6 lg:p-8">
+      <h2 className="text-2xl font-bold leading-tight">{titre}</h2>
+      {texte && <p className="mt-1 text-blue-100">{texte}</p>}
+      <div className="mt-auto flex flex-col gap-1 pt-5 sm:flex-row sm:gap-2">{children}</div>
     </section>
   );
 }

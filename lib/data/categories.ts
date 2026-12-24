@@ -15,15 +15,63 @@ export type Categorie = {
   nom: string;
   /** Le nom à l'écran : il tient sur une ligne de téléphone. */
   court: string;
+  /** Sa couleur, la même partout. Les six restent distinctes pour un daltonien. */
+  couleur: string;
+  /** Le texte posé dessus : 4,5 de contraste au moins. */
+  encre: string;
+  /** Un niveau pas encore réussi, sur cette couleur. */
+  creux: string;
 };
 
 export const CATEGORIES: readonly Categorie[] = [
-  { id: CATEGORIE_PRINCIPES_VALEURS_ID, nom: 'Principes et valeurs de la République', court: 'Principes et valeurs' },
-  { id: CATEGORIE_VIVRE_SOCIETE_ID, nom: 'Vivre dans la société française', court: 'Vivre en France' },
-  { id: CATEGORIE_HISTOIRE_GEO_CULTURE_ID, nom: 'Histoire, géographie et culture', court: 'Histoire et géographie' },
-  { id: CATEGORIE_INSTITUTIONS_ID, nom: 'Système institutionnel et politique', court: 'Institutions' },
-  { id: CATEGORIE_DROITS_DEVOIRS_ID, nom: 'Droits et devoirs', court: 'Droits et devoirs' },
-  { id: CATEGORIE_SYMBOLES_ID, nom: 'Symboles de la France', court: 'Symboles de la France' },
+  {
+    id: CATEGORIE_PRINCIPES_VALEURS_ID,
+    nom: 'Principes et valeurs de la République',
+    court: 'Principes et valeurs',
+    couleur: '#2563EB',
+    encre: '#FFFFFF',
+    creux: '#1E3A8A',
+  },
+  {
+    id: CATEGORIE_VIVRE_SOCIETE_ID,
+    nom: 'Vivre dans la société française',
+    court: 'Vivre en France',
+    couleur: '#0F766E',
+    encre: '#FFFFFF',
+    creux: '#134E4A',
+  },
+  {
+    id: CATEGORIE_HISTOIRE_GEO_CULTURE_ID,
+    nom: 'Histoire, géographie et culture',
+    court: 'Histoire et géographie',
+    couleur: '#F59E0B',
+    encre: '#111827',
+    creux: '#FCD34D',
+  },
+  {
+    id: CATEGORIE_INSTITUTIONS_ID,
+    nom: 'Système institutionnel et politique',
+    court: 'Institutions',
+    couleur: '#172554',
+    encre: '#FFFFFF',
+    creux: '#3B4F87',
+  },
+  {
+    id: CATEGORIE_DROITS_DEVOIRS_ID,
+    nom: 'Droits et devoirs',
+    court: 'Droits et devoirs',
+    couleur: '#A21CAF',
+    encre: '#FFFFFF',
+    creux: '#701A75',
+  },
+  {
+    id: CATEGORIE_SYMBOLES_ID,
+    nom: 'Symboles de la France',
+    court: 'Symboles de la France',
+    couleur: '#DC2626',
+    encre: '#FFFFFF',
+    creux: '#7F1D1D',
+  },
 ];
 
 export const trouverCategorie = (id: string): Categorie | undefined => CATEGORIES.find((c) => c.id === id);
