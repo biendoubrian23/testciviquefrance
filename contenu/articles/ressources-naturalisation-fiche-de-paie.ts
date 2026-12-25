@@ -54,9 +54,9 @@ const article: Article = {
       type: "chiffres",
       chiffres: [
         { valeur: "5 ans", libelle: "de parcours professionnel pris en compte" },
-        { valeur: "Plus d'1 an", libelle: "de CDI, le jour où le dossier est examiné" },
+        { valeur: "1 an", libelle: "de CDI au minimum, le jour où le dossier est examiné" },
         { valeur: "24 mois", libelle: "de CDD qui se suivent, si vous n'avez pas de CDI" },
-        { valeur: "1 501,94 €", libelle: "le Smic net par mois, pour 35 heures par semaine" },
+        { valeur: "1 502 €", libelle: "le Smic net par mois pour 35 heures, arrondi à l'euro" },
       ],
       source: "[Assemblée nationale, avis sur le budget 2026, page 25](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1090943/file/EAT%20avis%20budg%C3%A9taire%20Immigration,%20asile%20et%20int%C3%A9gration%20-%20PLF%202026.pdf) et [Service-Public, montant du Smic au 1er décembre 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), lus le 25/12/2026",
     },
