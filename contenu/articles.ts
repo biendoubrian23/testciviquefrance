@@ -152,6 +152,7 @@ import attestationProlongationInstructionSecuriteSociale from "./articles/attest
 import conseilConstitutionnel from "./articles/conseil-constitutionnel";
 import parlement from "./articles/parlement";
 import charlesDeGaulle from "./articles/charles-de-gaulle";
+import reviserExamenCiviqueParTheme from "./articles/reviser-examen-civique-par-theme";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
@@ -555,6 +556,7 @@ export const ARTICLES: readonly Article[] = [
   conseilConstitutionnel,
   parlement,
   charlesDeGaulle,
+  reviserExamenCiviqueParTheme,
   mariageSousOqtf,
   eesTitreDeSejour,
   abolitionDeLEsclavage,

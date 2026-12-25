@@ -49,7 +49,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | /articles/simulateur-eligibilite-examen-civique-2026-suis-je-concerne | **Même erreur** : « le passeport talent est dispensé de contrat d'intégration républicaine, et l'obligation ne vise que les titres qui y sont soumis » (bloc 87, FAQ). Service-public (F39530, F16922, F2231, 18/12/2026) dit le contraire. Le simulateur lui-même (`lib/data/eligibilite-examen-civique.ts`, option `dispensee_cir`) répond « pas concerné » : code, proposition à l'humain |
 | /articles/rentree-septembre-2026-etrangers-france-calendrier-demarches-delais | Même erreur (bloc 180 : « titres dispensés de CIR (passeport talent, étudiant, visiteur…) n'ont pas à passer l'examen ») |
 | ~~/articles/contrat-engagement-republicain-2026-obligations-formation-civique~~ | Corrigé le 24/12/2026 (réécrit sur L. 412-7 à L. 412-10 et F17048). À savoir : le contrat d'engagement au respect des principes de la République (L. 412-7) n'est pas le CIR ; la formation civique dure 24 heures en 4 sessions (12 heures à Mayotte), pas « 4 jours, 28 heures » : `contrat-integration-republicaine-cir-2026-formation-civique` (migré, 09/03) le dit peut-être aussi, **à revérifier** |
-| /articles/contrat-integration-republicaine-cir-2026-formation-civique | Migré : durée de la formation civique, dispenses du CIR et lien avec l'examen à relire sur F17048 (vérifiée le 26/06/2026) |
+| ~~/articles/contrat-integration-republicaine-cir-2026-formation-civique~~ | Corrigé le 25/12/2026 (réécrit sur F17048, lue le 25/12) : 24 heures en 4 sessions, cours de français sous A2, cartes avec et sans CIR selon le tableau de F17048. À savoir : F17048 écrit B1 pour la carte de résident et A2 pour la carte pluriannuelle depuis le 01/01/2026 |
 | ~~/articles/passeport-talent-2026-conditions-metiers-demarches~~ | Corrigé le 21/12/2026 sur F16922 (vérifiée le 18/12) : seuils au SMIC du 01/12 (22 768,20 €, 68 304,60 €, 1 328,14 €), 90 / 120 / 60 jours, examen civique, carte bleue à 3 ans pour 6 métiers. `passeport-talent-creation-entreprise-…` corrigé le même jour (montant, et « pas d'examen civique » faux). Prochain seuil SMIC : 01/01/2027 ? à vérifier, puis repasser les pages talent, visiteur et étudiant |
 
 ## Brouillons d'articles-a-publier (à ne pas publier tels quels, sujets candidats)
@@ -325,7 +325,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Créer son planning de révision : mode d'emploi | planning révision examen civique ; programme révision personnalisé ; calendrier révision test civique | à mesurer | Fonction à vérifier sur la plateforme |
 | Lire son score d'examen blanc : ce que veut dire 28, 32 ou 36 sur 40 | score examen blanc ; note examen civique blanc ; suis-je prêt examen civique | à mesurer | Ne jamais promettre un résultat réel |
 | Combien d'examens blancs faire avant le vrai | combien d'examens blancs ; préparation examen civique combien de temps ; entraînement examen civique | à mesurer | Contenu méthodologique, sans chiffre inventé |
-| Réviser par thème : choisir son point faible | réviser examen civique par thème ; thème le plus difficile examen civique ; quiz par thème | à mesurer | S'appuie sur les 5 thématiques officielles |
+| ~~Réviser par thème : choisir son point faible~~ → `reviser-examen-civique-par-theme`, 25/12/2026 | réviser examen civique par thème ; thème le plus difficile examen civique ; quiz par thème | à mesurer | S'appuie sur les 5 thématiques officielles |
 | S'entraîner aux mises en situation sur la plateforme | entraînement mise en situation examen civique ; questions situation pratique ; quiz mises en situation | à mesurer | Questions originales, jamais présentées comme officielles |
 | Parcours CSP ou parcours CR : choisir le bon entraînement | entraînement examen civique carte de résident ; préparation CSP ; quel examen civique choisir | à mesurer | Aligner sur les deux listes officielles |
 | Se préparer à la naturalisation : examen civique et entretien avec la même méthode | préparation naturalisation en ligne ; réviser entretien naturalisation ; préparer examen et entretien | à mesurer | Recoupe /articles/entretien-naturalisation-2026-preparation-assimilation-prefecture |
@@ -893,4 +893,14 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 - Suggestion nouvelle : « titre de séjour salarié 4 ans changement d'employeur » (à mesurer ; recoupe `titre-de-sejour-salarie`).
 - Presse : propositions de candidats à la présidentielle 2027 sur les étudiants étrangers et le droit du sol (aucun texte : ne pas écrire).
 - Restent dans la famille examen : le Président de la République (rôle, 100 à 1 k), la loi de 1905 (1 k à 10 k, recoupe `laicite-definition`), le suffrage universel (1 k à 10 k).
+
+## Vu le 25/12/2026 (veille, sans Planificateur : « réviser examen civique » mesuré le 20/12)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| L'Ofpra déménage : nouvelle adresse et ce qui change pour les convocations | ofpra adresse ; ofpra déménagement | à mesurer | Actualité de l'Ofpra (19 h, page officielle) ; actualité déjà à 5 sur 10 ; à lire sur ofpra.gouv.fr avant d'écrire, et à reporter dans `demande-asile-france-2026-…` et `ofpra-outre-mer-…` si l'adresse y figure |
+| Marocains et carte de résident : l'accord franco-marocain de 1987 et l'examen civique | marocain carte de résident examen civique ; accord franco marocain 1987 carte de résident | à mesurer | Blog d'avocat (24/12) ; à vérifier sur le texte de l'accord et service-public avant tout article ; recoupe `double-nationalite-franco-marocaine-…` |
+| Visa du conjoint d'un Européen : le Conseil d'État écarte l'exigence de transcription du mariage | visa conjoint européen ; transcription mariage visa | à mesurer | Juriguide (24/12) ; décision du Conseil d'État à lire à la source |
+| Timbre fiscal du renouvellement d'un titre de séjour | timbre fiscal titre de séjour renouvellement | à mesurer | Suggestion nouvelle ; section des pages taxes existantes (montant à vérifier sur A18881) |
+| OFII Montpellier et regroupement familial | ofii montpellier regroupement familial | à mesurer | Suggestion nouvelle ; trop local pour un article |
 
