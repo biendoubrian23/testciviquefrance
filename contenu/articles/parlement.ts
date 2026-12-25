@@ -101,6 +101,24 @@ const article: Article = {
       legende: "Sources : Constitution (articles 24, 45 et 49) ; Assemblée nationale, fiche de synthèse n° 1 ; Sénat, « Mode d'élection des sénateurs », lus le 23/12/2026.",
     },
     {
+      type: "appli",
+      titre: "Les institutions tombent à l'examen : entraînez-vous dessus",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Faites le test de niveau gratuit pour voir votre score par thème.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Système institutionnel et politique",
+        question: "Pour combien de temps sont élus les sénateurs ?",
+        choix: ["5 ans", "6 ans", "9 ans"],
+        reponse: 1,
+        explication: "Les sénateurs sont élus pour 6 ans, et le Sénat se renouvelle par moitié tous les 3 ans.",
+      },
+    },
+    {
       type: "h2",
       texte: "Comment une loi est-elle votée ?",
     },
@@ -179,24 +197,6 @@ const article: Article = {
       choix: ["Le Président de la République", "Le Parlement", "Le Conseil constitutionnel"],
       reponse: 1,
       explication: "Le Parlement, formé de l'Assemblée nationale et du Sénat, vote la loi (Constitution, article 24). Le Président la promulgue, le Conseil constitutionnel la contrôle.",
-    },
-    {
-      type: "appli",
-      titre: "Les institutions tombent à l'examen : entraînez-vous dessus",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Faites le test de niveau gratuit pour voir votre score par thème.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Système institutionnel et politique",
-        question: "Pour combien de temps sont élus les sénateurs ?",
-        choix: ["5 ans", "6 ans", "9 ans"],
-        reponse: 1,
-        explication: "Les sénateurs sont élus pour 6 ans, et le Sénat se renouvelle par moitié tous les 3 ans.",
-      },
     },
     {
       type: "h2",

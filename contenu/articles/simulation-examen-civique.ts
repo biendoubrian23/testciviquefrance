@@ -73,6 +73,23 @@ const article: Article = {
       texte: "Le jour J, l'épreuve se passe dans un centre agréé, sur tablette ou ordinateur. Elle coûte de 60 à 80 € selon le centre, d'après le ministère de l'Intérieur ([réponse à la question n° 11488](https://questions.assemblee-nationale.fr/q17/17-11488QE.htm)). S'entraîner avant évite de payer un second passage.",
     },
     {
+      type: "appli",
+      titre: "Faites votre simulation chez vous, avec le chrono et la correction",
+      points: [
+        "Faites le test de niveau gratuit : il vous donne votre score par thème.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Passez des examens blancs de 40 questions en 45 minutes, corrigés question par question.",
+      ],
+      bouton: "Me tester gratuitement",
+      ecran: {
+        thematique: "Principes et valeurs de la République",
+        question: "Quelle est la devise de la République française ?",
+        choix: ["Liberté, Égalité, Fraternité", "Travail, Famille, Patrie", "Unité, Paix, Justice"],
+        reponse: 0,
+        explication: "La devise est inscrite à l'article 2 de la Constitution.",
+      },
+    },
+    {
       type: "h2",
       texte: "Où se trouvent les questions qui comptent ?",
     },
@@ -129,23 +146,6 @@ const article: Article = {
         { titre: "Comptez votre score", texte: "32 bonnes réponses ou plus : le niveau est là.", quand: "à la fin" },
         { titre: "Revoyez vos erreurs", texte: "Classez-les par thématique, puis révisez les plus faibles.", quand: "le lendemain" },
       ],
-    },
-    {
-      type: "appli",
-      titre: "Faites votre simulation chez vous, avec le chrono et la correction",
-      points: [
-        "Faites le test de niveau gratuit : il vous donne votre score par thème.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Passez des examens blancs de 40 questions en 45 minutes, corrigés question par question.",
-      ],
-      bouton: "Me tester gratuitement",
-      ecran: {
-        thematique: "Principes et valeurs de la République",
-        question: "Quelle est la devise de la République française ?",
-        choix: ["Liberté, Égalité, Fraternité", "Travail, Famille, Patrie", "Unité, Paix, Justice"],
-        reponse: 0,
-        explication: "La devise est inscrite à l'article 2 de la Constitution.",
-      },
     },
     {
       type: "h2",

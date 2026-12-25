@@ -75,6 +75,24 @@ const article: Article = {
       texte: "Sources : la [fiche « La Vème République »](https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-cinquieme-republique/) pour 1958 et 1974, la [liste des révisions du Conseil constitutionnel](https://www.conseil-constitutionnel.fr/rubrique-principale/les-revisions-constitutionnelles) pour les autres dates.",
     },
     {
+      type: "appli",
+      titre: "Les institutions tombent à l'examen : testez-vous avant le jour J",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Faites le test de niveau gratuit pour voir votre score par thème.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Histoire, géographie et culture",
+        question: "De quand date la Constitution de la Ve République ?",
+        choix: ["1789", "1946", "1958"],
+        reponse: 2,
+        explication: "La Constitution de la Ve République date du 4 octobre 1958.",
+      },
+    },
+    {
       type: "h2",
       texte: "Que dit la Constitution ?",
     },
@@ -136,24 +154,6 @@ const article: Article = {
         { titre: "Apprenez l'article 1er", texte: "Indivisible, laïque, démocratique et sociale : quatre mots, dans l'ordre.", quand: "jour 2" },
         { titre: "Testez-vous", texte: "Répondez aux questions des listes officielles, sans regarder vos notes.", quand: "jour 3" },
       ],
-    },
-    {
-      type: "appli",
-      titre: "Les institutions tombent à l'examen : testez-vous avant le jour J",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Faites le test de niveau gratuit pour voir votre score par thème.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Histoire, géographie et culture",
-        question: "De quand date la Constitution de la Ve République ?",
-        choix: ["1789", "1946", "1958"],
-        reponse: 2,
-        explication: "La Constitution de la Ve République date du 4 octobre 1958.",
-      },
     },
     {
       type: "h2",

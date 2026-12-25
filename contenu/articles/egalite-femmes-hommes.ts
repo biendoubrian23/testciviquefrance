@@ -70,6 +70,23 @@ const article: Article = {
       ],
     },
     {
+      type: "appli",
+      titre: "L'égalité femmes-hommes tombe souvent à l'examen : entraînez-vous dessus",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les principes et valeurs de la République.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Principes et valeurs de la République",
+        question: "En France, les femmes et les hommes ont :",
+        choix: ["Des droits différents", "Les mêmes droits et les mêmes devoirs", "Des droits égaux seulement au travail"],
+        reponse: 1,
+        explication: "Le Préambule de 1946 garantit à la femme des droits égaux à ceux de l'homme, dans tous les domaines.",
+      },
+    },
+    {
       type: "h2",
       texte: "Au travail, un employeur peut-il choisir selon le sexe ?",
     },
@@ -121,23 +138,6 @@ const article: Article = {
     {
       type: "p",
       texte: "La Constitution demande donc à la loi d'agir : elle « favorise l'égal accès des femmes et des hommes » aux mandats électoraux et aux responsabilités professionnelles ([Constitution, article 1](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)).",
-    },
-    {
-      type: "appli",
-      titre: "L'égalité femmes-hommes tombe souvent à l'examen : entraînez-vous dessus",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont les principes et valeurs de la République.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Principes et valeurs de la République",
-        question: "En France, les femmes et les hommes ont :",
-        choix: ["Des droits différents", "Les mêmes droits et les mêmes devoirs", "Des droits égaux seulement au travail"],
-        reponse: 1,
-        explication: "Le Préambule de 1946 garantit à la femme des droits égaux à ceux de l'homme, dans tous les domaines.",
-      },
     },
     {
       type: "h2",

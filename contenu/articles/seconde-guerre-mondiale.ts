@@ -65,6 +65,23 @@ const article: Article = {
         { date: "2 septembre 1945", texte: "Le Japon capitule : la guerre est finie partout." },
       ],
     },
+    {
+      type: "appli",
+      titre: "Ces dates peuvent tomber à l'examen civique : entraînez-vous dessus",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont l'histoire.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Histoire, géographie et culture",
+        question: "Quelle organisation internationale est créée en 1945 ?",
+        choix: ["L'Union européenne", "L'ONU", "La Croix-Rouge"],
+        reponse: 1,
+        explication: "L'ONU est créée en 1945 pour maintenir la paix dans le monde.",
+      },
+    },
     { type: "h2", texte: "Que se passe-t-il en France pendant la guerre ?" },
     {
       type: "p",
@@ -122,23 +139,6 @@ const article: Article = {
         "**L'ONU est créée en 1945.** L'Organisation des Nations unies doit maintenir la paix dans le monde.",
         "**Le 8 mai rappelle la victoire.** C'est aujourd'hui un jour férié ([code du travail, article L. 3133-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901)).",
       ],
-    },
-    {
-      type: "appli",
-      titre: "Ces dates peuvent tomber à l'examen civique : entraînez-vous dessus",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont l'histoire.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Histoire, géographie et culture",
-        question: "Quelle organisation internationale est créée en 1945 ?",
-        choix: ["L'Union européenne", "L'ONU", "La Croix-Rouge"],
-        reponse: 1,
-        explication: "L'ONU est créée en 1945 pour maintenir la paix dans le monde.",
-      },
     },
     { type: "h2", texte: "Que demande l'examen civique sur cette période ?" },
     {

@@ -75,6 +75,24 @@ const article: Article = {
       texte: "La Terreur est une période de répression violente : ceux que le pouvoir juge traîtres sont guillotinés. La Première République dure jusqu'au 18 mai 1804, quand Napoléon se proclame empereur ([fiche officielle](https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-premiere-republique-1792-1804/)).",
     },
     {
+      type: "appli",
+      titre: "L'histoire tombe à l'examen : testez-vous sur les dates avant le jour J",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont l'histoire.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Faites le test de niveau gratuit pour voir votre score par thème.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Histoire, géographie et culture",
+        question: "Quel événement marque le début de la Révolution française ?",
+        choix: ["La prise de la Bastille", "Le sacre de Napoléon", "La Fête de la Fédération"],
+        reponse: 0,
+        explication: "La prise de la Bastille, le 14 juillet 1789, marque le début de la Révolution.",
+      },
+    },
+    {
       type: "h2",
       texte: "Pourquoi la fête nationale est-elle le 14 juillet ?",
     },
@@ -139,24 +157,6 @@ const article: Article = {
         { titre: "Reliez les symboles", texte: "Le 14 juillet, la Déclaration de 1789 et la Marseillaise viennent de cette période.", quand: "jour 2" },
         { titre: "Testez-vous", texte: "Répondez aux questions de la liste officielle, sans regarder vos notes.", quand: "jour 3" },
       ],
-    },
-    {
-      type: "appli",
-      titre: "L'histoire tombe à l'examen : testez-vous sur les dates avant le jour J",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont l'histoire.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Faites le test de niveau gratuit pour voir votre score par thème.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Histoire, géographie et culture",
-        question: "Quel événement marque le début de la Révolution française ?",
-        choix: ["La prise de la Bastille", "Le sacre de Napoléon", "La Fête de la Fédération"],
-        reponse: 0,
-        explication: "La prise de la Bastille, le 14 juillet 1789, marque le début de la Révolution.",
-      },
     },
     {
       type: "h2",

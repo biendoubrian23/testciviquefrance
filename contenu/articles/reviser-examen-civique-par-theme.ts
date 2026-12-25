@@ -78,6 +78,24 @@ const article: Article = {
       source: "[Arrêté du 10 octobre 2025, article 3](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052381620) et [ministère de l'Intérieur](https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/), lus le 25/12/2026",
     },
     {
+      type: "appli",
+      titre: "Trouvez votre thème faible en 10 questions, puis entraînez-vous dessus",
+      points: [
+        "Faites le test gratuit : 10 questions, sans inscription, avec vos erreurs classées par thème.",
+        "Entraînez-vous thème par thème : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Révisez gratuitement les cours des 5 thématiques officielles.",
+      ],
+      bouton: "Faire le test gratuit",
+      lien: "cours",
+      ecran: {
+        thematique: "Droits et devoirs",
+        question: "Payer ses impôts, en France, c'est :",
+        choix: ["Un choix personnel", "Une obligation pour tous", "Réservé aux Français"],
+        reponse: 1,
+        explication: "Payer l'impôt est une obligation pour toutes les personnes qui y sont soumises, françaises ou étrangères. Il finance les services publics.",
+      },
+    },
+    {
       type: "h2",
       texte: "Comment trouver votre point faible ?",
     },
@@ -166,24 +184,6 @@ const article: Article = {
       choix: ["Les personnes qui viennent faire une démarche", "Les agents qui travaillent à la mairie", "Tout le monde, agents et usagers"],
       reponse: 1,
       explication: "La neutralité s'impose aux agents du service public. Les usagers, eux, gardent la liberté de montrer leur religion, dans le respect de l'ordre public.",
-    },
-    {
-      type: "appli",
-      titre: "Trouvez votre thème faible en 10 questions, puis entraînez-vous dessus",
-      points: [
-        "Faites le test gratuit : 10 questions, sans inscription, avec vos erreurs classées par thème.",
-        "Entraînez-vous thème par thème : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Révisez gratuitement les cours des 5 thématiques officielles.",
-      ],
-      bouton: "Faire le test gratuit",
-      lien: "cours",
-      ecran: {
-        thematique: "Droits et devoirs",
-        question: "Payer ses impôts, en France, c'est :",
-        choix: ["Un choix personnel", "Une obligation pour tous", "Réservé aux Français"],
-        reponse: 1,
-        explication: "Payer l'impôt est une obligation pour toutes les personnes qui y sont soumises, françaises ou étrangères. Il finance les services publics.",
-      },
     },
     {
       type: "h2",

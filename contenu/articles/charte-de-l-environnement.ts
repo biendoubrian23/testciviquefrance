@@ -72,6 +72,23 @@ const article: Article = {
       ],
     },
     {
+      type: "appli",
+      titre: "La Charte de l'environnement tombe à l'examen : entraînez-vous dessus",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les droits et devoirs.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Droits et devoirs",
+        question: "Selon la Charte de l'environnement, qui doit protéger l'environnement ?",
+        choix: ["Seulement l'État", "Toute personne", "Seulement les entreprises"],
+        reponse: 1,
+        explication: "Article 2 : toute personne a le devoir de prendre part à la préservation de l'environnement.",
+      },
+    },
+    {
       type: "h2",
       texte: "Que disent ses 10 articles ?",
     },
@@ -130,23 +147,6 @@ const article: Article = {
         "Prendre les transports en commun ou le vélo.",
         "Ne rien jeter dans les rues, les parcs et les espaces communs.",
       ],
-    },
-    {
-      type: "appli",
-      titre: "La Charte de l'environnement tombe à l'examen : entraînez-vous dessus",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont les droits et devoirs.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Droits et devoirs",
-        question: "Selon la Charte de l'environnement, qui doit protéger l'environnement ?",
-        choix: ["Seulement l'État", "Toute personne", "Seulement les entreprises"],
-        reponse: 1,
-        explication: "Article 2 : toute personne a le devoir de prendre part à la préservation de l'environnement.",
-      },
     },
     {
       type: "h2",

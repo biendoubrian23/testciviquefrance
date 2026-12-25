@@ -69,6 +69,23 @@ const article: Article = {
       legende: "Source : fiche officielle « Présentation de l'État de droit », formation civique, lue le 09/12/2026.",
     },
     {
+      type: "appli",
+      titre: "« Qu'est-ce que l'État de droit ? » : testez-vous avant le jour J",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Système institutionnel et politique",
+        question: "Dans un État de droit, qui doit respecter la loi ?",
+        choix: ["Seulement les citoyens", "Tout le monde, l'État compris", "Seulement les étrangers"],
+        reponse: 1,
+        explication: "La loi est la même pour tous, y compris pour l'État et ses représentants.",
+      },
+    },
+    {
       type: "h2",
       texte: "Quels sont les 6 principes de l'État de droit ?",
     },
@@ -123,23 +140,6 @@ const article: Article = {
     {
       type: "p",
       texte: "Pour un étranger en France, c'est très concret. Un refus de titre de séjour (la carte qui autorise à vivre en France) se conteste devant un juge. C'est le tribunal administratif, qui contrôle les décisions de l'État. Une OQTF (l'obligation de quitter la France) aussi : voyez [le délai de recours contre une OQTF](/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique).",
-    },
-    {
-      type: "appli",
-      titre: "« Qu'est-ce que l'État de droit ? » : testez-vous avant le jour J",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Système institutionnel et politique",
-        question: "Dans un État de droit, qui doit respecter la loi ?",
-        choix: ["Seulement les citoyens", "Tout le monde, l'État compris", "Seulement les étrangers"],
-        reponse: 1,
-        explication: "La loi est la même pour tous, y compris pour l'État et ses représentants.",
-      },
     },
     {
       type: "h2",

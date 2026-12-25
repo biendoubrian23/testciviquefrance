@@ -76,6 +76,24 @@ const article: Article = {
       texte: "Qui nomme les membres ? Le Président de la République en nomme 3, le président de l'Assemblée nationale 3, et le président du Sénat 3. Les anciens Présidents de la République sont membres de droit, à vie ([article 56](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)).",
     },
     {
+      type: "appli",
+      titre: "Les institutions tombent à l'examen : entraînez-vous dessus",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Faites le test de niveau gratuit pour voir votre score par thème.",
+      ],
+      bouton: "M'entraîner gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Système institutionnel et politique",
+        question: "Combien de membres nommés compte le Conseil constitutionnel ?",
+        choix: ["5", "9", "12"],
+        reponse: 1,
+        explication: "Neuf membres, nommés pour 9 ans (Constitution, article 56).",
+      },
+    },
+    {
       type: "h2",
       texte: "Comment le Conseil constitutionnel est-il saisi ?",
     },
@@ -171,24 +189,6 @@ const article: Article = {
       choix: ["Voter les lois", "Vérifier que les lois respectent la Constitution", "Juger les crimes"],
       reponse: 1,
       explication: "Le Parlement vote les lois, les tribunaux jugent les crimes. Le Conseil constitutionnel contrôle que les lois respectent la Constitution (articles 61 et 61-1).",
-    },
-    {
-      type: "appli",
-      titre: "Les institutions tombent à l'examen : entraînez-vous dessus",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont les institutions.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Faites le test de niveau gratuit pour voir votre score par thème.",
-      ],
-      bouton: "M'entraîner gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Système institutionnel et politique",
-        question: "Combien de membres nommés compte le Conseil constitutionnel ?",
-        choix: ["5", "9", "12"],
-        reponse: 1,
-        explication: "Neuf membres, nommés pour 9 ans (Constitution, article 56).",
-      },
     },
     {
       type: "h2",

@@ -74,6 +74,24 @@ const article: Article = {
       texte: "Un référendum est un vote où les électeurs répondent par oui ou par non à une question. En 1958, la nouvelle Constitution obtient 79,2 % de « oui ». Elle est encore celle de la France aujourd'hui.",
     },
     {
+      type: "appli",
+      titre: "L'histoire de France tombe à l'examen : testez-vous sur les dates",
+      points: [
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont l'histoire.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+        "Faites le test de niveau gratuit pour voir votre score par thème.",
+      ],
+      bouton: "Me tester gratuitement",
+      lien: "cours",
+      ecran: {
+        thematique: "Histoire, géographie et culture",
+        question: "Qui a fondé la Ve République ?",
+        choix: ["Napoléon Bonaparte", "Charles de Gaulle", "Jules Ferry"],
+        reponse: 1,
+        explication: "Charles de Gaulle a fondé la Ve République en 1958, et il en a été le premier président.",
+      },
+    },
+    {
       type: "h2",
       texte: "Qu'a-t-il changé en France ?",
     },
@@ -187,24 +205,6 @@ const article: Article = {
       choix: ["La fin de la Seconde Guerre mondiale", "L'appel du général de Gaulle à continuer le combat", "La création de la Ve République"],
       reponse: 1,
       explication: "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle les Français à continuer le combat. La guerre finit en 1945, la Ve République naît en 1958.",
-    },
-    {
-      type: "appli",
-      titre: "L'histoire de France tombe à l'examen : testez-vous sur les dates",
-      points: [
-        "Révisez gratuitement les cours des 5 thématiques officielles, dont l'histoire.",
-        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
-        "Faites le test de niveau gratuit pour voir votre score par thème.",
-      ],
-      bouton: "Me tester gratuitement",
-      lien: "cours",
-      ecran: {
-        thematique: "Histoire, géographie et culture",
-        question: "Qui a fondé la Ve République ?",
-        choix: ["Napoléon Bonaparte", "Charles de Gaulle", "Jules Ferry"],
-        reponse: 1,
-        explication: "Charles de Gaulle a fondé la Ve République en 1958, et il en a été le premier président.",
-      },
     },
     {
       type: "h2",
