@@ -289,7 +289,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | Les impôts locaux : taxe foncière et taxe d'habitation aujourd'hui | taxe d'habitation 2026 ; taxe foncière qui paie ; impôts locaux locataire | à mesurer | impots.gouv.fr |
 | L'école maternelle et l'inscription à 3 ans | inscription maternelle ; école 3 ans obligatoire ; inscription mairie école | à mesurer | education.gouv.fr. Recoupe /articles/scolariser-enfants-etranger-france-2026-inscription-ecole-droits |
 | Le système scolaire français de la maternelle au bac | système scolaire français ; collège lycée âge ; brevet bac | à mesurer | education.gouv.fr |
-| Lire sa fiche de paie | lire fiche de paie ; brut net différence ; cotisations salariales | à mesurer | service-public |
+| ~~Lire sa fiche de paie~~ → ressources-naturalisation-fiche-de-paie, 2026-12-25 | comment lire une fiche de paie ; insertion professionnelle naturalisation ; brut net différence | 480 et 40 par mois, difficulté 0 (DataForSEO, 25/12) | service-public F559, F34746, F2300. Le Smic cité est à revoir à chaque hausse |
 | CDI, CDD, intérim : les contrats de travail en France | différence CDI CDD ; contrat intérim ; période d'essai | à mesurer | travail-emploi.gouv.fr |
 | Syndicats et conseil de prud'hommes : à quoi ils servent | prud'hommes rôle ; syndicat salarié ; saisir prud'hommes | à mesurer | justice.fr |
 | Les congés payés : comment ils se calculent | congés payés calcul ; 5 semaines congés ; congés payés arrêt maladie | à mesurer | service-public |
