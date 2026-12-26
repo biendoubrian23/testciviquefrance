@@ -204,7 +204,7 @@ const article: Article = {
       style: "puces",
       items: [
         "**Livraison à vélo/scooter** (Uber Eats, Deliveroo, Stuart) : attention, nécessite un titre autorisant l'activité indépendante !",
-        "**VTC** (chauffeur LOTI/VTC) : nécessite en plus la carte VTC ou la licence LOTI",
+        "**Chauffeur VTC** : il faut la carte professionnelle VTC, et donc réussir l'examen, seule voie depuis le 12 août 2026. Voir [les étapes et le budget pour devenir chauffeur VTC](https://reussirvtc.fr/devenir-vtc)",
         "**BTP et artisanat** : peinture, plomberie, électricité, attention aux qualifications obligatoires",
         "**Services à la personne** : ménage, garde d'enfants, aide aux personnes âgées",
         "**Restauration et traiteur** : vente ambulante, food truck, traiteur à domicile",

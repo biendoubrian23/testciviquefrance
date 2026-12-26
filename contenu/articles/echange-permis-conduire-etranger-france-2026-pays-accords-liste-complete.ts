@@ -313,7 +313,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le permis français obtenu est valable 15 ans. Un permis encore probatoire dans votre pays reste probatoire en France, mais son ancienneté compte.",
+      texte: "Le permis français obtenu est valable 15 ans. Un permis encore probatoire dans votre pays reste probatoire en France, mais son ancienneté compte. Vous voulez conduire des clients ? Il faut trois ans de permis B, puis [un certificat délivré par un médecin agréé](https://reussirvtc.fr/articles/visite-medicale-vtc).",
     },
     {
       type: "h2",
