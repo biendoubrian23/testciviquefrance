@@ -233,10 +233,11 @@ const article: Article = {
       description: "Histoire et signification du drapeau tricolore",
     },
     {
-      titre: "Assemblée nationale - Les symboles républicains",
-      url: "https://www.assemblee-nationale.fr/decouvrir-l-assemblee/patrimoine/les-symboles-de-la-republique",
+      titre: "Assemblée nationale - Les symboles de la République",
+      url: "https://www2.assemblee-nationale.fr/14/evenements/2016/33emes-journees-europeennes-du-patrimoine/les-symboles-de-la-republique",
       type: "officiel",
       description: "Symboles présents à l'Assemblée nationale",
+      luLe: "2026-12-27",
     },
   ],
 };

@@ -273,16 +273,18 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Élysée - La présidence de la République",
-      url: "https://www.elysee.fr/la-presidence",
+      titre: "Élysée - Les institutions de la Ve République",
+      url: "https://www.elysee.fr/la-presidence/les-institutions-de-la-cinquieme-republique",
       type: "officiel",
       description: "Rôle et pouvoirs du Président de la République",
+      luLe: "2026-12-27",
     },
     {
-      titre: "Assemblée nationale - Rôle et pouvoirs",
-      url: "https://www.assemblee-nationale.fr/decouvrir-l-assemblee/role-et-pouvoirs-de-l-assemblee-nationale",
+      titre: "Assemblée nationale - L'Assemblée nationale et le Sénat",
+      url: "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
       type: "officiel",
-      description: "Fonctionnement de l'Assemblée nationale",
+      description: "Composition et rôle des deux chambres du Parlement",
+      luLe: "2026-12-27",
     },
     {
       titre: "Sénat - Rôle et fonctionnement",

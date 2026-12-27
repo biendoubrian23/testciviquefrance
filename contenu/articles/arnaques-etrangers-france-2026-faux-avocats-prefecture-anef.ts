@@ -68,7 +68,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "**Vérifiez sur l'annuaire du Barreau** : tout avocat inscrit est consultable sur [annuaire.cnb.avocat.fr](https://annuaire.cnb.avocat.fr). Si son nom n'apparaît pas, c'est un faux",
+        "**Vérifiez sur l'annuaire du Barreau** : tout avocat inscrit est consultable sur [cnb.avocat.fr](https://cnb.avocat.fr/annuaire-des-avocats-de-france). Si son nom n'apparaît pas, c'est un faux",
         "**Un vrai avocat a un numéro de Toque** (ex: \"Toque D1234, Barreau de Paris\")",
         "**Un vrai avocat ne fait JAMAIS de démarchage** sur les réseaux sociaux",
         "**Un vrai avocat émet une convention d'honoraires** signée avant tout paiement",
@@ -404,7 +404,7 @@ const article: Article = {
     },
     {
       question: "Comment vérifier qu'un avocat en immigration est bien inscrit au Barreau ?",
-      reponse: "Consultez l'annuaire national des avocats sur annuaire.cnb.avocat.fr. Tapez le nom de l'avocat et vérifiez qu'il apparaît avec sa spécialisation et son barreau d'inscription. Tout avocat doit avoir un numéro de Toque. Si la personne n'apparaît pas dans cet annuaire, elle n'est pas avocat.",
+      reponse: "Consultez l'annuaire national des avocats du Conseil national des barreaux, sur cnb.avocat.fr. Tapez le nom de l'avocat et vérifiez qu'il apparaît avec sa spécialisation et son barreau d'inscription. Tout avocat doit avoir un numéro de Toque. Si la personne n'apparaît pas dans cet annuaire, elle n'est pas avocat.",
     },
     {
       question: "J'ai payé un faux avocat, est-ce que je peux récupérer mon argent ?",

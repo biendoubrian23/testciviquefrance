@@ -482,8 +482,11 @@ export type Bloc =
 /** Une question de la FAQ : la phrase qu'on taperait dans Google, et une réponse directe. */
 export type QuestionArticle = { question: string; reponse: string };
 
-/** Une vidéo YouTube, chargée seulement au clic (façade). */
-export type Video = { id: string; titre: string };
+/**
+ * Une vidéo YouTube, chargée seulement au clic (façade). `miniature: "hqdefault"`
+ * pour une vidéo ancienne qui n'a pas de miniature `maxresdefault` (404 chez YouTube).
+ */
+export type Video = { id: string; titre: string; miniature?: "maxresdefault" | "hqdefault" };
 
 /**
  * Une source citée en fin d'article et en `citation` dans le JSON-LD.

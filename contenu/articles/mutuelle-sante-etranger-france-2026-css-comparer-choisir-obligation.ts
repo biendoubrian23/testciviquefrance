@@ -94,12 +94,12 @@ const article: Article = {
     { type: "h3", texte: "Plafonds de ressources 2026 (net mensuel)" },
     {
       type: "tableau",
-      entetes: ["Composition du foyer", "CSS gratuite", "CSS avec participation (~35 €/an)"],
+      entetes: ["Composition du foyer", "CSS gratuite", "CSS avec participation (8 à 30 € par mois et par personne)"],
       lignes: [
-        ["1 personne", "jusqu'à 900 €/mois", "900 à 1 260 €/mois"],
-        ["2 personnes", "jusqu'à 1 350 €/mois", "1 350 à 1 890 €/mois"],
-        ["3 personnes", "jusqu'à 1 620 €/mois", "1 620 à 2 268 €/mois"],
-        ["4 personnes", "jusqu'à 1 890 €/mois", "1 890 à 2 646 €/mois"],
+        ["1 personne", "jusqu'à 868 €/mois", "868 à 1 172 €/mois"],
+        ["2 personnes", "jusqu'à 1 303 €/mois", "1 303 à 1 759 €/mois"],
+        ["3 personnes", "jusqu'à 1 563 €/mois", "1 563 à 2 110 €/mois"],
+        ["4 personnes", "jusqu'à 1 824 €/mois", "1 824 à 2 462 €/mois"],
       ],
     },
     { type: "p", texte: "*Ces plafonds sont approximatifs : vérifiez sur ameli.fr le simulateur CSS.*" },
@@ -286,9 +286,10 @@ const article: Article = {
   sources: [
     {
       titre: "Ameli.fr, Complémentaire Santé Solidaire (CSS)",
-      url: "https://www.ameli.fr/assure/droits-demarches/difficulte-acces-droits-soins/complementaire-sante-solidaire/complementaire-sante-solidaire",
+      url: "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/complementaire-sante/complementaire-sante-solidaire",
       type: "officiel",
       description: "Conditions, plafonds et démarche pour la CSS 2026",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Mutuelle d'entreprise obligatoire",

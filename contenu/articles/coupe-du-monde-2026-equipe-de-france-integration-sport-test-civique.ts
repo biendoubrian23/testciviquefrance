@@ -418,8 +418,7 @@ const article: Article = {
     },
   ],
   videos: [
-    { id: "4K1q9Ntcr5g", titre: "La Marseillaise : Hymne national français (histoire et paroles)" },
-    { id: "RGfYqm2QGZE", titre: "France 1998 : la victoire qui a uni le pays" },
+    { id: "4K1q9Ntcr5g", titre: "La Marseillaise : Hymne national français (histoire et paroles)", miniature: "hqdefault" },
   ],
   sources: [
     {

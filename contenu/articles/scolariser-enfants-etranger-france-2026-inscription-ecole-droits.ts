@@ -308,10 +308,11 @@ const article: Article = {
       description: "Dispositifs UPE2A et CASNAV pour les enfants allophones",
     },
     {
-      titre: "Défenseur des droits : Accès à l'école",
-      url: "https://www.defenseurdesdroits.fr/fr/guides/lacces-lecole-pour-tous",
+      titre: "Défenseur des droits : Les refus de scolarisation (fiche pratique, PDF)",
+      url: "https://www.defenseurdesdroits.fr/sites/default/files/2023-03/FICHE%201%20Les%20refus%20de%20scolarisation.pdf",
       type: "officiel",
       description: "Guide sur le droit à la scolarisation et les recours en cas de refus",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Inscription à l'école primaire",

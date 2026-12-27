@@ -144,11 +144,11 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "**Récupérez un refus écrit** de la banque (lettre ou email). Si le banquier refuse de mettre son refus par écrit, notez la date, l'heure et le nom de l'agence, cela suffit.",
+        "**Récupérez un refus écrit** de la banque (lettre ou email). Si la banque ne répond pas, la preuve du dépôt de votre demande (récépissé ou accusé de réception) suffit après 15 jours.",
         "**Rendez-vous à la Banque de France** de votre département (ou faites la démarche en ligne sur banque-france.fr)",
         "**Remplissez le formulaire de droit au compte** et joignez le refus écrit + vos documents d'identité et de domicile",
-        "**La Banque de France désigne une banque** (souvent La Banque Postale) dans un délai de **3 jours ouvrés**",
-        "La banque désignée **doit ouvrir votre compte** dans les **3 jours ouvrés** suivant la désignation",
+        "**La Banque de France désigne une banque** (souvent La Banque Postale) dans un délai de **1 jour ouvré** après réception de vos documents",
+        "La banque désignée **doit ouvrir votre compte** dans les **3 jours ouvrés** après avoir reçu tous vos documents",
       ],
     },
     { type: "h3", texte: "Ce que comprend le compte ouvert par droit au compte" },
@@ -194,12 +194,12 @@ const article: Article = {
       items: [
         "**Une pièce d'identité valide** (passeport ou titre de séjour)",
         "**Un numéro de téléphone français**",
-        "**2,50 €** pour la carte",
+        "**25 €** de cotisation annuelle",
       ],
     },
     {
       type: "p",
-      texte: "Vous repartez avec une **carte Mastercard** et un **IBAN français** immédiatement. Frais : 20 €/an. Aucun justificatif de domicile requis. Idéal pour les premiers jours.",
+      texte: "Vous repartez avec une **carte Mastercard** et un **IBAN français** immédiatement. Cotisation : 25 € par an. Aucun justificatif de domicile requis. Idéal pour les premiers jours.",
     },
     { type: "h3", texte: "N26 (100% en ligne)" },
     {
@@ -302,7 +302,7 @@ const article: Article = {
     },
     {
       question: "Qu'est-ce que le droit au compte et comment l'activer ?",
-      reponse: "C'est un droit légal (art. L312-1 du Code monétaire) qui oblige toute banque désignée par la Banque de France à vous ouvrir un compte. Pour l'activer : obtenez un refus écrit d'une banque, rendez-vous à la Banque de France avec vos documents d'identité et de domicile, et déposez le formulaire de droit au compte. La Banque de France désigne une banque sous 3 jours, qui doit ouvrir votre compte sous 3 jours supplémentaires.",
+      reponse: "C'est un droit légal (art. L312-1 du Code monétaire) qui oblige toute banque désignée par la Banque de France à vous ouvrir un compte. Pour l'activer : obtenez un refus écrit d'une banque, rendez-vous à la Banque de France avec vos documents d'identité et de domicile, et déposez le formulaire de droit au compte. La Banque de France désigne une banque sous 1 jour ouvré, qui doit ouvrir votre compte dans les 3 jours ouvrés après avoir reçu tous vos documents.",
     },
     {
       question: "Les néo-banques comme N26 ou Revolut sont-elles acceptées par les préfectures et la CAF ?",
@@ -318,9 +318,10 @@ const article: Article = {
     },
     {
       titre: "Banque de France : Droit au compte",
-      url: "https://www.banque-france.fr/fr/particuliers/incidents-bancaires/droit-au-compte",
+      url: "https://www.banque-france.fr/fr/a-votre-service/particuliers/faire-valoir-droit-au-compte-bancaire",
       type: "officiel",
       description: "Procédure officielle pour activer le droit au compte",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Ouverture de compte bancaire",
@@ -329,10 +330,11 @@ const article: Article = {
       description: "Documents requis et procédure d'ouverture de compte",
     },
     {
-      titre: "Compte Nickel : Ouverture en bureau de tabac",
-      url: "https://www.comptenikel.com/",
+      titre: "Nickel : le compte ouvert chez un buraliste",
+      url: "https://nickel.eu/fr",
       type: "officiel",
       description: "Solution rapide sans justificatif de domicile",
+      luLe: "2026-12-27",
     },
   ],
 };

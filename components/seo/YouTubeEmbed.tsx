@@ -7,6 +7,8 @@ interface YouTubeEmbedProps {
   videoId: string;
   title: string;
   className?: string;
+  /** `hqdefault` pour une vidéo ancienne sans miniature `maxresdefault`. */
+  miniature?: 'maxresdefault' | 'hqdefault';
 }
 
 /**
@@ -15,10 +17,10 @@ interface YouTubeEmbedProps {
  * - Schema VideoObject pour le SEO
  * - Chargement de l'iframe uniquement au clic
  */
-export default function YouTubeEmbed({ videoId, title, className = '' }: YouTubeEmbedProps) {
+export default function YouTubeEmbed({ videoId, title, className = '', miniature = 'maxresdefault' }: YouTubeEmbedProps) {
   const [isLoaded, setIsLoaded] = useState(false);
   
-  const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
+  const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/${miniature}.jpg`;
   const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
 
   // Schema VideoObject pour le SEO
@@ -94,7 +96,7 @@ export default function YouTubeEmbed({ videoId, title, className = '' }: YouTube
  * Composant pour afficher plusieurs vidéos en grille
  */
 interface YouTubeGridProps {
-  videos: Array<{ videoId: string; title: string }>;
+  videos: Array<{ videoId: string; title: string; miniature?: YouTubeEmbedProps['miniature'] }>;
   title?: string;
 }
 
@@ -110,6 +112,7 @@ export function YouTubeGrid({ videos, title = 'Vidéos recommandées' }: YouTube
             key={index}
             videoId={video.videoId}
             title={video.title}
+            miniature={video.miniature}
           />
         ))}
       </div>

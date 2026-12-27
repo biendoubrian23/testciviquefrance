@@ -55,7 +55,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "**Avoir travaillé au moins 6 mois** (130 jours ou 910 heures) au cours des 24 derniers mois",
+        "**Avoir travaillé au moins 6 mois** (130 jours ou 910 heures) au cours des 24 derniers mois, ou des 36 derniers mois à partir de 55 ans",
         "**Avoir été involontairement privé d'emploi** : licenciement, fin de CDD, rupture conventionnelle, démission légitime",
         "**Être inscrit à France Travail** dans les 12 mois suivant la fin du contrat",
         "**Être en situation régulière** : titre de séjour valide autorisant le travail",
@@ -65,7 +65,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "**Montant de l'ARE** : environ **57 %** du salaire journalier de référence (brut), avec un minimum de 31,59 €/jour (environ 950 €/mois). La durée d'indemnisation dépend de la durée de cotisation : de 6 mois à 24 mois (36 mois pour les plus de 53 ans).",
+      texte: "**Montant de l'ARE** : environ **57 %** du salaire journalier de référence (brut), avec un minimum de 32,13 €/jour (environ 960 €/mois). La durée d'indemnisation dépend de la durée de cotisation : de 6 mois à 18 mois au plus, 22,5 mois à 55 et 56 ans, 27 mois à partir de 57 ans, en métropole ([Unédic](https://www.unedic.org/la-reglementation/fiches-thematiques/duree-dindemnisation)). Un plafond plus bas s'applique après une rupture conventionnelle individuelle intervenue depuis le 1er septembre 2026.",
     },
     {
       type: "h2",
@@ -288,10 +288,11 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "France Travail : Inscription et droits au chômage",
-      url: "https://www.francetravail.fr/candidat/droits-aux-allocations.html",
+      titre: "France Travail : Ai-je droit à l'allocation chômage ?",
+      url: "https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/lessentiel-a-savoir-sur-lallocat/ai-je-droit-a-lallocation-chomag.html",
       type: "officiel",
       description: "Conditions d'inscription et droits à l'ARE pour les demandeurs d'emploi",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Perte d'emploi et titre de séjour",

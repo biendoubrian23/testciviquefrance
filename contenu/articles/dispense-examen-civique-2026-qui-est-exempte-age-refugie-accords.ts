@@ -433,10 +433,11 @@ const article: Article = {
       description: "Communiqué de presse officiel annonçant l'entrée en vigueur de l'obligation pour la carte de séjour pluriannuelle, la carte de résident et la naturalisation.",
     },
     {
-      titre: "Préfecture des Yvelines : Examen civique obligatoire pour toute 1re demande de titre pluriannuel",
-      url: "https://www.yvelines.gouv.fr/Actualites/Examen-civique-obligatoire-pour-toute-1ere-demande-de-titre-de-sejour-pluriannuel-des-le-01-01-26",
+      titre: "Préfecture des Yvelines : Examen civique et niveau de langue",
+      url: "https://www.yvelines.gouv.fr/demarches/sejour/examen-civique-et-niveau-de-langue",
       type: "officiel",
       description: "Communication préfectorale précisant que l'obligation vise les premières demandes et non les renouvellements.",
+      luLe: "2026-12-27",
     },
   ],
 };

@@ -73,9 +73,9 @@ const article: Article = {
       type: "liste",
       style: "puces",
       items: [
-        "Avoir obtenu un diplôme de niveau licence (bac+3) minimum dans un établissement français",
+        "Avoir obtenu un diplôme en France, à partir de bac+2",
         "Le diplôme doit être reconnu par l'État (université publique, école privée reconnue)",
-        "Les diplômes de niveau master (bac+5) ouvrent droit à l'APS (Autorisation Provisoire de Séjour) de 12 mois",
+        "Les diplômes de niveau master (bac+5) et la licence professionnelle ouvrent droit à la carte « recherche d'emploi ou création d'entreprise » de 12 mois (l'ancienne APS, autorisation provisoire de séjour)",
       ],
     },
     { type: "p", texte: "**Conditions liées à l'emploi :**" },
@@ -85,8 +85,8 @@ const article: Article = {
       items: [
         "Avoir une promesse d'embauche ou un contrat de travail (CDI ou CDD de plus de 12 mois de préférence)",
         "L'emploi doit être en lien avec votre formation ou votre domaine de compétence",
-        "Le salaire brut annuel doit être au moins égal à **1,5 fois le SMIC** (soit environ 2 827 € brut/mois en 2026) pour un salarié classique",
-        "Pour un \"passeport talent\", le salaire doit être au moins **2 fois le SMIC** (environ 3 770 € brut/mois)",
+        "Avec un master ou une licence professionnelle, un emploi lié à votre formation et payé au moins **2 846,02 € brut par mois** vous évite l'opposition de la situation de l'emploi (la préfecture ne vérifie pas si un autre candidat est disponible). Un métier en tension aussi",
+        "Pour un \"passeport talent\" salarié qualifié, le salaire doit être d'au moins **39 582 € brut par an**",
       ],
     },
     { type: "p", texte: "**Conditions administratives :**" },
@@ -130,7 +130,7 @@ const article: Article = {
       style: "puces",
       items: [
         "Droit de séjourner et chercher un emploi en France",
-        "Droit de travailler à temps partiel (jusqu'à 60 % de la durée légale)",
+        "Droit de travailler comme salarié, sans la limite de 60 %, si l'emploi est lié à vos études et payé plus de 2 846,02 € brut par mois",
         "Possibilité de changer de statut vers \"salarié\" ou \"passeport talent\" dès que vous trouvez un emploi qualifié",
       ],
     },
@@ -139,7 +139,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "Sur ANEF, dans les 2 mois précédant l'expiration de votre titre étudiant",
+        "À la préfecture, dans les 2 mois précédant l'expiration de votre titre étudiant",
         "Fournir : attestation de diplôme + justificatif de domicile + pièce d'identité",
         "Coût : 100 € (timbre fiscal + taxe)",
         "Délai de délivrance : 1-3 mois",
@@ -200,7 +200,7 @@ const article: Article = {
     {
       type: "liste",
       style: "puces",
-      items: ["250 € (225 € de taxe + 25 € de timbre fiscal)", "Paiement par carte bancaire en ligne"],
+      items: ["250 € (200 € de taxe + 50 € de droit de timbre)", "Paiement par carte bancaire en ligne"],
     },
     { type: "p", texte: "**Étape 6 : Soumettre et attendre**" },
     {
@@ -261,7 +261,7 @@ const article: Article = {
       style: "puces",
       items: [
         "Justificatif de domicile de moins de 3 mois",
-        "Timbre fiscal de 25 €",
+        "Timbres fiscaux de 250 €, demandés à la remise de la carte",
         "Attestation de test civique (si demande de carte pluriannuelle)",
       ],
     },
@@ -359,7 +359,7 @@ const article: Article = {
       items: [
         "Diplôme de master ou équivalent",
         "CDI ou CDD de plus de 3 mois",
-        "Salaire brut annuel ≥ 2 fois le SMIC (environ 45 240 € brut/an en 2026)",
+        "Salaire d'au moins 39 582 € brut par an",
       ],
     },
     { type: "p", texte: "**Conditions du passeport talent \"jeune entreprise innovante\" :**" },
@@ -368,7 +368,7 @@ const article: Article = {
       style: "puces",
       items: [
         "Être recruté par une entreprise labellisée JEI par la BPI",
-        "Salaire brut annuel ≥ 2 fois le SMIC",
+        "Salaire d'au moins 39 582 € brut par an",
         "Le projet doit être en lien avec votre qualification",
       ],
     },
@@ -382,10 +382,10 @@ const article: Article = {
       ],
     },
     { type: "p", texte: "**Comment choisir entre titre salarié et passeport talent :**" },
-    { type: "p", texte: "Si votre salaire est inférieur à 2 fois le SMIC → titre salarié classique" },
+    { type: "p", texte: "Si votre salaire est inférieur à 39 582 € brut par an → titre salarié classique" },
     {
       type: "p",
-      texte: "Si votre salaire est supérieur à 2 fois le SMIC → passeport talent (fortement recommandé)",
+      texte: "Si votre salaire atteint 39 582 € brut par an et que vous avez un master → passeport talent (fortement recommandé)",
     },
     { type: "p", texte: "Si vous êtes chercheur → passeport talent \"chercheur\"" },
     {
@@ -423,7 +423,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "Salaire insuffisant (sous le seuil de 1,5 SMIC)",
+        "Salaire sous 2 846,02 € brut par mois, hors métier en tension",
         "Emploi sans lien avec la formation",
         "Dossier incomplet (documents manquants)",
         "Employeur ne remplissant pas ses obligations fiscales/sociales",
@@ -502,11 +502,11 @@ const article: Article = {
   faq: [
     {
       question: "Quelles conditions pour changer de statut étudiant à salarié en 2026 ?",
-      reponse: "Il faut un diplôme de niveau licence minimum, un contrat de travail en lien avec votre formation, un salaire d'au moins 1,5 fois le SMIC (environ 2 827 € brut/mois), et déposer la demande sur ANEF avant l'expiration de votre titre étudiant.",
+      reponse: "Il faut un diplôme obtenu en France, un contrat de travail ou une promesse d'embauche et une autorisation de travail demandée par l'employeur. Avec un master ou une licence professionnelle, un emploi lié à votre formation et payé au moins 2 846,02 € brut par mois facilite l'accord. Il faut aussi déposer la demande sur ANEF avant l'expiration de votre titre étudiant.",
     },
     {
       question: "Combien coûte le changement de statut étudiant vers salarié ?",
-      reponse: "Le changement de statut coûte 250 € (225 € de taxe + 25 € de timbre fiscal). Ajoutez 90 € si vous devez passer le test civique pour une carte pluriannuelle.",
+      reponse: "Le changement de statut coûte 250 € (200 € de taxe + 50 € de droit de timbre). Ajoutez 90 € si vous devez passer le test civique pour une carte pluriannuelle.",
     },
     {
       question: "Combien de temps prend le changement de statut ?",
@@ -514,7 +514,7 @@ const article: Article = {
     },
     {
       question: "Qu'est-ce que l'APS étudiant et comment l'obtenir ?",
-      reponse: "L'APS (Autorisation Provisoire de Séjour) est un titre de 12 mois accordé aux diplômés de master pour chercher un emploi. Demandez-la sur ANEF dans les 2 mois précédant l'expiration de votre titre étudiant.",
+      reponse: "L'APS (Autorisation Provisoire de Séjour) s'appelle maintenant carte « recherche d'emploi ou création d'entreprise ». Elle dure 12 mois et s'adresse aux diplômés de master ou de licence professionnelle. Demandez-la à la préfecture dans les 2 mois précédant l'expiration de votre titre étudiant.",
     },
     {
       question: "Le test civique est-il obligatoire pour le changement de statut ?",
@@ -522,7 +522,7 @@ const article: Article = {
     },
     {
       question: "Quel salaire minimum pour le changement de statut ?",
-      reponse: "Le seuil est de 1,5 fois le SMIC (environ 2 827 € brut/mois en 2026) pour un titre salarié classique, et 2 fois le SMIC (environ 3 770 € brut/mois) pour un passeport talent.",
+      reponse: "Pour un titre salarié, avec un master ou une licence professionnelle, le seuil est de 2 846,02 € brut par mois pour un emploi lié à votre formation. En dessous, la situation de l'emploi peut vous être opposée, sauf métier en tension. Pour un passeport talent salarié qualifié, il faut 39 582 € brut par an.",
     },
     {
       question: "Peut-on changer de statut avec un CDD ?",
@@ -538,15 +538,16 @@ const article: Article = {
     },
     {
       question: "Différence entre titre salarié et passeport talent ?",
-      reponse: "Le passeport talent est délivré pour 4 ans (contre 1 an), nécessite un salaire ≥ 2 SMIC, et offre plus de souplesse (changement d'employeur, titre famille). C'est le meilleur choix si vous y êtes éligible.",
+      reponse: "Le passeport talent est délivré pour 4 ans au plus (contre 1 an), demande un salaire d'au moins 39 582 € brut par an, et offre plus de souplesse (changement d'employeur, titre famille). C'est le meilleur choix si vous y êtes éligible.",
     },
   ],
   sources: [
     {
-      titre: "Service-Public.fr - Changement de statut étudiant",
-      url: "https://www.service-public.fr/particuliers/vosdroits/F17299",
+      titre: "Service-Public.fr - Étudiant étranger : comment travailler en France après ses études ?",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229",
       type: "officiel",
-      description: "Procédure officielle de changement de statut étudiant vers salarié.",
+      description: "Cartes possibles après les études, salaire minimum et délai pour la demande.",
+      luLe: "2026-12-27",
     },
     {
       titre: "ANEF - Plateforme de dépôt des demandes",
@@ -561,10 +562,11 @@ const article: Article = {
       description: "Dispositions légales régissant les titres de séjour \"salarié\" et \"passeport talent\".",
     },
     {
-      titre: "Campus France - Après les études",
-      url: "https://www.campusfrance.org/fr/apres-les-etudes",
+      titre: "Campus France - Comment chercher un emploi en France",
+      url: "https://www.campusfrance.org/fr/comment-chercher-un-emploi-en-france",
       type: "officiel",
       description: "Guide de Campus France sur les options après les études en France.",
+      luLe: "2026-12-27",
     },
   ],
   aLireAussi: [

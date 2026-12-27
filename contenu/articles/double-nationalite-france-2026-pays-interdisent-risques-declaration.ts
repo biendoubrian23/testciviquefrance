@@ -34,13 +34,13 @@ const article: Article = {
   rubrique: "cadre-legal",
   auteur: "Brian B",
   couverture: {
-    src: "https://images.unsplash.com/photo-1436491865332-7a61a109db05?q=80&w=1200&auto=format&fit=crop",
+    src: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1200&auto=format&fit=crop",
     alt: "",
     largeur: 1200,
     hauteur: 800,
     credit: "Unsplash",
     licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1436491865332-7a61a109db05",
+    source: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05",
   },
   blocs: [
     {

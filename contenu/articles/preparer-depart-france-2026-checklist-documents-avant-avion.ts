@@ -282,16 +282,18 @@ const article: Article = {
       description: "Explications officielles sur l'authentification (apostille, légalisation) des actes établis à l'étranger.",
     },
     {
-      titre: "Campus France : Préparer son séjour et son arrivée",
-      url: "https://www.campusfrance.org/fr/preparer-son-depart-pour-la-france",
+      titre: "Campus France : Check-list pour préparer son arrivée",
+      url: "https://www.campusfrance.org/fr/check-list-etudiants-arrivee-sejour-france",
       type: "officiel",
       description: "Conseils officiels de Campus France pour préparer son départ : documents, logement, budget et formalités.",
+      luLe: "2026-12-27",
     },
     {
-      titre: "Ameli.fr, Assurance maladie pour les personnes arrivant en France",
-      url: "https://www.ameli.fr/assure/droits-demarches/situations-particulieres/personnes-nees-etranger",
+      titre: "Ameli.fr, Né à l'étranger : demander son numéro de sécurité sociale",
+      url: "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/ne-etranger-demander-numero-securite-sociale",
       type: "officiel",
       description: "Démarches d'affiliation à l'Assurance maladie pour une personne arrivant de l'étranger.",
+      luLe: "2026-12-27",
     },
   ],
   aLireAussi: [

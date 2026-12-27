@@ -43,13 +43,13 @@ const article: Article = {
   rubrique: "conseils",
   auteur: "Brian B",
   couverture: {
-    src: "https://images.unsplash.com/photo-1449965408869-ebd13bc0c637?q=80&w=1200&auto=format&fit=crop",
-    alt: "Voiture sur une route de campagne, vue de l'arrière",
+    src: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1200&auto=format&fit=crop",
+    alt: "Conducteur au volant de sa voiture, à la tombée du jour",
     largeur: 1200,
     hauteur: 800,
     credit: "Unsplash",
     licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1449965408869-ebd13bc0c637",
+    source: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d",
   },
   blocs: [
     {

@@ -312,10 +312,11 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Service-Public.fr, Étranger créateur d'entreprise",
-      url: "https://www.service-public.fr/particuliers/vosdroits/F36241",
+      titre: "Service-Public Entreprendre, Un étranger peut-il créer une entreprise en France ?",
+      url: "https://entreprendre.service-public.gouv.fr/vosdroits/F22494",
       type: "officiel",
       description: "Conditions pour les étrangers souhaitant créer une entreprise en France",
+      luLe: "2026-12-27",
     },
     {
       titre: "URSSAF : Devenir auto-entrepreneur",

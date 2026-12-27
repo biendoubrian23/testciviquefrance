@@ -219,7 +219,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "**Recours préalable obligatoire** devant la **Commission de recours contre les décisions de refus de visa (CRRV)**, basée à Nantes, dans un **délai de 2 mois** à compter de la notification du refus. C'est un préalable indispensable avant tout recours au juge.",
+        "**Recours préalable obligatoire** devant la **Commission de recours contre les décisions de refus de visa (CRRV)**, basée à Nantes, dans un **délai de 30 jours** à compter de la notification du refus. C'est un préalable indispensable avant tout recours au juge.",
         "En cas de rejet (ou de silence pendant 2 mois valant rejet), **recours devant le Tribunal administratif de Nantes**, compétent pour les visas.",
       ],
     },
@@ -266,7 +266,7 @@ const article: Article = {
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Le rendez-vous consulaire est l'étape qui transforme votre admission en départ réel. La clé : **un dossier impeccable et cohérent** (ressources, hébergement, projet), une posture sincère le jour J, et l'anticipation des créneaux. Préparez-vous comme s'il y aurait un entretien, même quand ce n'est qu'un dépôt : c'est la meilleure protection contre un refus. Et si le refus tombe quand même, vous avez **2 mois** pour saisir la Commission de recours de Nantes, souvent, corriger le point faible suffit à obtenir le visa au tour suivant. Une fois en France, n'oubliez pas la règle d'or : **valider votre VLS-TS dans les 3 mois**. C'est ce qui fait de votre visa un véritable titre de séjour.",
+      texte: "Le rendez-vous consulaire est l'étape qui transforme votre admission en départ réel. La clé : **un dossier impeccable et cohérent** (ressources, hébergement, projet), une posture sincère le jour J, et l'anticipation des créneaux. Préparez-vous comme s'il y aurait un entretien, même quand ce n'est qu'un dépôt : c'est la meilleure protection contre un refus. Et si le refus tombe quand même, vous avez **30 jours** pour saisir la Commission de recours de Nantes, souvent, corriger le point faible suffit à obtenir le visa au tour suivant. Une fois en France, n'oubliez pas la règle d'or : **valider votre VLS-TS dans les 3 mois**. C'est ce qui fait de votre visa un véritable titre de séjour.",
       ton: "bleu",
     },
   ],
@@ -289,7 +289,7 @@ const article: Article = {
     },
     {
       question: "Mon visa a été refusé : que puis-je faire ?",
-      reponse: "Vous disposez d'un délai de 2 mois à compter de la notification pour saisir la Commission de recours contre les décisions de refus de visa (CRRV) à Nantes, c'est un recours préalable obligatoire. En cas de rejet, vous pouvez saisir le Tribunal administratif de Nantes. Identifiez d'abord le motif réel du refus (souvent les ressources ou le projet) pour le corriger.",
+      reponse: "Vous disposez d'un délai de 30 jours à compter de la notification pour saisir la Commission de recours contre les décisions de refus de visa (CRRV) à Nantes, c'est un recours préalable obligatoire. En cas de rejet, vous pouvez saisir le Tribunal administratif de Nantes. Identifiez d'abord le motif réel du refus (souvent les ressources ou le projet) pour le corriger.",
     },
   ],
   sources: [
@@ -306,16 +306,18 @@ const article: Article = {
       description: "Fiche officielle sur le VLS-TS : bénéficiaires, validation en ligne sur ANEF dans les 3 mois et taxes associées.",
     },
     {
-      titre: "Commission de recours contre les décisions de refus de visa (CRRV)",
-      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F20121",
+      titre: "Campus France : Comment contester un refus de visa",
+      url: "https://www.campusfrance.org/fr/contester-refus-visa",
       type: "officiel",
-      description: "Procédure et délai (2 mois) du recours préalable obligatoire contre un refus de visa, avant saisine du Tribunal administratif de Nantes.",
+      description: "Procédure et délai (30 jours) du recours obligatoire devant la commission de recours, avant le tribunal administratif de Nantes.",
+      luLe: "2026-12-27",
     },
     {
-      titre: "Campus France : Obtenir son visa étudiant",
-      url: "https://www.campusfrance.org/fr/visa-long-sejour-etudes-en-france",
+      titre: "Campus France : Le visa de long séjour étudiant (VLS-TS)",
+      url: "https://www.campusfrance.org/fr/visa-long-sejour-etudiant",
       type: "officiel",
       description: "Informations officielles de Campus France sur le visa long séjour pour études et les justificatifs attendus.",
+      luLe: "2026-12-27",
     },
   ],
   aLireAussi: [

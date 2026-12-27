@@ -140,7 +140,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "→ Source officielle : [Ministère de la Transition écologique, Prix des carburants](https://www.ecologie.gouv.fr/prix-des-carburants)",
+      texte: "→ Source officielle : [Ministère de la Transition écologique, Prix des produits pétroliers](https://www.ecologie.gouv.fr/politiques-publiques/prix-produits-petroliers)",
     },
     {
       type: "h2",
@@ -442,9 +442,10 @@ const article: Article = {
     },
     {
       titre: "Agence internationale de l'énergie (AIE) : Marché pétrolier mondial",
-      url: "https://www.iea.org/topics/oil",
+      url: "https://www.iea.org/energy-system/fossil-fuels/oil",
       type: "article",
       description: "Analyses et données sur le marché mondial du pétrole et les tensions géopolitiques.",
+      luLe: "2026-12-27",
     },
     {
       titre: "Vie publique : Les institutions de la Ve République",
@@ -460,9 +461,10 @@ const article: Article = {
     },
     {
       titre: "Ministère de la Transition écologique : Énergie",
-      url: "https://www.ecologie.gouv.fr/politiques-publiques/energie",
+      url: "https://www.ecologie.gouv.fr/politiques-publiques/energies",
       type: "officiel",
       description: "Politique énergétique française, fiscalité et transition écologique.",
+      luLe: "2026-12-27",
     },
     {
       titre: "DGCCRF : Droits des consommateurs",

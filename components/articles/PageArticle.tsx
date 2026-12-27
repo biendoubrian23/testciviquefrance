@@ -281,7 +281,7 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
 
             {videos.length > 0 && (
               <div id="videos" className="mt-12">
-                <YouTubeGrid videos={videos.map((v) => ({ videoId: v.id, title: v.titre }))} title="Vidéos pour approfondir" />
+                <YouTubeGrid videos={videos.map((v) => ({ videoId: v.id, title: v.titre, miniature: v.miniature }))} title="Vidéos pour approfondir" />
               </div>
             )}
 

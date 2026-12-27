@@ -206,7 +206,7 @@ const article: Article = {
     { type: "h3", texte: "Qui peut en bénéficier ?" },
     {
       type: "p",
-      texte: "La CSS est accordée sous conditions de ressources. En 2026, les plafonds approximatifs pour une personne seule sont autour de **900 €/mois de revenus nets**. Pour une famille de 4 personnes, le plafond est d'environ **1 800 €/mois**.",
+      texte: "La CSS est accordée sous conditions de ressources. Depuis le 1er avril 2026, le plafond de la CSS gratuite est d'environ **868 € par mois** pour une personne seule et **1 824 € par mois** pour un foyer de 4 personnes. Avec participation, il monte à **1 172 €** et **2 462 €**.",
     },
     { type: "h3", texte: "Deux niveaux" },
     {
@@ -214,7 +214,7 @@ const article: Article = {
       style: "puces",
       items: [
         "**CSS gratuite** : pour les foyers en dessous du plafond → mutuelle à 0 €, tiers payant intégral, pas d'avance de frais chez le médecin, dentiste, opticien",
-        "**CSS avec participation** : pour les foyers légèrement au-dessus du plafond → participation de **30 à 60 €/an** maximum",
+        "**CSS avec participation** : pour les foyers légèrement au-dessus du plafond → participation de **8 à 30 € par mois** et par personne",
       ],
     },
     { type: "h3", texte: "Comment faire la demande" },
@@ -283,7 +283,7 @@ const article: Article = {
     },
     {
       question: "Qu'est-ce que la CSS et est-ce que je peux en bénéficier ?",
-      reponse: "La CSS (Complémentaire Santé Solidaire) est une mutuelle gratuite ou quasi-gratuite pour les personnes aux revenus modestes. Si vos revenus sont inférieurs à environ 900 €/mois pour une personne seule (plafond 2026), vous pouvez en bénéficier gratuitement : plus d'avance de frais chez le médecin, dentiste ou opticien. Faites la demande sur ameli.fr ou en agence CPAM.",
+      reponse: "La CSS (Complémentaire Santé Solidaire) est une mutuelle gratuite ou quasi-gratuite pour les personnes aux revenus modestes. Si vos revenus sont inférieurs à environ 868 € par mois pour une personne seule (plafond au 1er avril 2026), vous pouvez en bénéficier gratuitement : plus d'avance de frais chez le médecin, dentiste ou opticien. Faites la demande sur ameli.fr ou en agence CPAM.",
     },
     {
       question: "Que faire si je ne trouve pas de médecin traitant dans ma région ?",
@@ -292,22 +292,25 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Ameli.fr, Inscription à l'Assurance maladie",
-      url: "https://www.ameli.fr/assure/droits-demarches/etrangers-france/inscription-assurance-maladie",
+      titre: "Ameli.fr, Protection sociale à l'accueil en France",
+      url: "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france",
       type: "officiel",
-      description: "Procédure officielle d'affiliation à la CPAM pour les étrangers",
+      description: "Démarches auprès de l'Assurance maladie selon votre situation en arrivant en France",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Protection universelle maladie (PUMA)",
-      url: "https://www.service-public.fr/particuliers/vosdroits/F34044",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34308",
       type: "officiel",
       description: "Conditions d'accès à la PUMA pour les résidents en France",
+      luLe: "2026-12-27",
     },
     {
       titre: "Ameli.fr, Complémentaire Santé Solidaire",
-      url: "https://www.ameli.fr/assure/droits-demarches/difficulte-acces-droits-soins/complementaire-sante-solidaire/complementaire-sante-solidaire",
+      url: "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/complementaire-sante/complementaire-sante-solidaire",
       type: "officiel",
       description: "Conditions et démarche pour la CSS gratuite",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Aide médicale de l'État (AME)",

@@ -180,10 +180,11 @@ const article: Article = {
       description: "Explication détaillée des valeurs républicaines françaises",
     },
     {
-      titre: "Élysée - La Constitution française",
-      url: "https://www.elysee.fr/la-presidence/la-constitution",
+      titre: "Élysée - Les textes fondateurs",
+      url: "https://www.elysee.fr/la-presidence/les-textes-fondateurs",
       type: "officiel",
-      description: "Présentation officielle de la Constitution de la Ve République",
+      description: "La Constitution du 4 octobre 1958 et les textes qui ont fondé la République",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr - Nationalité française",

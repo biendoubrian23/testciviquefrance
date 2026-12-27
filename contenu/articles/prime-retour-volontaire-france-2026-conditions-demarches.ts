@@ -12,7 +12,7 @@ const article: Article = {
   titre: "Prime de retour volontaire 2026 : jusqu'à 2 500 € pour rentrer chez soi, conditions, démarches et pièges à éviter",
   titreSeo: "Prime de retour volontaire 2026 : jusqu'à 2 500 € pour rentrer chez soi, conditions, démarches et pièges à éviter",
   resume: "La France paie jusqu'à 2 500 € + billet d'avion pour les étrangers qui souhaitent rentrer dans leur pays. Mais attention : vous perdez votre titre de séjour, vos droits à retraite et votre ancienneté de résidence. Ce que personne ne vous dit avant de signer.",
-  chapo: "La France propose une aide financière pour les étrangers qui souhaitent rentrer dans leur pays d'origine, et la plupart des gens qui pourraient en bénéficier ne le savent pas. Cette aide s'appelle l'**Aide au Retour Volontaire (ARV)**. Elle peut aller jusqu'à **2 500 € par adulte** (plus des montants supplémentaires pour les enfants). Elle n'est pas réservée aux sans-papiers : elle est aussi accessible aux personnes en situation régulière qui souhaitent retourner s'installer dans leur pays. Ce guide explique exactement qui peut en bénéficier, combien on reçoit vraiment, comment faire la demande, et surtout les conséquences à long terme sur vos droits en France, que beaucoup de gens découvrent trop tard.",
+  chapo: "La France propose une aide financière pour les étrangers qui souhaitent rentrer dans leur pays d'origine, et la plupart des gens qui pourraient en bénéficier ne le savent pas. Cette aide s'appelle l'**Aide au Retour Volontaire (ARV)**. Dans le cas général, elle va jusqu'à **1 200 € par personne**, et jusqu'à **2 500 €** quand un montant majoré est accordé. Elle est versée aux étrangers en situation irrégulière, le plus souvent après une obligation de quitter le territoire français (OQTF). Ce guide explique exactement qui peut en bénéficier, combien on reçoit vraiment, comment faire la demande, et surtout les conséquences à long terme sur vos droits en France, que beaucoup de gens découvrent trop tard.",
   publieLe: "2026-04-12",
   modifieLe: "2026-04-12",
   minutes: 19,
@@ -67,28 +67,28 @@ const article: Article = {
       ],
     },
     { type: "h3", texte: "Les deux types d'aide" },
-    { type: "p", texte: "L'OFII propose deux types de programmes :" },
-    { type: "p", texte: "**1. L'Aide au Retour Humanitaire (ARH)**" },
+    { type: "p", texte: "L'OFII propose deux aides :" },
+    { type: "p", texte: "**1. L'aide au retour**" },
     {
       type: "liste",
       style: "puces",
       items: [
-        "Pour les personnes en situation irrégulière ou en grande précarité",
-        "Montant : jusqu'à **1 900 € pour un adulte seul**, plus des suppléments enfants",
+        "Pour les étrangers en situation irrégulière qui rentrent dans leur pays d'origine",
+        "Préparation du voyage, transport et allocation jusqu'à **1 200 € par personne** dans le cas général",
       ],
     },
-    { type: "p", texte: "**2. L'Aide au Retour Volontaire (ARV)**" },
+    { type: "p", texte: "**2. L'aide à la réinsertion**" },
     {
       type: "liste",
       style: "puces",
       items: [
-        "Pour les personnes en situation régulière qui souhaitent retourner s'installer durablement",
-        "Montant : jusqu'à **2 500 € pour un adulte**, plus des suppléments",
+        "En complément de l'aide au retour, ou seule, sous conditions",
+        "Aide sociale jusqu'à **400 € pour une personne seule**, aide à l'emploi ou à la création d'entreprise",
       ],
     },
     {
       type: "encadre",
-      texte: "En pratique, dans les médias et dans les conversations, les deux programmes sont souvent appelés \"prime de retour volontaire\". Ce guide couvre les deux.",
+      texte: "En pratique, dans les médias et dans les conversations, les deux aides sont souvent appelées \"prime de retour volontaire\". Ce guide couvre les deux.",
       ton: "bleu",
     },
     {
@@ -96,42 +96,32 @@ const article: Article = {
       texte: "Qui peut en bénéficier ? Les conditions exactes",
       id: "conditions-eligibilite",
     },
-    { type: "p", texte: "Les conditions varient selon le programme, mais voici les règles générales." },
-    { type: "h3", texte: "Conditions communes aux deux programmes" },
+    { type: "p", texte: "Voici les règles générales, selon la [fiche officielle de service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F33974)." },
+    { type: "h3", texte: "Conditions générales" },
     {
       type: "liste",
       style: "numeros",
       items: [
         "**Être majeur** (ou mineur accompagné d'un adulte)",
-        "**Résider en France** au moment de la demande",
-        "**Ne pas avoir déjà bénéficié** de l'ARV dans les 3 dernières années (à l'ARH) ou 5 dernières années (à l'ARV réguliers)",
-        "**Être ressortissant d'un pays éligible** (liste positive, exclut certains pays de l'UE/EEE)",
-        "**Rentrer dans votre pays d'origine** (ou de dernière résidence habituelle)",
+        "**Résider en France depuis au moins 3 mois consécutifs**",
+        "**Ne pas avoir déjà obtenu cette aide** : elle est accordée une seule fois",
+        "**Ne pas être ressortissant** de l'Union européenne, de Suisse, d'Andorre, de Monaco, de Saint-Marin ou du Vatican",
+        "**Rentrer dans votre pays d'origine** : un autre pays n'est pas accepté",
       ],
     },
-    { type: "h3", texte: "Conditions spécifiques à l'Aide au Retour Humanitaire (ARH)" },
+    { type: "h3", texte: "Votre situation en France" },
     {
       type: "liste",
       style: "puces",
       items: [
-        "Être en **situation irrégulière** ou en grande précarité (hébergement d'urgence, etc.)",
-        "Demandeur d'asile débouté",
-        "Bénéficiaire de la protection temporaire qui souhaite rentrer",
+        "Être en **situation irrégulière**",
+        "Avoir une **obligation de quitter le territoire français (OQTF)** au moment du départ",
+        "Ou venir d'un pays qui a signé avec la France, avant le 5 décembre 2025, un accord prévoyant une aide à la réinsertion",
       ],
     },
     {
       type: "p",
-      texte: "**Pays éligibles à l'ARH (liste principale) :** Algérie, Maroc, Tunisie, Sénégal, Mali, Côte d'Ivoire, Cameroun, Congo, RDC, Guinée, Burkina Faso, Togo, Bénin, Mauritanie, ainsi que de nombreux pays d'Asie (Arménie, Géorgie, Albanie, Kosovo, etc.)",
-    },
-    { type: "h3", texte: "Conditions spécifiques à l'ARV \"réguliers\"" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Posséder un **titre de séjour en cours de validité** (carte de séjour, carte de résident)",
-        "Être en **situation de chômage longue durée** ou en grande précarité malgré la régularité",
-        "Ou souhaiter retourner s'installer définitivement dans le pays d'origine",
-      ],
+      texte: "**Pays dispensés de visa, Biélorussie et Kosovo :** les montants sont plus bas. L'aide à la réinsertion est refusée si l'OQTF a été notifiée plus de 4 mois avant la validation de la demande.",
     },
     { type: "h3", texte: "Qui est exclu ?" },
     {
@@ -139,7 +129,7 @@ const article: Article = {
       style: "puces",
       items: [
         "Les citoyens de l'Union Européenne et de l'Espace Économique Européen",
-        "Les personnes ayant déjà bénéficié de l'aide dans les délais d'exclusion",
+        "Les personnes qui ont déjà obtenu cette aide",
         "Les personnes sous le coup d'une procédure pénale en France",
         "Certaines nationalités selon les accords bilatéraux en vigueur",
       ],
@@ -147,46 +137,41 @@ const article: Article = {
     { type: "h2", texte: "Combien exactement ? Les montants 2026", id: "montants-2026" },
     {
       type: "p",
-      texte: "Voici les montants officiels en vigueur en 2026, tels que communiqués par l'OFII.",
+      texte: "Voici les montants maximaux publiés par service-public (fiche vérifiée le 18 décembre 2026).",
     },
-    { type: "h3", texte: "Aide au Retour Humanitaire (ARH) : personnes en situation irrégulière" },
+    { type: "h3", texte: "Allocation de retour, par personne (cas général)" },
     {
       type: "tableau",
-      entetes: ["Situation", "Montant"],
+      entetes: ["Temps écoulé entre l'OQTF et la validation de la demande", "Montant maximal"],
       lignes: [
-        ["Adulte seul", "**700 €**"],
-        ["Couple", "**1 400 €**"],
-        ["Adulte avec 1 enfant", "**700 € + 200 € = 900 €**"],
-        ["Adulte avec 2 enfants", "**700 € + 400 € = 1 100 €**"],
-        ["Par enfant supplémentaire", "**+ 200 €**"],
+        ["1er mois", "**1 200 €**"],
+        ["De 2 à 4 mois", "**600 €**"],
+        ["Plus de 4 mois", "**400 €**"],
       ],
     },
     {
       type: "encadre",
-      texte: "L'ARH \"simple\" est donc inférieure aux 2 500 € souvent cités. Les montants plus élevés s'appliquent au programme ARV pour les résidents réguliers.",
+      texte: "Pour un pays dispensé de visa, la Biélorussie ou le Kosovo, c'est 300 €, puis 150 €, puis 0 €. Les 2 500 € souvent cités sont un montant majoré, que l'OFII peut accorder à la demande du préfet : 2 500 € le 1er mois, puis 800 €, puis 400 €.",
       ton: "bleu",
     },
-    { type: "h3", texte: "Aide au Retour Volontaire (ARV) : résidents réguliers en difficulté" },
+    { type: "h3", texte: "Aide à la réinsertion sociale" },
     {
       type: "tableau",
-      entetes: ["Situation", "Montant"],
+      entetes: ["Situation", "Montant maximal"],
       lignes: [
-        ["Adulte seul", "**Jusqu'à 2 500 €**"],
-        ["Par enfant accompagnant", "**+ 500 €**"],
-        [
-          "Aide à la réinsertion professionnelle",
-          "**Jusqu'à 7 000 €** supplémentaires (selon le pays)",
-        ],
+        ["Personne seule", "**400 €**"],
+        ["Couple", "**800 €**"],
+        ["Enfant mineur à charge", "**300 €**"],
       ],
     },
     { type: "h3", texte: "L'aide à la réinsertion : le vrai bonus méconnu" },
     {
       type: "p",
-      texte: "En plus de l'aide financière directe, certains pays ont conclu des accords avec l'OFII pour une **aide à la réinsertion professionnelle** : formation, achat de matériel, création d'activité. Ces aides peuvent atteindre **7 000 à 10 000 €** supplémentaires selon les pays et les projets.",
+      texte: "En plus de l'allocation, une **aide à la réinsertion** par l'emploi ou par la création d'entreprise peut être accordée, avec parfois une formation professionnelle. Votre projet doit être économiquement viable.",
     },
     {
       type: "p",
-      texte: "Pays avec accords de réinsertion actifs en 2026 : Sénégal, Mali, Bénin, Togo, Arménie, Géorgie, Kosovo, Albanie.",
+      texte: "Ces aides dépendent de votre pays : demandez à l'OFII ce qui existe pour le vôtre.",
     },
     { type: "h3", texte: "Ce qui est inclus en dehors de l'argent" },
     {
@@ -245,7 +230,7 @@ const article: Article = {
         "Titre de séjour (si vous en avez un)",
         "Justificatif de domicile en France",
         "Actes de naissance des enfants accompagnants",
-        "Eventuellement : justificatifs de ressources (pour l'ARV réguliers)",
+        "Eventuellement : justificatifs de ressources",
       ],
     },
     { type: "h3", texte: "Étape 4 : La décision et l'organisation du départ" },
@@ -258,8 +243,7 @@ const article: Article = {
       style: "numeros",
       items: [
         "L'OFII achète votre billet d'avion",
-        "Vous recevez la moitié de l'aide financière **avant le départ** (en France)",
-        "La seconde moitié est versée **à l'arrivée** dans le pays d'origine, via un partenaire local de l'OFII",
+        "L'allocation est versée **en une seule fois**",
       ],
     },
     {
@@ -284,14 +268,14 @@ const article: Article = {
     { type: "h3", texte: "Conséquence 2 : Le délai de réadmission" },
     {
       type: "p",
-      texte: "Si vous avez bénéficié de l'ARH (situation irrégulière), il existe généralement une **interdiction de retour en France implicite** : dans les faits, si vous revenez en France trop rapidement, votre demande de visa sera refusée et votre demande de titre de séjour sera compliquée.",
+      texte: "Si vous avez bénéficié de l'aide au retour, il existe généralement une **interdiction de retour en France implicite** : dans les faits, si vous revenez en France trop rapidement, votre demande de visa sera refusée et votre demande de titre de séjour sera compliquée.",
     },
-    { type: "p", texte: "Pour l'ARV réguliers, il n'y a pas d'interdiction formelle de retour, mais :" },
+    { type: "p", texte: "À savoir aussi :" },
     {
       type: "liste",
       style: "puces",
       items: [
-        "Vous devez attendre **3 à 5 ans** avant de pouvoir redemander une aide au retour",
+        "Vous ne pourrez **pas redemander** l'aide au retour : elle est accordée une seule fois",
         "Une nouvelle demande de visa pour la France sera examinée normalement, mais vos années d'intégration en France ne comptent plus comme \"durée de résidence\"",
       ],
     },
@@ -346,7 +330,7 @@ const article: Article = {
     { type: "h3", texte: "Piège 4 : Ne pas utiliser l'aide à la réinsertion" },
     {
       type: "p",
-      texte: "L'aide à la réinsertion professionnelle (jusqu'à 7 000 €) est sous-utilisée. Beaucoup de bénéficiaires prennent l'argent et partent sans projet. C'est dommage : un projet professionnel préparé en amont (formation, matériel, local commercial) maximise les chances de réussite dans le pays d'origine.",
+      texte: "L'aide à la réinsertion professionnelle est sous-utilisée. Beaucoup de bénéficiaires prennent l'argent et partent sans projet. C'est dommage : un projet professionnel préparé en amont (formation, matériel, local commercial) maximise les chances de réussite dans le pays d'origine.",
     },
     { type: "h3", texte: "Piège 5 : Prendre la décision seul sous pression" },
     {
@@ -363,7 +347,7 @@ const article: Article = {
   faq: [
     {
       question: "Peut-on revenir en France après avoir pris la prime de retour volontaire ?",
-      reponse: "Oui, mais pas facilement. Il faut reprendre toutes les démarches de visa depuis le début, depuis votre pays d'origine. Votre ancienneté en France et votre titre de séjour précédent ne comptent plus. Il n'existe pas d'interdiction légale formelle de retour pour l'ARV (contrairement à une expulsion), mais en pratique, obtenir un nouveau visa est difficile.",
+      reponse: "Oui, mais pas facilement. Il faut reprendre toutes les démarches de visa depuis le début, depuis votre pays d'origine. Votre ancienneté en France et votre titre de séjour précédent ne comptent plus. L'aide elle-même n'interdit pas de revenir, sauf si votre OQTF est accompagnée d'une interdiction de retour (IRTF), mais en pratique, obtenir un nouveau visa est difficile.",
     },
     {
       question: "La prime de retour volontaire est-elle imposable ?",
@@ -371,7 +355,7 @@ const article: Article = {
     },
     {
       question: "Peut-on demander l'ARV si on est en cours de procédure de naturalisation ?",
-      reponse: "Techniquement oui, mais ce serait contraire à votre intérêt. Une demande de naturalisation en cours est abandonnée dès lors que vous quittez le territoire et remettez votre titre de séjour. Si vous avez un dossier de naturalisation solide, il serait dommage de l'abandonner pour une prime de 2 500 €.",
+      reponse: "Techniquement oui, mais ce serait contraire à votre intérêt. Une demande de naturalisation en cours est abandonnée dès lors que vous quittez le territoire et remettez votre titre de séjour. Si vous avez un dossier de naturalisation solide, il serait dommage de l'abandonner pour cette prime.",
     },
     {
       question: "Peut-on recevoir la prime et rester en France quelques semaines pour organiser son départ ?",
@@ -390,10 +374,11 @@ const article: Article = {
       description: "Programme officiel de l'OFII pour l'aide au retour volontaire",
     },
     {
-      titre: "Service-public.fr, Aide au retour dans le pays d'origine",
-      url: "https://www.service-public.fr/particuliers/vosdroits/F15773",
+      titre: "Service-public.fr, Qu'est-ce que l'aide au retour et à la réinsertion ?",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33974",
       type: "officiel",
       description: "Fiche officielle sur les conditions et montants de l'aide au retour",
+      luLe: "2026-12-27",
     },
     {
       titre: "GISTI : Note sur les aides au retour",

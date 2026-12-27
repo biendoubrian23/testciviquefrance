@@ -256,10 +256,11 @@ const article: Article = {
       description: "Plateforme officielle pour valider son VLS-TS et gérer ses démarches de titre de séjour en ligne.",
     },
     {
-      titre: "Ameli.fr, S'affilier à l'Assurance maladie en arrivant en France",
-      url: "https://www.ameli.fr/assure/droits-demarches/situations-particulieres/personnes-nees-etranger",
+      titre: "Ameli.fr, Né à l'étranger : demander son numéro de sécurité sociale",
+      url: "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/ne-etranger-demander-numero-securite-sociale",
       type: "officiel",
       description: "Démarche officielle d'affiliation, obtention du numéro de Sécurité sociale et de la carte Vitale.",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-Public.fr, Droit au compte bancaire",

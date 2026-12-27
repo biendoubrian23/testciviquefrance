@@ -176,7 +176,7 @@ const article: Article = {
         "**27 États membres** (après le Brexit du Royaume-Uni en 2020)",
         "Les **4 institutions principales** : Commission européenne, Parlement européen, Conseil de l'UE, Conseil européen",
         "La France est un **membre fondateur** (Traité de Rome, 1957)",
-        "L'**euro (€)** est la monnaie commune de 20 pays de la zone euro",
+        "L'**euro (€)** est la monnaie commune des 21 pays de la zone euro",
         "La **devise de l'UE** : « Unie dans la diversité »",
         "Le **drapeau européen** : 12 étoiles dorées sur fond bleu",
       ],
@@ -189,7 +189,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "→ Source : [Europa.eu, L'UE en bref](https://european-union.europa.eu/principles-countries-history/key-facts-and-figures/life-eu_fr)",
+      texte: "→ Source : [Europa.eu, Principes, pays, histoire](https://european-union.europa.eu/principles-countries-history_fr)",
     },
     {
       type: "h2",
@@ -376,10 +376,11 @@ const article: Article = {
       description: "Fiches pédagogiques officielles sur les pouvoirs du Président de la République française.",
     },
     {
-      titre: "Europa.eu, L'UE en bref",
-      url: "https://european-union.europa.eu/principles-countries-history/key-facts-and-figures/life-eu_fr",
+      titre: "Europa.eu, Principes, pays, histoire",
+      url: "https://european-union.europa.eu/principles-countries-history_fr",
       type: "officiel",
       description: "Présentation officielle de l'Union européenne : institutions, histoire, fonctionnement.",
+      luLe: "2026-12-27",
     },
     {
       titre: "Conseil constitutionnel : Constitution de la Ve République",

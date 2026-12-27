@@ -42,13 +42,13 @@ const article: Article = {
   rubrique: "conseils",
   auteur: "Équipe Le Test Civique",
   couverture: {
-    src: "https://images.unsplash.com/photo-1507842072343-583f20270319?q=80&w=1200&auto=format&fit=crop",
+    src: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200&auto=format&fit=crop",
     alt: "",
     largeur: 1200,
     hauteur: 800,
     credit: "Unsplash",
     licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1507842072343-583f20270319",
+    source: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85",
   },
   blocs: [
     {
@@ -758,12 +758,6 @@ const article: Article = {
     },
   ],
   sources: [
-    {
-      titre: "Service-Public.fr - Titre séjour et droits sociaux",
-      url: "https://www.service-public.fr/particuliers/vosdroits/F2738",
-      type: "officiel",
-      description: "Cartographie complète titres et droits sociaux associés France.",
-    },
     {
       titre: "CAF.fr - Allocations étrangers résidants",
       url: "https://www.caf.fr/allocataires/droits-et-demarches/etrangers-en-france",

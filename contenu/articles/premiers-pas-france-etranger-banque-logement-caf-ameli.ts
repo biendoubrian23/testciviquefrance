@@ -302,7 +302,7 @@ const article: Article = {
     { type: "p", texte: "**La CSS :**" },
     {
       type: "p",
-      texte: "La CSS est une mutuelle gratuite ou à 1 €/mois pour les personnes à faibles revenus. Vérifiez votre éligibilité sur ameli.fr.",
+      texte: "La CSS est une mutuelle gratuite, ou à 8 à 30 € par mois et par personne, pour les personnes à faibles revenus. Vérifiez votre éligibilité sur ameli.fr.",
     },
     { type: "h2", texte: "Demander les aides de la CAF : APL, prime d'activité", id: "demander-caf" },
     {
@@ -582,10 +582,11 @@ const article: Article = {
       description: "Simulez vos droits aux aides de la CAF.",
     },
     {
-      titre: "Ameli.fr - S'inscrire à l'Assurance maladie",
-      url: "https://www.ameli.fr/assure/droits-demarches/europe-international/vous-venez-vivre-en-france",
+      titre: "Ameli.fr - Protection sociale à l'accueil en France",
+      url: "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france",
       type: "officiel",
       description: "Guide officiel d'inscription à l'Assurance maladie pour les arrivants.",
+      luLe: "2026-12-27",
     },
     {
       titre: "VISALE - Garantie locative gratuite",

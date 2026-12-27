@@ -357,7 +357,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "→ Source : [Justice.gouv.fr, Organisation de la justice](https://www.justice.gouv.fr/organisation-de-la-justice)",
+      texte: "→ Source : [Justice.gouv.fr, L'organisation des cours et tribunaux](https://www.justice.gouv.fr/justice-france/lorganisation-cours-tribunaux)",
     },
     {
       type: "p",
@@ -404,10 +404,6 @@ const article: Article = {
       reponse: "Sur LeTestCivique.fr, des quiz interactifs couvrent les 5 thématiques officielles avec des corrections détaillées et des exemples de mises en situation.",
     },
   ],
-  videos: [
-    { id: "QqJjSE_cEfk", titre: "Vigipirate : les bons réflexes face au terrorisme - Gouvernement" },
-    { id: "x2ANKax-dXo", titre: "La justice en France expliquée simplement" },
-  ],
   sources: [
     {
       titre: "Gouvernement.fr, Plan Vigipirate",
@@ -428,10 +424,11 @@ const article: Article = {
       description: "Rôle et missions du préfet, représentant de l'État dans le département.",
     },
     {
-      titre: "Justice.gouv.fr, Organisation de la justice en France",
-      url: "https://www.justice.gouv.fr/organisation-de-la-justice",
+      titre: "Justice.gouv.fr, L'organisation des cours et tribunaux",
+      url: "https://www.justice.gouv.fr/justice-france/lorganisation-cours-tribunaux",
       type: "officiel",
       description: "Présentation du système judiciaire français : tribunaux, cours et juridictions.",
+      luLe: "2026-12-27",
     },
     {
       titre: "Service-public.fr, Recours contre une décision administrative",

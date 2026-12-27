@@ -518,7 +518,7 @@ const article: Article = {
     { type: "p", texte: "✅ **Bonne réponse : B) Le contrat d'intégration républicaine (CIR)**" },
     {
       type: "p",
-      texte: "**Pourquoi ?** Le [CIR (contrat d'intégration républicaine)](https://www.service-public.gouv.fr/particuliers/vosdroits/F17147) remplace depuis 2017 l'ancien contrat d'accueil et d'intégration (CAI). Il est signé à l'OFII (Office français de l'immigration et de l'intégration) lors de la première admission au séjour. Il comprend une formation civique (valeurs de la République), une formation linguistique si besoin, et un entretien personnalisé. L'examen civique obligatoire depuis 2026 s'inscrit directement dans ce parcours d'intégration républicaine. L'option A (CAI) est un distracteur : c'est l'ancien dispositif, supprimé en 2017.",
+      texte: "**Pourquoi ?** Le [CIR (contrat d'intégration républicaine)](https://www.service-public.gouv.fr/particuliers/vosdroits/F17048) remplace depuis le 1er juillet 2016 l'ancien contrat d'accueil et d'intégration (CAI). Il est signé à l'OFII (Office français de l'immigration et de l'intégration) lors de la première admission au séjour. Il comprend une formation civique (valeurs de la République), une formation linguistique si besoin, et un entretien personnalisé. L'examen civique obligatoire depuis 2026 s'inscrit directement dans ce parcours d'intégration républicaine. L'option A (CAI) est un distracteur : c'est l'ancien dispositif, remplacé en 2016.",
     },
     {
       type: "p",

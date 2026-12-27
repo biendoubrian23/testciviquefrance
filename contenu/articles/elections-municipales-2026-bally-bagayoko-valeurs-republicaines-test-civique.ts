@@ -435,10 +435,6 @@ const article: Article = {
       reponse: "Sur LeTestCivique.fr, accédez à des quiz interactifs couvrant les 5 thématiques officielles avec des corrections détaillées et des mises en situation actualisées.",
     },
   ],
-  videos: [
-    { id: "hkJBU8MjWKs", titre: "Les institutions de la Ve République expliquées - Vie publique" },
-    { id: "GV0JxN7eRYU", titre: "Comment fonctionne une commune en France ?" },
-  ],
   sources: [
     {
       titre: "Vie publique : Les élections municipales",
