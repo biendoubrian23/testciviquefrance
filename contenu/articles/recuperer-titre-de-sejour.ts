@@ -98,7 +98,7 @@ const article: Article = {
         {
           texte: "Le budget 2027 double déjà ces montants.",
           vrai: false,
-          explication: "Le Sénat l'a voté. Le 11/12/2026, le Gouvernement l'a retiré de son texte, et la loi n'est pas finie. Ces montants s'appliquent aujourd'hui.",
+          explication: "Le Sénat l'avait voté, mais le budget adopté le 18/12/2026 ne contient pas cette hausse. Ces montants s'appliquent.",
         },
       ],
     },

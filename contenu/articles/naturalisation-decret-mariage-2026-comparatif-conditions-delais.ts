@@ -152,7 +152,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Les deux démarches coûtent ==255 €==, payés par timbre fiscal, et 127,50 € en Guyane. Service-public le rappelle : à part ce timbre, la démarche est gratuite. Méfiez-vous des sites privés qui font payer un rendez-vous. Le Sénat a voté le 28 novembre 2026 un timbre à 1 000 €, mais ce n'est pas encore la loi. Notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit la suite du budget.",
+      texte: "Les deux démarches coûtent ==255 €==, payés par timbre fiscal, et 127,50 € en Guyane. Service-public le rappelle : à part ce timbre, la démarche est gratuite. Méfiez-vous des sites privés qui font payer un rendez-vous. Le timbre à 1 000 € voté par le Sénat n'est pas dans le budget adopté le 18 décembre 2026 : voir notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat).",
     },
     {
       type: "liste",

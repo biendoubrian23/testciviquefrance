@@ -128,7 +128,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Les actes étrangers doivent être traduits par un traducteur agréé, et parfois légalisés ou apostillés. Le Sénat a voté le 28 novembre 2026 un amendement qui porte le droit de timbre de la naturalisation à 1 000 €. Ce n'est pas encore la loi : le budget n'est pas adopté, et notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
+      texte: "Les actes étrangers doivent être traduits par un traducteur agréé, et parfois légalisés ou apostillés. Le Sénat avait voté un timbre à 1 000 € pour la naturalisation. Le budget adopté le 18 décembre 2026 ne le contient pas : notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) explique la suite.",
     },
     {
       type: "h2",
@@ -201,7 +201,7 @@ const article: Article = {
     },
     {
       question: "Combien coûte la demande de nationalité française par mariage ?",
-      reponse: "La démarche coûte 255 €, payés par timbre fiscal en France, ou 127,50 € en Guyane, selon service-public. À l'étranger, les 255 € se paient au consulat. Prévoyez aussi le prix du test de français et des traductions. Le Sénat a voté le 28 novembre 2026 un timbre à 1 000 €, mais ce n'est pas encore la loi.",
+      reponse: "La démarche coûte 255 €, payés par timbre fiscal en France, ou 127,50 € en Guyane, selon service-public. À l'étranger, les 255 € se paient au consulat. Prévoyez aussi le prix du test de français et des traductions. Le timbre à 1 000 € voté par le Sénat n'est pas dans le budget adopté le 18 décembre 2026.",
     },
   ],
   sources: [

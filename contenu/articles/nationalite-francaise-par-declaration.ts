@@ -169,7 +169,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le timbre fiscal est une taxe payée en ligne ou dans un bureau de tabac équipé. Le Sénat a voté le 28 novembre 2026 un amendement qui porte le droit de timbre de la naturalisation à 1 000 €. ==Ce n'est pas encore la loi== : le budget n'est pas adopté, et notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) suit le texte.",
+      texte: "Le timbre fiscal est une taxe payée en ligne ou dans un bureau de tabac équipé. Le Sénat avait voté un timbre à 1 000 € pour la naturalisation. ==Le budget adopté le 18 décembre 2026 ne le contient pas== : notre article sur [l'amendement du Sénat](/articles/timbre-naturalisation-1000-euros-senat) explique la suite.",
     },
     {
       type: "h2",

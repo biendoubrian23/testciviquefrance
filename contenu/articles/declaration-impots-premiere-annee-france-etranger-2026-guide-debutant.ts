@@ -1,270 +1,213 @@
 import type { Article } from "@/contenu/articles";
 
 /**
- * Migré le 20/10/2026 depuis `lib/data/seo-content/articles-passeport-impots-2026.ts` et `lib/data/seo-articles.ts`, sans changer d'adresse
- * (`/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant`). Texte d'origine conservé ; seuls les tirets
- * cadratins ont été remplacés. L'image de couverture vient d'Unsplash
- * (licence Unsplash : usage libre, commercial compris) ; ses dimensions sont
- * nominales.
+ * Migré le 20/10/2026 (texte d'origine du 28/04/2026), puis réécrit en entier
+ * par le robot éditorial le 27/12/2026 (`docs/seo/ROBOT.md`, liste « à
+ * revérifier », demande de Brian du 27/12), au format court et visuel : même
+ * adresse.
+ *
+ * Retiré parce que faux ou sans source officielle : « la préfecture vérifie
+ * systématiquement », le refus de naturalisation automatique, la majoration de
+ * 40 % pour un simple oubli, les « 200 à 1 500 € » récupérés, le numéro fiscal
+ * « immédiat » ou « sous 2 à 3 semaines », les numéros de cases, les dates de
+ * la campagne 2026 (terminée).
+ *
+ * Sources lues le 27/12/2026 : economie.gouv.fr « Première déclaration de
+ * revenus » (10/04/2026, par Chrome), service-public F31443 (15/04/2026),
+ * F358 (20/11/2026), F34175 (05/06/2026), F34746 (01/01/2026).
+ * impots.gouv.fr était en maintenance ce jour-là : rien n'en vient.
  */
 const article: Article = {
   slug: "declaration-impots-premiere-annee-france-etranger-2026-guide-debutant",
-  titre: "Première déclaration d'impôts en France pour un étranger 2026 : guide débutant complet",
-  titreSeo: "Première déclaration d'impôts en France pour un étranger 2026 : guide débutant complet",
-  resume: "Vous êtes arrivé en France en 2025 et faites votre première déclaration en 2026 ? Numéro fiscal, formulaire 2042, dates limites, 5 erreurs qui coûtent cher (jusqu'au refus de naturalisation), avis d'imposition et crédit d'impôt.",
-  chapo: "Vous êtes **étranger arrivé en France** en 2025 et vous devez faire votre **première déclaration d'impôts en 2026** ? C'est obligatoire, même si vous n'avez gagné qu'un mois de salaire. Beaucoup de nouveaux arrivants oublient cette étape et se retrouvent avec des **majorations** ou pire, un **rejet de leur demande de naturalisation** plus tard.",
+  titre: "Première déclaration d'impôts en France : arrivée en 2026, que faire avant avril 2027 ?",
+  titreSeo: "Première déclaration d'impôts : guide étranger",
+  resume: "Arrivée en France en 2026 : votre première déclaration de revenus se fait au printemps 2027. Numéro fiscal, papier ou en ligne, revenus à déclarer.",
+  chapo: "Votre arrivée en France date de 2026 ? Votre première déclaration de revenus se fait ==au printemps 2027==. Elle est due même sans revenu. Vous y mettez ce que vous avez gagné ==depuis votre arrivée==, en France et à l'étranger. Le premier pas : obtenir votre numéro fiscal.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-04-28",
-  minutes: 17,
-  theme: "premiere declaration impots france",
+  modifieLe: "2026-12-27",
+  minutes: 5,
+  theme: "La première déclaration de revenus d'une personne étrangère qui s'installe en France : date, numéro fiscal, papier ou en ligne, revenus à déclarer",
   motsCles: [
-    "premiere declaration impots france",
-    "declaration impots etranger 2026",
-    "numero fiscal france etranger",
-    "formulaire 2042 etranger",
-    "impots france premiere annee",
-    "declaration etranger nouvel arrivant",
+    "première déclaration impôt",
+    "première déclaration d'impôts en france",
+    "première déclaration impôts étranger",
+    "numéro fiscal étranger",
+    "déclaration impôts arrivée en france",
+    "déclaration de revenus 2027",
+    "déclaration impôts sans revenu",
   ],
-  rubrique: "cadre-legal",
-  auteur: "Brian B",
+  rubrique: "conseils",
+  auteur: "Équipe Le Test Civique",
   couverture: {
-    src: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200&auto=format&fit=crop",
-    alt: "",
-    largeur: 1200,
-    hauteur: 800,
-    credit: "Unsplash",
-    licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85",
+    src: "/images/articles/premiere-declaration-impots.webp",
+    alt: "Une main tient un stylo au-dessus d'une feuille de comptes, à côté d'une calculatrice",
+    largeur: 1024,
+    hauteur: 683,
+    credit: "Dave Dugdale, via Flickr",
+    licence: "CC BY-SA 2.0",
+    source: "https://www.flickr.com/photos/37387065@N05/5099605109",
   },
   blocs: [
     {
-      type: "p",
-      texte: "Ce guide pas à pas vous explique **tout ce qu'il faut savoir** : qui doit déclarer, comment obtenir son numéro fiscal, comment remplir la déclaration, et 5 erreurs qui coûtent cher en première déclaration.",
-    },
-    { type: "h2", texte: "Qui doit faire sa première déclaration en 2026 ?", id: "qui-doit-declarer" },
-    { type: "p", texte: "**Vous devez OBLIGATOIREMENT déclarer en 2026 si :**" },
-    { type: "p", texte: "✅ Vous êtes arrivé en France **avant le 31 décembre 2025** et y résidez" },
-    {
-      type: "p",
-      texte: "✅ Vous avez perçu des **revenus en France** en 2025 (salaire, allocations, bourse, micro-entreprise)",
+      type: "h2",
+      texte: "Quand faire votre première déclaration ?",
+      id: "qui-doit-declarer",
     },
     {
       type: "p",
-      texte: "✅ Votre **foyer fiscal** est désormais en France (résidence habituelle, famille, travail principal)",
-    },
-    { type: "p", texte: "**Cas particuliers :**" },
-    {
-      type: "p",
-      texte: "🟡 **Étudiant boursier ou sans emploi** : vous devez quand même déclarer **0 €** pour pouvoir bénéficier des aides (CSS, APL renforcée, etc.)",
+      texte: "L'année qui suit votre arrivée. La déclaration de revenus est le document où vous dites aux impôts ce que vous avez gagné. Selon le [ministère de l'Économie](https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/premiere-declaration-de-revenus-mode-demploi), vous déclarez pendant la première campagne d'impôt après votre entrée en France.",
     },
     {
-      type: "p",
-      texte: "🟡 **Arrivé fin d'année (octobre-décembre 2025)** : déclarez uniquement les revenus français de cette période",
+      type: "frise",
+      titre: "Arrivée en 2026 : le calendrier",
+      dates: [
+        { date: "2026", texte: "Vous vous installez en France. Gardez vos fiches de paie." },
+        { date: "Janvier à mars 2027", texte: "Demandez votre numéro fiscal, si vous n'en avez pas." },
+        { date: "Avril 2027", texte: "La déclaration des revenus de 2026 commence.", fort: true },
+        { date: "Printemps 2027", texte: "Dates limites, pas encore publiées au 27 décembre 2026." },
+      ],
     },
     {
       type: "p",
-      texte: "🟡 **Frontaliers** (Belgique, Luxembourg, Suisse, Allemagne, Italie, Espagne) : régime particulier, déclaration France pour tous les revenus mondiaux ou pays selon convention",
+      texte: "Vous n'avez rien gagné ? Vous déclarez quand même ([service-public, F358](https://www.service-public.gouv.fr/particuliers/vosdroits/F358)). Vous recevez alors un avis de non-imposition, le papier qui dit que vous n'avez pas d'impôt à payer. Il sert pour certaines aides, comme l'aide au logement.",
     },
-    { type: "p", texte: "**Vous N'avez PAS à déclarer en 2026 si :**" },
-    {
-      type: "p",
-      texte: "❌ Vous arrivez en France **après le 1er janvier 2026** (votre première déclaration sera en 2027)",
-    },
-    { type: "p", texte: "❌ Vous êtes en visa court séjour (<6 mois) sans revenus français" },
     {
       type: "h2",
-      texte: "Étape 1 : obtenir son numéro fiscal (la clé de tout)",
+      texte: "Comment obtenir votre numéro fiscal ?",
       id: "obtenir-numero-fiscal",
     },
     {
       type: "p",
-      texte: "**Le numéro fiscal** est obligatoire pour déclarer en ligne. Si vous n'en avez pas encore :",
+      texte: "Le numéro fiscal est votre numéro personnel aux impôts. Il a 13 chiffres. Il sert à ouvrir votre espace en ligne sur impots.gouv.fr. Si vous n'avez reçu aucun courrier des impôts, demandez-le à votre centre des Finances publiques :",
     },
-    { type: "p", texte: "**Méthode 1 : demande en ligne**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Site **impots.gouv.fr** → \"Vous n'avez pas encore de numéro fiscal\"",
-        "Formulaire avec passeport, justificatif de résidence",
-        "Réception sous **2-3 semaines** par courrier",
-      ],
-    },
-    { type: "p", texte: "**Méthode 2 : prendre RDV au SIP (Service des Impôts des Particuliers)**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Localisez votre SIP sur impots.gouv.fr",
-        "Documents : passeport, justificatif de domicile, titre de séjour, contrat de travail",
-        "Numéro attribué immédiatement",
+      type: "etapes",
+      titre: "De l'arrivée à la déclaration",
+      etapes: [
+        { titre: "Préparez trois choses", texte: "Votre état civil (nom, date et lieu de naissance), une adresse postale, la copie d'une pièce d'identité." },
+        { titre: "Donnez-les aux impôts", texte: "Au guichet du centre des Finances publiques, ou par courrier.", quand: "avant avril" },
+        { titre: "Ouvrez votre espace", texte: "Il faut le numéro fiscal, le numéro d'accès en ligne et le revenu de référence : tapez 0." },
+        { titre: "Déclarez", texte: "En ligne si l'espace est ouvert, sinon sur papier.", quand: "dès avril 2027" },
       ],
     },
     {
-      type: "p",
-      texte: "**Astuce timing :** demandez votre numéro fiscal **dès février-mars 2026** pour avoir le temps de faire la déclaration avant le 23 mai 2026.",
-    },
-    {
-      type: "p",
-      texte: "**À conserver précieusement :** votre numéro fiscal vous suit toute votre vie en France et est demandé pour : naturalisation, achat immobilier, ouverture compte bancaire, certaines aides.",
+      type: "encadre",
+      titre: "Pas d'espace en ligne ? Le papier suffit",
+      texte: "Sans accès à un compte en ligne, vous utilisez une déclaration papier. Vous la déposez au service des impôts des particuliers (SIP) de votre domicile, avec votre adresse et vos coordonnées bancaires ([F31443](https://www.service-public.gouv.fr/particuliers/vosdroits/F31443)).",
+      ton: "bleu",
     },
     {
       type: "h2",
-      texte: "Étape 2 : remplir la déclaration (formulaire 2042)",
+      texte: "Quels revenus devez-vous déclarer ?",
       id: "remplir-declaration",
     },
     {
       type: "p",
-      texte: "**Plateforme :** **impots.gouv.fr** → \"Particulier\" → \"Espace particulier\"",
+      texte: "La date de votre arrivée coupe l'année en deux. La fiche F31443, écrite pour un retour en France, donne la règle quand on ne touchait rien de France avant de venir :",
     },
-    { type: "p", texte: "**Calendrier 2026 (confirmé) :**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Service en ligne : à partir d'**avril 2026**",
-        "Date limite département **01-19** : 21 mai 2026",
-        "Date limite département **20-54** : 28 mai 2026",
-        "Date limite département **55-976 + non-résidents** : 4 juin 2026",
+      type: "comparaison",
+      titre: "Avant ou après votre arrivée ?",
+      colonnes: [
+        {
+          titre: "Vous déclarez",
+          ton: "vert",
+          items: [
+            "Tout ce que vous avez gagné **depuis votre arrivée**, jusqu'au 31 décembre.",
+            "Les revenus de France **et** de l'étranger.",
+            "Vos comptes bancaires à l'étranger, un par un.",
+          ],
+        },
+        {
+          titre: "Vous ne déclarez pas",
+          ton: "gris",
+          items: [
+            "Ce que vous avez gagné à l'étranger **avant** votre arrivée.",
+            "Les bourses d'études sur critères sociaux.",
+          ],
+        },
+      ],
+      legende: "Sources : service-public F31443 et economie.gouv.fr, lus le 27/12/2026. Vous touchiez déjà des revenus de France avant d'arriver ? La règle est différente.",
+    },
+    {
+      type: "vraiFaux",
+      affirmations: [
+        {
+          texte: "Votre employeur prélève déjà l'impôt : vous n'avez rien à déclarer.",
+          vrai: false,
+          explication: "Le prélèvement à la source ne remplace pas la déclaration. Elle se fait chaque année (economie.gouv.fr).",
+        },
+        {
+          texte: "Un compte bancaire gardé dans votre pays doit être déclaré.",
+          vrai: true,
+          explication: "Oui, si votre domicile fiscal est en France. L'oubli peut coûter 1 500 € par compte (F31443). Il existe quelques exceptions.",
+        },
       ],
     },
-    { type: "p", texte: "**Sections à compléter (déclaration classique 2042) :**" },
-    { type: "p", texte: "**Page 1 : État civil**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Nom, prénom, date de naissance",
-        "Adresse en France",
-        "Situation familiale (célibataire, marié, etc.)",
-      ],
-    },
-    { type: "p", texte: "**Page 2 : Personnes à charge**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Conjoint", "Enfants", "Autres personnes à charge"],
-    },
-    { type: "p", texte: "**Page 3 : Revenus**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "**Cases 1AJ-1DJ** : salaires perçus en 2025",
-        "**Case 1AS** : pensions/retraites",
-        "**Case 1AO** : allocations chômage",
-        "**Cases 1NX, 2DC** : revenus capitaux mobiliers",
-        "**Cases 4BE, 4BL** : revenus fonciers (loyers)",
-      ],
-    },
-    { type: "p", texte: "**Page 4 : Charges déductibles**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Pensions alimentaires versées", "Frais de garde d'enfants", "Dons aux associations"],
-    },
-    { type: "p", texte: "**Page 5 : Réductions et crédits d'impôt**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Emploi à domicile", "Investissements logement", "Souscription PER"],
-    },
-    { type: "p", texte: "**Validation et signature électronique.**" },
     {
       type: "h2",
-      texte: "Les 5 erreurs de première déclaration qui coûtent cher",
+      texte: "Et si vous êtes en retard ?",
       id: "erreurs-couteuses",
     },
-    { type: "p", texte: "**Erreur 1 : ne pas déclarer du tout**" },
     {
       type: "p",
-      texte: "→ Coût : **majoration 40%** + intérêts de retard. **Refus de naturalisation** si découvert plus tard. Une déclaration à 0 € prend 5 minutes et vous protège.",
+      texte: "Déclarez vite, sans attendre une lettre. L'impôt dû augmente de ==10 %== pour un retard simple. C'est 20 %, puis 40 %, si les impôts ont dû vous réclamer la déclaration ([F34175](https://www.service-public.gouv.fr/particuliers/vosdroits/F34175)). Une question ? Le 0809 401 401 répond du lundi au vendredi, de 8 h 30 à 19 h.",
     },
-    { type: "p", texte: "**Erreur 2 : oublier les revenus de l'étranger**" },
     {
-      type: "p",
-      texte: "→ Si vous êtes devenu résident fiscal France en 2025, vous déclarez aussi vos revenus du pays d'origine pour la période où vous étiez en France. Sanctions : **redressement 3 à 10 ans en arrière**.",
-    },
-    { type: "p", texte: "**Erreur 3 : déclarer un faux statut familial**" },
-    {
-      type: "p",
-      texte: "→ \"Marié\" alors que mariage non transcrit en France : refus. \"Concubinage\" non déclaré : pas d'avantages.",
-    },
-    { type: "p", texte: "**Erreur 4 : ne pas conserver les justificatifs**" },
-    {
-      type: "p",
-      texte: "→ Conservez **3 ans minimum** : bulletins de salaire, attestations CAF, relevés bancaires, factures. Le fisc peut contrôler à tout moment.",
-    },
-    { type: "p", texte: "**Erreur 5 : ne pas demander les aides auxquelles vous avez droit**" },
-    {
-      type: "p",
-      texte: "→ Crédit d'impôt emploi à domicile (50%), réductions enfants à charge, dons. Une déclaration optimisée peut vous faire **récupérer 200 à 1 500 €**.",
+      type: "appli",
+      titre: "Nouveau en France ? Préparez aussi votre prochaine carte",
+      points: [
+        "Vérifiez en une minute si l'examen civique vous concerne, sans créer de compte.",
+        "Révisez gratuitement les cours des 5 thématiques officielles, dont les droits et les devoirs.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      lien: "eligibilite",
     },
     {
       type: "h2",
-      texte: "Après la déclaration : avis d'imposition et impôts à payer",
+      texte: "Pourquoi garder votre avis d'imposition ?",
       id: "apres-declaration",
     },
-    { type: "p", texte: "**Avis d'imposition (août/septembre 2026) :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Reçu par voie électronique sur impots.gouv.fr",
-        "Indique : revenu fiscal de référence, impôt à payer ou crédit d'impôt",
-        "À conserver précieusement (demandé pour CAF, naturalisation, etc.)",
-      ],
-    },
-    { type: "p", texte: "**Le revenu fiscal de référence (RFR)** :" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Indicateur clé pour toutes vos démarches futures",
-        "Détermine vos droits aux aides (APL, bourses, CSS, etc.)",
-        "Affecte vos futurs prélèvements sociaux et CSG",
-      ],
-    },
-    { type: "p", texte: "**Modes de paiement de l'impôt :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Prélèvement automatique mensuel (recommandé)",
-        "Prélèvement à l'échéance (3 fois)",
-        "Paiement en ligne par CB",
-        "Si <300 € : paiement comptant",
-      ],
-    },
-    { type: "p", texte: "**Si vous avez payé trop d'impôts à la source :**" },
     {
       type: "p",
-      texte: "→ **Crédit d'impôt remboursé en juillet/août 2026** sur votre compte bancaire.",
+      texte: "Après la déclaration, les impôts vous envoient un avis. Rangez-le bien : pour une naturalisation (devenir français), service-public demande ceux des 3 dernières années ([F34746](https://www.service-public.gouv.fr/particuliers/vosdroits/F34746)).",
     },
     {
-      type: "encadre",
-      titre: "À retenir",
-      texte: "La première déclaration d'impôts en France peut sembler intimidante mais c'est **obligatoire et essentiel** pour toute votre vie en France : aides sociales, naturalisation, achat immobilier, tout passe par votre dossier fiscal. La règle d'or : **demandez votre numéro fiscal dès février 2026**, déclarez **même si vous n'avez rien gagné** (déclaration à 0 €), conservez tous vos justificatifs 3 ans et utilisez **impots.gouv.fr** uniquement (jamais de sites tiers payants). En cas de doute, votre SIP local accompagne gratuitement les nouveaux arrivants.",
-      ton: "bleu",
+      type: "liste",
+      style: "coches",
+      items: [
+        "Gardez vos justificatifs pendant 3 ans (F358).",
+        "Voyez quand [l'avis d'imposition est demandé avec un titre de séjour](/articles/titre-sejour-declaration-impots-etranger-droits-obligations-2026) (la carte qui permet de vivre en France).",
+        "Vérifiez si votre [domicile fiscal est en France](/articles/declaration-impots-etranger-france-2026-obligations-seuils-risques).",
+        "Pour vos premières semaines, suivez [les premiers pas en France](/articles/premiers-pas-france-etranger-banque-logement-caf-ameli).",
+      ],
     },
   ],
   faq: [
     {
-      question: "Comment obtenir mon premier numéro fiscal en France ?",
-      reponse: "Demande en ligne sur impots.gouv.fr ou directement au Service des Impôts des Particuliers (SIP) avec passeport, titre de séjour et justificatif de domicile. Délai : 1 jour (en personne) à 3 semaines (en ligne).",
+      question: "Comment obtenir un numéro fiscal quand on est étranger ?",
+      reponse: "Adressez-vous à votre centre des Finances publiques, au guichet ou par courrier. Donnez votre état civil, une adresse postale et la copie d'une pièce d'identité. Les impôts vérifient votre identité, puis vous donnent vos identifiants pour ouvrir votre espace en ligne.",
     },
     {
       question: "Dois-je déclarer si je n'ai eu aucun revenu en France ?",
-      reponse: "Oui, faites une déclaration à 0 €. Cela ouvre droit aux aides (CSS, APL renforcée) et crée votre dossier fiscal pour les années suivantes.",
+      reponse: "Oui, si vous résidez en France. Service-public indique que la déclaration est due même avec de faibles ressources, ou aucune. Vous recevez ensuite un avis de non-imposition. Ce papier est nécessaire pour certaines aides, par exemple l'aide au logement.",
     },
     {
-      question: "Quel impact sur ma demande de naturalisation ?",
-      reponse: "Énorme : la préfecture vérifie systématiquement votre situation fiscale. Toute déclaration manquante ou erronée peut bloquer votre naturalisation pendant des années.",
+      question: "Arrivée en France en 2026 : quand faire la première déclaration ?",
+      reponse: "En 2027. Vous déclarez pendant la première campagne qui suit l'année de votre arrivée. Pour une installation en 2026, la déclaration commence en avril 2027. Elle porte sur vos revenus entre votre arrivée et le 31 décembre 2026.",
     },
-    {
-      question: "Que faire si j'ai oublié de déclarer une année passée ?",
-      reponse: "Faites une déclaration rectificative dans votre espace impots.gouv.fr ou contactez votre SIP. Mieux vaut régulariser spontanément (intérêts de retard seulement) que se faire contrôler (majoration jusqu'à 80%).",
-    },
+  ],
+  sources: [
+    { titre: "Ministère de l'Économie : première déclaration de revenus, mode d'emploi (10 avril 2026)", url: "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/premiere-declaration-de-revenus-mode-demploi", type: "officiel", luLe: "2026-12-27" },
+    { titre: "Service-public : impôt sur le revenu, retour d'expatriation (F31443), vérifiée le 15/04/2026", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31443", type: "officiel", luLe: "2026-12-27" },
+    { titre: "Service-public : impôt sur le revenu, déclaration de revenus annuelle (F358), vérifiée le 20/11/2026", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F358", type: "officiel", luLe: "2026-12-27" },
+    { titre: "Service-public : quelles sanctions en cas de déclaration en retard ? (F34175), vérifiée le 05/06/2026", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34175", type: "officiel", luLe: "2026-12-27" },
+    { titre: "Service-public : naturalisation, justificatifs de revenus et d'impôts (F34746), vérifiée le 01/01/2026", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34746", type: "officiel", luLe: "2026-12-27" },
+  ],
+  aLireAussi: [
+    { slug: "declaration-impots-etranger-france-2026-obligations-seuils-risques", ancre: "Déclarer ses impôts quand on est étranger" },
+    { slug: "titre-sejour-declaration-impots-etranger-droits-obligations-2026", ancre: "Titre de séjour et impôts" },
+    { slug: "residance-fiscale-france-etranger-imposabilite-test-2026", ancre: "La résidence fiscale" },
   ],
 };
 
