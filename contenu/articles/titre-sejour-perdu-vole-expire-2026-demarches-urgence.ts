@@ -52,7 +52,7 @@ const article: Article = {
       items: [
         "**Déclaration de perte.** Rendez-vous en préfecture ou sous-préfecture pour remplir une **déclaration de perte**. Certaines préfectures acceptent la déclaration en ligne via ANEF.",
         "**Demande de duplicata.** Immédiatement après la déclaration de perte, déposez une demande de duplicata : Via **ANEF** (Administration numérique des étrangers en France) pour la plupart des titres Ou en préfecture si votre type de titre n'est pas encore dématérialisé",
-        "**Documents requis** : Déclaration de perte Passeport en cours de validité 3 photos d'identité conformes Justificatif de domicile récent Timbre fiscal de **25 €** (montant 2026)",
+        "**Documents requis** : Déclaration de perte Passeport en cours de validité 3 photos d'identité conformes Justificatif de domicile récent Timbre fiscal de **350 €** (150 € au tarif minoré)",
       ],
     },
     {
