@@ -98,22 +98,22 @@ export default function PageExamenCiviquePdf() {
               {THEMES_OFFICIELS.map((t) => {
                 const c = trouverCategorie(CATEGORIE_DU_THEME[t])!;
                 return (
-                  <li key={t} className="flex min-h-[9.5rem] flex-col rounded-xl p-4" style={{ backgroundColor: c.couleur, color: c.encre }}>
+                  <li key={t} className="flex min-h-[9.5rem] flex-col rounded-xl p-4 max-sm:last:col-span-2" style={{ backgroundColor: c.couleur, color: c.encre }}>
                     <span className="text-4xl font-bold">{POIDS[t]}</span>
                     <span className="mt-auto pt-4 text-lg font-bold leading-tight">{c.court}</span>
                   </li>
                 );
               })}
             </ul>
-            <div className="mt-8 overflow-x-auto">
-              <table className="w-full min-w-[34rem] border-collapse text-left">
+            <div className="mt-8">
+              <table className="w-full border-collapse text-left text-sm sm:text-base">
                 <caption className="sr-only">Nombre de questions officielles par démarche</caption>
                 <thead>
                   <tr className="border-b-2 border-gray-900">
                     <th scope="col" className="py-3 pr-4">Votre démarche</th>
-                    <th scope="col" className="py-3 pr-4">Questions publiées</th>
+                    <th scope="col" className="py-3 pr-4">Publiées</th>
                     <th scope="col" className="py-3 pr-4">Avec réponse</th>
-                    <th scope="col" className="py-3">Date de la liste</th>
+                    <th scope="col" className="py-3">Liste</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-300">
@@ -122,7 +122,7 @@ export default function PageExamenCiviquePdf() {
                       <th scope="row" className="py-3 pr-4 font-semibold text-gray-900">{LISTES[l].court}</th>
                       <td className="py-3 pr-4">{LISTES[l].publiees}</td>
                       <td className="py-3 pr-4">{NOMBRES[l]}</td>
-                      <td className="py-3 text-gray-700">{LISTES[l].date.replace(/^liste (du ministère )?/, '')}</td>
+                      <td className="py-3 text-gray-700">{l === 'NAT' ? 'datée du 12/12/2025' : 'relevée le 27/12/2026'}</td>
                     </tr>
                   ))}
                 </tbody>

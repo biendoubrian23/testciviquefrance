@@ -10,7 +10,6 @@ import { EXAMEN, PRIX_PASSAGE } from '@/lib/offres';
 import { aujourdhui } from '@/lib/rappels/client';
 
 export type Ecran = 'reglages' | 'date' | 'reussi' | 'rate' | 'continuer' | 'effacer';
-export const ECRANS: Ecran[] = ['date', 'reussi', 'rate', 'continuer', 'effacer'];
 
 async function regler(jeton: string, demande: object): Promise<boolean> {
   try {

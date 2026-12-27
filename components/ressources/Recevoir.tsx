@@ -73,7 +73,7 @@ export default function Recevoir({ ressource, donnees = {}, titre }: { ressource
           prefetch={false}
           href="/test-gratuit"
           onClick={() => suivre('cta_clic', { source: `ressource-${ressource}-envoyee`, destination: 'test-gratuit' })}
-          className="mt-5 flex min-h-[3.25rem] w-full items-center justify-center rounded-lg bg-white px-5 text-lg font-semibold text-gray-900 hover:bg-gray-100"
+          className="mt-5 flex min-h-[3.25rem] w-full items-center justify-center rounded-lg bg-white px-3 text-center font-semibold sm:text-lg text-gray-900 hover:bg-gray-100"
         >
           En attendant, faire le test gratuit
         </Link>
@@ -120,7 +120,7 @@ export default function Recevoir({ ressource, donnees = {}, titre }: { ressource
           {erreur}
         </p>
       )}
-      <button type="submit" disabled={envoi !== null} className="bouton-plein mt-3 w-full py-3.5 text-lg">
+      <button type="submit" disabled={envoi !== null} className="bouton-plein mt-3 w-full py-3.5 text-base sm:text-lg">
         {envoi === 'tout' ? 'Un instant…' : b.tout}
       </button>
       <p className="mt-3 text-sm text-gray-600">{b.phrase}</p>

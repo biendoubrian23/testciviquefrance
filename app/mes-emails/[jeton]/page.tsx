@@ -2,10 +2,12 @@ import Clic from '@/components/ressources/Clic';
 import { LienPerdu } from '@/components/ressources/PagePrivee';
 import { parJeton } from '@/lib/contacts/base';
 import { PRIVEE } from '@/lib/contacts/page';
-import MesEmails, { ECRANS, type Ecran } from './MesEmails';
+import MesEmails, { type Ecran } from './MesEmails';
 
 export const metadata = PRIVEE;
 export const dynamic = 'force-dynamic';
+
+const ECRANS: Ecran[] = ['date', 'reussi', 'rate', 'continuer', 'effacer'];
 
 type Props = { params: Promise<{ jeton: string }>; searchParams: Promise<{ etat?: string | string[] }> };
 /** Où mènent les liens « Arrêter ces e-mails » et « Quel jour passez-vous l'examen ? » d'une personne sans compte. */
