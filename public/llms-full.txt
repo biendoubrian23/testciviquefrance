@@ -62,7 +62,7 @@ Test Civique France est une plateforme éditoriale et pédagogique française co
 ### Sont concernés (ressortissants de pays tiers uniquement)
 - **Première demande de carte de séjour pluriannuelle**, cartes talent et étudiant comprises (fiches F39530, F16922 et F2231)
 - **Première demande de carte de résident** : conjoint de Français, parent d'enfant français, regroupement familial ou conjoint de titulaire d'une carte de résident, résident longue durée-UE (après 5 ans), résident permanent
-- **Toute demande de naturalisation** : par décret, ou par déclaration de nationalité à raison du mariage
+- **Toute demande de naturalisation par décret**. La déclaration de nationalité par mariage ne demande pas l'examen civique (fiche F2726, lue le 27/12/2026), mais le niveau B2
 
 ### Ne sont pas concernés
 | Situation | Titre de séjour | Naturalisation |

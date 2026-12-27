@@ -32,6 +32,7 @@ export type Nationalite = 'ue' | 'britannique' | 'algerienne' | 'autre';
 
 export type Demarche =
   | 'naturalisation'
+  | 'mariage'
   | 'carte_resident'
   | 'carte_pluriannuelle'
   | 'renouvellement'
@@ -102,7 +103,11 @@ export const NATIONALITES: Option<Nationalite>[] = [
 export const DEMARCHES: Option<Demarche>[] = [
   {
     valeur: 'naturalisation',
-    label: 'Naturalisation française (décret ou mariage)',
+    label: 'Naturalisation française par décret',
+  },
+  {
+    valeur: 'mariage',
+    label: 'Nationalité française par mariage (déclaration)',
   },
   {
     valeur: 'carte_resident',
@@ -164,6 +169,7 @@ export const DISPENSES: { id: 'age65' | 'protection' | 'santeEmpeche'; label: st
 const REF_SEJOUR =
   'Service-Public, fiche F39530, et décret n° 2025-648 du 15 juillet 2025';
 const REF_TALENT_ETUDIANT = 'Service-Public, fiches F39530, F16922 (carte talent) et F2231 (étudiant)';
+const REF_MARIAGE = 'Service-Public, fiches F2726 (nationalité par mariage) et F2213 (naturalisation par décret)';
 const REF_ALGERIE = 'Accord franco-algérien du 27 décembre 1968';
 const REF_NATIONALITE = 'Code civil et décret n° 2025-648 du 15 juillet 2025';
 
@@ -241,11 +247,28 @@ export function evaluer(reponses: Reponses): Resultat | null {
       verdict: 'concerne',
       titre: "Oui, vous devez passer l'examen civique",
       resume:
-        "Toute demande de naturalisation, par décret comme par mariage, suppose la réussite de l'examen civique depuis le 1er janvier 2026.",
+        "Toute demande de naturalisation par décret suppose la réussite de l'examen civique depuis le 1er janvier 2026.",
       motifs,
       avertissement:
         "Anticipez : entre l'inscription et le créneau disponible, comptez souvent 4 à 8 semaines. Un dossier déposé sans attestation est déclaré incomplet.",
       reference: REF_NATIONALITE,
+    };
+  }
+
+  // Déclaration par mariage : F2726 (lue le 27/12/2026) ne demande pas l'examen, F2213 si.
+  if (demarche === 'mariage') {
+    return {
+      verdict: 'non_concerne',
+      titre: "Vous n'avez pas à passer l'examen civique",
+      resume:
+        "La nationalité par mariage est une déclaration, pas une naturalisation. Sa fiche service-public ne demande pas l'examen civique.",
+      motifs: [
+        "L'examen civique est demandé pour la naturalisation par décret (F2213), pas pour la déclaration par mariage (F2726).",
+        'Le niveau B2 en français est demandé, à l\'oral et à l\'écrit.',
+      ],
+      avertissement:
+        "Si vous demandez une naturalisation par décret plutôt qu'une déclaration, l'examen civique est exigé.",
+      reference: REF_MARIAGE,
     };
   }
 
