@@ -16,7 +16,11 @@ export type Bloc =
   | { type: 'reponses'; numero: number; theme: string; question: string; options: string[] }
   | { type: 'choix'; choix: { texte: string; cible: string }[] }
   | { type: 'bouton'; texte: string; cible: string; dessous?: string }
-  | { type: 'lien'; texte: string; cible: string };
+  | { type: 'lien'; texte: string; cible: string }
+  /** Les sept carrés du défi (suite des ressources gratuites, `lib/contacts`). */
+  | { type: 'cases'; cases: ('juste' | 'faux' | 'ici' | 'vide' | 'avenir')[] }
+  | { type: 'questions'; questions: { q: string; r: string }[] }
+  | { type: 'jours'; jours: { jour: string; titre: string; texte: string }[] };
 
 export type Message = { sujet: string; apercu: string; titre: string; blocs: Bloc[] };
 
@@ -306,10 +310,19 @@ const echapper = (t: string) =>
 const lien = (envoi: string, cible: string, jeton: string) => `${SITE}/r/${envoi}/${cible}${CIBLES_AVEC_JETON.has(cible) ? `?j=${jeton}` : ''}`;
 const CIBLES_AVEC_JETON = new Set(['date', 'reussi', 'rate', 'pas-encore', 'continuer']);
 
-type Envoi = { id: string; jeton: string; prenom: string | null };
+type Envoi = {
+  id: string;
+  jeton: string;
+  prenom: string | null;
+  /** Écrit par `lib/contacts` : d'autres adresses et un autre bas de page. Absent : un rappel. */
+  autre?: { vers: (cible: string) => string; raison: string; arret: string; arreter: string; changer: string | null };
+};
+const RAISON = 'Vous recevez cet e-mail parce que vous avez accepté des rappels jusqu’à votre examen.';
+const COULEUR_CASE = { juste: ['#15803d', '#ffffff'], faux: ['#b91c1c', '#ffffff'], ici: ['#2563eb', '#ffffff'], vide: ['#fef3c7', '#92400e'], avenir: ['#e5e7eb', '#4b5563'] } as const;
 
-export function enHtml(m: Message, { id, jeton, prenom }: Envoi): string {
-  const vers = (cible: string) => lien(id, cible, jeton);
+export function enHtml(m: Message, { id, jeton, prenom, autre }: Envoi): string {
+  const vers = autre?.vers ?? ((cible: string) => lien(id, cible, jeton));
+  const reglages = `${SITE}/rappels?j=${jeton}`;
   const p = (contenu: string, style = '') => `<p style="margin:0 0 16px;${POLICE};font-size:16px;line-height:24px;color:#374151;${style}">${contenu}</p>`;
   const cadre = (cible: string, contenu: string) =>
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td style="border:1px solid #d1d5db;border-radius:8px;background:#ffffff"><a href="${vers(cible)}" style="display:block;padding:14px 16px;${POLICE};font-size:16px;line-height:22px;color:#111827;text-decoration:none">${contenu}</a></td></tr></table>`;
@@ -337,10 +350,22 @@ export function enHtml(m: Message, { id, jeton, prenom }: Envoi): string {
         return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 ${b.dessous ? 8 : 24}px"><tr><td align="center" bgcolor="#2563eb" style="border-radius:8px"><a href="${vers(b.cible)}" style="display:block;padding:15px 20px;${POLICE};font-size:16px;line-height:22px;font-weight:700;color:#ffffff;text-decoration:none">${echapper(b.texte)}</a></td></tr></table>${b.dessous ? p(echapper(b.dessous), 'font-size:14px;line-height:20px;color:#4b5563;text-align:center;margin-bottom:24px') : ''}`;
       case 'lien':
         return p(`<a href="${vers(b.cible)}" style="color:#1d4ed8;font-weight:600;text-decoration:underline">${echapper(b.texte)}</a>`);
+      case 'cases':
+        return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;table-layout:fixed"><tr>${b.cases
+          .map((c, i) => `<td style="padding-right:${i < 6 ? 4 : 0}px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" height="36" bgcolor="${COULEUR_CASE[c][0]}" style="border-radius:6px;${POLICE};font-size:16px;font-weight:700;color:${COULEUR_CASE[c][1]}">${c === 'juste' ? '&#10003;' : c === 'faux' ? '&#10005;' : i + 1}</td></tr></table></td>`)
+          .join('')}</tr></table>`;
+      case 'questions':
+        return b.questions
+          .map((x) => `${p(echapper(x.q), 'font-weight:700;color:#111827;margin-bottom:4px')}${p(echapper(x.r), 'margin-bottom:20px')}`)
+          .join('');
+      case 'jours':
+        return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px">${b.jours
+          .map((j) => `<tr><td width="92" valign="top" style="padding:10px 12px 10px 0;border-top:1px solid #e5e7eb;${POLICE};font-size:15px;line-height:22px;font-weight:700;color:#1d4ed8">${echapper(j.jour)}</td><td style="padding:10px 0;border-top:1px solid #e5e7eb;${POLICE};font-size:15px;line-height:22px;color:#111827"><b>${echapper(j.titre)}</b><br>${echapper(j.texte)}</td></tr>`)
+          .join('')}</table>`;
     }
   };
 
-  const enQuestion = m.blocs[0]?.type === 'reponses';
+  const enQuestion = m.blocs.some((b) => b.type === 'reponses');
   return `<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"><title>${echapper(m.sujet)}</title></head>
 <body style="margin:0;padding:0;background:#ffffff">
@@ -352,8 +377,8 @@ ${enQuestion ? '' : `<h1 style="margin:0 0 16px;${POLICE};font-size:24px;line-he
 ${p(`Bonjour${prenom ? ` ${echapper(prenom)}` : ''},`)}
 ${m.blocs.map(bloc).join('\n')}
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;border-top:1px solid #e5e7eb"><tr><td style="padding-top:16px;${POLICE};font-size:13px;line-height:20px;color:#6b7280">
-Vous recevez cet e-mail parce que vous avez accepté des rappels jusqu’à votre examen.<br>
-<a href="${SITE}/rappels?j=${jeton}" style="color:#4b5563;text-decoration:underline">Arrêter ces e-mails</a> ou <a href="${SITE}/rappels?j=${jeton}" style="color:#4b5563;text-decoration:underline">changer ma date d’examen</a><br><br>
+${autre?.raison ?? RAISON}<br>
+<a href="${autre?.arret ?? reglages}" style="color:#4b5563;text-decoration:underline">${autre?.arreter ?? 'Arrêter ces e-mails'}</a>${autre?.changer === null ? '' : ` ou <a href="${autre?.changer ?? reglages}" style="color:#4b5563;text-decoration:underline">changer ma date d’examen</a>`}<br><br>
 Test Civique France, un site privé pour préparer l’examen civique. Nous ne sommes pas un service de l’État.
 </td></tr></table>
 </td></tr></table>
@@ -361,8 +386,8 @@ Test Civique France, un site privé pour préparer l’examen civique. Nous ne s
 </body></html>`;
 }
 
-export function enTexte(m: Message, { id, jeton, prenom }: Envoi): string {
-  const vers = (cible: string) => lien(id, cible, jeton);
+export function enTexte(m: Message, { id, jeton, prenom, autre }: Envoi): string {
+  const vers = autre?.vers ?? ((cible: string) => lien(id, cible, jeton));
   const bloc = (b: Bloc): string => {
     switch (b.type) {
       case 'texte': return b.texte;
@@ -372,9 +397,12 @@ export function enTexte(m: Message, { id, jeton, prenom }: Envoi): string {
       case 'choix': return b.choix.map((c) => `${c.texte}\n${vers(c.cible)}`).join('\n');
       case 'bouton': return `${b.texte} :\n${vers(b.cible)}${b.dessous ? `\n${b.dessous}` : ''}`;
       case 'lien': return `${b.texte} :\n${vers(b.cible)}`;
+      case 'cases': return b.cases.map((c, i) => `${i + 1} ${{ juste: 'juste', faux: 'faux', ici: 'aujourd’hui', vide: 'sans réponse', avenir: 'à venir' }[c]}`).join(', ');
+      case 'questions': return b.questions.map((x) => `${x.q}\n${x.r}`).join('\n\n');
+      case 'jours': return b.jours.map((j) => `${j.jour} : ${j.titre}. ${j.texte}`).join('\n');
     }
   };
-  return `Bonjour${prenom ? ` ${prenom}` : ''},\n\n${m.blocs.map(bloc).join('\n\n')}\n\nVous recevez cet e-mail parce que vous avez accepté des rappels jusqu’à votre examen.\nArrêter ces e-mails : ${SITE}/rappels?j=${jeton}\nTest Civique France, un site privé pour préparer l’examen civique. Nous ne sommes pas un service de l’État.`;
+  return `Bonjour${prenom ? ` ${prenom}` : ''},\n\n${m.blocs.map(bloc).join('\n\n')}\n\n${autre?.raison ?? RAISON}\n${autre?.arreter ?? 'Arrêter ces e-mails'} : ${autre?.arret ?? `${SITE}/rappels?j=${jeton}`}\nTest Civique France, un site privé pour préparer l’examen civique. Nous ne sommes pas un service de l’État.`;
 }
 
 /** Où mène chaque bouton. `null` : une cible inconnue. */

@@ -102,10 +102,13 @@ if (cas === 'html') {
   assert.equal(muet.at(-1).modele, 'dernier');
   assert.ok(derouler(CAS.curieux[0](), CAS.curieux[1]).length <= 5);
 
-  // La page de paiement refermée : le jour même, deux heures après, une seule fois, et plus au-delà de trois jours.
-  const payeur = personne({ envois: [{ modele: 'bienvenue', le: debut, clic: null }], paiementLe: debut });
-  assert.equal(prochainRappel(payeur, new Date(debut.getTime() + 1 * HEURE)), null);
+  // La page de paiement refermée : deux heures après, une seule fois, et plus au-delà de trois jours. Le lendemain si un e-mail est déjà parti ce jour-là.
+  const payeur = personne({ envois: [{ modele: 'bienvenue', le: plus(-1), clic: null }], paiementLe: debut });
+  assert.equal(prochainRappel({ ...payeur, paiementLe: plus(0) }, new Date(debut.getTime() + 1 * HEURE)) === 'paiement', false);
   assert.equal(prochainRappel(payeur, new Date(debut.getTime() + 2 * HEURE)), 'paiement');
+  const dejaEcrit = personne({ envois: [{ modele: 'bienvenue', le: debut, clic: null }], paiementLe: debut });
+  assert.equal(prochainRappel(dejaEcrit, new Date(debut.getTime() + 2 * HEURE)), null);
+  assert.equal(prochainRappel(dejaEcrit, new Date(debut.getTime() + 16 * HEURE)), 'paiement');
   assert.notEqual(prochainRappel(payeur, plus(4)), 'paiement');
 
   // Raté : les révisions reprennent. Une nouvelle date après l'examen passé : le rythme repart.

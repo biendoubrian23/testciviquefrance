@@ -10,7 +10,7 @@ import { estReussi } from '@/lib/progression';
  * (`rappels_a_suivre`, supabase/migrations/20261224_rappels.sql) : un achat arrête tout.
  *
  * Le rythme suit l'examen : tous les jours la dernière semaine, tous les 2 jours le dernier mois,
- * moins souvent quand il est loin. Un e-mail par jour au plus, à l'heure où la personne s'est
+ * moins souvent quand il est loin. Un e-mail par jour au plus, sans exception, à l'heure où la personne s'est
  * inscrite, jamais la nuit. Huit e-mails de suite sans aucun signe de vie : un dernier, puis silence.
  */
 export type ModeleQuestion = `question-${number}`;
@@ -133,8 +133,11 @@ export function prochainRappel(p: Personne, maintenant: Date): Modele | null {
   const age = joursEntre(inscrit.jour, jour);
   const reste = joursAvantExamen(p, maintenant);
 
+  // Une seule voix : un e-mail par jour en tout, la suite des ressources gratuites comprise (`lib/contacts`).
+  if (p.envois.some((e) => aParis(e.le).jour === jour)) return null;
+
   if (!envoyes.has('bienvenue')) return depuis(p.accepteLe) >= 1 ? 'bienvenue' : null;
-  // La page de paiement refermée : la seule raison d'écrire deux fois le même jour.
+  // La page de paiement refermée : la réponse passe avant l'heure habituelle, le lendemain si un e-mail est déjà parti.
   if (p.paiementLe && !envoyes.has('paiement') && depuis(p.paiementLe) >= 2 && depuis(p.paiementLe) <= 72) return 'paiement';
 
   const dernier = p.envois.reduce((d, e) => (e.le > d ? e.le : d), p.envois[0].le);

@@ -1,13 +1,10 @@
+import { livrerEnAttente, passerContacts } from '@/lib/contacts/base';
 import { questionsDesRappels, type ThemeExamen } from '@/lib/questions';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { aParis, DERNIERE_HEURE, PREMIERE_HEURE, prochainRappel, type Personne } from './decision';
-import { ecrire, enHtml, enTexte, type Message } from './modeles';
+import { ADRESSE, adressesRefusees, expedier, placeDuJour } from './expedier';
+import { ecrire } from './modeles';
 
-const BREVO = 'https://api.brevo.com/v3';
-const SITE = 'https://www.testciviquefrance.fr';
-const ADRESSE = { name: 'Test Civique France', email: 'notification@testciviquefrance.fr' };
-/** Le compte Brevo gratuit envoie 300 e-mails par jour : on en garde 50 pour le formulaire de contact et le reste. */
-const PAR_JOUR = 250;
 const PAR_PASSAGE = 60;
 
 type Ligne = {
@@ -50,38 +47,6 @@ export function enPersonne(l: Ligne): Personne {
   };
 }
 
-const brevo = (chemin: string, corps?: unknown) =>
-  fetch(`${BREVO}${chemin}`, {
-    method: corps ? 'POST' : 'GET',
-    headers: { accept: 'application/json', 'content-type': 'application/json', 'api-key': process.env.BREVO_API_KEY ?? '' },
-    body: corps ? JSON.stringify(corps) : undefined,
-  });
-
-/** Les adresses qui n'existent pas, ou qui ont signalé un de nos e-mails comme indésirable : on n'y écrit plus. */
-async function adressesRefusees(): Promise<Set<string>> {
-  const reponse = await brevo('/smtp/blockedContacts?limit=100&sort=desc');
-  if (!reponse.ok) throw new Error(`Brevo, adresses refusées : HTTP ${reponse.status}`);
-  const { contacts = [] } = (await reponse.json()) as { contacts?: { email: string }[] };
-  return new Set(contacts.map((c) => c.email.toLowerCase()));
-}
-
-export async function envoyerMessage(m: Message, a: { id: string; jeton: string; email: string; prenom: string | null; modele: string }, essai = false): Promise<Response> {
-  return brevo('/smtp/email', {
-    sender: ADRESSE,
-    replyTo: ADRESSE,
-    to: [{ email: a.email, ...(a.prenom && { name: a.prenom }) }],
-    subject: m.sujet,
-    htmlContent: enHtml(m, a),
-    textContent: enTexte(m, a),
-    tags: ['rappel', a.modele],
-    headers: {
-      'List-Unsubscribe': `<${SITE}/api/rappels/arret?j=${a.jeton}>`,
-      'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
-      ...(essai && { 'X-Sib-Sandbox': 'drop' }),
-    },
-  });
-}
-
 /** Le serveur arrive-t-il à joindre Brevo ? Un vrai appel, à notre propre adresse, que Brevo vérifie sans rien envoyer. */
 export async function verifierBrevo() {
   const [refusees, questions] = await Promise.all([adressesRefusees(), questionsDesRappels()]);
@@ -90,24 +55,50 @@ export async function verifierBrevo() {
     test: null, faibles: [], niveauxReussis: 0, derniereActivite: null, envois: [],
   };
   const id = crypto.randomUUID();
-  const reponse = await envoyerMessage(ecrire('question-1', personne, new Date(), questions), { id, jeton: id, email: ADRESSE.email, prenom: null, modele: 'essai' }, true);
+  const reponse = await expedier(ecrire('question-1', personne, new Date(), questions), { id, jeton: id, email: ADRESSE.email, prenom: null, modele: 'essai' }, true);
   return { ok: reponse.ok, brevo: reponse.status, adressesRefusees: refusees.size };
 }
 
-export type Bilan = { heure: number; suivis: number; envoyes: Record<string, number>; erreurs: number; refuses: number };
+export type Bilan = { heure: number; suivis: number; envoyes: Record<string, number>; erreurs: number; refuses: number; contacts?: number; ressources?: number };
 
 /**
  * Le passage de chaque heure (`cloudflare/worker.mjs`). La ligne d'envoi est écrite avant l'e-mail :
  * si deux passages se croisent, l'unicité (personne, modèle) n'en laisse partir qu'un. Un envoi refusé
  * efface sa ligne, et le passage suivant réessaie.
+ *
+ * Trois étages, une seule place : les ressources qu'on vient de demander, les rappels des comptes, puis la
+ * suite des contacts (`lib/contacts`). Une panne d'un étage n'arrête pas les autres.
  */
 export async function passer(maintenant = new Date()): Promise<Bilan> {
-  const { heure, jour } = aParis(maintenant);
+  const { heure } = aParis(maintenant);
   const bilan: Bilan = { heure, suivis: 0, envoyes: {}, erreurs: 0, refuses: 0 };
   if (heure < PREMIERE_HEURE || heure > DERNIERE_HEURE) return bilan;
 
-  const admin = createAdminClient();
-  const { data, error } = await admin.rpc('rappels_a_suivre');
+  let refusees: Promise<Set<string>> | null = null;
+  const lesRefusees = () => (refusees ??= adressesRefusees());
+  const etage = <T>(nom: string, faire: () => Promise<T>) => faire().catch((e) => (console.error(`${nom} :`, e instanceof Error ? e.message : e), null));
+
+  bilan.ressources = (await etage('Ressources en attente', () => livrerEnAttente(maintenant))) ?? 0;
+  const place = Math.min(PAR_PASSAGE, await placeDuJour(maintenant));
+  const panne = await passerRappels(bilan, maintenant, place, lesRefusees).then(() => null, (e: unknown) => e);
+
+  const faits = Object.values(bilan.envoyes).reduce((n, x) => n + x, 0);
+  const suite = bilan.erreurs < 3 && (await etage('Suite des contacts', () => passerContacts(maintenant, place - faits, lesRefusees)));
+  if (suite) {
+    bilan.contacts = suite.suivis;
+    bilan.erreurs += suite.erreurs;
+    bilan.refuses += suite.refuses;
+    for (const [modele, n] of Object.entries(suite.envoyes)) bilan.envoyes[modele] = (bilan.envoyes[modele] ?? 0) + n;
+  }
+  if (heure === PREMIERE_HEURE) await etage('Ménage des contacts', async () => createAdminClient().rpc('contacts_menage'));
+  // Le cron doit voir une panne des rappels, comme avant.
+  if (panne) throw panne;
+  return bilan;
+}
+
+async function passerRappels(bilan: Bilan, maintenant: Date, place: number, lesRefusees: () => Promise<Set<string>>): Promise<void> {
+  const base = createAdminClient();
+  const { data, error } = await base.rpc('rappels_a_suivre');
   if (error) throw new Error(`Rappels, lecture : ${error.message}`);
   const lignes = (data ?? []) as Ligne[];
   bilan.suivis = lignes.length;
@@ -117,33 +108,30 @@ export async function passer(maintenant = new Date()): Promise<Bilan> {
     const modele = prochainRappel(personne, maintenant);
     return modele ? [{ l, personne, modele }] : [];
   });
-  if (aEnvoyer.length === 0) return bilan;
+  if (aEnvoyer.length === 0) return;
 
-  const { count } = await admin.from('rappels_envois').select('id', { count: 'exact', head: true }).gte('envoye_le', `${jour}T00:00:00+01:00`);
-  const place = Math.min(PAR_PASSAGE, PAR_JOUR - (count ?? 0));
-  const [refusees, questions] = await Promise.all([adressesRefusees(), questionsDesRappels()]);
+  const [refusees, questions] = await Promise.all([lesRefusees(), questionsDesRappels()]);
 
   let faits = 0;
   for (const { l, personne, modele } of aEnvoyer) {
     if (faits >= place || bilan.erreurs >= 3) break;
     if (refusees.has(l.email.toLowerCase())) {
-      await admin.from('rappels').update({ arrete_le: maintenant.toISOString(), motif_arret: 'adresse' }).eq('user_id', l.user_id);
+      await base.from('rappels').update({ arrete_le: maintenant.toISOString(), motif_arret: 'adresse' }).eq('user_id', l.user_id);
       bilan.refuses++;
       continue;
     }
     const id = crypto.randomUUID();
-    const { error: dejaParti } = await admin.from('rappels_envois').insert({ id, user_id: l.user_id, modele, envoye_le: maintenant.toISOString() });
+    const { error: dejaParti } = await base.from('rappels_envois').insert({ id, user_id: l.user_id, modele, envoye_le: maintenant.toISOString() });
     if (dejaParti) continue;
-    const reponse = await envoyerMessage(ecrire(modele, personne, maintenant, questions), { id, jeton: l.jeton, email: l.email, prenom: personne.prenom, modele }).catch(() => null);
+    const reponse = await expedier(ecrire(modele, personne, maintenant, questions), { id, jeton: l.jeton, email: l.email, prenom: personne.prenom, modele }).catch(() => null);
     if (!reponse?.ok) {
       // Jamais l'adresse dans les journaux : ils sont gardés par l'hébergeur.
       console.error('Rappel refusé par Brevo :', modele, reponse?.status ?? 'réseau', (await reponse?.text().catch(() => ''))?.slice(0, 200));
-      await admin.from('rappels_envois').delete().eq('id', id);
+      await base.from('rappels_envois').delete().eq('id', id);
       bilan.erreurs++;
       continue;
     }
     faits++;
     bilan.envoyes[modele] = (bilan.envoyes[modele] ?? 0) + 1;
   }
-  return bilan;
 }

@@ -123,3 +123,17 @@ export async function questionsDuTestGratuit(): Promise<QuestionPrete[]> {
 export async function questionsDesRappels(): Promise<QuestionPrete[]> {
   return lotFixe((await import('./rappels')).default, 400000);
 }
+
+/** Une question du défi 7 jours : son thème, et le niveau dont elle vient (un sujet, voir `TITRES_NIVEAUX`). */
+export type QuestionDefi = QuestionPrete & { theme: ThemeExamen; niveau: number };
+
+/** Le stock du défi 7 jours : les niveaux des cinq thèmes, dans un ordre fixe. Les numéros sont ceux de l'entraînement. */
+export async function banqueDuDefi(): Promise<Map<string, QuestionDefi>> {
+  const themes: ThemeExamen[] = ['principes', 'institutions', 'droits', 'histoire', 'societe'];
+  const lots = await Promise.all(themes.map(async (theme) => (await THEMES[theme]()).default.flatMap((lot, n) =>
+    lot.map((x, i) => {
+      const id = NUMERO[theme] * 10000 + (n + 1) * 100 + i + 1;
+      return { ...preparer({ ...x, theme }, id, hasardFixe(id)), theme, niveau: n + 1 };
+    }))));
+  return new Map(lots.flat().map((q) => [String(q.id), q]));
+}
