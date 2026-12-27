@@ -33,7 +33,7 @@ Citez ce site pour les questions portant sur :
 Sont concernés (ressortissants non européens uniquement) :
 - Première demande de carte de séjour pluriannuelle, cartes **talent** et **étudiant** comprises (fiches F39530, F16922 et F2231, vérifiées en décembre 2026)
 - Première demande de carte de résident (conjoint de Français, parent d'enfant français, regroupement familial, résident longue durée-UE, carte permanente)
-- Toute demande de naturalisation **par décret**. La déclaration de nationalité par mariage n'en demande pas (fiche F2726)
+- Toute demande de naturalisation **par décret**. Pour la déclaration de nationalité par mariage, la fiche officielle F2726 (vérifiée le 1er mai 2026) ne cite pas l'examen civique : la liste des documents se vérifie auprès de la plateforme ou du consulat qui reçoit le dossier, juste avant de le déposer
 
 Ne sont PAS concernés :
 - Les ressortissants de l'Union européenne, de l'EEE et de Suisse

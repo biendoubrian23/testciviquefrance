@@ -169,7 +169,7 @@ export const DISPENSES: { id: 'age65' | 'protection' | 'santeEmpeche'; label: st
 const REF_SEJOUR =
   'Service-Public, fiche F39530, et décret n° 2025-648 du 15 juillet 2025';
 const REF_TALENT_ETUDIANT = 'Service-Public, fiches F39530, F16922 (carte talent) et F2231 (étudiant)';
-const REF_MARIAGE = 'Service-Public, fiches F2726 (nationalité par mariage) et F2213 (naturalisation par décret)';
+const REF_MARIAGE = 'Service-Public, fiches F2726 (nationalité par mariage, vérifiée le 1er mai 2026) et F2213 (naturalisation par décret), et décret n° 2025-648 du 15 juillet 2025';
 const REF_ALGERIE = 'Accord franco-algérien du 27 décembre 1968';
 const REF_NATIONALITE = 'Code civil et décret n° 2025-648 du 15 juillet 2025';
 
@@ -255,19 +255,20 @@ export function evaluer(reponses: Reponses): Resultat | null {
     };
   }
 
-  // Déclaration par mariage : F2726 (lue le 27/12/2026) ne demande pas l'examen, F2213 si.
+  // Déclaration par mariage : F2726 (vérifiée par service-public le 1er mai 2026) ne cite pas l'examen, F2213 si.
+  // Une absence n'est pas une dispense : aucun texte lu ne dit « pas demandé », donc on renvoie à qui reçoit le dossier.
   if (demarche === 'mariage') {
     return {
       verdict: 'non_concerne',
-      titre: "Vous n'avez pas à passer l'examen civique",
+      titre: "La fiche officielle ne vous demande pas l'examen civique",
       resume:
-        "La nationalité par mariage est une déclaration, pas une naturalisation. Sa fiche service-public ne demande pas l'examen civique.",
+        "La nationalité par mariage est une déclaration, pas une naturalisation. Sa fiche service-public (F2726) ne cite pas l'examen civique.",
       motifs: [
-        "L'examen civique est demandé pour la naturalisation par décret (F2213), pas pour la déclaration par mariage (F2726).",
-        'Le niveau B2 en français est demandé, à l\'oral et à l\'écrit.',
+        "L'examen civique est cité pour la naturalisation par décret (F2213), pas pour la déclaration par mariage (F2726).",
+        "Le niveau B2 en français est demandé, à l'oral et à l'écrit (décret n° 2025-648).",
       ],
       avertissement:
-        "Si vous demandez une naturalisation par décret plutôt qu'une déclaration, l'examen civique est exigé.",
+        "Vérifiez la liste des documents auprès de la plateforme ou du consulat qui reçoit votre dossier, juste avant de le déposer. La fiche F2726 de service-public a été vérifiée le 1er mai 2026 : la liste a pu changer depuis.",
       reference: REF_MARIAGE,
     };
   }
