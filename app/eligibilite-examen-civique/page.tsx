@@ -67,7 +67,7 @@ export default function EligibilitePage() {
     featureList: [
       'Analyse de la nationalité (UE, EEE, Suisse, Royaume-Uni, Algérie, pays tiers)',
       'Distinction entre régime du séjour et régime de la naturalisation',
-      "Prise en compte du contrat d'intégration républicaine (art. L. 413-5 du CESEDA)",
+      'Mention de la première carte pluriannuelle, et les trois cartes dispensées (fiche F39530)',
       'Cas de dispense : 65 ans révolus, protection internationale, état de santé',
       'Résultat motivé avec référence officielle',
     ],
@@ -87,7 +87,7 @@ export default function EligibilitePage() {
         name: "Qui est concerné par l'examen civique en 2026 ?",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "Les ressortissants non européens qui font une première demande de carte de séjour pluriannuelle soumise au contrat d'intégration républicaine, une première demande de carte de résident, ou une demande de naturalisation. Les renouvellements de titre ne sont pas concernés.",
+          text: "Les ressortissants non européens qui font une première demande de carte de séjour pluriannuelle (cartes talent et étudiant comprises), une première demande de carte de résident, ou une demande de naturalisation. Les renouvellements de titre ne sont pas concernés.",
         },
       },
       {
@@ -95,7 +95,7 @@ export default function EligibilitePage() {
         name: "Qui est dispensé de l'examen civique ?",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "Les ressortissants de l'Union européenne, de l'EEE et de Suisse ; les personnes de 65 ans révolus à la date du dépôt ; les bénéficiaires d'une protection internationale (pour le titre de séjour uniquement) ; les ressortissants algériens pour leur certificat de résidence, en vertu de l'accord franco-algérien du 27 décembre 1968 ; et les personnes dont l'état de santé ou le handicap rend l'examen impossible, sur certificat médical.",
+          text: "Les ressortissants de l'Union européenne, de l'EEE et de Suisse ; trois cartes pluriannuelles : protection subsidiaire, apatride et travailleur saisonnier ; les personnes de 65 ans révolus à la date du dépôt ; les bénéficiaires d'une protection internationale (pour le titre de séjour uniquement) ; les ressortissants algériens pour leur certificat de résidence, en vertu de l'accord franco-algérien du 27 décembre 1968 ; et les personnes dont l'état de santé ou le handicap rend l'examen impossible, sur certificat médical.",
         },
       },
       {
@@ -160,8 +160,8 @@ export default function EligibilitePage() {
                 sont hors champ, les Algériens relèvent de l&apos;accord de 1968. Votre{' '}
                 <strong>démarche</strong> ensuite : le séjour et la nationalité obéissent
                 à des règles opposées. La <strong>mention de votre titre</strong> pour
-                une carte pluriannuelle, car seuls les titres soumis au contrat
-                d&apos;intégration républicaine sont visés. Enfin les{' '}
+                une carte pluriannuelle, car trois cartes sont dispensées :
+                protection subsidiaire, apatride et travailleur saisonnier. Enfin les{' '}
                 <strong>dispenses personnelles</strong> : 65 ans révolus, protection
                 internationale, état de santé.
               </p>

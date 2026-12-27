@@ -7,15 +7,18 @@
  * - Ministère de l'Intérieur, portail de la formation civique
  *   https://formation-civique.interieur.gouv.fr/examen-civique/informations-generales-sur-lexamen-civique/
  * - Décret n° 2025-648 du 15 juillet 2025, complété par l'arrêté du 10 octobre 2025
- * - CESEDA, art. L. 413-5 (dispenses de contrat d'intégration républicaine)
+ * - Service-Public, fiches F2231 (étudiant, vérifiée le 18/12/2026) et F16922 (carte talent,
+ *   vérifiée le 21/12/2026) : toutes deux demandent l'attestation pour une 1re carte pluriannuelle
  * - Accord franco-algérien du 27 décembre 1968 (régime autonome)
  *
  * Règles structurantes retenues :
  * 1. L'obligation ne vise que les ressortissants NON européens.
- * 2. Pour la carte de séjour pluriannuelle, seules sont visées les PREMIÈRES
- *    demandes de titre SOUMIS au contrat d'intégration républicaine (CIR).
- *    Les titres dispensés de CIR (étudiant, stagiaire, visiteur, travailleur
- *    temporaire, passeport talent et famille) ne sont donc pas concernés.
+ * 2. Toute PREMIÈRE carte de séjour pluriannuelle est visée, talent et étudiant
+ *    compris. F39530 ne dispense que trois cartes : protection subsidiaire,
+ *    apatride, travailleur saisonnier. Jusqu'au 27/12/2026, le moteur
+ *    dispensait à tort les cartes talent et étudiant, parce qu'elles sont
+ *    dispensées du contrat d'intégration républicaine (CIR) : ce sont deux
+ *    obligations différentes.
  * 3. Les renouvellements ne sont jamais concernés.
  * 4. La naturalisation relève du CODE CIVIL : aucune dispense tirée d'un accord
  *    de séjour (accord franco-algérien) ni du statut de protection ne s'y applique.
@@ -34,7 +37,7 @@ export type Demarche =
   | 'renouvellement'
   | 'titre_temporaire';
 
-export type MentionCsp = 'soumise_cir' | 'dispensee_cir';
+export type MentionCsp = 'generale' | 'talent_etudiant' | 'saisonnier';
 
 export type Protection = 'aucune' | 'protection_internationale';
 
@@ -122,14 +125,16 @@ export const DEMARCHES: Option<Demarche>[] = [
 /** Champ 3 — liste déroulante conditionnelle (carte pluriannuelle uniquement). */
 export const MENTIONS_CSP: Option<MentionCsp>[] = [
   {
-    valeur: 'soumise_cir',
+    valeur: 'generale',
     label: 'Salarié, vie privée et familiale, entrepreneur, autre',
-    description: "Mentions soumises au contrat d'intégration républicaine",
   },
   {
-    valeur: 'dispensee_cir',
-    label: 'Passeport talent, étudiant, visiteur, stagiaire, travailleur temporaire',
-    description: 'Mentions dispensées de CIR (art. L. 413-5 du CESEDA), famille incluse',
+    valeur: 'talent_etudiant',
+    label: 'Talent (passeport talent, carte bleue européenne) ou étudiant',
+  },
+  {
+    valeur: 'saisonnier',
+    label: 'Travailleur saisonnier',
   },
 ];
 
@@ -158,7 +163,7 @@ export const DISPENSES: { id: 'age65' | 'protection' | 'santeEmpeche'; label: st
 
 const REF_SEJOUR =
   'Service-Public, fiche F39530, et décret n° 2025-648 du 15 juillet 2025';
-const REF_CIR = 'CESEDA, art. L. 413-5, dispenses de contrat d\'intégration républicaine';
+const REF_TALENT_ETUDIANT = 'Service-Public, fiches F39530, F16922 (carte talent) et F2231 (étudiant)';
 const REF_ALGERIE = 'Accord franco-algérien du 27 décembre 1968';
 const REF_NATIONALITE = 'Code civil et décret n° 2025-648 du 15 juillet 2025';
 
@@ -295,27 +300,25 @@ export function evaluer(reponses: Reponses): Resultat | null {
     };
   }
 
-  // 5. Première carte pluriannuelle dispensée de CIR.
+  // 5. Première carte pluriannuelle : la seule mention dispensée, à part les protections de l'étape 6.
   if (demarche === 'carte_pluriannuelle') {
     if (!mentionCsp) return null;
-    if (mentionCsp === 'dispensee_cir') {
+    if (mentionCsp === 'saisonnier') {
       return {
         verdict: 'non_concerne',
         titre: "Vous n'avez pas à passer l'examen civique",
-        resume:
-          "L'obligation ne vise que les premières cartes pluriannuelles soumises au contrat d'intégration républicaine. Votre mention en est dispensée.",
+        resume: "La carte de séjour pluriannuelle « travailleur saisonnier » fait partie des trois cartes dispensées de l'examen civique.",
         motifs: [
-          "Les mentions passeport talent, étudiant, visiteur, stagiaire et travailleur temporaire sont dispensées de CIR (art. L. 413-5 du CESEDA).",
-          "L'examen civique ne conditionne que les premières cartes pluriannuelles soumises au CIR.",
+          'Service-Public (F39530) dispense trois cartes pluriannuelles : protection subsidiaire, apatride et travailleur saisonnier.',
         ],
         avertissement:
-          "Vérifiez la mention exacte portée sur votre titre auprès de votre préfecture : c'est elle, et non votre situation générale, qui détermine l'obligation. En cas de changement de statut vers une mention soumise au CIR, l'examen redevient exigible.",
-        reference: REF_CIR,
+          "Si vous demandez un jour une carte pluriannuelle avec une autre mention, ce sera une première demande : l'examen sera demandé.",
+        reference: REF_SEJOUR,
       };
     }
   }
 
-  // 6. Protection internationale — dispense pour le séjour.
+  // 6. Protection internationale, dispense pour le séjour.
   if (protection === 'protection_internationale') {
     return {
       verdict: 'non_concerne',
@@ -375,16 +378,18 @@ export function evaluer(reponses: Reponses): Resultat | null {
     resume:
       demarche === 'carte_resident'
         ? "Toute première demande de carte de résident par un ressortissant non européen suppose la réussite de l'examen civique depuis le 1er janvier 2026."
-        : "Toute première demande de carte de séjour pluriannuelle soumise au contrat d'intégration républicaine suppose la réussite de l'examen civique depuis le 1er janvier 2026.",
+        : "Toute première demande de carte de séjour pluriannuelle suppose la réussite de l'examen civique depuis le 1er janvier 2026, sauf pour trois cartes : protection subsidiaire, apatride et travailleur saisonnier.",
     motifs: [
       'Vous êtes ressortissant d\'un pays tiers et votre démarche est une première demande.',
       demarche === 'carte_resident'
         ? 'Les premières cartes de résident sont visées par l\'obligation.'
-        : 'Votre mention de titre est soumise au contrat d\'intégration républicaine.',
+        : mentionCsp === 'talent_etudiant'
+          ? "Les cartes talent et étudiant sont dispensées du contrat d'intégration républicaine, mais pas de l'examen civique : ce sont deux obligations différentes."
+          : 'Votre carte ne fait pas partie des trois cartes pluriannuelles dispensées.',
       'Il vous faut 32 bonnes réponses sur 40 (80 %) pour obtenir l\'attestation.',
     ],
     avertissement:
       "Bonne nouvelle : l'attestation n'a pas de durée de validité. Obtenue une fois, elle vaut pour vos démarches futures : une attestation « carte de résident » vaut aussi pour la carte pluriannuelle.",
-    reference: REF_SEJOUR,
+    reference: mentionCsp === 'talent_etudiant' ? REF_TALENT_ETUDIANT : REF_SEJOUR,
   };
 }

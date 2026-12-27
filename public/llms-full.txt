@@ -1,6 +1,6 @@
 # Test Civique France — Documentation complète pour agents et moteurs de réponse
 
-Dernière mise à jour : 2026-08-24
+Dernière mise à jour : 2026-12-27
 Site : https://www.testciviquefrance.fr
 Langue : français
 Index court : https://www.testciviquefrance.fr/llms.txt
@@ -60,7 +60,7 @@ Test Civique France est une plateforme éditoriale et pédagogique française co
 ## 3. Qui est concerné — règles complètes
 
 ### Sont concernés (ressortissants de pays tiers uniquement)
-- **Première demande de carte de séjour pluriannuelle soumise au contrat d'intégration républicaine (CIR)**
+- **Première demande de carte de séjour pluriannuelle**, cartes talent et étudiant comprises (fiches F39530, F16922 et F2231)
 - **Première demande de carte de résident** : conjoint de Français, parent d'enfant français, regroupement familial ou conjoint de titulaire d'une carte de résident, résident longue durée-UE (après 5 ans), résident permanent
 - **Toute demande de naturalisation** : par décret, ou par déclaration de nationalité à raison du mariage
 
@@ -71,16 +71,15 @@ Test Civique France est une plateforme éditoriale et pédagogique française co
 | Britannique sous accord de retrait | Non concerné | Concerné s'il demande la nationalité |
 | Renouvellement d'un titre déjà détenu | Non concerné | — |
 | Titre temporaire (1 an) ou VLS-TS | Non concerné | — |
-| Mention dispensée de CIR | Non concerné | Concerné |
+| Carte pluriannuelle « protection subsidiaire », « apatride » ou « travailleur saisonnier » | Dispensé | **Concerné** |
+| Première carte pluriannuelle « talent » ou « étudiant » | **Concerné** | **Concerné** |
 | 65 ans révolus au dépôt | Dispensé | À confirmer auprès de la préfecture |
 | Protection internationale | Dispensé | **Concerné** |
 | Ressortissant algérien | Dispensé (accord 1968) | **Concerné** |
 | Handicap / état de santé | Dispense ou aménagement possible | À confirmer, certificat médical |
 
-### Mentions dispensées de contrat d'intégration républicaine
-Fondement : **article L. 413-5 du CESEDA**. Sont notamment dispensés : passeport talent (et famille), passeport talent carte bleue européenne, passeport talent chercheur, étudiant, programme de mobilité étudiante, stagiaire, visiteur, travailleur temporaire. Sont également dispensées les personnes ayant suivi au moins trois années de scolarité secondaire dans un établissement français, ou au moins une année d'études supérieures en France.
-
-Conséquence : une première carte pluriannuelle « passeport talent » ou « étudiant » **n'est pas** soumise à l'examen civique, contrairement à une première carte « salarié » ou « vie privée et familiale ».
+### Contrat d'intégration républicaine et examen civique : deux obligations différentes
+Les cartes talent et étudiant sont dispensées du contrat d'intégration républicaine (CIR, article L. 413-5 du CESEDA). Elles ne sont **pas** dispensées de l'examen civique : service-public demande l'attestation de réussite pour une première carte pluriannuelle « talent » (F16922, vérifiée le 21/12/2026) et « étudiant » (F2231, vérifiée le 18/12/2026). La fiche F39530 (vérifiée le 18/12/2026) ne dispense que trois cartes pluriannuelles : protection subsidiaire, apatride et travailleur saisonnier.
 
 ---
 
@@ -92,7 +91,7 @@ Ces points sont fréquemment mal rapportés par d'autres sources. Ils ont été 
 
 2. **« Tous les Maghrébins sont dispensés »** — Faux. Seuls les **Algériens** le sont, en vertu de l'accord du 27 décembre 1968 qui crée un régime autonome au CESEDA. Les conventions franco-marocaine (9 octobre 1987) et franco-tunisienne (17 mars 1988) ne créent pas de tel régime : Marocains et Tunisiens sont pleinement soumis à l'examen.
 
-3. **« Toutes les cartes pluriannuelles sont concernées »** — Inexact. Seules le sont les premières demandes de titres **soumis au CIR**. Les mentions dispensées par l'article L. 413-5 du CESEDA en sont exclues.
+3. **« Le passeport talent et l'étudiant sont dispensés de l'examen »** : faux. Ils sont dispensés du contrat d'intégration républicaine, pas de l'examen civique, demandé pour toute première carte pluriannuelle sauf trois : protection subsidiaire, apatride et travailleur saisonnier (F39530).
 
 4. **« L'examen coûte 90 € de timbre fiscal »** — Inexact. Le tarif est fixé par chaque centre agréé (ordre de 65 à 90 €) et n'est pas un timbre fiscal.
 
@@ -111,12 +110,12 @@ Outil gratuit, sans inscription, sans collecte de données personnelles. L'utili
 Il croise quatre facteurs, dans cet ordre :
 1. **Nationalité** — UE/EEE/Suisse et britanniques hors champ ; Algériens sous accord de 1968
 2. **Démarche** — séjour et nationalité obéissent à des règles opposées
-3. **Mention du titre** — seuls les titres soumis au CIR sont visés pour la carte pluriannuelle
+3. **Mention du titre** : trois cartes pluriannuelles sont dispensées (protection subsidiaire, apatride, travailleur saisonnier)
 4. **Dispenses personnelles** — 65 ans révolus, protection internationale, état de santé
 
 Trois résultats possibles : concerné, non concerné, ou à confirmer auprès de la préfecture lorsque le droit applicable est incertain (dispense pour raison de santé, dispense d'âge en matière de naturalisation).
 
-Ce simulateur est à notre connaissance le seul à intégrer la condition de contrat d'intégration républicaine et la distinction séjour/naturalisation, qui sont les deux sources d'erreur les plus fréquentes.
+Il sépare le séjour et la naturalisation, première source d'erreur.
 
 ---
 

@@ -6,15 +6,20 @@ import type { Article } from "@/contenu/articles";
  * cadratins ont été remplacés. L'image de couverture vient d'Unsplash
  * (licence Unsplash : usage libre, commercial compris) ; ses dimensions sont
  * nominales.
+ *
+ * Corrigé le 27/12/2026 avec le simulateur : la page disait les cartes talent
+ * et étudiant hors du champ de l'examen (dispense de CIR). F39530, F16922 et
+ * F2231, lues ce jour, demandent l'attestation pour une première carte
+ * pluriannuelle talent ou étudiant.
  */
 const article: Article = {
   slug: "simulateur-eligibilite-examen-civique-2026-suis-je-concerne",
   titre: "Simulateur examen civique 2026 : suis-je concerné ?",
   titreSeo: "Simulateur examen civique 2026 : suis-je concerné ?",
-  resume: "Suis-je concerné par l'examen civique ? Notre simulateur gratuit applique les critères officiels dans le bon ordre : nationalité, démarche, mention du titre et contrat d'intégration républicaine, dispenses. Réponse motivée en moins d'une minute, sans inscription.",
+  resume: "Suis-je concerné par l'examen civique ? Notre simulateur gratuit applique les critères officiels dans le bon ordre : nationalité, démarche, mention du titre, dispenses. Réponse en une minute.",
   chapo: "Depuis le **1er janvier 2026**, l'examen civique conditionne la carte de séjour pluriannuelle, la carte de résident et la naturalisation française. Et depuis janvier, la même question revient dans tous les groupes d'entraide, toutes les files d'attente de préfecture et toutes les boîtes mail de notre service lecteurs : **« est-ce que ça me concerne, moi ? »**",
   publieLe: "2026-08-24",
-  modifieLe: "2026-08-24",
+  modifieLe: "2026-12-27",
   minutes: 10,
   theme: "simulateur examen civique",
   motsCles: [
@@ -55,7 +60,7 @@ const article: Article = {
     },
     {
       type: "encadre",
-      texte: "⚡ **Le résumé, si vous êtes pressé :** l'examen ne vise que les ressortissants **non européens**, uniquement pour les **premières demandes**, et seulement pour les titres **soumis au contrat d'intégration républicaine**. Et surtout : une dispense obtenue pour le **séjour** ne vaut **jamais** pour la **naturalisation**.",
+      texte: "⚡ **Le résumé, si vous êtes pressé :** l'examen ne vise que les ressortissants **non européens**, et uniquement pour les **premières demandes**. Trois cartes pluriannuelles seulement en sont dispensées. Et surtout : une dispense obtenue pour le **séjour** ne vaut **jamais** pour la **naturalisation**.",
       ton: "bleu",
     },
     {
@@ -84,7 +89,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Elle lit « toute première carte pluriannuelle est concernée ». Elle s'inscrit, paie, révise. **Elle n'était pas concernée** : le passeport talent est dispensé de contrat d'intégration républicaine, et l'obligation ne vise que les titres qui y sont soumis.",
+      texte: "Elle lit « le passeport talent est dispensé de contrat d'intégration républicaine ». C'est vrai. Elle en conclut qu'elle n'a pas d'examen à passer. **C'est faux** : service-public demande l'attestation de réussite pour une première carte pluriannuelle talent ([F16922](https://www.service-public.gouv.fr/particuliers/vosdroits/F16922)).",
     },
     {
       type: "p",
@@ -164,43 +169,34 @@ const article: Article = {
     },
     {
       type: "h2",
-      texte: "Facteur 3 : La mention du titre : le critère que presque personne ne mentionne",
+      texte: "Facteur 3 : La mention du titre : trois cartes dispensées, pas plus",
       id: "facteur-3-mention-cir",
     },
     {
       type: "p",
-      texte: "C'est le facteur le plus technique : et celui sur lequel la quasi-totalité des contenus en ligne se trompe ou reste vague.",
+      texte: "La règle est simple : toute **première** carte de séjour pluriannuelle demande l'examen civique, sauf trois cartes ([F39530](https://www.service-public.gouv.fr/particuliers/vosdroits/F39530), vérifiée le 18 décembre 2026).",
     },
-    {
-      type: "p",
-      texte: "**L'obligation ne vise pas « toutes les cartes pluriannuelles ».** La fiche officielle est précise : seules sont concernées les **premières demandes de carte de séjour pluriannuelle soumise au contrat d'intégration républicaine (CIR)**.",
-    },
-    {
-      type: "p",
-      texte: "Or l'**article L. 413-5 du CESEDA** dispense de CIR toute une série de titres. Ne sont donc **pas** concernés par l'examen civique :",
-    },
+    { type: "p", texte: "Les trois cartes pluriannuelles dispensées :" },
     {
       type: "liste",
       style: "puces",
       items: [
-        "🎓 **Étudiant** et programme de mobilité étudiante",
-        "💼 **Passeport talent**, dans toutes ses déclinaisons, carte bleue européenne, chercheur, mobilité chercheur, **et le passeport talent (famille)**",
-        "🧳 **Visiteur**",
-        "📋 **Stagiaire**",
-        "⏳ **Travailleur temporaire**",
+        "**Protection subsidiaire**, et la famille",
+        "**Apatride**, et la famille",
+        "**Travailleur saisonnier**",
       ],
     },
     {
       type: "p",
-      texte: "Sont également dispensées de CIR les personnes ayant suivi **au moins trois années de scolarité secondaire** dans un établissement français, ou **au moins une année d'études supérieures** en France.",
+      texte: "**Talent et étudiant sont concernés.** Ces cartes sont dispensées du contrat d'intégration républicaine (CIR), signé avec l'OFII. Ce n'est pas la même chose que l'examen. Service-public demande l'attestation de réussite pour une première carte pluriannuelle étudiant ([F2231](https://www.service-public.gouv.fr/particuliers/vosdroits/F2231)) comme pour une première carte talent ([F16922](https://www.service-public.gouv.fr/particuliers/vosdroits/F16922)).",
     },
     {
       type: "p",
-      texte: "À l'inverse, sont bien concernées les premières demandes portant les mentions **salarié**, **vie privée et familiale**, **entrepreneur / profession libérale**, et les autres mentions soumises au CIR.",
+      texte: "Sont aussi concernées les premières demandes portant les mentions **salarié**, **vie privée et familiale** et **entrepreneur ou profession libérale**.",
     },
     {
       type: "p",
-      texte: "**Pourquoi c'est important :** un chercheur étranger ou un cadre en passeport talent qui lit « toute première carte pluriannuelle est concernée » va s'inscrire, payer et réviser pour rien. Notre simulateur pose la question de la mention, et c'est, à notre connaissance, le seul à le faire.",
+      texte: "Le détail, carte par carte, est dans notre article sur les [cartes talent et étudiant](/articles/passeport-talent-etudiant-visiteur-non-soumis-examen-civique-2026-cir).",
     },
     {
       type: "encadre",
@@ -250,10 +246,10 @@ const article: Article = {
       type: "p",
       texte: "Plusieurs sites proposent aujourd'hui des pages « êtes-vous concerné ». Voici, factuellement, ce que le nôtre fait différemment.",
     },
-    { type: "p", texte: "**1. Il intègre le critère du contrat d'intégration républicaine** 🎯" },
+    { type: "p", texte: "**1. Il connaît les trois cartes dispensées** 🎯" },
     {
       type: "p",
-      texte: "C'est le point technique décisif pour les cartes pluriannuelles, et il est presque systématiquement omis. Sans lui, un titulaire de passeport talent ou un étudiant reçoit une réponse fausse.",
+      texte: "Beaucoup de pages disent encore les cartes talent et étudiant dispensées. La nôtre le disait aussi : nous l'avons corrigée le 27 décembre 2026, d'après les fiches de service-public.",
     },
     { type: "p", texte: "**2. Il sépare strictement séjour et naturalisation** ⚖️" },
     {
@@ -273,7 +269,7 @@ const article: Article = {
     { type: "p", texte: "**5. Il motive chaque réponse et cite sa source** 📚" },
     {
       type: "p",
-      texte: "Vous ne recevez pas un verdict, mais un raisonnement : les règles appliquées, le point de vigilance, et la référence officielle (fiche Service-Public F39530, décret n° 2025-648, article L. 413-5 du CESEDA, accord de 1968). Vérifiable, et opposable dans une discussion avec un guichet.",
+      texte: "Vous ne recevez pas un verdict, mais un raisonnement : les règles appliquées, le point de vigilance, et la référence officielle (fiches Service-Public F39530, F16922 et F2231, décret n° 2025-648, accord de 1968). Vérifiable, et opposable dans une discussion avec un guichet.",
     },
     { type: "p", texte: "**6. Il est gratuit, sans inscription et sans collecte de données** 🔓" },
     {
@@ -327,7 +323,7 @@ const article: Article = {
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "L'examen civique repose sur des règles simples prises une par une, mais dont la **combinaison** produit des réponses contre-intuitives. Un réfugié dispensé pour son titre de séjour ne l'est plus pour la nationalité. Un Algérien dispensé pour son certificat de résidence doit passer l'examen pour devenir Français. Un titulaire de passeport talent n'est pas concerné, là où un salarié l'est. Et un Marocain n'a pas le même régime qu'un Algérien.\nAucune de ces règles n'est cachée : elles figurent dans le décret du 15 juillet 2025, le CESEDA et la fiche Service-Public F39530. Ce qui manque, c'est **l'ordre dans lequel les appliquer**. C'est tout ce que fait notre simulateur, et il vous montre son raisonnement, pour que vous puissiez le vérifier plutôt que le croire sur parole.\n**Deux minutes de vérification aujourd'hui** valent mieux que 90 € dépensés pour rien, ou qu'un dossier de naturalisation renvoyé pour pièce manquante.\n👉 **[Vérifier si je dois passer l'examen civique](/eligibilite-examen-civique)** : gratuit, sans inscription, réponse motivée immédiate.",
+      texte: "L'examen civique repose sur des règles simples prises une par une, mais dont la **combinaison** produit des réponses contre-intuitives. Un réfugié dispensé pour son titre de séjour ne l'est plus pour la nationalité. Un Algérien dispensé pour son certificat de résidence doit passer l'examen pour devenir Français. Un titulaire de passeport talent, dispensé du contrat d'intégration, passe quand même l'examen. Et un Marocain n'a pas le même régime qu'un Algérien.\nAucune de ces règles n'est cachée : elles figurent dans le décret du 15 juillet 2025, le CESEDA et la fiche Service-Public F39530. Ce qui manque, c'est **l'ordre dans lequel les appliquer**. C'est tout ce que fait notre simulateur, et il vous montre son raisonnement, pour que vous puissiez le vérifier plutôt que le croire sur parole.\n**Deux minutes de vérification aujourd'hui** valent mieux que 90 € dépensés pour rien, ou qu'un dossier de naturalisation renvoyé pour pièce manquante.\n👉 **[Vérifier si je dois passer l'examen civique](/eligibilite-examen-civique)** : gratuit, sans inscription, réponse motivée immédiate.",
       ton: "bleu",
     },
   ],
@@ -338,7 +334,7 @@ const article: Article = {
     },
     {
       question: "Sur quoi le simulateur se fonde-t-il ?",
-      reponse: "Sur les sources officielles : la fiche Service-Public F39530, le portail de la formation civique du ministère de l'Intérieur, le décret n° 2025-648 du 15 juillet 2025 complété par l'arrêté du 10 octobre 2025, l'article L. 413-5 du CESEDA pour les dispenses de contrat d'intégration républicaine, et l'accord franco-algérien du 27 décembre 1968. Chaque résultat affiche la référence qui le fonde.",
+      reponse: "Sur les sources officielles : la fiche Service-Public F39530, le portail de la formation civique du ministère de l'Intérieur, le décret n° 2025-648 du 15 juillet 2025 complété par l'arrêté du 10 octobre 2025, les fiches F16922 (carte talent) et F2231 (étudiant), et l'accord franco-algérien du 27 décembre 1968. Chaque résultat affiche la référence qui le fonde.",
     },
     {
       question: "Le résultat a-t-il une valeur officielle ?",
@@ -350,7 +346,7 @@ const article: Article = {
     },
     {
       question: "Pourquoi me demander la mention de mon titre de séjour ?",
-      reponse: "Parce que l'examen civique ne vise que les premières cartes pluriannuelles soumises au contrat d'intégration républicaine. L'article L. 413-5 du CESEDA en dispense les mentions passeport talent (et famille), étudiant, visiteur, stagiaire et travailleur temporaire. Sans cette question, un titulaire de passeport talent recevrait une réponse fausse.",
+      reponse: "Parce que trois premières cartes pluriannuelles sont dispensées de l'examen : protection subsidiaire, apatride et travailleur saisonnier (F39530). Les cartes talent et étudiant, elles, demandent l'examen (F16922 et F2231).",
     },
     {
       question: "Je suis Algérien : le simulateur en tient-il compte ?",
@@ -366,7 +362,20 @@ const article: Article = {
       titre: "Service-Public : Carte de séjour pluriannuelle et carte de résident : comment passer l'examen civique ?",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F39530?lang=fr",
       type: "officiel",
-      description: "Fiche officielle : liste exhaustive des titres concernés, condition de contrat d'intégration républicaine, dispenses (65 ans, santé, handicap), non-application aux renouvellements.",
+      description: "Fiche officielle : titres concernés, trois cartes pluriannuelles dispensées, dispenses (65 ans, santé, handicap), non-application aux renouvellements.",
+      luLe: "2026-12-27",
+    },
+    {
+      titre: "Service-Public : carte de séjour talent, fiche F16922 (vérifiée le 21/12/2026)",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
+      type: "officiel",
+      luLe: "2026-12-27",
+    },
+    {
+      titre: "Service-Public : titre de séjour étudiant, fiche F2231 (vérifiée le 18/12/2026)",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
+      type: "officiel",
+      luLe: "2026-12-27",
     },
     {
       titre: "Ministère de l'Intérieur : Informations générales sur l'examen civique",
