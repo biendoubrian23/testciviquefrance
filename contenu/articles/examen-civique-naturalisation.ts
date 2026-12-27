@@ -238,7 +238,7 @@ const article: Article = {
     },
     {
       question: "Faut-il passer l'examen civique pour une naturalisation par mariage ?",
-      reponse: "Non. Selon service-public, l'examen civique concerne la naturalisation et la réintégration par décret. La déclaration de nationalité après un mariage avec une personne française n'en relève pas. En revanche, depuis le 1er janvier 2026, cette déclaration demande un niveau de français B2 à l'oral et à l'écrit.",
+      reponse: "Non. Selon service-public, l'examen civique concerne la naturalisation et la réintégration par décret. La déclaration de nationalité après un mariage avec une personne française n'en relève pas. En revanche, depuis le 1er janvier 2026, cette déclaration demande un niveau de français B2 à l'oral et à l'écrit. Relisez la fiche F2726 le jour de votre dépôt : les règles changent souvent.",
     },
     {
       question: "Quel niveau de français pour la naturalisation en 2026 ?",

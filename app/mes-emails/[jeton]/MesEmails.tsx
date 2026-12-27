@@ -93,7 +93,7 @@ export default function MesEmails(props: Props) {
     >
       {Panne}
       {ecran === 'reglages' && <Arret jeton={jeton} actif={actif} accord={props.accord} onChange={setActif} enTete />}
-      <DateExamen jeton={jeton} depart={props.examenLe ?? ''} titre={ecran === 'date' ? undefined : 'Votre date d’examen'} />
+      {(props.accord || actif || ecran === 'date') && <DateExamen jeton={jeton} depart={props.examenLe ?? ''} titre={ecran === 'date' ? undefined : 'Votre date d’examen'} />}
       {ecran !== 'reglages' && arret}
       {ecran === 'reglages' && effacer}
     </CadreAuth>
