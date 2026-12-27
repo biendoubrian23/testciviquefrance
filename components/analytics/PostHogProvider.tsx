@@ -4,7 +4,7 @@ import posthog from 'posthog-js';
 import { PostHogProvider as PHProvider, usePostHog } from 'posthog-js/react';
 import { useEffect, useState, Suspense } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { envoyerLAttente, reprendreCampagne, suivre } from '@/lib/mesure';
+import { envoyerLAttente, reprendreCampagne, sansJetons, suivre } from '@/lib/mesure';
 
 const CONSENT_KEY = 'tcf_cookie_consent_v1';
 
@@ -101,6 +101,7 @@ export function PostHogProvider({ children }: PostHogProviderProps) {
                     // qui dit au robot éditorial où les lecteurs d'un article s'arrêtent.
                     capture_pageleave: true,
                     autocapture: true,
+                    before_send: sansJetons,
                     loaded: () => {
                         setReady(true);
                         // `loaded` est appelé avant que PostHog se dise prêt.

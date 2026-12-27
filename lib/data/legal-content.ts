@@ -246,6 +246,7 @@ Vous pouvez gérer vos préférences de cookies via les paramètres de votre nav
 
 **3.5 Communication marketing (avec votre consentement)**
 - Rappels par e-mail jusqu'à votre examen : questions, conseils et offres, d'après votre score, vos thèmes à revoir et votre date d'examen. Nous notons les liens que vous ouvrez
+- Sans compte, après une ressource gratuite et seulement si vous l'avez choisi : le défi 7 jours, puis des conseils et des offres selon votre date d'examen et vos réponses
 - Envoi de newsletters avec conseils de préparation
 - Information sur les nouvelles fonctionnalités
 - Offres promotionnelles personnalisées
@@ -275,7 +276,10 @@ Si vous ne vous connectez pas pendant **3 ans consécutifs**, nous vous enverron
 En cas de suppression volontaire de votre compte :
 - **Données personnelles** : Supprimées immédiatement
 - **Données de paiement** : Conservées 10 ans (obligation légale)
-- **Données anonymisées** : Peuvent être conservées à des fins statistiques`
+- **Données anonymisées** : Peuvent être conservées à des fins statistiques
+
+**4.4 Ressources gratuites sans compte**
+Votre adresse, vos réponses et la preuve de votre accord sont effacées 13 mois après votre dernière demande ou votre dernier clic, ou tout de suite avec le lien présent dans chaque e-mail.`
     },
     {
       title: "5. Destinataires de vos données",

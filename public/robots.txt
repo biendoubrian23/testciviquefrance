@@ -16,6 +16,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # ---------------------------------------------------------------
 # Agents IA et moteurs de réponse — accès explicitement autorisé
@@ -44,6 +48,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # --- Anthropic ---
 User-agent: ClaudeBot
@@ -62,6 +70,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # --- Google (Gemini, AI Overviews) ---
 User-agent: Google-Extended
@@ -77,6 +89,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # --- Perplexity ---
 User-agent: PerplexityBot
@@ -92,6 +108,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # --- Microsoft Copilot ---
 User-agent: BingBot
@@ -107,6 +127,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # --- Apple, Meta, Amazon, DuckDuckGo, Mistral, Common Crawl, autres ---
 User-agent: Applebot
@@ -130,6 +154,10 @@ Disallow: /reinitialiser-mot-de-passe
 Disallow: /onboarding/
 Disallow: /r/
 Disallow: /rappels
+Disallow: /defi/
+Disallow: /pour-vous/
+Disallow: /mes-emails/
+Disallow: /ma-ressource/
 
 # ---------------------------------------------------------------
 # Ressources pour agents et moteurs de réponse

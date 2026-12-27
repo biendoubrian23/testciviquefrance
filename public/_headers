@@ -1,0 +1,4 @@
+# Lu par Cloudflare, qui sert ces fichiers sans passer par le site. La même règle est dans next.config.js.
+/ressources/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=86400

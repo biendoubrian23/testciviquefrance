@@ -185,6 +185,14 @@ const nextConfig = {
         ]
       },
       {
+        // Les PDF se trouvent par leur page, qui dit la date des listes : un PDF seul dans Google vieillirait sans rien dire.
+        source: '/ressources/:path*',
+        headers: [
+          { key: 'X-Robots-Tag', value: 'noindex' },
+          { key: 'Cache-Control', value: 'public, max-age=86400' },
+        ]
+      },
+      {
         source: '/favicon.ico',
         headers: [
           {

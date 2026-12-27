@@ -131,6 +131,12 @@ export default function PolitiqueConfidentialitePage() {
                   <li>Échanges par email avec notre service support</li>
                   <li>Réponses aux enquêtes de satisfaction (optionnelles)</li>
                 </ul>
+
+                <h3 className="font-semibold mt-6 mb-3">2.6. Ressources gratuites demandées sans compte :</h3>
+                <p>
+                  Votre adresse e-mail, la ressource demandée, la page où vous étiez, et ce que vous indiquez vous-même : la démarche préparée, la date
+                  d’examen, les minutes par jour, vos réponses au défi. Nous gardons aussi le texte que vous avez accepté et sa date.
+                </p>
                 
                 <p className="mt-6 bg-blue-50 p-4 rounded">
                   <strong>Note importante :</strong> Nous ne collectons jamais de données sensibles telles que l'origine ethnique, 
@@ -217,6 +223,10 @@ export default function PolitiqueConfidentialitePage() {
                   <li>
                     Rappels par e-mail jusqu'à votre examen (questions, conseils et offres), seulement si vous les avez acceptés. Leur contenu et leur
                     rythme suivent ce que vous avez fait sur le site : votre score au test, vos thèmes à revoir, votre date d'examen. Nous notons les liens que vous ouvrez.
+                  </li>
+                  <li>
+                    Sans compte, après une ressource gratuite : le défi 7 jours, puis des conseils et des offres selon votre date d’examen et vos
+                    réponses, seulement si vous avez choisi ce bouton. Si vous choisissez la ressource seule, nous vous envoyons cette ressource et rien d’autre.
                   </li>
                   <li>Envoi de newsletters et informations sur nos services (uniquement si vous avez accepté)</li>
                   <li>Notifications de nouvelles fonctionnalités</li>
@@ -369,6 +379,10 @@ export default function PolitiqueConfidentialitePage() {
                 <h3 className="font-semibold mt-6 mb-3">5.5. Données de prospection commerciale :</h3>
                 <ul className="list-disc list-inside space-y-1 ml-4">
                   <li><strong>Durée :</strong> 3 ans à compter du dernier contact ou de votre désinscription</li>
+                  <li>
+                    <strong>Ressources gratuites sans compte :</strong> votre adresse et vos réponses sont effacées 13 mois après votre dernière demande
+                    ou votre dernier clic. Vous pouvez les effacer vous-même à tout moment, avec le lien présent dans chaque e-mail.
+                  </li>
                 </ul>
                 
                 <p className="mt-6 bg-gray-50 p-4 rounded">

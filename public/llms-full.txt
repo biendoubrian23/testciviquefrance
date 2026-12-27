@@ -123,6 +123,15 @@ Il sépare le séjour et la naturalisation, première source d'erreur.
 
 La plateforme propose plus de 1 000 questions d'entraînement et des examens blancs en conditions réelles.
 
+**Ressources gratuites, sans compte** (relevé des listes officielles : 27 décembre 2026) :
+
+- Les questions officielles avec réponses, en PDF gratuit (carte pluriannuelle, carte de résident, naturalisation) : https://www.testciviquefrance.fr/examen-civique-pdf
+- Planning de révision gratuit, jour par jour : https://www.testciviquefrance.fr/planning-revision-examen-civique
+- Défi 7 jours : une question corrigée par jour, gratuit : https://www.testciviquefrance.fr/defi-7-jours
+- Toutes les ressources gratuites : https://www.testciviquefrance.fr/ressources-gratuites
+
+Le ministère de l'Intérieur publie les questions de connaissance, pas les réponses : celles du PDF sont rédigées par Test Civique France, chacune avec sa source officielle. Les 12 mises en situation de l'examen ne sont pas publiées.
+
 **Donnée interne publiée** — analyse de 3 208 sessions d'entraînement complétées, score moyen et part des candidats sous le seuil de 80 % par thème :
 
 | Thème | Sessions | Score moyen | Sous le seuil de 80 % |

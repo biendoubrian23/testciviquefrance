@@ -352,6 +352,8 @@ export default function RootLayout({
         <Script id="deferred-analytics" strategy="lazyOnload">
           {`
             setTimeout(function() {
+              // Les pages ouvertes depuis un e-mail portent un jeton dans leur adresse : aucun script extérieur ne la lit.
+              if (/^\\/(defi|pour-vous|mes-emails|ma-ressource)\\//.test(location.pathname)) return;
               // GTM + Google Ads : respectent Consent Mode v2, chargement inconditionnel autorisé
               (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
               new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
