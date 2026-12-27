@@ -8,6 +8,7 @@ import { ConcentrationProvider } from '@/components/dashboard/Concentration';
 import DashboardHeader from '@/components/dashboard/DashboardHeader';
 import Sidebar from '@/components/dashboard/Sidebar';
 import RetourPaiement from '@/components/offres/RetourPaiement';
+import Clic from '@/components/ressources/Clic';
 import { useAuth } from '@/contexts/AuthContext';
 import { cn } from '@/lib/utils/cn';
 
@@ -65,6 +66,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </div>
         {!concentre && <BottomNav />}
         <RetourPaiement />
+        <Clic />
       </div>
     </ConcentrationProvider>
   );

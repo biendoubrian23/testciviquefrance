@@ -4,6 +4,7 @@ import Formules from '@/components/landing/Formules';
 import QuestionsReponses from '@/components/landing/QuestionsReponses';
 import Footer from '@/components/layout/Footer';
 import Header from '@/components/layout/Header';
+import CarresRessources from '@/components/ressources/CarresRessources';
 import { ESSAI, FORMULES, GRATUIT, INCLUS } from '@/lib/offres';
 import { QUESTIONS_ABONNEMENT } from '../faq/questions';
 import VueTarifs from './VueTarifs';
@@ -78,6 +79,9 @@ export default function TarifsPage() {
             même sans compte.
           </p>
           <BoutonTest source="tarifs" discret className="mt-5 w-full sm:w-auto" />
+
+          <h2 className="mb-4 mt-12 text-2xl font-bold text-gray-900">Pas encore prêt&nbsp;?</h2>
+          <CarresRessources />
 
           <h2 className="mb-5 mt-12 text-2xl font-bold text-gray-900">Questions fréquentes</h2>
           <QuestionsReponses questions={QUESTIONS_ABONNEMENT} />

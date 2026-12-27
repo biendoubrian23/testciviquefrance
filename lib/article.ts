@@ -161,6 +161,20 @@ export function placesDesAppels(blocs: readonly Bloc[]): { haut: number | null; 
 }
 
 /**
+ * Où glisser la ressource gratuite de la rubrique (`components/ressources/BlocRessource.tsx`) : avant un `h2` de la
+ * deuxième moitié, à plus de trois blocs d'un appel, d'un bloc `cta` ou d'un bloc `appli` : deux boutons ne se
+ * suivent jamais. `null` : pas de place, la page la pose après l'article.
+ */
+export function placeRessource(blocs: readonly Bloc[]): number | null {
+  const { haut, milieu } = placesDesAppels(blocs);
+  const titres = blocs.flatMap((b, i) => (b.type === "h2" ? [i] : []));
+  const pris = [haut, milieu, ...blocs.flatMap((b, i) => (b.type === "cta" || b.type === "appli" ? [i] : []))].filter((i): i is number => i !== null);
+  const but = blocs.length * 0.6;
+  const libres = titres.filter((t) => t >= blocs.length * 0.4 && pris.every((i) => Math.abs(i - t) > 3));
+  return libres.sort((a, b) => Math.abs(a - but) - Math.abs(b - but))[0] ?? null;
+}
+
+/**
  * Les articles à proposer à côté d'un article : d'abord la même rubrique, puis
  * les autres, du plus récent au plus ancien.
  *

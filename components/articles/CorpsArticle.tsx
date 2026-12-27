@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
 
 import type { Bloc, EcranAppli, TonColonne, TonEncadre } from "@/contenu/articles";
-import { ancres, insecables, petiteImage, placesDesAppels, texteBrut } from "@/lib/article";
+import { ancres, insecables, petiteImage, placeRessource, placesDesAppels, texteBrut } from "@/lib/article";
 import { AppelInscription } from "./AppelInscription";
 import { QuestionEntrainement, VraiOuFaux } from "./ArticleInteractif";
 import { TexteRiche } from "./TexteRiche";
@@ -20,19 +20,23 @@ import { TexteRiche } from "./TexteRiche";
  * `placesDesAppels` ; un bloc `cta` écrit dans l'article prend la place du
  * milieu. Le corps ne connaît pas ces deux boutons : la page les dessine, par
  * `appel`. Le bloc `appli`, lui, porte son propre bouton (emplacement `appli`),
- * d'où le `slug`.
+ * d'où le `slug`. `ressource` : la ressource gratuite de la rubrique, posée une seule fois,
+ * loin des autres boutons (`placeRessource`).
  */
 export function CorpsArticle({
   blocs,
   slug,
   appel,
+  ressource,
 }: {
   blocs: readonly Bloc[];
   slug: string;
   appel: (emplacement: "haut" | "milieu", texte?: string, bouton?: string) => ReactNode;
+  ressource: ReactNode;
 }) {
   const ids = ancres(blocs);
   const places = placesDesAppels(blocs);
+  const placeDeLaRessource = placeRessource(blocs);
 
   return (
     <>
@@ -40,6 +44,7 @@ export function CorpsArticle({
         <Fragment key={i}>
           {i === places.haut && appel("haut")}
           {i === places.milieu && appel("milieu")}
+          {i === placeDeLaRessource && ressource}
           {b.type === "cta" ? (
             appel("milieu", b.texte, b.bouton)
           ) : b.type === "appli" ? (

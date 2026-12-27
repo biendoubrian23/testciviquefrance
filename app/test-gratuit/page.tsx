@@ -3,6 +3,7 @@ import Link from 'next/link';
 import QuestionsReponses, { schemaQuestions, type QuestionReponse } from '@/components/landing/QuestionsReponses';
 import Footer from '@/components/layout/Footer';
 import Header from '@/components/layout/Header';
+import Clic from '@/components/ressources/Clic';
 import StructuredData from '@/components/seo/StructuredData';
 import { EXAMEN, GRATUIT } from '@/lib/offres';
 import { questionsDuTestGratuit } from '@/lib/questions';
@@ -64,6 +65,7 @@ export default async function PageTestGratuit() {
   const questions = await questionsDuTestGratuit();
   return (
     <>
+      <Clic />
       <StructuredData donnees={SCHEMA} />
       <StructuredData donnees={schemaQuestions(QUESTIONS)} />
       <Header />

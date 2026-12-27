@@ -6,6 +6,7 @@ import Avancement from '@/components/questions/Avancement';
 import CarteQuestion from '@/components/questions/CarteQuestion';
 import Partager from '@/components/questions/Partager';
 import ScoreSeuil from '@/components/questions/ScoreSeuil';
+import Recevoir from '@/components/ressources/Recevoir';
 import { useAuth } from '@/contexts/AuthContext';
 import { campagneDeLAdresse, suivre } from '@/lib/mesure';
 import { EXAMEN, PRIX_PASSAGE } from '@/lib/offres';
@@ -164,6 +165,13 @@ function Resultat({ resultat, onRefaire }: { resultat: ResultatTest; onRefaire: 
         </button>
         <Partager score={score} total={total} />
       </div>
+      {/* Pour qui ne veut pas de compte : le défi, qui commence par les thèmes ratés ici. */}
+      {!user && (
+        <div className="mt-8">
+          <h3 className="mb-3 text-xl font-bold text-gray-900">Pas envie d’ouvrir un compte&nbsp;?</h3>
+          <Recevoir ressource="defi" titre="Une question par jour, sur ce que vous avez raté" donnees={{ faibles: [...rates].sort((a, b) => b[1] - a[1]).map(([t]) => t) }} />
+        </div>
+      )}
     </div>
   );
 }

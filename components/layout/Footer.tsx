@@ -6,6 +6,7 @@ const COLONNES = [
     titre: 'Se préparer',
     liens: [
       { href: '/test-gratuit', texte: 'Test gratuit' },
+      { href: '/ressources-gratuites', texte: 'Ressources gratuites' },
       { href: '/cours', texte: 'Cours' },
       { href: '/articles', texte: 'Articles' },
       { href: '/eligibilite-examen-civique', texte: 'Suis-je concerné\u00a0?' },

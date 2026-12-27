@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Clic from '@/components/ressources/Clic';
 
 export const metadata: Metadata = {
   title: 'Inscription - Test Civique France',
@@ -10,5 +11,10 @@ export default function SignupLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return children;
+  return (
+    <>
+      <Clic />
+      {children}
+    </>
+  );
 }

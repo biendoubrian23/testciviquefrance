@@ -3,10 +3,12 @@ import Link from "next/link";
 import ArticleViews from "@/components/blog/ArticleViews";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import BlocRessource from "@/components/ressources/BlocRessource";
 import { YouTubeGrid } from "@/components/seo/YouTubeEmbed";
 import type { Article, Source } from "@/contenu/articles";
-import { NOM_RUBRIQUE, PAGE_AUTEUR } from "@/contenu/rubriques";
-import { ANCRE_FAQ, dateLongue, insecables, petiteImage, sommaire, suggestions } from "@/lib/article";
+import { NOM_RUBRIQUE, PAGE_AUTEUR, type Rubrique } from "@/contenu/rubriques";
+import type { IdRessource } from "@/lib/contacts/ressources";
+import { ANCRE_FAQ, dateLongue, insecables, petiteImage, placeRessource, sommaire, suggestions } from "@/lib/article";
 import { jsonLdArticle } from "@/lib/articleJsonLd";
 import { cheminRubrique, memeRubrique, voisinsDeRubrique } from "@/lib/maillage";
 import { AppelInscription } from "./AppelInscription";
@@ -43,6 +45,17 @@ const TEXTES = {
   finBouton: "Créer mon compte gratuit",
   barreTexte: "10 questions, sans inscription",
   barreBouton: "Test gratuit",
+};
+
+/**
+ * La ressource gratuite de chaque rubrique : une dans le texte (`placeRessource`), et un simple lien dans le bloc de fin.
+ * Réviser un thème : les questions officielles. Préparer : le planning. Une démarche ou une actualité : le défi, le plus court à essayer.
+ */
+const RESSOURCE: Record<Rubrique, IdRessource> = { "cadre-legal": "pdf", thematiques: "pdf", preparation: "planning", conseils: "defi", actualites: "defi" };
+const LIEN_FIN: Record<IdRessource, { href: string; texte: string }> = {
+  pdf: { href: "/examen-civique-pdf", texte: "Ou recevoir le PDF des questions officielles, sans compte" },
+  planning: { href: "/planning-revision-examen-civique", texte: "Ou faire mon planning de révision, sans compte" },
+  defi: { href: "/defi-7-jours", texte: "Ou essayer une question par jour, sans compte" },
 };
 
 /** La phrase de prudence de chaque article : une règle générale n'est pas un conseil pour un cas personnel. */
@@ -106,6 +119,7 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
   const sources = article.sources ?? [];
   const videos = article.videos ?? [];
   const aLireAussi = article.aLireAussi ?? [];
+  const ressource = RESSOURCE[article.rubrique];
 
   return (
     <>
@@ -219,6 +233,7 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
               <CorpsArticle
                 blocs={article.blocs}
                 slug={article.slug}
+                ressource={<BlocRessource ressource={ressource} source={`${article.slug}-ressource`} className="mt-10" />}
                 appel={(emplacement, texte, bouton) =>
                   emplacement === "haut" ? (
                     <aside className="mt-8 flex flex-col gap-4 rounded-lg border border-gray-200 bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
@@ -261,6 +276,8 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
                 </section>
               )}
             </div>
+
+            {placeRessource(article.blocs) === null && <BlocRessource ressource={ressource} source={`${article.slug}-ressource`} className="mt-10" />}
 
             {videos.length > 0 && (
               <div id="videos" className="mt-12">
@@ -329,6 +346,9 @@ export function PageArticle({ article, liste }: { article: Article; liste: reado
                   Déjà inscrit ? Se connecter
                 </Link>
               </div>
+              <Link prefetch={false} href={LIEN_FIN[ressource].href} className="mt-5 inline-block text-[14px] font-semibold text-gray-200 underline underline-offset-4 hover:text-white">
+                {LIEN_FIN[ressource].texte}
+              </Link>
             </div>
 
             <p className="mt-6 text-[12px] text-gray-500">
