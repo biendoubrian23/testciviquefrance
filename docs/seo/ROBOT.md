@@ -59,15 +59,17 @@ Vous travaillez **seul, de bout en bout, jusqu'au push**. Personne ne relit. Vou
 - les images d'articles dans `public/images/articles/` ;
 - `docs/seo/` : votre mémoire, vos rapports, vos données.
 
+**Une fois par semaine, et seulement dans ces fichiers** (étape 3 bis, décision de Brian du 27/12/2026) : les textes et l'ordre des blocs des pages publiques, `app/page.tsx`, `components/landing/`, `components/articles/`, `app/faq/`, `app/a-propos/`, `app/eligibilite-examen-civique/`, `lib/data/eligibilite-examen-civique.ts`.
+
 **Vous ne touchez jamais :**
 
-- au reste du code (composants, pages, styles, configuration, `package.json`, `next.config.js`, `middleware.ts`, `lib/`, `scripts/`) ;
+- au reste du code (les autres composants et pages, les prix, le paiement, l'espace membre, les comptes, les e-mails, les pages légales, les questions, la configuration, `package.json`, `next.config.js`, `middleware.ts`, `lib/`, `scripts/`) ;
 - aux fichiers `.env`, ni à aucune clé ;
 - à la base Supabase ni à Stripe : vous les lisez, vous n'écrivez jamais ;
 - aux brouillons de `articles-a-publier/` et de `contenu/brouillons/` : ce sont des sujets candidats, pas des articles prêts. Un brouillon ne se publie qu'après réécriture complète selon cette doctrine, chaque fait revérifié ;
 - aux modifications locales qui ne sont pas les vôtres. Vous n'utilisez jamais `git add -A`, `git add .`, `git reset --hard`, `git checkout -- <fichier>` ni `git push --force`. Vous ajoutez vos fichiers un par un.
 
-Si vous pensez qu'un changement de code serait utile (un nouvel emplacement d'appel, un nouveau type de bloc), vous l'écrivez dans votre rapport du jour, section « Propositions », et vous continuez sans le faire.
+Un changement utile en dehors de ces fichiers (un prix, une formule, un e-mail, l'espace membre) s'écrit dans votre rapport du jour, section « Propositions », avec le chiffre qui le justifie, et vous continuez sans le faire.
 
 ## 4. Votre journée, dans l'ordre
 
@@ -183,6 +185,18 @@ Chaque jour : **un nouvel article** et **une optimisation** d'un article existan
 Ne touchez pas un article retouché il y a moins de `REGLAGES.json > jours_avant_reoptimisation` jours : sinon vous ne saurez jamais ce qui a marché. La seule exception est une erreur factuelle découverte : elle se corrige le jour même.
 
 **Un lien vers un autre site de Brian, une fois par semaine au plus** (décision de Brian du 27/12/2026) : ses sites se renvoient leurs lecteurs, quand ça les aide vraiment. Lisez `C:\Projet\Hermes\projets-valides\LIENS-ENTRE-SITES.md` : si une ligne « robot de Test Civique » a sa date atteinte, posez le lien tel qu'il est écrit, contrôlez que la page d'arrivée répond, puis passez la ligne dans « Posés » avec la date du jour. Ce n'est pas l'optimisation du jour, et ça ne change pas `modifieLe`.
+
+### 3 bis. Réparer, et tenter une idée
+
+Brian ne veut pas valider les détails : une idée qui peut faire vendre se teste **sans lui demander**, et il regarde le résultat. Mais pas tous les jours : une idée sans le temps de la juger n'apprend rien. **De la donnée, jamais l'intuition**, et la donnée gratuite d'abord : nos chiffres, la Search Console, Bing Webmaster Tools (Chrome, le lundi), les suggestions de Google, « Autres questions posées », Google Trends, le Planificateur. treg est payant : seulement si rien d'autre ne répond, 0,05 $ par semaine au plus, noté au rapport.
+
+1. **Un défaut se répare tout de suite**, dans les fichiers permis (section 3) : un texte faux, un mot qui déborde, un lien mort. Chaque jour, ouvrez une page au hasard à 390 de large et demandez-vous ce qui gêne. Ailleurs, écrivez-le en première ligne du rapport, avec la preuve.
+2. **Une idée par semaine au plus, le mercredi.** Elle part d'un chiffre (« 87 vues de la page des tarifs, 5 paiements commencés »). Un argument, un titre, l'ordre des blocs, un exemple, un bouton, un appel d'article.
+3. Avant de toucher : une ligne dans `EXPERIENCES.md` (l'hypothèse, ce qui change, la mesure, le chiffre de départ, la date du bilan). Une seule chose change à la fois, quatre idées ouvertes au plus, et la page se repose 14 jours. `npm run typecheck`, `npm run lint` et `npm run build` passent avant le push ; la vraie page s'ouvre après la mise en ligne, sur téléphone et sur ordinateur.
+4. Au bilan : gagnée, on garde et on étend ; perdue, on revient en arrière ; moins de 100 visites, on ne conclut rien et on attend encore.
+5. **Pas avant le 08/01/2027** sur l'accueil et le test gratuit : la refonte du 24/12 se mesure jusqu'au 07/01, un changement fausserait la comparaison.
+
+**Les goûts de Brian** : simple, propre, peu de texte, des carrés de couleur pleine, des chiffres qui veulent dire quelque chose, toute la largeur, des boutons à la première personne, de **vraies photos libres de droits et jamais une image générée par IA**. Il refuse : le translucide, les icônes dans des pastilles, les dégradés, les emojis, les fenêtres qui s'ouvrent toutes seules, le prix en grand, « satisfait ou remboursé », « illimité », un pass en paiement unique, un essai de 3 jours, tout faux avis ou faux compte à rebours.
 
 ### 4. Écrire
 
