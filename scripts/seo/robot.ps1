@@ -104,7 +104,7 @@ $outils = @(
   'Read', 'Edit', 'Write', 'Glob', 'Grep', 'WebSearch', 'WebFetch',
   'Bash(git pull *)', 'Bash(git status*)', 'Bash(git diff*)', 'Bash(git log*)',
   'Bash(git add *)', 'Bash(git commit *)', 'Bash(git push)', 'Bash(git restore --staged *)',
-  'Bash(npm run *)', 'Bash(npx tsc *)', 'Bash(node scripts/seo/*)',
+  'Bash(npm run *)', 'Bash(npx tsc *)', 'Bash(node scripts/seo/*)', 'Bash(node scripts/essai-contacts.mjs)',
   'PowerShell(npm run *)', 'PowerShell(git status*)', 'PowerShell(git diff*)',
   'mcp__claude-in-chrome'
 )

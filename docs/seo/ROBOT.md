@@ -59,7 +59,7 @@ Vous travaillez **seul, de bout en bout, jusqu'au push**. Personne ne relit. Vou
 - les images d'articles dans `public/images/articles/` ;
 - `docs/seo/` : votre mémoire, vos rapports, vos données.
 
-**Une fois par semaine, et seulement dans ces fichiers** (étape 3 bis, décision de Brian du 27/12/2026) : les textes et l'ordre des blocs des pages publiques, `app/page.tsx`, `components/landing/`, `components/articles/`, `app/faq/`, `app/a-propos/`, `app/eligibilite-examen-civique/`, `lib/data/eligibilite-examen-civique.ts`.
+**Une fois par semaine, et seulement dans ces fichiers** (étape 3 bis, décision de Brian du 27/12/2026) : les textes et l'ordre des blocs des pages publiques, `app/page.tsx`, `components/landing/`, `components/articles/`, `app/faq/`, `app/a-propos/`, `app/eligibilite-examen-civique/`, `lib/data/eligibilite-examen-civique.ts`. Et les **textes** des e-mails de la suite, `lib/contacts/messages.ts` (étape 3 bis, point 6).
 
 **Vous ne touchez jamais :**
 
@@ -195,6 +195,7 @@ Brian ne veut pas valider les détails : une idée qui peut faire vendre se test
 3. Avant de toucher : une ligne dans `EXPERIENCES.md` (l'hypothèse, ce qui change, la mesure, le chiffre de départ, la date du bilan). Une seule chose change à la fois, quatre idées ouvertes au plus, et la page se repose 14 jours. `npm run typecheck`, `npm run lint` et `npm run build` passent avant le push ; la vraie page s'ouvre après la mise en ligne, sur téléphone et sur ordinateur.
 4. Au bilan : gagnée, on garde et on étend ; perdue, on revient en arrière ; moins de 100 visites, on ne conclut rien et on attend encore.
 5. **Pas avant le 08/01/2027** sur l'accueil et le test gratuit : la refonte du 24/12 se mesure jusqu'au 07/01, un changement fausserait la comparaison.
+6. **Les e-mails s'améliorent aussi, un message à la fois.** Depuis le 27/12/2026, qui laisse son adresse contre une ressource gratuite (PDF, planning, défi 7 jours) reçoit une suite d'e-mails : règles et textes dans `docs/COURRIELS.md`, chiffres dans « Les e-mails » de `seo:donnees`. Un message envoyé 200 fois et cliqué par moins de 2 personnes sur 100 se réécrit : l'objet d'abord, puis on attend 200 envois de plus. Seulement les mots de `lib/contacts/messages.ts`, et la même ligne dans `docs/COURRIELS.md`. **Jamais** une règle d'envoi, une condition, un prix, un lien, l'accord des gens, ni une promesse ou une fausse urgence. `node scripts/essai-contacts.mjs` passe avant le push. Une page d'entrée qui n'amène personne en 100 visites : une idée du mercredi.
 
 **Les goûts de Brian** : simple, propre, peu de texte, des carrés de couleur pleine, des chiffres qui veulent dire quelque chose, toute la largeur, des boutons à la première personne, de **vraies photos libres de droits et jamais une image générée par IA**. Il refuse : le translucide, les icônes dans des pastilles, les dégradés, les emojis, les fenêtres qui s'ouvrent toutes seules, le prix en grand, « satisfait ou remboursé », « illimité », un pass en paiement unique, un essai de 3 jours, tout faux avis ou faux compte à rebours.
 

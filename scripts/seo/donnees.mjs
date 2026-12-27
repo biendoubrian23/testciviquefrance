@@ -798,6 +798,18 @@ async function lireSupabase() {
   }
   const lignes = [...serie.values()];
 
+  /*
+    Les ressources gratuites et leur suite d'e-mails : la vue `contacts_bilan`
+    (migration 20261228) ne rend que des decomptes, jamais une adresse.
+  */
+  let courriels = null;
+  try {
+    const { corps } = await rest('contacts_bilan?select=*&order=axe,envois.desc.nullslast');
+    courriels = corps ?? [];
+  } catch (e) {
+    noterErreur('supabase.courriels', e);
+  }
+
   const totaux = {};
   const depuis = (jours) => [`created_at=gte.${encodeURIComponent(minuitParis(decaler(AUJOURDHUI, -jours)).toISOString())}`];
   for (const [nom, lire] of Object.entries({
@@ -832,6 +844,7 @@ async function lireSupabase() {
       ventes_par_produit: typeof produits === 'undefined' ? null : trierObjet(produits),
     },
     serie: lignes,
+    courriels,
   };
 }
 
@@ -1243,6 +1256,23 @@ function resume(donnees, fichier) {
     l.push(`Ventes sur la periode ${t.ventes_periode ?? '?'} pour ${t.montant_eur_periode ?? '?'} EUR TTC (remboursements ${t.remboursements_periode ?? '?'}). Par produit : ${liste(t.ventes_par_produit)}.`);
     l.push(`Examens blancs termines ${t.examens_periode ?? '?'}, entrainements ${t.entrainements_periode ?? '?'}.`);
     l.push(`7 derniers jours (comptes / ventes) : ${supabase.serie.slice(-7).map((j) => `${j.jour.slice(5)} ${j.comptes ?? '?'}/${j.ventes ?? '?'}`).join(', ')}`);
+  }
+
+  l.push('', '## Les e-mails (ressources gratuites, depuis le debut)');
+  const bilan = supabase.courriels;
+  if (!bilan) l.push('Pas lus ce matin : voir les erreurs.');
+  else {
+    const axe = (nom) => bilan.filter((x) => x.axe === nom);
+    const tout = axe('tout')[0];
+    if (!tout) l.push('Personne encore.');
+    else {
+      l.push(`Adresses laissees ${tout.inscrits}, dont ${tout.accords} veulent le defi et la suite. Defis finis ${tout.defis_finis}, arrets ${tout.arrets}. E-mails ${tout.envois}, clics ${tout.clics}. Comptes ouverts apres ${tout.comptes}, achats apres ${tout.achats}.`);
+      for (const [nom, titre] of [['ressource', 'Par ressource'], ['page', 'Par page']]) {
+        l.push(`${titre} : ${axe(nom).sort((a, b) => b.inscrits - a.inscrits).slice(0, 8).map((x) => `${x.valeur} ${x.inscrits} (${x.accords} oui, ${x.achats} achats)`).join(' ; ')}.`);
+      }
+      l.push('Par message (envois / clics / comptes / achats) :');
+      for (const x of axe('message')) l.push(`- ${x.valeur} ${x.envois} / ${x.clics} / ${x.comptes} / ${x.achats}`);
+    }
   }
 
   l.push('', '## Search Console');
