@@ -38,8 +38,8 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 
 | Article | Point à vérifier |
 |---|---|
-| /articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant | **À réécrire en premier (27/12/2026)** : affirme sans source que la préfecture vérifie toujours les impôts |
-| /articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise | **À réécrire ensuite (27/12/2026)** : texte confus, chiffres sans source officielle datée |
+| ~~/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant~~ | Corrigé le 27/12/2026 (réécrit sur economie.gouv.fr, F31443, F358, F34175, F34746). impots.gouv.fr était en maintenance : relire le calendrier 2027 à sa parution |
+| /articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise | **À réécrire en premier (27/12/2026)** : texte confus, chiffres sans source officielle datée |
 | Les autres articles de démarches écrits avant le 20/10/2026 | Le 27/12/2026, un contrôle a trouvé des montants, des délais ou des règles faux dans beaucoup d'articles de cette époque (recours, taxes, plafonds, cotisations). Tant qu'il en reste, en revérifier un par jour sur service-public.gouv.fr, les plus lus d'abord |
 | ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
 | ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
@@ -901,7 +901,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 
 | Sujet | Requêtes | Volume | Remarque |
 |---|---|---|---|
-| L'Ofpra déménage : nouvelle adresse et ce qui change pour les convocations | ofpra adresse ; ofpra déménagement | à mesurer | Actualité de l'Ofpra (19 h, page officielle) ; actualité déjà à 5 sur 10 ; à lire sur ofpra.gouv.fr avant d'écrire, et à reporter dans `demande-asile-france-2026-…` et `ofpra-outre-mer-…` si l'adresse y figure |
+| ~~L'Ofpra déménage : nouvelle adresse et ce qui change pour les convocations~~ → `ofpra-nouvelle-adresse` (27/12) | ofpra adresse ; ofpra déménagement | à mesurer | Actualité de l'Ofpra (19 h, page officielle) ; actualité déjà à 5 sur 10 ; à lire sur ofpra.gouv.fr avant d'écrire, et à reporter dans `demande-asile-france-2026-…` et `ofpra-outre-mer-…` si l'adresse y figure |
 | Marocains et carte de résident : l'accord franco-marocain de 1987 et l'examen civique | marocain carte de résident examen civique ; accord franco marocain 1987 carte de résident | à mesurer | Blog d'avocat (24/12) ; à vérifier sur le texte de l'accord et service-public avant tout article ; recoupe `double-nationalite-franco-marocaine-…` |
 | Visa du conjoint d'un Européen : le Conseil d'État écarte l'exigence de transcription du mariage | visa conjoint européen ; transcription mariage visa | à mesurer | Juriguide (24/12) ; décision du Conseil d'État à lire à la source |
 | Timbre fiscal du renouvellement d'un titre de séjour | timbre fiscal titre de séjour renouvellement | à mesurer | Suggestion nouvelle ; section des pages taxes existantes (montant à vérifier sur A18881) |
@@ -916,3 +916,12 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Naturalisation déposée avant 2026 : examen civique ou B2 réclamé | naturalisation dossier avant 2026 examen civique | à mesurer | Blog d'avocat (24/12) ; à vérifier sur le décret n° 2025-648 (dispositions transitoires) avant d'écrire |
 | Réécritures courtes : surveiller la longue traîne | - | - | `oqtf-etudiant-…` (3 200 mots ramenés à 500) : 338 impressions avant, 38 après sur 28 jours, position tenue. Relire les autres pages coupées de plus de 80 % |
 
+## Vu le 27/12/2026 (Planificateur et veille)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| Où lire une décision de la CNDA : l'affichage et la notification | affichage décision cnda | 1 k à 10 k (27/12) | cnda.fr, à lire à la source ; compléterait `demande-asile-france-2026-…` |
+| L'autorisation provisoire de séjour (APS) | autorisation provisoire de séjour | 1 k à 10 k (27/12) | Vérifier d'abord nos pages existantes |
+| Ce qui change en janvier 2027 pour les étrangers | ce qui change au 1er janvier 2027 | 10 à 100 (+ 900 %) | Demande faible |
+
+**Pages à relire à date fixe** : `ofpra-nouvelle-adresse` après le 11/01/2027 (adresse du courrier sur la page de contact) ; `timbre-naturalisation-1000-euros-senat` le jour de la décision n° 2026-919 DC, puis à la parution de la loi de finances au Journal officiel.

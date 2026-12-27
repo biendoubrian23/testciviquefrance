@@ -579,3 +579,28 @@ Zone **France**, langue **French** (réglées par défaut, lues sous le champ de
 
 Sujet du jour (arrêté du 16/12/2026, Sécurité sociale) : règle officielle de moins de 72 heures, non mesurée. « attestation de prolongation d'instruction » : 1 k à 10 k (24/10/2026, moins de 60 jours).
 
+## 27/12/2026 (France, toutes les langues)
+
+Période : décembre 2025 à novembre 2026.
+
+| Requête | Volume mensuel | Note |
+|---|---|---|
+| ofpra | 100 k à 1 M | Requête de marque, tenue par ofpra.gouv.fr |
+| **ofpra adresse** | 1 k à 10 k | Servie par `ofpra-nouvelle-adresse` |
+| 201 rue carnot fontenay sous bois ; ofpra fontenay sous bois | 100 à 1 k | Même page |
+| ofpra déménagement | pas de donnée | Trop récent |
+| premier ministre | 10 k à 100 k | Grands sites en tête |
+| ce qui change au 1er janvier 2027 | 10 à 100 (+ 900 %) | - |
+| ce qui change en janvier 2027 ; loi immigration 2027 ; numéro fiscal étranger ; première déclaration d'impôts en france | 10 à 100 | - |
+| naturalisation 2027 ; première déclaration impôts étranger | pas de donnée | - |
+
+**« Trouver de nouveaux mots clés »** (deux premiers essais ratés : liste non chargée, puis un mot refusé ; le troisième a marché). 65 idées à 1 k et plus lues, dont :
+
+| Requête | Volume mensuel | Note |
+|---|---|---|
+| renouvellement titre de séjour ; demande de titre de séjour ; regroupement familial | 10 k à 100 k | Pages existantes |
+| première déclaration impôt ; premiere declaration impot | 1 k à 10 k | Servie par la page réécrite le 27/12 |
+| affichage décision cnda | 1 k à 10 k | **Aucune page** : candidat |
+| protection subsidiaire ; droit d'asile | 1 k à 10 k | Candidat déjà en banque |
+| autorisation provisoire de séjour | 1 k à 10 k | À vérifier : page dédiée ? |
+| changement d'adresse titre de séjour ; renouvellement titre de séjour étudiant | 1 k à 10 k (- 90 %) | En baisse |
