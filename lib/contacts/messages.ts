@@ -248,7 +248,7 @@ const TEXTES: Record<Exclude<Modele, `defi_${number}` | 'conseil'>, (p: Contact,
     apercu: 'Sans réponse de votre part, nous n’écrirons plus.',
     titre: 'On continue, ou on arrête ?',
     blocs: [
-      texte('Vous n’avez pas ouvert nos derniers messages. Nous n’insistons pas : sans réponse de votre part, celui-ci est le dernier.'),
+      texte('Nos derniers messages sont restés sans suite. Nous n’insistons pas : sans réponse de votre part, celui-ci est le dernier.'),
       texte('Vous préparez toujours l’examen ? Touchez le bouton, et la suite reprend.'),
       bouton('Continuer à recevoir les messages', 'continuer'),
     ],

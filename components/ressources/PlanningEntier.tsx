@@ -54,7 +54,7 @@ export default function PlanningEntier({ livraison, donnees, auj }: { livraison:
             </select>
           </label>
           <a href={`/api/contacts/agenda/${livraison}?h=${heure}`} onClick={() => suivre('planning_agenda', {})} className="bouton-discret w-full py-3.5 text-base">
-            <CalendarPlus aria-hidden="true" className="h-5 w-5" /> Mettre dans mon agenda
+            <CalendarPlus aria-hidden="true" className="h-5 w-5" /> Dans mon agenda
           </a>
         </div>
       </div>
