@@ -56,6 +56,7 @@ process.emitWarning = (alerte, ...reste) => {
   avertirNode.call(process, alerte, ...reste);
 };
 const site = (chemin) => import(new URL(chemin, RACINE).href);
+const RESSOURCES_CHEMINS = ['/ressources-gratuites', '/examen-civique-pdf', '/planning-revision-examen-civique', '/defi-7-jours'];
 const { ARTICLES } = await site('contenu/articles.ts');
 const { placesDesAppels, ancres, sommaire, recentPourActualites } = await site('lib/article.ts');
 const { cheminRubrique, articlesDeRubrique } = await site('lib/maillage.ts');
@@ -197,6 +198,8 @@ for (const a of ARTICLES) {
       liensAppel.some(([emp, balise]) => emp === e && balise.includes(`href="/${e === 'fin' ? 'signup' : 'test-gratuit'}?c=${a.slug}&amp;m=blog&amp;e=${e}"`)),
     );
   }
+  // La ressource gratuite de la rubrique (`placeRessource`) : une seule, jamais collee a un autre bouton.
+  verifier(`${chemin} porte une ressource gratuite, une seule`, (html.match(/data-ressource="/g) ?? []).length === 1);
   for (const id of ancres(a.blocs).filter(Boolean)) verifier(`${chemin} porte l'ancre #${id}`, html.includes(`id="${id}"`));
   verifier(`${chemin} a son sommaire`, sommaire(a.blocs).every((e) => html.includes(`href="#${e.id}"`)));
   verifier(`${chemin} suit la lecture section par section`, html.includes('data-corps'));
@@ -223,7 +226,7 @@ console.log('\nliste, accueil, plan du site, flux');
       new RegExp(`<loc>${SITE}/articles/${a.slug}</loc>\\s*<lastmod>${a.modifieLe}`).test(plan),
     );
   }
-  for (const p of ['/eligibilite-examen-civique', '/tarifs', '/cours', ...RUBRIQUES_CHEMINS]) verifier(`/sitemap.xml porte ${p}`, plan.includes(`<loc>${SITE}${p}</loc>`));
+  for (const p of ['/eligibilite-examen-civique', '/tarifs', '/cours', ...RESSOURCES_CHEMINS, ...RUBRIQUES_CHEMINS]) verifier(`/sitemap.xml porte ${p}`, plan.includes(`<loc>${SITE}${p}</loc>`));
   for (const ancienne of Object.keys(REDIRIGEES)) verifier(`/sitemap.xml ne porte plus ${ancienne}`, !plan.includes(`<loc>${SITE}${ancienne}</loc>`));
   const dates = new Set([...plan.matchAll(/<lastmod>([^<]{10})/g)].map((m) => m[1]));
   verifier('/sitemap.xml porte des lastmod varies (jamais la date du jour pour tout le monde)', dates.size >= 5, `${dates.size} date(s) distincte(s)`);
@@ -245,6 +248,36 @@ console.log('\nliste, accueil, plan du site, flux');
     else verifier(`/sitemap-news.xml ne porte pas ${a.slug}, publie il y a plus de 48 heures`, !present);
   }
   verifier('/sitemap-news.xml ne porte que des articles', [...news.matchAll(/<loc>([^<]+)<\/loc>/g)].every((m) => m[1].startsWith(`${SITE}/articles/`)));
+}
+
+/* -------------------------------------------------- ressources gratuites */
+console.log('\nressources gratuites');
+{
+  const robots = await (await lire('/robots.txt')).text();
+  for (const chemin of RESSOURCES_CHEMINS) {
+    const rep = await lire(chemin);
+    const html = await rep.text();
+    // Les ancres de React coupent un texte en morceaux : on les retire pour lire comme un visiteur.
+    const lu = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<!--.*?-->/g, '').replace(/<[^>]+>/g, ' ');
+    verifier(`${chemin} repond`, rep.status === 200, String(rep.status));
+    verifier(`${chemin} a une canonique`, html.includes(`<link rel="canonical" href="${SITE}${chemin}"`));
+    verifier(`${chemin} a un seul h1`, (html.match(/<h1\b/g) ?? []).length === 1);
+    verifier(`${chemin} declare une ressource gratuite et sa FAQ`, html.includes('"LearningResource"') && html.includes('"FAQPage"'));
+    verifier(`${chemin} dit ses sources`, lu.includes('Sources') && html.includes('interieur.gouv.fr'));
+    verifier(`${chemin} n'a pas de tiret long`, !/[\u2013\u2014]/.test(lu));
+    verifier(`${chemin} ne promet pas ce qui n'existe pas`, !/satisfait ou rembours|illimit|100 ?% de r[eé]ussite/i.test(lu));
+  }
+  const pdf = await (await lire('/examen-civique-pdf')).text();
+  verifier('/examen-civique-pdf donne dix questions et leurs reponses sans JavaScript', (pdf.match(/<details class="group overflow-hidden/g) ?? []).length === 10);
+  const jours = await (await lire('/planning-revision-examen-civique')).text();
+  verifier('/planning-revision-examen-civique montre sept jours sans JavaScript', (jours.match(/h-14 w-14/g) ?? []).length === 7);
+  for (const p of ['/defi/', '/pour-vous/', '/mes-emails/', '/ma-ressource/']) {
+    verifier(`robots.txt ferme ${p} a tous`, robots.split(`Disallow: ${p}`).length === robots.split(/^User-agent: .*\r?\n(?!User-agent)/m).length);
+  }
+  for (const nom of ['carte-pluriannuelle', 'carte-resident', 'naturalisation']) {
+    const r = await lire(`/ressources/questions-examen-civique-${nom}.pdf`);
+    verifier(`le PDF ${nom} est servi, hors des moteurs`, r.ok && /pdf/.test(r.headers.get('content-type') ?? '') && r.headers.get('x-robots-tag') === 'noindex');
+  }
 }
 
 /* --------------------------------------------------------------- mesure */
