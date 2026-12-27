@@ -8,13 +8,14 @@ import { texteLu } from './accord';
 import { EQUIVALENT, JOURS_DEFI, passerAvant, prochainMessage, situation, type Choix, type Contact, type Demarche, type EnvoiFait, type ReponseDefi } from './cerveau';
 import { ouverte, parCourriel, QUESTION_PUBLIQUE, questionDuJour, rendu, type Rendu } from './defi';
 import { lienDe, livrer as ecrireLivraison, rediger } from './messages';
-import { lireDonnees, type DonneesPlanning } from './planning';
+import { lireDonnees, POIDS, type DonneesPlanning } from './planning';
 import type { IdRessource } from './ressources';
 
 /** Le lien entre la base et la suite d'e-mails. Tout passe par la clé de service ; une personne est désignée par le jeton de ses e-mails. */
 const SITE = 'https://www.testciviquefrance.fr';
 /** Sur les 250 e-mails du jour, 180 au plus pour les ressources demandées : une vague de demandes ne prive personne de ses rappels. */
 const LIVRAISONS_PAR_JOUR = 180;
+const THEMES = Object.keys(POIDS) as ThemeExamen[];
 const verifier = ({ error }: { error: { message: string } | null }, quoi: string) => {
   if (error) throw new Error(`${quoi} : ${error.message}`);
 };
@@ -218,13 +219,17 @@ const poser = async (contact: string, jour: number, q: { question: string; theme
 export type Demande = { ressource: IdRessource; email: string; donnees: unknown; accord: boolean; page: string };
 /** Ce qui est gardé d'une demande : `null` quand elle est illisible. */
 async function preparer({ ressource, donnees }: Demande, auj: string): Promise<{ donnees: object; utile: object } | null> {
-  const d = (donnees ?? {}) as { demarche?: Demarche; choix?: unknown };
+  const d = (donnees ?? {}) as { demarche?: Demarche; choix?: unknown; faibles?: unknown };
   if (ressource === 'planning') {
     const p = lireDonnees(donnees, auj);
     return p && { donnees: p, utile: { demarche: p.demarche, minutes: p.minutes, ...(p.examen && { examen_le: p.examen }) } };
   }
   if (ressource === 'pdf') return ['CSP', 'CR', 'NAT'].includes(d.demarche ?? '') ? { donnees: { demarche: d.demarche }, utile: { demarche: d.demarche } } : null;
-  if (d.choix === undefined || d.choix === null) return { donnees: {}, utile: {} };
+  if (d.choix === undefined || d.choix === null) {
+    // Venu du test gratuit : les thèmes ratés, pour que le défi commence par eux.
+    const faibles = Array.isArray(d.faibles) ? THEMES.filter((t) => (d.faibles as unknown[]).includes(t)).sort((a, b) => (d.faibles as string[]).indexOf(a) - (d.faibles as string[]).indexOf(b)) : [];
+    return { donnees: {}, utile: faibles.length ? { faibles } : {} };
+  }
   if (!Number.isInteger(d.choix) || (d.choix as number) < 0 || (d.choix as number) > 3) return null;
   const q = (await banqueDuDefi()).get(QUESTION_PUBLIQUE)!;
   return { donnees: {}, utile: { jour1: { question: QUESTION_PUBLIQUE, theme: q.theme, niveau: q.niveau, choix: d.choix, juste: d.choix === q.bonne } } };

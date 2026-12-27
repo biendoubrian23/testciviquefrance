@@ -7,8 +7,8 @@ import { cn } from '@/lib/utils/cn';
 
 const TEXTES: Record<IdRessource, { href: string; titre: string; texte: string; bouton: string; fond: string }> = {
   pdf: { href: '/examen-civique-pdf', titre: 'Les questions officielles, avec les réponses', texte: 'Un PDF gratuit à imprimer, selon votre démarche.', bouton: 'Recevoir le PDF', fond: 'bg-[#2563EB] text-white' },
-  planning: { href: '/planning-revision-examen-civique', titre: 'Votre planning de révision', texte: 'Votre date, vos minutes par jour : le programme s’affiche. Gratuit.', bouton: 'Faire mon planning', fond: 'bg-[#F59E0B] text-gray-900' },
-  defi: { href: '/defi-7-jours', titre: 'Le défi 7 jours', texte: 'Une question par jour, corrigée tout de suite. Gratuit, sans compte.', bouton: 'Répondre à la première', fond: 'bg-[#0F766E] text-white' },
+  planning: { href: '/planning-revision-examen-civique', titre: 'Votre planning pour l’examen civique', texte: 'Votre date, vos minutes par jour : le programme s’affiche. Gratuit.', bouton: 'Faire mon planning', fond: 'bg-[#F59E0B] text-gray-900' },
+  defi: { href: '/defi-7-jours', titre: 'Examen civique : le défi 7 jours', texte: 'Une question par jour, corrigée tout de suite. Gratuit, sans compte.', bouton: 'Répondre à la première', fond: 'bg-[#0F766E] text-white' },
 };
 
 /** Une ressource gratuite proposée ailleurs sur le site : un bandeau de couleur dans la page, jamais une fenêtre. */

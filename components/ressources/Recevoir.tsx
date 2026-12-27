@@ -16,7 +16,7 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
  * Le formulaire des ressources : une adresse, et deux boutons qui sont un vrai choix. Le grand donne la ressource et le défi
  * 7 jours, l'autre la ressource seule ; ce que « le défi » veut dire est écrit entre les deux (`lib/contacts/accord.ts`).
  */
-export default function Recevoir({ ressource, donnees = {} }: { ressource: IdRessource; donnees?: object }) {
+export default function Recevoir({ ressource, donnees = {}, titre }: { ressource: IdRessource; donnees?: object; titre?: string }) {
   const { user } = useAuth();
   const page = usePathname();
   const champ = useId();
@@ -90,7 +90,7 @@ export default function Recevoir({ ressource, donnees = {} }: { ressource: IdRes
       }}
     >
       <label htmlFor={champ} className="block text-lg font-bold text-gray-900">
-        {insecable(TITRES[ressource])}
+        {insecable(titre ?? TITRES[ressource])}
       </label>
       <input
         ref={saisie}
@@ -109,7 +109,7 @@ export default function Recevoir({ ressource, donnees = {} }: { ressource: IdRes
         }}
         aria-invalid={Boolean(erreur)}
         aria-describedby={erreur ? `${champ}-erreur` : undefined}
-        className="champ mt-3 text-base"
+        className="champ ph-no-capture mt-3 text-base"
       />
       <label className="sr-only" aria-hidden="true">
         Ne remplissez pas ce champ
