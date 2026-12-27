@@ -69,8 +69,10 @@ async function parId(id: string): Promise<Fiche | null> {
 }
 export async function parJeton(jeton: string): Promise<Fiche | null> {
   if (!UUID.test(jeton)) return null;
-  const { data } = await createAdminClient().from('contacts').select('id').eq('jeton', jeton).maybeSingle();
-  return data ? parId(data.id) : null;
+  // Une panne n'est pas un lien inconnu : elle remonte, et la page dit de réessayer.
+  const r = await createAdminClient().from('contacts').select('id').eq('jeton', jeton).maybeSingle();
+  verifier(r, 'Contact');
+  return r.data ? parId(r.data.id) : null;
 }
 
 /* ---------- Envoyer ---------- */
@@ -268,7 +270,8 @@ export type Livree = { ressource: IdRessource; donnees: DonneesPlanning; accord:
 /** La page privée d'une ressource. */
 export async function lireLivraison(id: string): Promise<Livree | null> {
   if (!UUID.test(id)) return null;
-  const { data } = await createAdminClient().from('livraisons').select('ressource, donnees, accord, appliquee_le, contacts(jeton)').eq('id', id).maybeSingle();
+  const { data, error } = await createAdminClient().from('livraisons').select('ressource, donnees, accord, appliquee_le, contacts(jeton)').eq('id', id).maybeSingle();
+  verifier({ error }, 'Livraison');
   if (!data) return null;
   const { jeton } = data.contacts as unknown as { jeton: string };
   return { ressource: data.ressource as IdRessource, donnees: data.donnees as DonneesPlanning, accord: data.accord, appliquee: data.appliquee_le !== null, jeton };
