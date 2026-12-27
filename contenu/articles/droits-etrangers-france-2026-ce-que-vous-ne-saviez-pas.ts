@@ -181,8 +181,8 @@ const article: Article = {
       type: "liste",
       style: "puces",
       items: [
-        "**Le RAPO** (Recours Administratif Préalable Obligatoire) : contestation directe auprès de la préfecture dans un délai de **30 jours** suivant la notification. C'est la voie la moins coûteuse et parfois la plus rapide",
-        "**Le tribunal administratif** : recours juridictionnel dans un délai de **2 mois** (attention : le RAPO suspend ce délai)",
+        "**Le recours gracieux** : une lettre au préfet pour lui demander de revoir sa décision, dans un délai de **2 mois** en métropole ([service-public, F2474](https://www.service-public.gouv.fr/particuliers/vosdroits/F2474)). Il est gratuit",
+        "**Le tribunal administratif** : recours juridictionnel dans un délai de **2 mois** en général. Le recours gracieux interrompt ce délai, sauf contre une OQTF, où les délais sont plus courts",
         "**La CNDA** (Cour Nationale du Droit d'Asile) : pour les recours spécifiques aux demandeurs d'asile après refus de l'OFPRA",
       ],
     },

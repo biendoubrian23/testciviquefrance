@@ -11,7 +11,7 @@ const article: Article = {
   slug: "prime-retour-volontaire-france-2026-conditions-demarches",
   titre: "Prime de retour volontaire 2026 : jusqu'à 2 500 € pour rentrer chez soi, conditions, démarches et pièges à éviter",
   titreSeo: "Prime de retour volontaire 2026 : jusqu'à 2 500 € pour rentrer chez soi, conditions, démarches et pièges à éviter",
-  resume: "La France paie jusqu'à 2 500 € + billet d'avion pour les étrangers qui souhaitent rentrer dans leur pays. Mais attention : vous perdez votre titre de séjour, vos droits à retraite et votre ancienneté de résidence. Ce que personne ne vous dit avant de signer.",
+  resume: "Aide au retour : jusqu'à 1 200 € par personne en général. Les 2 500 € sont un montant majoré, que l'OFII peut accorder à la demande du préfet.",
   chapo: "La France propose une aide financière pour les étrangers qui souhaitent rentrer dans leur pays d'origine, et la plupart des gens qui pourraient en bénéficier ne le savent pas. Cette aide s'appelle l'**Aide au Retour Volontaire (ARV)**. Dans le cas général, elle va jusqu'à **1 200 € par personne**, et jusqu'à **2 500 €** quand un montant majoré est accordé. Elle est versée aux étrangers en situation irrégulière, le plus souvent après une obligation de quitter le territoire français (OQTF). Ce guide explique exactement qui peut en bénéficier, combien on reçoit vraiment, comment faire la demande, et surtout les conséquences à long terme sur vos droits en France, que beaucoup de gens découvrent trop tard.",
   publieLe: "2026-04-12",
   modifieLe: "2026-04-12",
@@ -285,7 +285,6 @@ const article: Article = {
       type: "liste",
       style: "puces",
       items: [
-        "Vos droits à la **retraite française** pour les années cotisées (sauf si une convention bilatérale existe entre la France et votre pays, vérifiez avant de partir)",
         "Votre affiliation à l'**Assurance Maladie** (CPAM)",
         "Vos droits en cours à la **CAF** (APL, allocations familiales)",
         "L'ancienneté que vous aviez accumulée pour une future naturalisation",
@@ -306,7 +305,7 @@ const article: Article = {
       style: "puces",
       items: [
         "Avez-vous des enfants français dont la présence en France vous protégerait en cas de recours OQTF ?",
-        "Avez-vous des droits à la retraite française que vous perdriez ?",
+        "Avez-vous fait le point sur vos droits à la retraite française ?",
         "Existe-t-il une voie de régularisation que vous n'avez pas explorée ?",
         "Votre situation en France est-elle vraiment sans issue, ou est-ce un moment de découragement passager ?",
       ],
@@ -320,7 +319,7 @@ const article: Article = {
     { type: "h3", texte: "Piège 2 : Partir sans vérifier ses droits à la retraite" },
     {
       type: "p",
-      texte: "Des dizaines de personnes sont parties avec une prime de retour volontaire sans savoir qu'elles avaient accumulé des droits à retraite en France. Avant de partir, contactez votre **caisse de retraite (CNAV ou MSA)** pour connaître vos droits et les conventions bilatérales applicables.",
+      texte: "Si vous avez travaillé et cotisé en France, vous avez pu y acquérir des droits à la retraite. Avant de partir, faites le point avec le service « Consulter ma carrière » de l'[Assurance retraite](https://www.lassuranceretraite.fr/portail-info/portail-info/sites/pub/home/retraite/mes-demarches/retraite-etranger.html), et demandez à votre caisse s'il existe un accord entre la France et votre pays.",
     },
     { type: "h3", texte: "Piège 3 : Partir en pensant pouvoir revenir facilement" },
     {

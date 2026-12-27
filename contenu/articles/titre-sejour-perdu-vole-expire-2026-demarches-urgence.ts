@@ -87,7 +87,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "**Coût du duplicata** : 25 € (timbre fiscal) pour un vol comme pour une perte.",
+      texte: "**Coût du duplicata** : 350 € en timbres fiscaux dans le cas général, 150 € pour certaines cartes (étudiant, regroupement familial, saisonnier), pour un vol comme pour une perte.",
     },
     {
       type: "h2",
@@ -166,8 +166,8 @@ const article: Article = {
       type: "liste",
       style: "puces",
       items: [
-        "**Duplicata (perte/vol)** : 25 € (timbre fiscal)",
-        "**Renouvellement** : variable selon le type de titre (75 € à 225 €)",
+        "**Duplicata (perte/vol)** : 350 €, ou 150 € au tarif minoré (timbre fiscal)",
+        "**Renouvellement** : 250 €, ou 100 € au tarif minoré",
         "**Déclaration de perte/vol** : gratuite",
         "**Dépôt de plainte** : gratuit",
       ],
@@ -186,7 +186,7 @@ const article: Article = {
   faq: [
     {
       question: "Combien coûte un duplicata de titre de séjour ?",
-      reponse: "Le duplicata coûte 25 € sous forme de timbre fiscal, que ce soit pour une perte ou un vol. La déclaration de perte et le dépôt de plainte sont gratuits.",
+      reponse: "Le duplicata coûte 350 € en timbres fiscaux dans le cas général, et 150 € pour certaines cartes, comme la carte étudiant. Le prix est le même pour une perte ou un vol. La déclaration de perte et le dépôt de plainte sont gratuits.",
     },
     {
       question: "Puis-je travailler avec un récépissé ?",
@@ -203,10 +203,25 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "Service-Public.fr, Perte ou vol de carte de séjour",
-      url: "https://www.service-public.fr/particuliers/vosdroits/F11991",
+      titre: "Service-Public : ce que coûtent les titres de séjour depuis le 1er mai 2026 (A18881)",
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
       type: "officiel",
-      description: "Procédure officielle en cas de perte ou vol de titre de séjour",
+      description: "Montants des timbres fiscaux et de la taxe de validation des visas de long séjour.",
+      luLe: "2026-12-27",
+    },
+    {
+      titre: "Service-Public, Que faire en cas de vol de sa carte de séjour ? (F22312)",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F22312",
+      type: "officiel",
+      description: "Plainte, demande de duplicata et coût",
+      luLe: "2026-12-27",
+    },
+    {
+      titre: "Service-Public, Que faire en cas de perte de sa carte de séjour ? (F21032)",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21032",
+      type: "officiel",
+      description: "Démarche et coût du duplicata",
+      luLe: "2026-12-27",
     },
     {
       titre: "ANEF : Démarches en ligne",

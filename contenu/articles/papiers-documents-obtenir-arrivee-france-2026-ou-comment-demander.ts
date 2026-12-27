@@ -97,7 +97,7 @@ const article: Article = {
       items: [
         "Votre visa VLS-TS",
         "Votre adresse en France",
-        "Le paiement de la **taxe OFII** (par exemple **60 €** pour les étudiants ; **225 €** pour la plupart des autres motifs, salarié, conjoint de Français, visiteur, regroupement familial)",
+        "Le paiement de la **taxe de validation** : **300 €** au tarif normal, ou **100 €** au tarif minoré (étudiant, regroupement familial, travailleur saisonnier, etc.)",
       ],
     },
     {
@@ -229,7 +229,7 @@ const article: Article = {
   faq: [
     {
       question: "Quel est le tout premier papier à régler en arrivant en France ?",
-      reponse: "La validation de votre visa VLS-TS, en ligne sur la plateforme ANEF, dans les 3 mois suivant votre arrivée. C'est ce qui vous place en séjour régulier et conditionne toutes les autres démarches. Elle implique le paiement de la taxe OFII (60 € pour les étudiants, 225 € pour la plupart des autres motifs).",
+      reponse: "La validation de votre visa VLS-TS, en ligne sur la plateforme ANEF, dans les 3 mois suivant votre arrivée. C'est ce qui vous place en séjour régulier et conditionne toutes les autres démarches. Elle implique le paiement d'une taxe (100 € pour les étudiants et quelques autres motifs, 300 € au tarif normal).",
     },
     {
       question: "Quels documents sont les plus souvent demandés en France ?",
@@ -249,6 +249,13 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Service-Public : ce que coûtent les titres de séjour depuis le 1er mai 2026 (A18881)",
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
+      type: "officiel",
+      description: "Montants des timbres fiscaux et de la taxe de validation des visas de long séjour.",
+      luLe: "2026-12-27",
+    },
     {
       titre: "ANEF : Administration numérique pour les étrangers en France",
       url: "https://administration-etrangers-en-france.interieur.gouv.fr/",

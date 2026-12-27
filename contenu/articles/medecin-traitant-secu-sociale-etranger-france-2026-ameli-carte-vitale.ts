@@ -158,7 +158,7 @@ const article: Article = {
       type: "tableau",
       entetes: ["Situation", "Remboursement Sécu (secteur 1)"],
       lignes: [
-        ["Consulter votre médecin traitant", "70% du tarif conventionné (23 €) = 16,10 €"],
+        ["Consulter votre médecin traitant", "70 % de 30 €, moins 2 € de participation = 19 €"],
         ["Consulter un spécialiste sur orientation du MT", "70%"],
         ["Consulter un spécialiste SANS passer par le MT", "30% seulement"],
         ["Consulter un généraliste qui n'est pas votre MT", "30%"],
@@ -258,7 +258,7 @@ const article: Article = {
     { type: "h3", texte: "Téléconsultation" },
     {
       type: "p",
-      texte: "Depuis 2020, la téléconsultation est remboursée par la Sécurité sociale au même tarif qu'une consultation en présentiel (70% du tarif de 25 €). Plateformes reconnues : Doctolib, Livi, Qare, Medadom. Vous avez besoin d'une carte Vitale et d'une connexion internet.",
+      texte: "Depuis 2020, la téléconsultation est remboursée par la Sécurité sociale au même tarif qu'une consultation en présentiel (70 % du tarif, 30 € chez un généraliste de secteur 1). Plateformes reconnues : Doctolib, Livi, Qare, Medadom. Vous avez besoin d'une carte Vitale et d'une connexion internet.",
     },
     { type: "h3", texte: "Pharmacie sans ordonnance" },
     {
@@ -291,6 +291,13 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Ameli.fr, Tarifs des consultations et téléconsultations en métropole",
+      url: "https://www.ameli.fr/assure/remboursements/rembourse/consultations-telemedecine/metropole",
+      type: "officiel",
+      description: "Tarifs et remboursements applicables au 1er janvier 2026.",
+      luLe: "2026-12-27",
+    },
     {
       titre: "Ameli.fr, Protection sociale à l'accueil en France",
       url: "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france",

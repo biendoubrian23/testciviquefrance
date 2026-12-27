@@ -282,7 +282,7 @@ const article: Article = {
       ],
     },
     { type: "h2", texte: "L'euro, monnaie commune", id: "euro-monnaie" },
-    { type: "p", texte: "L'euro est la monnaie unique de 20 pays de l'Union européenne (zone euro) :" },
+    { type: "p", texte: "L'euro est la monnaie unique de 21 pays de l'Union européenne (zone euro) :" },
     { type: "p", texte: "**Histoire de l'euro :**" },
     {
       type: "liste",
@@ -294,10 +294,10 @@ const article: Article = {
         "En France, l'euro a remplacé le **franc français**",
       ],
     },
-    { type: "p", texte: "**Les pays de la zone euro (20 pays) :**" },
+    { type: "p", texte: "**Les pays de la zone euro (21 pays) :**" },
     {
       type: "p",
-      texte: "Allemagne, Autriche, Belgique, Chypre, Croatie, Espagne, Estonie, Finlande, France, Grèce, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Portugal, Slovaquie, Slovénie.",
+      texte: "Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Espagne, Estonie, Finlande, France, Grèce, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Portugal, Slovaquie, Slovénie.",
     },
     { type: "p", texte: "**Symbole et gestion :**" },
     {
@@ -360,6 +360,13 @@ const article: Article = {
     { id: "nXimESI0mQo", titre: "L'Union européenne et la France expliquées" },
   ],
   sources: [
+    {
+      titre: "Union européenne : pays utilisant l'euro",
+      url: "https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_fr",
+      type: "officiel",
+      description: "Les 21 pays de la zone euro.",
+      luLe: "2026-12-27",
+    },
     {
       titre: "Union européenne - Site officiel",
       url: "https://european-union.europa.eu/index_fr",

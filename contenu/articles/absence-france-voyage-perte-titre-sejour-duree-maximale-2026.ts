@@ -279,7 +279,7 @@ const article: Article = {
     { type: "h3", texte: "Le pire scénario et vos droits" },
     {
       type: "p",
-      texte: "Si votre titre est refusé, vous recevrez une décision motivée contre laquelle vous pouvez exercer un **recours administratif (RAPO)** dans les 30 jours ou saisir le **tribunal administratif** dans les 2 mois. L'aide juridictionnelle est disponible pour couvrir les frais d'avocat.",
+      texte: "Si votre titre est refusé, vous recevrez une décision motivée contre laquelle vous pouvez en général faire un **recours gracieux** auprès du préfet ou saisir le **tribunal administratif**, dans les 2 mois en métropole ([service-public, F2474](https://www.service-public.gouv.fr/particuliers/vosdroits/F2474)). Le délai exact est écrit sur la décision : il est plus court avec une obligation de quitter la France (OQTF). L'aide juridictionnelle est disponible pour couvrir les frais d'avocat.",
     },
     {
       type: "encadre",

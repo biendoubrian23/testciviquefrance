@@ -274,7 +274,7 @@ const article: Article = {
       style: "puces",
       items: [
         "**La Banque de France** est la banque centrale française, membre de la Banque Centrale Européenne (BCE). Elle régule le système bancaire et garantit le droit au compte.",
-        "**L'euro** est la monnaie officielle de la France depuis le 1er janvier 2002 (mise en circulation des pièces et billets). La France fait partie de la **zone euro** (19 puis 20 pays membres).",
+        "**L'euro** est la monnaie officielle de la France depuis le 1er janvier 2002 (mise en circulation des pièces et billets). La France fait partie de la **zone euro** (21 pays membres).",
         "**L'IBAN** (International Bank Account Number) est le standard européen d'identification des comptes bancaires, mis en place dans le cadre de l'espace SEPA.",
         "Le **secret bancaire** est garanti en France mais peut être levé par décision judiciaire ou dans le cadre de la lutte contre le blanchiment (Tracfin).",
         "La **garantie des dépôts** est assurée jusqu'à **100 000 €** par banque et par client par le Fonds de Garantie des Dépôts et de Résolution (FGDR).",

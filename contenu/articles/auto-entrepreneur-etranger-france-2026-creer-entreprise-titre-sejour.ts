@@ -166,10 +166,10 @@ const article: Article = {
       type: "tableau",
       entetes: ["Type d'activité", "Taux de cotisation", "Plafond CA annuel 2026"],
       lignes: [
-        ["Vente de marchandises", "12,3 %", "188 700 €"],
-        ["Prestations de services (BIC)", "21,2 %", "77 700 €"],
-        ["Prestations de services (BNC)", "21,1 %", "77 700 €"],
-        ["Professions libérales (CIPAV)", "21,2 %", "77 700 €"],
+        ["Vente de marchandises", "12,3 %", "203 100 €"],
+        ["Prestations de services (BIC)", "21,2 %", "83 600 €"],
+        ["Professions libérales non réglementées (BNC)", "25,6 %", "83 600 €"],
+        ["Professions libérales relevant de la CIPAV", "23,2 %", "83 600 €"],
       ],
     },
     {
@@ -251,7 +251,7 @@ const article: Article = {
       type: "liste",
       style: "puces",
       items: [
-        "**ACRE** (Aide à la Création ou Reprise d'Entreprise) : exonération partielle de cotisations sociales la 1re année (-50 %)",
+        "**ACRE** (Aide à la Création ou Reprise d'Entreprise) : baisse de 25 % des cotisations sociales la 1re année, sous conditions, sur demande à l'Urssaf",
         "**ARCE** : si vous percevez l'ARE (allocation chômage), vous pouvez recevoir 60 % de vos droits restants en capital",
         "**Prêt d'honneur** : prêt à taux zéro via Initiative France ou Réseau Entreprendre (5 000 à 50 000 €)",
         "**Microcrédit professionnel** : via l'ADIE (Association pour le Droit à l'Initiative Économique), jusqu'à 12 000 €",
@@ -311,6 +311,20 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Service-Public Entreprendre, Régime micro-social (F37353)",
+      url: "https://entreprendre.service-public.gouv.fr/vosdroits/F37353",
+      type: "officiel",
+      description: "Seuils de chiffre d'affaires et taux de cotisations de la micro-entreprise en 2026.",
+      luLe: "2026-12-27",
+    },
+    {
+      titre: "Service-Public Entreprendre, Aide à la création ou à la reprise d'une entreprise, Acre (F11677)",
+      url: "https://entreprendre.service-public.gouv.fr/vosdroits/F11677",
+      type: "officiel",
+      description: "Conditions, taux de réduction et demande de l'Acre.",
+      luLe: "2026-12-27",
+    },
     {
       titre: "Service-Public Entreprendre, Un étranger peut-il créer une entreprise en France ?",
       url: "https://entreprendre.service-public.gouv.fr/vosdroits/F22494",

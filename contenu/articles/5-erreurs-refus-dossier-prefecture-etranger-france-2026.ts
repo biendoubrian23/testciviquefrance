@@ -154,7 +154,7 @@ const article: Article = {
     { type: "h3", texte: "Les 4 erreurs classiques avec les timbres fiscaux" },
     {
       type: "p",
-      texte: "**Erreur 3a : Montant incorrect** : Le tarif varie selon le type de titre demandé. Un timbre de 225 € acheté pour un titre de séjour temporaire ne peut pas servir pour une carte de résident si les montants diffèrent. Vérifiez le montant exact sur service-public.fr avant d'acheter.",
+      texte: "**Erreur 3a : Montant incorrect** : Le tarif varie selon le type de titre demandé. Depuis le 1er mai 2026, un premier titre coûte 350 € (150 € au tarif minoré) et un renouvellement 250 € (100 € au tarif minoré), selon [service-public](https://www.service-public.gouv.fr/particuliers/actualites/A18881). Vérifiez le montant exact sur service-public.fr avant d'acheter.",
     },
     {
       type: "p",
@@ -317,7 +317,7 @@ const article: Article = {
   faq: [
     {
       question: "Que faire si mon dossier est refusé en préfecture ?",
-      reponse: "Si votre dossier est refusé pour dossier incomplet, demandez un récépissé écrit précisant les documents manquants. Vous avez généralement le droit de revenir compléter votre dossier dans un délai donné. Si c'est un refus sur le fond (refus de titre), vous disposez de 30 jours pour exercer un recours administratif (RAPO) ou de 2 mois pour saisir le tribunal administratif.",
+      reponse: "Si votre dossier est refusé pour dossier incomplet, demandez un récépissé écrit précisant les documents manquants. Vous avez généralement le droit de revenir compléter votre dossier dans un délai donné. Si c'est un refus sur le fond (refus de titre), vous avez en général 2 mois pour écrire au préfet (recours gracieux) ou saisir le tribunal administratif. Le délai exact est écrit sur la décision : il est plus court si elle contient une obligation de quitter la France (OQTF).",
     },
     {
       question: "Les préfectures ont-elles toutes les mêmes exigences ?",

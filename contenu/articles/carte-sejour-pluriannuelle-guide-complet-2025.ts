@@ -111,7 +111,7 @@ const article: Article = {
         "Passeport en cours de validité",
         "Justificatif de domicile de moins de 6 mois",
         "3 photos d'identité conformes aux normes",
-        "Timbre fiscal (225€ en 2025)",
+        "Timbre fiscal : 350 € pour un premier titre (150 € au tarif minoré), 250 € pour un renouvellement (100 € au tarif minoré), depuis le 1er mai 2026",
         "**Attestation de réussite au test civique**",
         "Attestation de niveau de français A2",
       ],
@@ -198,6 +198,13 @@ const article: Article = {
     { id: "M6Jqed7F16I", titre: "Guide complet du titre de séjour en France" },
   ],
   sources: [
+    {
+      titre: "Service-Public : ce que coûtent les titres de séjour depuis le 1er mai 2026 (A18881)",
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
+      type: "officiel",
+      description: "Montants des timbres fiscaux et de la taxe de validation des visas de long séjour.",
+      luLe: "2026-12-27",
+    },
     {
       titre: "Service-Public.fr - Carte de séjour pluriannuelle",
       url: "https://www.service-public.fr/particuliers/vosdroits/F2209",

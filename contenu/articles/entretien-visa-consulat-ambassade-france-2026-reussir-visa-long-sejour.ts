@@ -11,7 +11,7 @@ const article: Article = {
   slug: "entretien-visa-consulat-ambassade-france-2026-reussir-visa-long-sejour",
   titre: "Entretien et visa au consulat de France 2026 : réussir son rendez-vous et éviter le refus",
   titreSeo: "Entretien et visa au consulat de France 2026 : réussir son rendez-vous et éviter le refus",
-  resume: "Rendez-vous au consulat ou à l'ambassade pour votre visa long séjour : ne le confondez pas avec l'entretien Campus France. Justificatifs à apporter, questions de l'agent, frais (99 €) et recours en cas de refus (Commission de Nantes, 2 mois).",
+  resume: "Visa long séjour au consulat : pièces à apporter, questions de l'agent, frais, et recours à la commission de Nantes dans les 30 jours en cas de refus.",
   chapo: "Vous avez votre admission, votre projet est prêt, il ne reste qu'une étape, et pas des moindres : **le rendez-vous au consulat ou à l'ambassade de France** pour obtenir votre visa long séjour. C'est souvent l'étape la plus redoutée, parce que c'est là que tout se joue : un dossier incomplet, une réponse maladroite sur votre projet ou des ressources insuffisantes peuvent entraîner un **refus de visa** qui fait tout repousser d'un an.",
   publieLe: "2026-06-25",
   modifieLe: "2026-06-25",
@@ -132,7 +132,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "✅ **Justificatif de ressources** : environ **615 €/mois** pour la durée du séjour (attestation bancaire, attestation de bourse, attestation de prise en charge, ou compte bloqué selon le pays)",
+      texte: "✅ **Justificatif de ressources** : au moins **891,8 €/mois** pour un étudiant, selon service-public (attestation bancaire, attestation de bourse, attestation de prise en charge, ou compte bloqué selon le pays)",
     },
     {
       type: "p",
@@ -154,7 +154,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "**Frais de visa long séjour : 99 €** (tarif de référence), à compléter par les frais du centre VFS/TLS (variables selon les pays). Conservez **deux jeux de copies** de tout votre dossier.",
+      texte: "**Frais de visa long séjour : 99 €** en général, ou **50 €** pour un étudiant passé par la procédure Campus France, selon France-Visas, à compléter par les frais du centre VFS/TLS (variables selon les pays). Conservez **deux jeux de copies** de tout votre dossier.",
     },
     {
       type: "h2",
@@ -173,7 +173,7 @@ const article: Article = {
     { type: "p", texte: "**2. « Comment financez-vous votre séjour ? »**" },
     {
       type: "p",
-      texte: "Montrez que vous couvrez les **~615 €/mois** : bourse, parents, économies, compte bloqué. Soyez capable de nommer la source et le montant.",
+      texte: "Montrez que vous couvrez les **891,8 €/mois** : bourse, parents, économies, compte bloqué. Soyez capable de nommer la source et le montant.",
     },
     { type: "p", texte: "**3. « Où allez-vous loger ? »**" },
     {
@@ -251,11 +251,11 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "**Validez votre VLS-TS** en ligne sur ANEF **dans les 3 mois** (paiement de la taxe OFII : **60 €** pour les étudiants). Sans validation, vous basculez en situation irrégulière.",
+        "**Validez votre VLS-TS** en ligne sur ANEF **dans les 3 mois** (paiement de la taxe : **100 €** pour les étudiants). Sans validation, vous basculez en situation irrégulière.",
         "Ouvrez un **compte bancaire** et prenez une **carte SIM** française.",
         "Affiliez-vous à la **Sécurité sociale étudiante** et demandez votre carte Vitale.",
         "Sécurisez votre **logement** (bail, assurance habitation obligatoire).",
-        "Demandez l'**APL** à la CAF si vous êtes locataire.",
+        "Vérifiez si vous avez droit à l'**APL** : depuis le 1er juillet 2026, un étudiant hors Union européenne n'y a droit que dans 3 cas (voir [l'APL des étudiants étrangers](/articles/apl-etudiant-etranger)).",
       ],
     },
     {
@@ -281,11 +281,11 @@ const article: Article = {
     },
     {
       question: "Combien coûte le visa long séjour pour la France en 2026 ?",
-      reponse: "Le tarif de référence des frais de visa long séjour est de 99 €, auxquels s'ajoutent les frais de service du centre VFS Global ou TLScontact (variables selon le pays). À l'arrivée en France, comptez aussi la taxe OFII de validation du VLS-TS (60 € pour les étudiants).",
+      reponse: "Les frais de visa long séjour sont de 99 € en général, ou de 50 € pour un étudiant passé par la procédure Campus France, selon France-Visas. S'y ajoutent les frais de service du centre VFS Global ou TLScontact (variables selon le pays). À l'arrivée en France, comptez aussi la taxe de validation du VLS-TS (100 € pour les étudiants).",
     },
     {
       question: "Quel montant de ressources faut-il justifier pour un visa étudiant ?",
-      reponse: "En général environ 615 €/mois pour la durée du séjour, justifiés par une attestation bancaire, une bourse, une prise en charge ou un compte bloqué selon les exigences de votre pays. Vérifiez toujours le montant exact sur votre liste personnalisée générée par France-Visas.",
+      reponse: "Au moins 891,8 € par mois pour un étudiant, selon service-public (montant vérifié le 18 décembre 2026), justifiés par une attestation bancaire, une bourse, une prise en charge ou un compte bloqué selon les exigences de votre pays. Vérifiez toujours le montant exact sur votre liste personnalisée générée par France-Visas.",
     },
     {
       question: "Mon visa a été refusé : que puis-je faire ?",
@@ -293,6 +293,13 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Service-Public : étudiant étranger en France, visa de long séjour ou titre de séjour (F2231)",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
+      type: "officiel",
+      description: "Ressources à justifier et taxe de validation du VLS-TS étudiant.",
+      luLe: "2026-12-27",
+    },
     {
       titre: "France-Visas : portail officiel des visas pour la France",
       url: "https://france-visas.gouv.fr/",

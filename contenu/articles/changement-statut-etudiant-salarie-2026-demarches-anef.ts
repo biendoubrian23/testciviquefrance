@@ -141,7 +141,7 @@ const article: Article = {
       items: [
         "À la préfecture, dans les 2 mois précédant l'expiration de votre titre étudiant",
         "Fournir : attestation de diplôme + justificatif de domicile + pièce d'identité",
-        "Coût : 100 € (timbre fiscal + taxe)",
+        "Coût : 150 € en timbres fiscaux, ou 100 € si votre titre de séjour est encore valide",
         "Délai de délivrance : 1-3 mois",
       ],
     },
@@ -506,7 +506,7 @@ const article: Article = {
     },
     {
       question: "Combien coûte le changement de statut étudiant vers salarié ?",
-      reponse: "Le changement de statut coûte 250 € (200 € de taxe + 50 € de droit de timbre). Ajoutez 90 € si vous devez passer le test civique pour une carte pluriannuelle.",
+      reponse: "Le changement de statut coûte 250 € (200 € de taxe + 50 € de droit de timbre). Ajoutez de 60 à 80 €, selon le centre, si vous devez passer l'examen civique pour une carte pluriannuelle.",
     },
     {
       question: "Combien de temps prend le changement de statut ?",
