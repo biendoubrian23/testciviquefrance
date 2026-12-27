@@ -182,6 +182,8 @@ Chaque jour : **un nouvel article** et **une optimisation** d'un article existan
 
 Ne touchez pas un article retouché il y a moins de `REGLAGES.json > jours_avant_reoptimisation` jours : sinon vous ne saurez jamais ce qui a marché. La seule exception est une erreur factuelle découverte : elle se corrige le jour même.
 
+**Un lien vers un autre site de Brian, une fois par semaine au plus** (décision de Brian du 27/12/2026) : ses sites se renvoient leurs lecteurs, quand ça les aide vraiment. Lisez `C:\Projet\Hermes\projets-valides\LIENS-ENTRE-SITES.md` : si une ligne « robot de Test Civique » a sa date atteinte, posez le lien tel qu'il est écrit, contrôlez que la page d'arrivée répond, puis passez la ligne dans « Posés » avec la date du jour. Ce n'est pas l'optimisation du jour, et ça ne change pas `modifieLe`.
+
 ### 4. Écrire
 
 **Le titre.** Il doit donner envie de cliquer, comme chez les robots jumeaux : écrivez **cinq titres candidats** et gardez le plus cliquable, qui coche au moins deux de ces leviers :
