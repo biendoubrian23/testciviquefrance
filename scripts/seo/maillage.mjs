@@ -55,6 +55,8 @@ async function lire(chemin) {
   for (let essai = 1; ; essai += 1) {
     try {
       const r = await fetch(BASE + chemin, { headers: { 'User-Agent': NAVIGATEUR }, signal: AbortSignal.timeout(30000) });
+      // Une page du plan qui renvoie ailleurs n'existe plus (cloudflare/absente.mjs) : lue quand meme, elle compterait pour une autre.
+      if (r.redirected) return { statut: `redirigee vers ${new URL(r.url).pathname}`, texte: '' };
       return { statut: r.status, texte: r.ok ? await r.text() : '' };
     } catch (e) {
       if (essai >= 3) return { statut: 0, texte: '', erreur: e?.message ?? String(e) };

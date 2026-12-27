@@ -16,8 +16,8 @@
  *
  * ## Pourquoi attendre
  *
- * Annoncer une page avant qu'elle soit en ligne fait explorer une 404, que le
- * moteur retient. Or un push sur main ne met la page en ligne qu'une fois le
+ * Annoncer une page avant qu'elle soit en ligne fait explorer une adresse absente
+ * (une 302 vers une autre page, marquee `x-page-absente`), que le moteur retient. Or un push sur main ne met la page en ligne qu'une fois le
  * deploiement Cloudflare termine par le PC, 10 a 30 minutes plus tard. Ce script
  * interroge donc chaque adresse toutes les 20 secondes, 40 minutes au plus
  * (`--minutes` pour changer), et n'annonce que ce qui repond 200.
@@ -90,6 +90,11 @@ async function verifier(chemin) {
       { redirect: 'manual', headers: { 'Cache-Control': 'no-cache' } },
       20000,
     );
+    // Le site n'a pas de page 404 : une adresse absente emmene ailleurs, avec cette marque (cloudflare/absente.mjs).
+    if (r.headers.has('x-page-absente')) {
+      await r.body?.cancel();
+      return { ok: false, detail: 'pas encore en ligne' };
+    }
     if (r.status >= 300 && r.status < 400) {
       await r.body?.cancel();
       return { ok: false, detail: `${r.status} vers ${r.headers.get('location')}` };

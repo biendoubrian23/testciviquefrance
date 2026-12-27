@@ -3,6 +3,7 @@
  */
 import siteNext from '../.open-next/worker.js';
 import { HEURES_ACTUALITES } from '../lib/article.ts';
+import { absente } from './absente.mjs';
 import { habiller } from './commun.mjs';
 
 /**
@@ -54,7 +55,8 @@ export default {
     const { pathname } = new URL(request.url);
     if (pathname === '/_next/image' && request.method === 'GET') return habiller(request, await imageOptimisee(request, env, ctx));
 
-    let reponse = await siteNext.fetch(request, env, ctx);
+    const lirePlan = () => siteNext.fetch(new Request('https://www.testciviquefrance.fr/sitemap.xml'), env, ctx);
+    let reponse = await absente(request, await siteNext.fetch(request, env, ctx), lirePlan);
     if (pathname === '/sitemap-news.xml' && reponse.status === 200 && request.method === 'GET') {
       const entetes = new Headers(reponse.headers);
       entetes.delete('etag');
