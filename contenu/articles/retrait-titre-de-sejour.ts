@@ -144,7 +144,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Votre carte de résident est retirée pour menace grave à l'ordre public ? La préfecture ne peut pas vous délivrer d'OQTF sur ce fondement. Si vous êtes protégé contre l'expulsion, vous recevez de droit une autorisation provisoire de séjour, un titre temporaire ([L. 432-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049059481)).",
+      texte: "Votre carte de résident est retirée pour menace grave à l'ordre public ? La préfecture ne peut pas vous délivrer d'OQTF sur ce fondement. Si vous êtes protégé contre l'expulsion, vous recevez de droit une [autorisation provisoire de séjour](/articles/autorisation-provisoire-de-sejour), un titre temporaire ([L. 432-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049059481)).",
     },
     {
       type: "p",

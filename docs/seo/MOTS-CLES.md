@@ -39,7 +39,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | Article | Point à vérifier |
 |---|---|
 | ~~/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant~~ | Corrigé le 27/12/2026 (réécrit sur economie.gouv.fr, F31443, F358, F34175, F34746). impots.gouv.fr était en maintenance : relire le calendrier 2027 à sa parution |
-| /articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise | **À réécrire en premier (27/12/2026)** : texte confus, chiffres sans source officielle datée |
+| ~~/articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise~~ | Corrigé le 28/12/2026 (réécrit sur le dossier 2026 de la DGFiP, BOI-BAREME-000043, R10245, F62). À relire à la parution du calendrier 2027 et du seuil des revenus de 2026 |
 | Les autres articles de démarches écrits avant le 20/10/2026 | Le 27/12/2026, un contrôle a trouvé des montants, des délais ou des règles faux dans beaucoup d'articles de cette époque (recours, taxes, plafonds, cotisations). Tant qu'il en reste, en revérifier un par jour sur service-public.gouv.fr, les plus lus d'abord |
 | ~~/articles/dossier-naturalisation-refuse-sans-motif-2026-recours-cada-tribunal~~ | Corrigé le 06/12/2026 (réécrit sur F2467, F2213 et le décret n° 93-1362). **Liste vide au 06/12/2026** : un article migré qui affirme un chiffre ou une règle sans source y rentre dès qu'il est repéré |
 | ~~/articles/oqtf-2026-droits-recours-expulsion-aide-juridictionnelle-test-civique~~ | Corrigé le 09/12/2026 (réécrit sur F18362, F18074, L. 611-1 et L. 911-1). Attention pour les deux suivantes : l'identifiant Légifrance LEGIARTI000049049997, cité comme « R. 911-1 » dans `retrait-titre-de-sejour`, ouvre en fait l'article **L. 911-1** (lu le 09/12) ; les délais d'un mois, 7 jours et 48 heures se lisent sur F18362 |
@@ -921,7 +921,15 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Sujet | Requêtes | Volume | Remarque |
 |---|---|---|---|
 | Où lire une décision de la CNDA : l'affichage et la notification | affichage décision cnda | 1 k à 10 k (27/12) | cnda.fr, à lire à la source ; compléterait `demande-asile-france-2026-…` |
-| L'autorisation provisoire de séjour (APS) | autorisation provisoire de séjour | 1 k à 10 k (27/12) | Vérifier d'abord nos pages existantes |
+| ~~L'autorisation provisoire de séjour (APS)~~ → `autorisation-provisoire-de-sejour` (28/12) | autorisation provisoire de séjour | 1 k à 10 k (27/12) | Vérifier d'abord nos pages existantes |
 | Ce qui change en janvier 2027 pour les étrangers | ce qui change au 1er janvier 2027 | 10 à 100 (+ 900 %) | Demande faible |
 
 **Pages à relire à date fixe** : `ofpra-nouvelle-adresse` après le 11/01/2027 (adresse du courrier sur la page de contact) ; `timbre-naturalisation-1000-euros-senat` le jour de la décision n° 2026-919 DC, puis à la parution de la loi de finances au Journal officiel.
+
+## Vu le 28/12/2026 (veille, sans Planificateur : « autorisation provisoire de séjour » mesuré le 27/12)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| Protection temporaire Ukraine : prolongée jusqu'au 4 mars 2028 | protection temporaire ukraine 2028 ; renouvellement aps ukraine | à mesurer | Décision (UE) 2026/1912 du 30/07/2026, lue le 28/12 ; condition sur les obligations militaires pour les nouvelles demandes. Aucune page dédiée |
+| `changement-statut-etudiant-salarie-2026-demarches-anef` présente encore l'APS comme le titre d'après-diplôme | - | - | **À revérifier en premier** : F17319 parle d'une carte « recherche d'emploi ou création d'entreprise » |
+| Impossible de lire quand on passe l'examen civique : demander une dispense | dispense examen civique illettrisme | à mesurer | Blog d'avocat, 27/12 ; à vérifier sur F39530, recoupe `dispense-examen-civique-…` |

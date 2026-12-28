@@ -1,251 +1,213 @@
 import type { Article } from "@/contenu/articles";
 
 /**
- * Migré le 20/10/2026 depuis `lib/data/seo-content/articles-passeport-impots-2026.ts` et `lib/data/seo-articles.ts`, sans changer d'adresse
- * (`/articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise`). Texte d'origine conservé ; seuls les tirets
- * cadratins ont été remplacés. L'image de couverture vient d'Unsplash
- * (licence Unsplash : usage libre, commercial compris) ; ses dimensions sont
- * nominales.
+ * Migré le 20/10/2026, réécrit en entier par le robot éditorial le 28/12/2026
+ * (`docs/seo/ROBOT.md`), même adresse. Retirés, faux ou sans source : la date
+ * limite du 23 mai 2026 (21 mai), le seuil de 28 797 € (29 579 €), les cases,
+ * l'exemple d'économie de 1 200 €, les majorations, « 125+ conventions ».
+ * Requêtes déjà servies par la page, gardées : « 2042 nr », « 2042 nr
+ * formulaire », « cerfa 2042 nr », le taux minimum et la retenue à la source.
+ * Sources lues le 28/12/2026 : dossier de la DGFiP « Déclaration des revenus
+ * 2025 » des non-résidents (publié par l'ambassade de France au Maroc),
+ * BOI-BAREME-000043, R10245, F62, F1419, ambassade de France à Londres.
+ * impots.gouv.fr était en maintenance : relire les dates et le seuil de 2027
+ * à leur parution.
  */
 const article: Article = {
   slug: "declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise",
-  titre: "Déclaration impôts non-résident 2026 : formulaire 2042-NR, taux moyen vs 20 %, conventions fiscales",
-  titreSeo: "Déclaration impôts non-résident 2026 : formulaire 2042-NR, taux moyen vs 20 %, conventions fiscales",
-  resume: "Vous êtes non-résident fiscal avec des revenus français (loyers, salaires, dividendes) ? Procédure 2042-NR pas à pas pour 2026, comment choisir entre taux moyen et taux minimum 20 % (économie possible 1 200 €/an), 125+ conventions fiscales.",
-  chapo: "Vous êtes **non-résident fiscal français** mais vous percevez des revenus de source française (loyers, salaires, dividendes, plus-values immobilières) ? Vous devez déclarer ces revenus en France via le **formulaire 2042-NR** chaque année, **avant le 23 mai 2026** (déclaration en ligne).",
+  titre: "Formulaire 2042-NR : qui doit le remplir, et quel impôt paie un non-résident en France ?",
+  titreSeo: "2042-NR : formulaire et impôt des non-résidents",
+  resume: "Le formulaire 2042-NR sert l'année du départ ou du retour en France. Taux minimum de 20 %, taux moyen, retenue à la source, dates : les règles.",
+  chapo: "Le formulaire ==2042-NR== (cerfa 11942) sert l'année où vous quittez la France, ou celle où vous y revenez. Il déclare vos revenus français de la période passée à l'étranger. Un non-résident paie en principe au moins ==20 %== d'impôt sur ses revenus français. Il peut demander un taux plus bas.",
   publieLe: "2026-04-28",
-  modifieLe: "2026-04-28",
-  minutes: 18,
-  theme: "declaration impots non resident",
+  modifieLe: "2026-12-28",
+  minutes: 5,
+  theme: "La déclaration d'impôts des non-résidents : formulaire 2042-NR, taux minimum, taux moyen et retenue à la source",
   motsCles: [
-    "declaration impots non resident",
-    "formulaire 2042-nr",
-    "non resident fiscal france",
-    "taux moyen non resident",
-    "revenus source francaise",
-    "convention fiscale internationale",
+    "2042 nr",
+    "2042-nr",
+    "formulaire 2042 nr",
+    "cerfa 2042 nr",
+    "déclaration impôts non résident",
+    "taux moyen non résident",
+    "taux minimum 20 % non résident",
+    "barème retenue à la source non résident 2026",
   ],
-  rubrique: "cadre-legal",
-  auteur: "Brian B",
+  rubrique: "conseils",
+  auteur: "Équipe Le Test Civique",
   couverture: {
-    src: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?q=80&w=1200&auto=format&fit=crop",
-    alt: "",
-    largeur: 1200,
-    hauteur: 800,
-    credit: "Unsplash",
-    licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1554224154-26032ffc0d07",
+    src: "/images/articles/impots-non-resident-calculatrice.webp",
+    alt: "Une calculatrice posée à côté d'un carnet, avec un calcul écrit à la main et un stylo",
+    largeur: 1023,
+    hauteur: 578,
+    credit: "Leonid Mamchenkov, via Flickr",
+    licence: "CC BY 2.0",
+    source: "https://www.flickr.com/photos/37165469@N00/373592682",
   },
   blocs: [
     {
+      type: "h2",
+      texte: "À quoi sert le formulaire 2042-NR ?",
+    },
+    {
       type: "p",
-      texte: "Ce guide explique exactement **quels revenus déclarer**, **comment remplir le 2042-NR**, **quels taux d'imposition s'appliquent** (taux moyen ou minimum 20%) et comment optimiser légalement votre fiscalité de non-résident en 2026.",
+      texte: "Un non-résident, c'est une personne qui a son foyer fiscal à l'étranger, mais qui touche des revenus venus de France. Le [formulaire 2042-NR](https://www.service-public.gouv.fr/particuliers/vosdroits/R10245) déclare ceux perçus après le départ, ou avant le retour. Il s'ajoute à la déclaration habituelle, la 2042 :",
+    },
+    {
+      type: "comparaison",
+      titre: "L'année suivante, deux formulaires",
+      colonnes: [
+        {
+          titre: "Vous avez quitté la France",
+          ton: "bleu",
+          items: [
+            "**2042** : tous vos revenus, du 1er janvier au départ",
+            "**2042-NR** : vos revenus français, du départ au 31 décembre",
+          ],
+        },
+        {
+          titre: "Vous êtes revenu en France",
+          ton: "vert",
+          items: [
+            "**2042-NR** : vos revenus français, du 1er janvier au retour",
+            "**2042** : tous vos revenus, du retour au 31 décembre",
+          ],
+        },
+      ],
+      legende: "Source : administration fiscale (DGFiP), dossier des non-résidents 2026, lu le 28/12/2026.",
+    },
+    {
+      type: "p",
+      texte: "En ligne, le 2042-NR se trouve dans l'onglet « Déclarations annexes ». Vous vivez en France toute l'année ? Il ne vous concerne pas : lisez plutôt notre guide de la [première déclaration d'impôts](/articles/declaration-impots-premiere-annee-france-etranger-2026-guide-debutant).",
     },
     {
       type: "h2",
-      texte: "Qui est considéré comme non-résident fiscal en 2026 ?",
-      id: "qui-est-non-resident",
+      texte: "Êtes-vous non-résident pour les impôts ?",
     },
     {
       type: "p",
-      texte: "**Vous êtes non-résident fiscal français si vous remplissez l'une de ces conditions :**",
+      texte: "La nationalité et le titre de séjour ne décident pas. Un seul de ces points suffit pour avoir son domicile fiscal en France ([F62](https://www.service-public.gouv.fr/particuliers/vosdroits/F62)) :",
     },
-    {
-      type: "p",
-      texte: "❌ Votre **foyer fiscal n'est PAS en France** (lieu de résidence habituel de la famille)",
-    },
-    { type: "p", texte: "❌ Vous **ne séjournez PAS plus de 183 jours/an** en France" },
-    { type: "p", texte: "❌ Votre **activité professionnelle principale n'est PAS en France**" },
-    { type: "p", texte: "❌ Le **centre de vos intérêts économiques n'est PAS en France**" },
-    { type: "p", texte: "**Exemples concrets de non-résidents :**" },
     {
       type: "liste",
       style: "puces",
       items: [
-        "Expatriés français installés à l'étranger",
-        "Étrangers vivant et travaillant à l'étranger mais possédant un bien immobilier en France",
-        "Frontaliers : régime spécifique (Suisse, Luxembourg, Belgique, Allemagne, Italie, Espagne)",
-        "Retraités étrangers ne résidant pas en France",
+        "votre foyer, ou votre lieu de séjour principal, est en France ;",
+        "votre activité principale est en France ;",
+        "le centre de vos intérêts économiques est en France.",
       ],
     },
     {
       type: "p",
-      texte: "**Si vous êtes étranger résidant en France >6 mois/an : vous êtes RÉSIDENT fiscal**, pas non-résident. Vous remplissez la déclaration classique (2042 + 2042-RICI).",
+      texte: "Si aucun ne s'applique, la France ne taxe que vos revenus français : loyers, salaires d'un travail fait en France, pensions versées par une caisse française, dividendes. Une convention fiscale (un accord entre deux pays pour éviter de payer deux fois) peut changer la règle.",
     },
     {
       type: "h2",
-      texte: "Les revenus imposables en France pour un non-résident",
-      id: "revenus-imposables",
+      texte: "Taux minimum ou taux moyen : lequel choisir ?",
     },
-    { type: "p", texte: "**Doivent être déclarés en France :**" },
-    { type: "p", texte: "**1. Revenus immobiliers de source française**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Loyers (vide ou meublé)",
-        "Plus-values immobilières en cas de vente",
-        "Taux : barème progressif **avec minimum 20%**",
+      type: "chiffres",
+      chiffres: [
+        { valeur: "20 %", libelle: "taux minimum jusqu'à 29 579 € (14,4 % pour des revenus d'outre-mer)" },
+        { valeur: "30 %", libelle: "taux minimum au-delà de ce seuil (20 % pour des revenus d'outre-mer)" },
       ],
+      source: "[DGFiP, dossier des non-résidents](https://ma.diplomatie.gouv.fr/files/ma/files/Actualit%C3%A9s/informations-pratiques-declaration-des-revenus-2025-des-non-residents.pdf), revenus de 2025, lu le 28/12/2026",
     },
-    { type: "p", texte: "**2. Salaires de source française**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Travail effectué en France",
-        "Stock-options exercés en France",
-        "Indemnités de fin de carrière",
-        "Taux : retenue à la source à 0%, 12% ou 20%",
-      ],
-    },
-    { type: "p", texte: "**3. Pensions et retraites de source française**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Pension du régime général, complémentaires", "Retenue à la source 0%, 12% ou 20%"],
-    },
-    { type: "p", texte: "**4. Dividendes et intérêts de source française**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Prélèvement forfaitaire libératoire de 12.8% + prélèvements sociaux 17.2% (selon convention fiscale)",
-      ],
-    },
-    { type: "p", texte: "**5. Plus-values mobilières et financières**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Selon convention fiscale bilatérale"],
-    },
-    { type: "p", texte: "**Conventions fiscales internationales :**" },
     {
       type: "p",
-      texte: "La France a signé **125+ conventions fiscales** pour éviter la double imposition. Vérifiez la convention France/votre pays sur **impots.gouv.fr/conventions-fiscales**.",
+      texte: "Le ==taux moyen== est calculé sur tous vos revenus, français et étrangers. Mais il ne s'applique qu'à vos revenus français : le reste n'est pas taxé. L'administration le retient seulement s'il est meilleur pour vous. Elle écrit donc que vous avez « toujours intérêt » à le demander.",
     },
-    { type: "h2", texte: "Remplir le formulaire 2042-NR : étape par étape", id: "remplir-2042-nr" },
-    { type: "p", texte: "**Plateforme :** **impots.gouv.fr** → \"Mon espace particulier\"" },
-    { type: "p", texte: "**Calendrier 2026 :**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Ouverture du service : **avril 2026**",
-        "Date limite **non-résidents** : **23 mai 2026** (déclaration en ligne uniquement, partout dans le monde)",
-        "Avis d'imposition : **août/septembre 2026**",
+      type: "etapes",
+      titre: "Demander le taux moyen en ligne",
+      etapes: [
+        { titre: "Cochez la case", texte: "« Bénéficier du taux moyen d'imposition (s'il est plus favorable) »", quand: "à l'étape 3" },
+        { titre: "Indiquez tous vos revenus", texte: "Français et étrangers, pour tout le foyer. Sur papier, c'est la case 8TM.", quand: "avant la signature" },
+        { titre: "Gardez les preuves", texte: "L'administration peut vous les demander." },
       ],
     },
-    { type: "p", texte: "**Étape 1 : Connexion**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Espace particulier impots.gouv.fr (avec numéro fiscal)",
-        "Si pas de numéro fiscal : demande à recevoir 2-3 mois avant la déclaration",
+      type: "vraiFaux",
+      affirmations: [
+        {
+          texte: "Déclarer ses revenus étrangers pour le taux moyen les rend imposables en France.",
+          vrai: false,
+          explication: "Ils servent seulement à calculer le taux. Le revenu mondial n'est pas taxé (DGFiP).",
+        },
+        {
+          texte: "La retenue à la source d'un non-résident est la même que celle d'un résident.",
+          vrai: false,
+          explication: "Salaires et pensions ont un barème à part, à trois tranches.",
+        },
       ],
     },
-    { type: "p", texte: "**Étape 2 : Compléter les pages 1-2 (état civil)**" },
     {
-      type: "liste",
-      style: "puces",
-      items: ["Adresse à l'étranger", "Date de départ de France si concerné"],
+      type: "h2",
+      texte: "Retenue à la source : quel barème en 2026 ?",
     },
-    { type: "p", texte: "**Étape 3 : Page 3 : revenus de source française**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Cases **1AJ à 1DJ** : salaires",
-        "Case **1AS** : pensions",
-        "Cases **2DC, 2TR** : dividendes / intérêts",
-        "Cases **4BE, 4BL** : revenus fonciers (loyers)",
-      ],
-    },
-    { type: "p", texte: "**Étape 4 : Page 4 : plus-values**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Plus-values immobilières (déclarées via formulaire 2048-IMM lors de la vente)",
-        "Plus-values mobilières",
-      ],
-    },
-    { type: "p", texte: "**Étape 5 : Choisir le régime d'imposition**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "**Taux moyen** : votre taux mondial appliqué aux revenus français (favorable si revenus mondiaux faibles)",
-        "**Taux minimum 20%** : appliqué d'office si vous ne demandez pas le taux moyen",
-      ],
-    },
-    { type: "p", texte: "**Étape 6 : Validation et signature**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Récapitulatif", "Validation électronique", "Conservation accusé de réception"],
-    },
-    { type: "h2", texte: "Taux moyen vs taux minimum 20% : comment choisir", id: "taux-imposition" },
-    { type: "p", texte: "**Le taux minimum de 20% (ou 30% au-delà de 28 797 € en 2026) :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["Appliqué d'office si vous ne faites rien", "Simple mais souvent défavorable"],
-    },
-    { type: "p", texte: "**Le taux moyen :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Vous appliquez le taux **comme si vos revenus mondiaux étaient imposés en France**",
-        "Calculé selon le barème progressif français",
-        "Déclaration des revenus mondiaux nécessaire (cases prévues)",
-        "Si votre taux moyen calculé est <20%, vous payez ce taux moyen",
-      ],
-    },
-    { type: "p", texte: "**Exemple chiffré :**" },
     {
       type: "p",
-      texte: "Vous percevez 30 000 €/an de loyers en France. Vos revenus mondiaux sont 60 000 €.",
+      texte: "L'employeur ou la caisse de retraite prélève directement cette retenue, après un abattement (une baisse) de 10 %. Elle vise les salaires d'un travail fait en France et les pensions. Les loyers, eux, passent par des acomptes pris sur votre compte bancaire.",
     },
     {
       type: "tableau",
-      entetes: ["Régime", "Calcul", "Impôt"],
+      entetes: ["Part du revenu annuel de 2026", "Taux", "Outre-mer (DOM)"],
       lignes: [
-        ["Taux minimum 20%", "30 000 × 20%", "**6 000 €**"],
-        ["Taux moyen", "Taux moyen ≈ 16%", "**4 800 €**"],
+        ["Jusqu'à 17 275 €", "0 %", "0 %"],
+        ["De 17 275 € à 50 112 €", "12 %", "8 %"],
+        ["Au-delà de 50 112 €", "20 %", "14,4 %"],
       ],
+      legende: "Source : Bofip, BOI-BAREME-000043 (2 avril 2026), lu le 28/12/2026.",
     },
-    { type: "p", texte: "**Économie : 1 200 €/an** en optant pour le taux moyen." },
+    {
+      type: "appli",
+      titre: "Vous revenez vivre en France ? L'examen civique vous attend peut-être",
+      points: [
+        "Vérifiez en une minute s'il vous concerne, sans créer de compte.",
+        "Révisez gratuitement les cours des 5 thématiques officielles.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
+      ],
+      lien: "eligibilite",
+    },
+    {
+      type: "h2",
+      texte: "Quand déclarer, et à qui parler ?",
+    },
     {
       type: "p",
-      texte: "**Astuce :** demander le taux moyen est **toujours rentable si vos revenus mondiaux sont modestes**. Faites le calcul chaque année.",
+      texte: "En 2026, les non-résidents avaient jusqu'au ==21 mai== en ligne, et jusqu'au 19 mai sur papier. Les revenus de 2026 se déclarent au printemps 2027. Nous n'avons pas trouvé de dates officielles au 28 décembre 2026.",
     },
     {
-      type: "encadre",
-      titre: "À retenir",
-      texte: "Déclarer ses revenus en France quand on est non-résident est **obligatoire dès le premier euro** de source française. La date limite 2026 est le **23 mai en ligne**, et le formulaire 2042-NR est désormais 100% dématérialisé. La règle d'optimisation : **demandez systématiquement le taux moyen** plutôt que le taux minimum 20%, surtout si vos revenus mondiaux sont modestes. Vérifiez la convention fiscale France/votre pays pour éviter la double imposition. En cas de doute, le **Service des Impôts des Particuliers Non-Résidents (SIPNR)** au **+33 1 72 95 20 42** est gratuit et compétent.",
-      ton: "bleu",
+      type: "liste",
+      style: "coches",
+      items: [
+        "Première déclaration ? L'administration demande le papier, par la poste : Service des impôts des particuliers non-résidents, 10 rue du Centre, TSA 10010, 93465 Noisy-le-Grand Cedex.",
+        "Une question ? Appelez le +33 1 72 95 20 42, du lundi au vendredi, de 9 h à 16 h, heure de Paris.",
+        "Vous hésitez sur votre pays d'impôt ? Voyez [la résidence fiscale](/articles/residance-fiscale-france-etranger-imposabilite-test-2026).",
+        "Vous touchez une pension à l'étranger ? Lisez [la retraite et le retour au pays](/articles/retraite-etranger-france-2026-droits-aspa-pension-retour-pays).",
+      ],
     },
   ],
   faq: [
     {
-      question: "Quel est le seuil de déclaration pour un non-résident ?",
-      reponse: "Aucun seuil : vous déclarez dès le premier euro de revenus de source française (loyers, salaires, dividendes).",
+      question: "Où trouver le formulaire 2042-NR ?",
+      reponse: "Le formulaire 2042-NR (cerfa 11942) est présenté sur service-public.gouv.fr, page R10245. Si vous déclarez en ligne sur impots.gouv.fr, ouvrez l'onglet « Déclarations annexes » et cochez-le. La déclaration en ligne est la règle, sauf exceptions, comme une première déclaration.",
     },
     {
-      question: "Que se passe-t-il si je ne déclare pas mes revenus français ?",
-      reponse: "Sanctions : majoration de 10% à 80% (selon bonne foi/manquement), intérêts de retard 0.20%/mois, et possible procédure pour fraude fiscale.",
+      question: "Quel est le taux d'imposition d'un non-résident en France ?",
+      reponse: "Pour les revenus de 2025, le taux minimum est de 20 % jusqu'à 29 579 €, puis de 30 % au-delà. Si le barème habituel donne un taux plus haut, c'est lui qui s'applique. Vous pouvez demander le taux moyen, retenu s'il est plus favorable.",
     },
     {
-      question: "Comment éviter la double imposition ?",
-      reponse: "Vérifiez la convention fiscale France/votre pays sur impots.gouv.fr. Selon le cas : exonération en France, crédit d'impôt, ou imposition partagée.",
+      question: "Un non-résident doit-il déclarer ses loyers français ?",
+      reponse: "Oui. Les loyers d'un logement situé en France sont des revenus de source française, que le logement soit vide ou meublé. Ils se déclarent en France, même si vous vivez à l'étranger. La convention fiscale avec votre pays dit comment éviter de payer deux fois.",
     },
-    {
-      question: "Dois-je déclarer si je suis salarié à l'étranger d'une entreprise française ?",
-      reponse: "Oui, les salaires versés par un employeur français pour un travail à l'étranger restent en partie imposables en France selon la convention.",
-    },
+  ],
+  sources: [
+    { titre: "DGFiP : dossier spécial, déclaration des revenus 2025 des non-résidents (publié par l'ambassade de France au Maroc)", url: "https://ma.diplomatie.gouv.fr/files/ma/files/Actualit%C3%A9s/informations-pratiques-declaration-des-revenus-2025-des-non-residents.pdf", type: "officiel", luLe: "2026-12-28" },
+    { titre: "Bofip : tarif 2026 de la retenue à la source des non-résidents (BOI-BAREME-000043)", url: "https://bofip.impots.gouv.fr/bofip/13631-PGP.html/identifiant=BOI-BAREME-000043-20260402", type: "officiel", luLe: "2026-12-28" },
+    { titre: "Service-public : formulaire 2042-NR, départ à l'étranger ou retour en France (R10245)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/R10245", type: "officiel", luLe: "2026-12-28" },
+    { titre: "Service-public : comment déterminer son domicile fiscal ? (F62)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F62", type: "officiel", luLe: "2026-12-28" },
+    { titre: "Ambassade de France au Royaume-Uni : impôt sur le revenu, taux moyen et case 8TM", url: "https://uk.diplomatie.gouv.fr/fr/impot-sur-le-revenu-0", type: "officiel", luLe: "2026-12-28" },
   ],
 };
 

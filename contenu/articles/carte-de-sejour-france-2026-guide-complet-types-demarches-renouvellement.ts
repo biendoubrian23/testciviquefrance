@@ -92,7 +92,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Il existe aussi l'APS (autorisation provisoire de séjour) : un document de courte durée, pour des cas précis, comme le parent d'un enfant malade ([N110](https://www.service-public.gouv.fr/particuliers/vosdroits/N110)). Les Algériens relèvent d'un accord à part, d'où leur certificat de résidence.",
+      texte: "Il existe aussi l'[APS (autorisation provisoire de séjour)](/articles/autorisation-provisoire-de-sejour) : un document de courte durée, pour des cas précis, comme le parent d'un enfant malade ([N110](https://www.service-public.gouv.fr/particuliers/vosdroits/N110)). Les Algériens relèvent d'un accord à part, d'où leur certificat de résidence.",
     },
     {
       type: "h2",

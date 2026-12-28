@@ -96,7 +96,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Vous vivez à l'étranger mais vous touchez des revenus de France, comme un loyer ou une pension ? Vous déclarez aussi ces revenus en France (F358). Vous utilisez alors le formulaire 2042-NR, celui des non-résidents. Notre [guide du formulaire 2042-NR](/articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise) explique comment le remplir.",
+      texte: "Vous vivez à l'étranger mais vous touchez des revenus de France, comme un loyer ou une pension ? Vous déclarez aussi ces revenus en France (F358). L'année de votre départ ou de votre retour, un formulaire s'ajoute : le 2042-NR. Notre [guide du formulaire 2042-NR](/articles/declaration-impots-non-resident-france-2026-formulaire-2042-nr-revenus-source-francaise) explique comment le remplir.",
     },
     {
       type: "h2",

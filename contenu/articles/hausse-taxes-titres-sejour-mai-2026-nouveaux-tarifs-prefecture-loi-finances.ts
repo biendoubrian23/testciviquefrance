@@ -150,7 +150,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Deux définitions utiles. L'APS (autorisation provisoire de séjour) est un document qui permet de rester en France pour une durée limitée, dans des situations prévues par la loi. Le VLS-TS est le visa de long séjour qui vaut titre de séjour la première année : vous le validez en ligne après votre arrivée. Pour le budget complet d'une demande de nationalité, lisez notre article sur le [coût de la naturalisation](/articles/cout-naturalisation-francaise-2026-budget-complet-timbre-fiscal).",
+      texte: "Deux définitions utiles. L'[APS (autorisation provisoire de séjour)](/articles/autorisation-provisoire-de-sejour) est un document qui permet de rester en France pour une durée limitée, dans des situations prévues par la loi. Le VLS-TS est le visa de long séjour qui vaut titre de séjour la première année : vous le validez en ligne après votre arrivée. Pour le budget complet d'une demande de nationalité, lisez notre article sur le [coût de la naturalisation](/articles/cout-naturalisation-francaise-2026-budget-complet-timbre-fiscal).",
     },
     {
       type: "p",

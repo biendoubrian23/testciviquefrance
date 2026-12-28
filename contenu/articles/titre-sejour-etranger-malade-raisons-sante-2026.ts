@@ -143,7 +143,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Les parents d'un enfant mineur qui remplit les conditions de l'article L. 425-9 reçoivent une **autorisation provisoire de séjour** (APS) de ==6 mois au plus==, s'ils vivent en France avec lui et l'élèvent (article L. 425-10 du CESEDA). Elle permet de travailler. Elle est renouvelée tant que l'enfant est soigné. Elle est aussi délivrée après l'avis des médecins de l'OFII. Ce n'est pas la démarche ANEF décrite plus haut (F17164).",
+      texte: "Les parents d'un enfant mineur qui remplit les conditions de l'article L. 425-9 reçoivent une [autorisation provisoire de séjour](/articles/autorisation-provisoire-de-sejour) (APS) de ==6 mois au plus==, s'ils vivent en France avec lui et l'élèvent (article L. 425-10 du CESEDA). Elle permet de travailler. Elle est renouvelée tant que l'enfant est soigné. Elle est aussi délivrée après l'avis des médecins de l'OFII. Ce n'est pas la démarche ANEF décrite plus haut (F17164).",
     },
     {
       type: "h2",
