@@ -253,7 +253,7 @@ const article: Article = {
     },
     {
       titre: "Cnous : rapport d'activité 2024, le logement étudiant (tour logement)",
-      url: "https://www.lescrous.fr/nos-services/le-logement/",
+      url: "https://www.lescrous.fr/rapport/rapport-dactivite-2024/le-logement-etudiant/",
       type: "officiel",
       luLe: "2026-11-09",
     },
