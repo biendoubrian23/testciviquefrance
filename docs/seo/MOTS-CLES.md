@@ -931,5 +931,5 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Sujet | Requêtes | Volume | Remarque |
 |---|---|---|---|
 | Protection temporaire Ukraine : prolongée jusqu'au 4 mars 2028 | protection temporaire ukraine 2028 ; renouvellement aps ukraine | à mesurer | Décision (UE) 2026/1912 du 30/07/2026, lue le 28/12 ; condition sur les obligations militaires pour les nouvelles demandes. Aucune page dédiée |
-| `changement-statut-etudiant-salarie-2026-demarches-anef` présente encore l'APS comme le titre d'après-diplôme | - | - | **À revérifier en premier** : F17319 parle d'une carte « recherche d'emploi ou création d'entreprise » |
+| `changement-statut-etudiant-salarie-2026-demarches-anef` met encore l'APS dans son titre et dans une section « filet de sécurité après le diplôme », alors que son propre texte dit que la carte l'a remplacée | - | - | **À revérifier en premier** : F17319 parle d'une carte « recherche d'emploi ou création d'entreprise » |
 | Impossible de lire quand on passe l'examen civique : demander une dispense | dispense examen civique illettrisme | à mesurer | Blog d'avocat, 27/12 ; à vérifier sur F39530, recoupe `dispense-examen-civique-…` |
