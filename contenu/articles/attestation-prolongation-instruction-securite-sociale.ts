@@ -17,17 +17,18 @@ import type { Article } from "@/contenu/articles";
  * Conseil d'État n° 502860 du 5 mai 2026 (points 37, 38 ; article 3), relue le
  * 20/12. La liste de la CAF (D. 512-1 du code de la sécurité sociale) n'est pas
  * modifiée : recherche Légifrance du 20/12/2026, aucun article de code ne cite
- * l'attestation hors CESEDA. F13842 (vérifiée le 13/03/2026) n'est pas encore à
- * jour.
+ * l'attestation hors CESEDA.
+ * Mis à jour le 29/12/2026 : la CAF a sa nouvelle liste (décret n° 2026-1287,
+ * JORF du 29/12, en vigueur le 30/12) ; F13842, vérifiée le 22/12, est à jour.
  */
 const article: Article = {
   slug: "attestation-prolongation-instruction-securite-sociale",
   titre: "Attestation de prolongation d'instruction : la Sécurité sociale doit l'accepter à partir du 21 décembre",
   titreSeo: "Attestation de prolongation et Sécurité sociale",
   resume: "Un arrêté du 16 décembre 2026 ajoute l'attestation de prolongation d'instruction aux papiers qui ouvrent la Sécurité sociale. Ce qui change, et pour qui.",
-  chapo: "À partir du ==21 décembre 2026==, l'attestation de prolongation d'instruction prouve votre séjour régulier auprès de la Sécurité sociale. Un arrêté (une décision des ministres) publié au Journal officiel (le journal des lois) du 20 décembre l'ajoute à la liste officielle. Le récépissé de première demande y entre aussi. La liste de la CAF, elle, ne change pas encore.",
+  chapo: "À partir du ==21 décembre 2026==, l'attestation de prolongation d'instruction prouve votre séjour régulier auprès de la Sécurité sociale. Un arrêté (une décision des ministres) publié au Journal officiel (le journal des lois) du 20 décembre l'ajoute à la liste officielle. Le récépissé de première demande y entre aussi. La CAF a sa propre liste, qui change le 30 décembre.",
   publieLe: "2026-12-20",
-  modifieLe: "2026-12-20",
+  modifieLe: "2026-12-29",
   minutes: 4,
   theme: "Les documents qui prouvent le séjour régulier pour la Sécurité sociale, après l'arrêté du 16 décembre 2026 (attestation de prolongation d'instruction, récépissé de première demande, attestation de décision favorable)",
   motsCles: [
@@ -122,9 +123,9 @@ const article: Article = {
       type: "vraiFaux",
       affirmations: [
         {
-          texte: "Avec une attestation de prolongation d'instruction, la CAF doit aussi vous payer.",
+          texte: "La CAF suit la même liste que la Sécurité sociale.",
           vrai: false,
-          explication: "L'arrêté vise la Sécurité sociale. La liste de la CAF (article D. 512-1) ne cite pas encore l'attestation, d'après Légifrance le 20/12/2026.",
+          explication: "Elle a la sienne (article D. 512-1). Dès le 30 décembre 2026, l'attestation y figure pour un renouvellement, mais rarement pour une première demande.",
         },
         {
           texte: "L'attestation de décision favorable compte, en attendant la carte.",
@@ -139,7 +140,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Les caisses mettront peut-être quelques jours à se mettre à jour. La fiche [service-public F13842](https://www.service-public.gouv.fr/particuliers/vosdroits/F13842) donne encore l'ancienne liste. Gardez la preuve de la nouvelle règle avec vous :",
+      texte: "La fiche [service-public F13842](https://www.service-public.gouv.fr/particuliers/vosdroits/F13842) donne la nouvelle liste depuis le 22 décembre. Montrez-la, et gardez la référence du texte avec vous :",
     },
     {
       type: "etapes",
@@ -171,7 +172,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour la CAF (la caisse des allocations familiales et des aides au logement), une autre liste s'applique. Le Conseil d'État a aussi demandé de la compléter ([décision n° 502860, points 38 et 49](https://www.conseil-etat.fr/site/Media/actualites/documents/2026/mai-2026/502860.pdf)). Nous mettrons cette page à jour quand le texte paraîtra.",
+      texte: "Pour la CAF (la caisse des allocations familiales et des aides au logement), une autre liste s'applique. Un [décret du 26 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364790) y ajoute l'attestation à partir du ==30 décembre==, surtout pour les renouvellements. Voyez [les papiers acceptés par la CAF](/articles/caf-titre-de-sejour-documents-acceptes).",
     },
     {
       type: "liste",
@@ -194,7 +195,7 @@ const article: Article = {
     },
     {
       question: "La CAF accepte-t-elle l'attestation de prolongation d'instruction ?",
-      reponse: "Le nouvel arrêté ne vise que la Sécurité sociale. La liste propre aux prestations familiales, à l'article D. 512-1 du code de la sécurité sociale, ne cite pas encore l'attestation, d'après notre lecture de Légifrance le 20 décembre 2026. Le Conseil d'État a pourtant demandé de la compléter.",
+      reponse: "Oui, à partir du 30 décembre 2026, pour un renouvellement. C'est un autre texte qui le dit : le décret n° 2026-1287 du 26 décembre 2026. Pour une première demande, la CAF ne l'accepte que dans quelques cas, comme les réfugiés ou un changement de motif.",
     },
     {
       question: "Un récépissé de première demande suffit-il pour la Sécurité sociale ?",
@@ -221,10 +222,16 @@ const article: Article = {
       luLe: "2026-12-20",
     },
     {
-      titre: "Service-public : Sécurité sociale, comment un étranger peut-il prouver qu'il est en situation régulière en France ? Fiche F13842 (vérifiée le 13/03/2026)",
+      titre: "Service-public : Sécurité sociale, comment un étranger peut-il prouver qu'il est en situation régulière en France ? Fiche F13842 (vérifiée le 22/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F13842",
       type: "officiel",
-      luLe: "2026-12-20",
+      luLe: "2026-12-29",
+    },
+    {
+      titre: "Journal officiel du 29/12/2026 : décret n° 2026-1287 du 26 décembre 2026 relatif aux titres de séjour requis pour le bénéfice des prestations familiales et de l'allocation aux adultes handicapés",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364790",
+      type: "officiel",
+      luLe: "2026-12-29",
     },
     {
       titre: "Légifrance : code civil, article 1er (entrée en vigueur des actes administratifs le lendemain de leur publication)",

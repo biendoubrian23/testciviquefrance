@@ -106,7 +106,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Les prestations familiales, ce sont les aides versées par la CAF pour les enfants. Elles ne demandent pas la nationalité française. Mais si vous êtes étranger, il faut ==résider en France== et être ==en séjour régulier==, avec un titre de séjour ou un récépissé de renouvellement, par exemple ([service-public, F2787](https://www.service-public.gouv.fr/particuliers/vosdroits/F2787)). Le récépissé, c'est le papier provisoire qui prouve que votre demande de titre est en cours.",
+      texte: "Les prestations familiales, ce sont les aides versées par la CAF pour les enfants. Elles ne demandent pas la nationalité française. Mais si vous êtes étranger, il faut ==résider en France== et être ==en séjour régulier==, avec un titre de séjour ou un récépissé de renouvellement, par exemple ([service-public, F2787](https://www.service-public.gouv.fr/particuliers/vosdroits/F2787)). Le récépissé, c'est le papier provisoire qui prouve que votre demande de titre est en cours. Voyez [la liste des papiers acceptés par la CAF](/articles/caf-titre-de-sejour-documents-acceptes).",
     },
     {
       type: "tableau",

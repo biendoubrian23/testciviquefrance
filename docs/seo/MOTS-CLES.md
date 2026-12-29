@@ -877,7 +877,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Sujet | Requêtes | Volume | Note |
 |---|---|---|---|
 | ~~Sécurité sociale : l'attestation de prolongation d'instruction sur la liste~~ → attestation-prolongation-instruction-securite-sociale, 20/12/2026 | attestation de prolongation d'instruction sécurité sociale / CPAM | règle de moins de 72 h | Arrêté du 16/12/2026 |
-| La CAF et l'attestation de prolongation d'instruction (quand le texte sur l'article D. 512-1 paraîtra) | attestation de prolongation d'instruction CAF | à mesurer | Le Conseil d'État l'exige (décision n° 502860, points 38 et 49) ; surveiller le JO, mettre à jour les deux pages |
+| ~~La CAF et l'attestation de prolongation d'instruction (quand le texte sur l'article D. 512-1 paraîtra)~~ → `caf-titre-de-sejour-documents-acceptes` (29/12) | attestation de prolongation d'instruction CAF | à mesurer | Le Conseil d'État l'exige (décision n° 502860, points 38 et 49) ; surveiller le JO, mettre à jour les deux pages |
 | S'entraîner en ligne à l'examen civique : par où commencer (Test Civique pratique) | entrainement examen civique ; examen civique en ligne ; simulateur examen civique ; examen blanc civique | 100 à 1 k chacune | Famille à 0 sur dix ; ne pas doublonner `test-civique-gratuit-…` : angle « plan de révision avec les outils officiels et la plateforme » |
 
 ## Ajouts du 21/12/2026
@@ -931,5 +931,13 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Sujet | Requêtes | Volume | Remarque |
 |---|---|---|---|
 | Protection temporaire Ukraine : prolongée jusqu'au 4 mars 2028 | protection temporaire ukraine 2028 ; renouvellement aps ukraine | à mesurer | Décision (UE) 2026/1912 du 30/07/2026, lue le 28/12 ; condition sur les obligations militaires pour les nouvelles demandes. Aucune page dédiée |
-| `changement-statut-etudiant-salarie-2026-demarches-anef` met encore l'APS dans son titre et dans une section « filet de sécurité après le diplôme », alors que son propre texte dit que la carte l'a remplacée | - | - | **À revérifier en premier** : F17319 parle d'une carte « recherche d'emploi ou création d'entreprise » |
+| `changement-statut-etudiant-salarie-2026-demarches-anef` met encore l'APS dans son titre et dans une section « filet de sécurité après le diplôme », alors que son propre texte dit que la carte l'a remplacée | - | - | ~~À revérifier en premier~~ (réécrit le 29/12) : F17319 parle d'une carte « recherche d'emploi ou création d'entreprise » |
 | Impossible de lire quand on passe l'examen civique : demander une dispense | dispense examen civique illettrisme | à mesurer | Blog d'avocat, 27/12 ; à vérifier sur F39530, recoupe `dispense-examen-civique-…` |
+
+## Vu le 29/12/2026 (Journal officiel et veille, sans Planificateur : règle de moins de 72 h)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| Aides au logement et attestation de l'ANEF | apl attestation de prolongation d'instruction ; apl titre de séjour expiré | à mesurer | Le décret n° 2026-1287 ne cite pas les aides au logement ; L. 822-2 du CCH renvoie à L. 512-2. Attendre une position écrite de la CNAF ou de service-public |
+
+**Pages à relire à date fixe** : `caf-titre-de-sejour-documents-acceptes` quand service-public mettra F2787 et F12242 à jour (l'article dit que F2787 donne encore l'ancienne liste), et le jour de la décision du Conseil constitutionnel sur la loi de financement de la sécurité sociale.

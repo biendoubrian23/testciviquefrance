@@ -176,6 +176,7 @@ const article: Article = {
       items: [
         "Notez la date de fin et le motif écrits sur le document.",
         "Le temps passé avec une APS compte dans les 18 mois exigés pour le [regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais).",
+        "Une APS de plus de 3 mois compte pour [les prestations familiales](/articles/caf-titre-de-sejour-documents-acceptes), les aides versées pour les enfants, mais pas pour l'allocation aux adultes handicapés.",
         "Votre enfant est soigné en France ? Lisez aussi [le titre de séjour pour raisons de santé](/articles/titre-sejour-etranger-malade-raisons-sante-2026).",
         "En cas de refus, ne laissez pas passer le délai de [recours](/articles/refus-titre-sejour-oqtf-recours-2026-guide-etrangers-france).",
       ],

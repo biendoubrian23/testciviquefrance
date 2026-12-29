@@ -155,7 +155,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "À Mayotte, la preuve de l'entrée régulière des enfants est toujours demandée. Si vos enfants sont arrivés par le regroupement familial, la procédure qui permet à votre famille de vous rejoindre, lisez notre [guide du regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais).",
+      texte: "La liste des titres acceptés change le 30 décembre 2026 : voyez [les papiers que la CAF accepte](/articles/caf-titre-de-sejour-documents-acceptes). À Mayotte, la preuve de l'entrée régulière des enfants est toujours demandée. Si vos enfants sont arrivés par le regroupement familial, la procédure qui permet à votre famille de vous rejoindre, lisez notre [guide du regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais).",
     },
     {
       type: "p",
@@ -182,7 +182,7 @@ const article: Article = {
       type: "liste",
       style: "coches",
       items: [
-        "un titre de séjour en cours de validité, ou le récépissé d'une demande de renouvellement (le papier qui prouve que votre demande est en cours) ;",
+        "un titre de séjour en cours de validité, ou le récépissé d'une demande de renouvellement (le papier qui prouve que votre demande est en cours). L'[attestation de l'ANEF](/articles/caf-titre-de-sejour-documents-acceptes) compte aussi à partir du 30 décembre 2026 ;",
         "résider en France depuis plus de 3 mois, sauf si vous travaillez.",
       ],
     },

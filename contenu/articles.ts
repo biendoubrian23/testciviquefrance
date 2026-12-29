@@ -156,6 +156,7 @@ import reviserExamenCiviqueParTheme from "./articles/reviser-examen-civique-par-
 import ressourcesNaturalisationFicheDePaie from "./articles/ressources-naturalisation-fiche-de-paie";
 import suffrageUniversel from "./articles/suffrage-universel";
 import ofpraNouvelleAdresse from "./articles/ofpra-nouvelle-adresse";
+import cafTitreDeSejourDocumentsAcceptes from "./articles/caf-titre-de-sejour-documents-acceptes";
 import autorisationProvisoireDeSejour from "./articles/autorisation-provisoire-de-sejour";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
@@ -565,6 +566,7 @@ export const ARTICLES: readonly Article[] = [
   charlesDeGaulle,
   reviserExamenCiviqueParTheme,
   ressourcesNaturalisationFicheDePaie,
+  cafTitreDeSejourDocumentsAcceptes,
   autorisationProvisoireDeSejour,
   ofpraNouvelleAdresse,
   suffrageUniversel,

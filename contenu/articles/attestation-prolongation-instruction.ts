@@ -18,7 +18,7 @@ const article: Article = {
   resume: "Attestation de prolongation d'instruction : quand l'ANEF la délivre, sa durée, le travail, la CAF, et que faire si elle n'arrive pas avant la fin du titre.",
   chapo: "Votre titre expire et la préfecture (l'administration de l'État qui délivre les titres) étudie encore votre demande ? L'attestation de prolongation d'instruction prouve alors que votre séjour reste régulier. Elle vaut ==3 mois au plus== et doit être renouvelée tant qu'aucune décision n'est prise. Voici quand vous y avez droit, ce qu'elle permet, et que faire si elle n'arrive pas.",
   publieLe: "2026-10-26",
-  modifieLe: "2026-12-20",
+  modifieLe: "2026-12-29",
   minutes: 7,
   theme: "attestation de prolongation d'instruction",
   motsCles: [
@@ -134,7 +134,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour la **CAF**, la caisse qui verse les allocations familiales et les aides au logement, une autre liste s'applique. Le 20 décembre 2026, elle ne citait toujours pas l'attestation, d'après Légifrance.",
+      texte: "Pour la **CAF**, la caisse qui verse les allocations familiales et les aides au logement, une autre liste s'applique. À partir du ==30 décembre 2026==, elle cite l'attestation pour un renouvellement ([décret du 26 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364790)). Pour une première demande, c'est plus étroit : voyez [les papiers acceptés par la CAF, cas par cas](/articles/caf-titre-de-sejour-documents-acceptes).",
     },
     {
       type: "liste",
@@ -182,8 +182,8 @@ const article: Article = {
     },
     {
       type: "encadre",
-      titre: "Ce qui a changé, ce qui reste à venir",
-      texte: "Le Conseil d'État a donné à l'État ==six mois== à partir de la notification de sa décision du 5 mai 2026. L'État devait faire délivrer l'attestation à temps et la faire reconnaître par la CAF et la Sécurité sociale. Le texte pour la Sécurité sociale est paru au Journal officiel (le journal où paraissent les lois et les décrets) le 20 décembre 2026. Celui pour la CAF n'est pas encore paru. Nous mettrons cet article à jour à chaque nouveau texte.",
+      titre: "Ce qui a changé en décembre 2026",
+      texte: "Le Conseil d'État a donné à l'État ==six mois== à partir de la notification de sa décision du 5 mai 2026. L'État devait faire délivrer l'attestation à temps et la faire reconnaître par la CAF et la Sécurité sociale. Le texte pour la Sécurité sociale est paru au Journal officiel (le journal où paraissent les lois et les décrets) le 20 décembre 2026. Celui pour la CAF est paru le 29 décembre 2026 et s'applique le 30 décembre.",
       ton: "ambre",
     },
   ],
@@ -224,6 +224,12 @@ const article: Article = {
       url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297966",
       type: "officiel",
       luLe: "2026-12-20",
+    },
+    {
+      titre: "Journal officiel du 29/12/2026 : décret n° 2026-1287 du 26 décembre 2026 relatif aux titres de séjour requis pour le bénéfice des prestations familiales et de l'allocation aux adultes handicapés",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364790",
+      type: "officiel",
+      luLe: "2026-12-29",
     },
     {
       titre: "Défenseur des droits",

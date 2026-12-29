@@ -202,7 +202,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "Ne changez rien à vos démarches auprès de la CAF : les règles actuelles s'appliquent.",
+        "Pour la durée de résidence, rien ne change encore. Seule la [liste des titres acceptés par la CAF](/articles/caf-titre-de-sejour-documents-acceptes) change, le 30 décembre 2026.",
         "Gardez vos papiers à jour, et surtout votre titre de séjour : un titre expiré coupe déjà les droits aujourd'hui. Pensez au [délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) de la préfecture pour un renouvellement.",
         "Surveillez la date du décret : la règle ne s'appliquera qu'aux droits ouverts à partir de cette date.",
       ],

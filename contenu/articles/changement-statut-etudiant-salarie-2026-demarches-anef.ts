@@ -1,588 +1,210 @@
 import type { Article } from "@/contenu/articles";
 
 /**
- * Migré le 20/10/2026 depuis `lib/data/seo-content/articles-changement-statut.ts` et `lib/data/seo-articles.ts`, sans changer d'adresse
- * (`/articles/changement-statut-etudiant-salarie-2026-demarches-anef`). Texte d'origine conservé ; seuls les tirets
- * cadratins ont été remplacés. L'image de couverture vient d'Unsplash
- * (licence Unsplash : usage libre, commercial compris) ; ses dimensions sont
- * nominales.
+ * Migré le 20/10/2026 sans changer d'adresse
+ * (`/articles/changement-statut-etudiant-salarie-2026-demarches-anef`).
+ * Réécrit en entier par le robot éditorial le 29/12/2026 (liste « à
+ * revérifier » de `docs/seo/MOTS-CLES.md`), au format court et visuel.
+ * Corrigé : l'APS présentée comme le filet après le diplôme (c'est la carte
+ * « recherche d'emploi ou création d'entreprise », F17319) ; la démarche
+ * « entièrement sur l'ANEF » (F15898 : préfecture, selon la procédure de son
+ * site) ; le formulaire Cerfa rempli par l'employeur (demande en ligne) ; les
+ * récépissés sans condition de travail. Retirés faute de source : délais par
+ * ville, organigramme et lettre de motivation, « CDD de 12 mois de
+ * préférence », motifs de refus « les plus fréquents ».
+ * Sources lues le 29/12/2026 : F2229 et F17319 (vérifiées le 01/12/2026),
+ * F15898 (08/12/2026), F2728 (01/12/2026), F16922 (21/12/2026), F36206
+ * (16/12/2026), décret n° 2026-1287.
+ * Requêtes relevées avant la coupe : « changement de statut étudiant à
+ * salarié », « avec aps », « avec promesse d'embauche » : une réponse à chacune.
  */
 const article: Article = {
   slug: "changement-statut-etudiant-salarie-2026-demarches-anef",
-  titre: "Changement de statut étudiant à salarié 2026 : démarches ANEF, APS et passeport talent",
-  titreSeo: "Changement de statut étudiant à salarié 2026 : démarches ANEF, APS et passeport talent",
-  resume: "Comment passer du titre étudiant au titre salarié en France en 2026 ? Procédure ANEF pas à pas, conditions, rôle de l'employeur, APS, passeport talent et délais préfecture.",
-  chapo: "Le changement de statut étudiant vers salarié est l'une des démarches les plus courantes et les plus complexes pour les étrangers en France. Chaque année, des milliers d'étudiants internationaux ayant obtenu leur diplôme souhaitent rester en France pour travailler. En 2026, la procédure passe intégralement par la plateforme ANEF et implique de nouvelles conditions, notamment le test civique obligatoire pour obtenir une carte pluriannuelle.",
+  titre: "Changement de statut d'étudiant à salarié : quelle carte demander, à quel salaire et à quel moment ?",
+  titreSeo: "Changement de statut étudiant à salarié : étapes",
+  resume: "Passer d'une carte étudiant à une carte salarié : le salaire de 2 846,02 €, l'autorisation de travail, le délai de 2 mois, le prix et la carte sans emploi.",
+  chapo: "Pour passer d'étudiant à salarié, il vous faut un contrat ou une promesse d'embauche, et une ==autorisation de travail== demandée par l'employeur. Faites votre demande dans les ==2 mois avant la fin== de votre carte étudiant. Pas encore d'emploi ? Avec un master ou une licence professionnelle, une autre carte vous laisse un an pour chercher.",
   publieLe: "2026-03-31",
-  modifieLe: "2026-03-31",
-  minutes: 17,
-  theme: "changement statut étudiant salarié 2026",
+  modifieLe: "2026-12-29",
+  minutes: 5,
+  theme: "Le changement de statut d'étudiant à salarié : cartes possibles selon le diplôme et le salaire, étapes, prix et délais",
   motsCles: [
-    "changement statut étudiant salarié 2026",
-    "titre séjour étudiant vers salarié",
-    "procédure changement statut ANEF",
-    "APS autorisation provisoire séjour",
-    "conditions changement statut France",
-    "CERFA autorisation travail étranger",
-    "salaire minimum changement statut",
-    "passeport talent étudiant",
-    "diplôme master changement statut",
-    "délai changement statut préfecture",
-    "après études rester travailler France",
-    "documents changement statut étudiant",
-    "employeur CERFA titre séjour",
-    "opposabilité emploi master",
-    "changement statut refus recours",
-    "travailler en France après diplôme",
-    "renouvellement titre séjour salarié",
-    "APS master 12 mois",
-    "DREETS autorisation travail",
-    "carte séjour salarié conditions",
+    "changement de statut étudiant à salarié",
+    "changement de statut étudiant salarié",
+    "changement de statut avec promesse d'embauche",
+    "changement de statut aps à salarié",
+    "titre de séjour étudiant vers salarié",
+    "carte recherche d'emploi création d'entreprise",
+    "salaire minimum changement de statut",
+    "autorisation de travail étudiant étranger",
   ],
   rubrique: "cadre-legal",
   auteur: "Équipe Le Test Civique",
   couverture: {
-    src: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop",
-    alt: "",
+    src: "/images/articles/changement-statut-etudiant-rennes.webp",
+    alt: "Un bâtiment vitré de l'université Rennes 2, derrière un arbre en fleurs",
     largeur: 1200,
-    hauteur: 800,
-    credit: "Unsplash",
-    licence: "licence Unsplash",
-    source: "https://images.unsplash.com/photo-1523240795612-9a054b0db644",
+    hauteur: 967,
+    credit: "XIIIfromTOKYO, via Wikimedia Commons",
+    licence: "CC BY-SA 3.0",
+    source: "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_Rennes2_-_B%C3%A2timent_B%27.JPG",
   },
   blocs: [
     {
-      type: "p",
-      texte: "Comment changer son titre de séjour étudiant en titre salarié ? Quelles conditions remplir ? Quel employeur, quel salaire minimum ? Quels documents préparer ? Combien de temps prend la procédure ? Ce guide complet détaille chaque étape du changement de statut en 2026, de la recherche d'emploi à l'obtention de votre nouveau titre de séjour.",
-    },
-    {
-      type: "p",
-      texte: "Que vous soyez en master, en école d'ingénieur, en business school ou en doctorat, ce guide couvre tous les cas de figure et vous aide à anticiper les difficultés administratives pour réussir votre transition vers la vie professionnelle en France.",
-    },
-    {
       type: "h2",
-      texte: "Conditions pour obtenir le changement de statut étudiant → salarié",
+      texte: "Quelle carte demander après vos études ?",
       id: "conditions-changement-statut",
     },
     {
       type: "p",
-      texte: "Pour passer d'un titre de séjour étudiant à un titre de séjour salarié, vous devez remplir plusieurs conditions :",
+      texte: "Un titre de séjour est la carte qui vous permet de vivre en France. Changer de statut, c'est demander une carte pour une autre raison : le travail, et non plus les études. Le choix dépend de votre diplôme et de votre salaire ([F2229](https://www.service-public.gouv.fr/particuliers/vosdroits/F2229)).",
     },
-    { type: "p", texte: "**Conditions liées à votre diplôme :**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Avoir obtenu un diplôme en France, à partir de bac+2",
-        "Le diplôme doit être reconnu par l'État (université publique, école privée reconnue)",
-        "Les diplômes de niveau master (bac+5) et la licence professionnelle ouvrent droit à la carte « recherche d'emploi ou création d'entreprise » de 12 mois (l'ancienne APS, autorisation provisoire de séjour)",
+      type: "comparaison",
+      titre: "Trois cartes, trois situations",
+      colonnes: [
+        {
+          titre: "Salarié ou travailleur temporaire",
+          ton: "bleu",
+          items: ["Un contrat ou une promesse d'embauche", "CDI : « salarié » ; CDD : « travailleur temporaire »", "Autorisation de travail obligatoire"],
+        },
+        {
+          titre: "Talent, salarié qualifié",
+          ton: "vert",
+          items: ["Master ou équivalent obtenu en France", "Contrat de plus de 3 mois", "39 582 € brut par an au moins", "Pas d'autorisation de travail"],
+        },
+        {
+          titre: "Recherche d'emploi",
+          ton: "ambre",
+          items: ["Pas encore d'emploi", "Master ou licence professionnelle de moins de 12 mois", "1 an, sans renouvellement"],
+        },
       ],
-    },
-    { type: "p", texte: "**Conditions liées à l'emploi :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Avoir une promesse d'embauche ou un contrat de travail (CDI ou CDD de plus de 12 mois de préférence)",
-        "L'emploi doit être en lien avec votre formation ou votre domaine de compétence",
-        "Avec un master ou une licence professionnelle, un emploi lié à votre formation et payé au moins **2 846,02 € brut par mois** vous évite l'opposition de la situation de l'emploi (la préfecture ne vérifie pas si un autre candidat est disponible). Un métier en tension aussi",
-        "Pour un \"passeport talent\" salarié qualifié, le salaire doit être d'au moins **39 582 € brut par an**",
-      ],
-    },
-    { type: "p", texte: "**Conditions administratives :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Être en situation régulière (titre de séjour étudiant en cours de validité ou APS)",
-        "Déposer la demande AVANT l'expiration de votre titre actuel",
-        "Avoir un justificatif de domicile en France",
-      ],
-    },
-    { type: "p", texte: "**L'opposabilité de la situation de l'emploi :**" },
-    {
-      type: "p",
-      texte: "Pour un changement de statut étudiant → salarié avec un diplôme de master ou supérieur, la situation de l'emploi NE vous est PAS opposable. Cela signifie que la DREETS (ex-DIRECCTE) ne peut pas refuser votre demande au motif que le poste pourrait être pourvu par un demandeur d'emploi français. C'est un avantage majeur pour les diplômés de master.",
+      legende: "Sources : service-public F2229, F15898, F16922 et F17319, lus le 29/12/2026.",
     },
     {
       type: "h2",
-      texte: "L'APS : votre filet de sécurité après le diplôme",
+      texte: "Quel salaire faut-il ?",
+    },
+    {
+      type: "p",
+      texte: "Pour une carte « salarié », la préfecture (le service de l'État qui délivre les titres) peut vérifier si d'autres candidats sont disponibles pour le poste. On dit que la « situation de l'emploi » vous est opposée. Vous y échappez dans deux cas ([F2229](https://www.service-public.gouv.fr/particuliers/vosdroits/F2229)) :",
+    },
+    {
+      type: "liste",
+      style: "coches",
+      items: [
+        "le métier est sur la liste des [métiers en tension](/articles/regularisation-metiers-en-tension), ceux qui manquent de candidats ;",
+        "vous avez un master ou une licence professionnelle, et l'emploi est lié à vos études et payé au moins ==2 846,02 € brut par mois==.",
+      ],
+    },
+    {
+      type: "p",
+      texte: "Certains pays ont signé un accord avec la France, avec leur propre liste de métiers : Bénin, Sénégal ou Tunisie, par exemple. Les Algériens suivent d'autres règles.",
+    },
+    {
+      type: "vraiFaux",
+      affirmations: [
+        {
+          texte: "Une promesse d'embauche suffit pour lancer la démarche.",
+          vrai: true,
+          explication: "F2229 accepte un contrat signé ou une promesse d'embauche. Mais l'employeur doit aussi avoir obtenu l'autorisation de travail.",
+        },
+        {
+          texte: "Après un master, on demande toujours une autorisation provisoire de séjour (APS).",
+          vrai: false,
+          explication: "C'est en général la carte « recherche d'emploi ou création d'entreprise ». L'APS reste possible pour certains pays liés par un accord (F17319).",
+        },
+        {
+          texte: "Avec un bac+2, le changement de statut est impossible.",
+          vrai: false,
+          explication: "Il est possible avec un contrat et une autorisation de travail, mais la situation de l'emploi est opposée, sauf métier en tension.",
+        },
+      ],
+    },
+    {
+      type: "h2",
+      texte: "Comment faire la demande, étape par étape ?",
+      id: "procedure-anef-pas-a-pas",
+    },
+    {
+      type: "etapes",
+      titre: "De la carte étudiant à la carte salarié",
+      etapes: [
+        { titre: "L'employeur demande l'autorisation", texte: "Il le fait en ligne. Sans réponse en 2 mois, c'est un refus." },
+        { titre: "Vous déposez votre dossier", texte: "À la préfecture, selon la méthode de son site. Carte talent : sur l'ANEF.", quand: "2 mois avant la fin" },
+        { titre: "La préfecture répond", texte: "90 jours après un dossier complet, 120 s'il est complexe. Sinon, c'est un refus.", quand: "90 jours" },
+        { titre: "Vous payez le timbre", texte: "250 € avec un titre encore valable, à la remise de la carte." },
+      ],
+    },
+    {
+      type: "p",
+      texte: "L'ANEF est le site officiel des demandes de titre de séjour. Pour la carte talent, le dépôt s'y fait entre 4 et 2 mois avant la fin de votre titre ([F16922](https://www.service-public.gouv.fr/particuliers/vosdroits/F16922)).",
+    },
+    {
+      type: "encadre",
+      titre: "Pendant l'attente",
+      texte: "Lisez la mention écrite sur votre récépissé ou votre attestation : elle dit si vous pouvez travailler. Vous touchez des prestations familiales ? À partir du 30 décembre 2026, ce papier [garde vos droits à la CAF](/articles/caf-titre-de-sejour-documents-acceptes) quand vous changez de motif.",
+      ton: "bleu",
+    },
+    {
+      type: "h2",
+      texte: "Et si vous n'avez pas encore d'emploi ?",
       id: "aps-autorisation-provisoire-sejour",
     },
     {
       type: "p",
-      texte: "L'Autorisation Provisoire de Séjour (APS) est un titre temporaire qui vous donne du temps pour trouver un emploi après votre diplôme :",
+      texte: "La carte « recherche d'emploi ou création d'entreprise » dure ==1 an==. Demandez-la dans les 2 mois avant la fin de votre carte étudiant. Elle coûte 100 € si votre titre est encore valable. Vous pouvez travailler tout de suite, si l'emploi est lié à vos études et payé plus de 2 846,02 € brut par mois ([F17319](https://www.service-public.gouv.fr/particuliers/vosdroits/F17319)).",
     },
-    { type: "p", texte: "**Qui peut demander l'APS ?**" },
     {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Les diplômés d'un master (bac+5) ou équivalent",
-        "Les diplômés d'un doctorat",
-        "Les diplômés d'une licence professionnelle (dans certains cas)",
+      type: "appli",
+      titre: "Votre carte de 4 ans demandera l'examen civique",
+      points: [
+        "Vérifiez en une minute s'il vous concerne déjà, sans créer de compte.",
+        "Révisez gratuitement les cours des 5 thématiques officielles.",
+        "Entraînez-vous chez vous : le premier niveau de chaque thème est gratuit, avec l'explication de chaque réponse.",
       ],
-    },
-    { type: "p", texte: "**Durée :** 12 mois, non renouvelable" },
-    { type: "p", texte: "**Droits de l'APS :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Droit de séjourner et chercher un emploi en France",
-        "Droit de travailler comme salarié, sans la limite de 60 %, si l'emploi est lié à vos études et payé plus de 2 846,02 € brut par mois",
-        "Possibilité de changer de statut vers \"salarié\" ou \"passeport talent\" dès que vous trouvez un emploi qualifié",
-      ],
-    },
-    { type: "p", texte: "**Comment la demander :**" },
-    {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "À la préfecture, dans les 2 mois précédant l'expiration de votre titre étudiant",
-        "Fournir : attestation de diplôme + justificatif de domicile + pièce d'identité",
-        "Coût : 150 € en timbres fiscaux, ou 100 € si votre titre de séjour est encore valide",
-        "Délai de délivrance : 1-3 mois",
-      ],
-    },
-    { type: "p", texte: "**Attention :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "L'APS ne donne pas droit aux allocations chômage",
-        "Si vous ne trouvez pas d'emploi pendant les 12 mois, vous devrez quitter la France ou trouver un autre motif de séjour",
-        "Dès que vous signez un contrat de travail qualifié, déposez immédiatement votre demande de changement de statut",
-      ],
+      lien: "eligibilite",
     },
     {
       type: "h2",
-      texte: "Procédure de changement de statut sur ANEF : pas à pas",
-      id: "procedure-anef-pas-a-pas",
+      texte: "Et après la première carte ?",
     },
     {
       type: "p",
-      texte: "Le changement de statut se fait entièrement en ligne sur la plateforme ANEF :",
-    },
-    { type: "p", texte: "**Étape 1 : Créer ou accéder à votre compte ANEF**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Allez sur administration-etrangers-en-france.interieur.gouv.fr",
-        "Connectez-vous avec vos identifiants (les mêmes que pour vos précédentes démarches)",
-      ],
-    },
-    { type: "p", texte: "**Étape 2 : Démarrer une nouvelle demande**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Cliquez sur \"Nouvelle demande\"",
-        "Sélectionnez \"Changement de statut\"",
-        "Choisissez le motif : \"Étudiant vers salarié\" ou \"Étudiant vers passeport talent\"",
-      ],
-    },
-    { type: "p", texte: "**Étape 3 : Renseigner les informations**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Informations personnelles (vérifiez qu'elles sont à jour)",
-        "Informations sur votre diplôme",
-        "Informations sur votre employeur et le contrat de travail",
-        "Informations sur le poste (intitulé, salaire, lieu de travail)",
-      ],
-    },
-    { type: "p", texte: "**Étape 4 : Télécharger les pièces justificatives**" },
-    { type: "p", texte: "(Liste détaillée dans la section suivante)" },
-    { type: "p", texte: "**Étape 5 : Payer les frais**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: ["250 € (200 € de taxe + 50 € de droit de timbre)", "Paiement par carte bancaire en ligne"],
-    },
-    { type: "p", texte: "**Étape 6 : Soumettre et attendre**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Vous recevez un récépissé de dépôt par email",
-        "La préfecture examine votre dossier (2-4 mois)",
-        "Elle peut vous demander des pièces complémentaires",
-        "Vous êtes convoqué en préfecture pour la prise d'empreintes et la remise du titre",
-      ],
+      texte: "La carte « salarié » dure 1 an. Si vous gardez votre emploi, la suivante peut durer 4 ans : il faut alors le niveau de français A2 et [l'examen civique](/articles/examen-civique-obligatoire-carte-sejour-pluriannuelle-2026) ([F15898](https://www.service-public.gouv.fr/particuliers/vosdroits/F15898)). La [carte talent](/articles/passeport-talent-salarie-qualifie-2026-salaire-conditions-procedure) le demande dès la première carte pluriannuelle.",
     },
     {
       type: "p",
-      texte: "**Délai total moyen :** 2 à 5 mois selon la préfecture et la complétude du dossier.",
-    },
-    { type: "h2", texte: "Liste complète des documents nécessaires", id: "documents-necessaires" },
-    {
-      type: "p",
-      texte: "Voici la liste exhaustive des pièces à fournir pour votre changement de statut :",
-    },
-    { type: "p", texte: "**Documents d'identité :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Passeport en cours de validité (toutes les pages)",
-        "Titre de séjour étudiant ou APS en cours de validité (recto-verso)",
-        "3 photos d'identité conformes aux normes françaises",
-      ],
-    },
-    { type: "p", texte: "**Documents liés à la formation :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Diplôme obtenu (ou attestation de réussite en attendant le diplôme définitif)",
-        "Relevé de notes du dernier semestre",
-        "Attestation de fin d'études de l'établissement",
-      ],
-    },
-    { type: "p", texte: "**Documents liés à l'emploi :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Contrat de travail signé par les deux parties OU promesse d'embauche",
-        "Formulaire CERFA n° 15187*03 (demande d'autorisation de travail) rempli par l'employeur",
-        "Kbis de l'entreprise (moins de 3 mois)",
-        "Attestation URSSAF de l'employeur",
-        "Organigramme de l'entreprise montrant le poste proposé",
-        "Fiche de poste détaillée",
-      ],
-    },
-    { type: "p", texte: "**Documents personnels :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Justificatif de domicile de moins de 3 mois",
-        "Timbres fiscaux de 250 €, demandés à la remise de la carte",
-        "Attestation de test civique (si demande de carte pluriannuelle)",
-      ],
-    },
-    { type: "p", texte: "**Documents complémentaires recommandés :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Lettre de motivation expliquant le lien entre votre formation et le poste",
-        "CV actualisé",
-        "Justificatifs de vos stages ou alternances en France",
-      ],
-    },
-    { type: "p", texte: "**Format des fichiers :**" },
-    {
-      type: "p",
-      texte: "Sur ANEF, les documents doivent être au format PDF ou JPEG, de taille inférieure à 10 Mo par fichier. Scannez-les en bonne qualité.",
-    },
-    {
-      type: "h2",
-      texte: "Le rôle de l'employeur : CERFA et autorisation de travail",
-      id: "role-employeur",
-    },
-    { type: "p", texte: "L'employeur joue un rôle clé dans le changement de statut :" },
-    { type: "p", texte: "**Ce que l'employeur doit faire :**" },
-    {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "Remplir le formulaire CERFA n° 15187*03 (demande d'autorisation de travail)",
-        "Fournir les documents de l'entreprise (Kbis, URSSAF, organigramme)",
-        "Justifier le choix du candidat étranger (compétences spécifiques, lien formation-poste)",
-        "Payer la taxe OFII employeur (variable selon le salaire et la durée du contrat)",
-      ],
-    },
-    { type: "p", texte: "**Le formulaire CERFA :**" },
-    {
-      type: "p",
-      texte: "Le CERFA est un document officiel que l'employeur remplit et signe. Il détaille :",
-    },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Les caractéristiques de l'entreprise",
-        "Le poste proposé (intitulé, classification, salaire)",
-        "Les motifs du recrutement d'un travailleur étranger",
-        "Les démarches de recrutement préalables (publication de l'offre sur France Travail)",
-      ],
-    },
-    { type: "p", texte: "**L'autorisation de travail :**" },
-    {
-      type: "p",
-      texte: "La DREETS (Direction régionale de l'économie, de l'emploi, du travail et des solidarités) examine la demande d'autorisation de travail. Pour les diplômés de master ou supérieur, la situation de l'emploi n'est pas opposable (pas besoin de prouver qu'aucun Français ne peut occuper le poste).",
-    },
-    { type: "p", texte: "**Conseil aux candidats :**" },
-    {
-      type: "p",
-      texte: "Préparez un dossier clair pour votre employeur. Beaucoup d'entreprises ne connaissent pas la procédure. Envoyez-leur :",
-    },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "La liste des documents à fournir",
-        "Le formulaire CERFA pré-rempli avec vos informations",
-        "Un guide simple de la procédure",
-      ],
-    },
-    { type: "p", texte: "Cela accélérera considérablement le processus et montrera votre sérieux." },
-    {
-      type: "h2",
-      texte: "Le passeport talent : une alternative au titre salarié classique",
-      id: "passeport-talent-alternative",
-    },
-    {
-      type: "p",
-      texte: "Le passeport talent est souvent plus avantageux que le titre de séjour salarié classique :",
-    },
-    { type: "p", texte: "**Avantages du passeport talent :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Délivré pour 4 ans (contre 1 an pour le titre salarié classique)",
-        "Pas d'opposabilité de la situation de l'emploi",
-        "Changement d'employeur facilité",
-        "Carte de séjour \"famille\" pour le conjoint et les enfants",
-      ],
-    },
-    { type: "p", texte: "**Conditions du passeport talent \"salarié qualifié\" :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Diplôme de master ou équivalent",
-        "CDI ou CDD de plus de 3 mois",
-        "Salaire d'au moins 39 582 € brut par an",
-      ],
-    },
-    { type: "p", texte: "**Conditions du passeport talent \"jeune entreprise innovante\" :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Être recruté par une entreprise labellisée JEI par la BPI",
-        "Salaire d'au moins 39 582 € brut par an",
-        "Le projet doit être en lien avec votre qualification",
-      ],
-    },
-    { type: "p", texte: "**Conditions du passeport talent \"chercheur\" :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Convention d'accueil avec un organisme de recherche agréé",
-        "Niveau doctorat ou projet de recherche de haut niveau",
-      ],
-    },
-    { type: "p", texte: "**Comment choisir entre titre salarié et passeport talent :**" },
-    { type: "p", texte: "Si votre salaire est inférieur à 39 582 € brut par an → titre salarié classique" },
-    {
-      type: "p",
-      texte: "Si votre salaire atteint 39 582 € brut par an et que vous avez un master → passeport talent (fortement recommandé)",
-    },
-    { type: "p", texte: "Si vous êtes chercheur → passeport talent \"chercheur\"" },
-    {
-      type: "p",
-      texte: "Le passeport talent est valable 4 ans et évite les renouvellements annuels. Si vous y êtes éligible, c'est toujours le meilleur choix.",
-    },
-    {
-      type: "h2",
-      texte: "Délais de traitement, refus et recours possibles",
-      id: "delais-refus-recours",
-    },
-    { type: "p", texte: "La procédure de changement de statut peut prendre du temps :" },
-    { type: "p", texte: "**Délais moyens de traitement :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Paris : 3-5 mois",
-        "Grandes préfectures (Lyon, Marseille, Toulouse) : 2-4 mois",
-        "Petites préfectures : 1-3 mois",
-      ],
-    },
-    { type: "p", texte: "**Pendant l'instruction :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Vous recevez un récépissé vous autorisant à rester en France",
-        "Vous pouvez travailler avec le récépissé si votre ancien titre le permettait",
-        "La préfecture peut vous demander des pièces complémentaires (répondez rapidement)",
-      ],
-    },
-    { type: "p", texte: "**Motifs de refus les plus fréquents :**" },
-    {
-      type: "liste",
-      style: "numeros",
-      items: [
-        "Salaire sous 2 846,02 € brut par mois, hors métier en tension",
-        "Emploi sans lien avec la formation",
-        "Dossier incomplet (documents manquants)",
-        "Employeur ne remplissant pas ses obligations fiscales/sociales",
-        "Titre de séjour expiré au moment du dépôt",
-      ],
-    },
-    { type: "p", texte: "**Recours en cas de refus :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Recours gracieux auprès du préfet (dans les 2 mois suivant la notification)",
-        "Recours hiérarchique auprès du ministre de l'Intérieur",
-        "Recours contentieux devant le tribunal administratif (dans les 2 mois)",
-      ],
-    },
-    { type: "p", texte: "**Conseils pour éviter le refus :**" },
-    {
-      type: "liste",
-      style: "puces",
-      items: [
-        "Déposez un dossier COMPLET dès la première soumission",
-        "Vérifiez que le salaire respecte les seuils",
-        "Assurez-vous que le lien formation-emploi est clair",
-        "Fournissez une lettre de motivation argumentée",
-      ],
-    },
-    {
-      type: "h2",
-      texte: "Les erreurs les plus courantes et comment les éviter",
-      id: "erreurs-courantes",
-    },
-    { type: "p", texte: "Voici les erreurs qui retardent ou compromettent le changement de statut :" },
-    { type: "p", texte: "**Erreur n°1 : Attendre l'expiration du titre pour démarrer**" },
-    {
-      type: "p",
-      texte: "Ne déposez pas votre demande à la dernière minute. Commencez la procédure au moins 2-3 mois avant l'expiration de votre titre étudiant ou APS.",
-    },
-    { type: "p", texte: "**Erreur n°2 : Accepter un emploi sous-qualifié**" },
-    {
-      type: "p",
-      texte: "Un emploi sans rapport avec votre formation sera probablement refusé. Le poste doit correspondre à votre niveau de diplôme et à votre domaine d'études.",
-    },
-    { type: "p", texte: "**Erreur n°3 : Ne pas vérifier le CERFA avec l'employeur**" },
-    {
-      type: "p",
-      texte: "Des erreurs sur le CERFA (numéro SIRET, classification du poste, salaire) peuvent entraîner un rejet. Relisez attentivement le document avec votre employeur.",
-    },
-    { type: "p", texte: "**Erreur n°4 : Oublier le test civique**" },
-    {
-      type: "p",
-      texte: "Si vous demandez une carte pluriannuelle, le test civique est désormais obligatoire. Passez-le avant de déposer votre dossier.",
-    },
-    { type: "p", texte: "**Erreur n°5 : Ne pas anticiper les délais**" },
-    {
-      type: "p",
-      texte: "Votre employeur ne pourra pas vous faire travailler officiellement tant que l'autorisation de travail n'est pas délivrée (sauf si vous avez un récépissé autorisant le travail).",
-    },
-    { type: "p", texte: "**Erreur n°6 : Travailler à temps plein avec un titre étudiant**" },
-    {
-      type: "p",
-      texte: "Pendant votre titre étudiant, vous ne pouvez travailler que 964 heures par an. Des dépassements peuvent compromettre votre changement de statut.",
-    },
-    { type: "p", texte: "**Erreur n°7 : Ne pas scanner correctement les documents**" },
-    {
-      type: "p",
-      texte: "Des documents illisibles sur ANEF entraînent des demandes de complément et des retards. Scannez en bonne qualité (300 dpi minimum).",
-    },
-    {
-      type: "encadre",
-      titre: "À retenir",
-      texte: "Le changement de statut étudiant vers salarié en 2026 est une démarche encadrée mais accessible si vous la préparez bien. Les clés du succès : un diplôme reconnu, un contrat de travail en lien avec votre formation, un salaire conforme aux seuils, un dossier ANEF complet et soumis à temps. N'oubliez pas de passer le test civique si vous visez une carte pluriannuelle. Préparez-vous dès maintenant sur testciviquefrance.fr pour réussir cette étape supplémentaire. Si votre salaire le permet, privilégiez le passeport talent pour bénéficier d'un titre de 4 ans.",
-      ton: "bleu",
+      texte: "En cas de refus, vous avez en général un [délai de recours](/articles/refus-titre-sejour-oqtf-recours-2026-guide-etrangers-france) court. Parlez-en vite à un avocat ou à une association comme La Cimade.",
     },
   ],
   faq: [
     {
-      question: "Quelles conditions pour changer de statut étudiant à salarié en 2026 ?",
-      reponse: "Il faut un diplôme obtenu en France, un contrat de travail ou une promesse d'embauche et une autorisation de travail demandée par l'employeur. Avec un master ou une licence professionnelle, un emploi lié à votre formation et payé au moins 2 846,02 € brut par mois facilite l'accord. Il faut aussi déposer la demande sur ANEF avant l'expiration de votre titre étudiant.",
+      question: "Peut-on changer de statut avec une promesse d'embauche ?",
+      reponse: "Oui. Service-public accepte un contrat de travail signé ou une promesse d'embauche. L'employeur doit aussi avoir obtenu une autorisation de travail pour le poste. Avec un CDI, vous demandez la carte « salarié ». Avec un CDD, c'est la carte « travailleur temporaire ».",
+    },
+    {
+      question: "Comment passer de l'APS ou de la carte recherche d'emploi à salarié ?",
+      reponse: "Déposez votre demande avant la fin de votre titre. Avec un emploi lié à votre formation et payé au moins 2 846,02 € brut par mois, la situation de l'emploi ne vous est pas opposée. À partir de 39 582 € brut par an, vous pouvez viser la carte talent.",
     },
     {
       question: "Combien coûte le changement de statut étudiant vers salarié ?",
-      reponse: "Le changement de statut coûte 250 € (200 € de taxe + 50 € de droit de timbre). Ajoutez de 60 à 80 €, selon le centre, si vous devez passer l'examen civique pour une carte pluriannuelle.",
-    },
-    {
-      question: "Combien de temps prend le changement de statut ?",
-      reponse: "Le délai de traitement varie de 1 à 5 mois selon la préfecture. Pendant ce temps, vous recevez un récépissé vous autorisant à rester en France.",
-    },
-    {
-      question: "Qu'est-ce que l'APS étudiant et comment l'obtenir ?",
-      reponse: "L'APS (Autorisation Provisoire de Séjour) s'appelle maintenant carte « recherche d'emploi ou création d'entreprise ». Elle dure 12 mois et s'adresse aux diplômés de master ou de licence professionnelle. Demandez-la à la préfecture dans les 2 mois précédant l'expiration de votre titre étudiant.",
-    },
-    {
-      question: "Le test civique est-il obligatoire pour le changement de statut ?",
-      reponse: "Le test civique est obligatoire si vous demandez une carte pluriannuelle. Pour un premier titre salarié d'un an, il n'est généralement pas requis.",
-    },
-    {
-      question: "Quel salaire minimum pour le changement de statut ?",
-      reponse: "Pour un titre salarié, avec un master ou une licence professionnelle, le seuil est de 2 846,02 € brut par mois pour un emploi lié à votre formation. En dessous, la situation de l'emploi peut vous être opposée, sauf métier en tension. Pour un passeport talent salarié qualifié, il faut 39 582 € brut par an.",
-    },
-    {
-      question: "Peut-on changer de statut avec un CDD ?",
-      reponse: "Oui, un CDD est accepté, mais les CDI ou CDD de longue durée (12+ mois) sont préférables. Certaines préfectures acceptent les CDD de 6 mois minimum.",
-    },
-    {
-      question: "Que faire si mon employeur refuse de remplir le CERFA ?",
-      reponse: "Le CERFA est obligatoire. Si l'employeur ne coopère pas, la procédure ne peut pas aboutir. Expliquez-lui que c'est une formalité administrative standard. Certaines entreprises ne connaissent pas la procédure, guidez-les.",
-    },
-    {
-      question: "Puis-je travailler pendant l'instruction de mon changement de statut ?",
-      reponse: "Oui, si vous avez un récépissé portant la mention \"autorise son titulaire à travailler\". Cependant, l'employeur doit avoir déposé la demande d'autorisation de travail.",
-    },
-    {
-      question: "Différence entre titre salarié et passeport talent ?",
-      reponse: "Le passeport talent est délivré pour 4 ans au plus (contre 1 an), demande un salaire d'au moins 39 582 € brut par an, et offre plus de souplesse (changement d'employeur, titre famille). C'est le meilleur choix si vous y êtes éligible.",
+      reponse: "La carte « salarié » coûte 250 € si votre titre de séjour est encore valable : 200 € de taxe et 50 € de droit de timbre. Vous payez par timbre fiscal, à la remise de la carte. La carte recherche d'emploi coûte 100 € dans la même situation.",
     },
   ],
   sources: [
-    {
-      titre: "Service-Public.fr - Étudiant étranger : comment travailler en France après ses études ?",
-      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229",
-      type: "officiel",
-      description: "Cartes possibles après les études, salaire minimum et délai pour la demande.",
-      luLe: "2026-12-27",
-    },
-    {
-      titre: "ANEF - Plateforme de dépôt des demandes",
-      url: "https://administration-etrangers-en-france.interieur.gouv.fr/",
-      type: "officiel",
-      description: "Plateforme officielle pour déposer sa demande de changement de statut en ligne.",
-    },
-    {
-      titre: "Légifrance - CESEDA Article L421-1 à L421-35",
-      url: "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771682/",
-      type: "juridique",
-      description: "Dispositions légales régissant les titres de séjour \"salarié\" et \"passeport talent\".",
-    },
-    {
-      titre: "Campus France - Comment chercher un emploi en France",
-      url: "https://www.campusfrance.org/fr/comment-chercher-un-emploi-en-france",
-      type: "officiel",
-      description: "Guide de Campus France sur les options après les études en France.",
-      luLe: "2026-12-27",
-    },
+    { titre: "Service-public : étudiant étranger, comment travailler en France après ses études ? (F2229, vérifiée le 01/12/2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229", type: "officiel", luLe: "2026-12-29" },
+    { titre: "Service-public : carte de séjour salarié ou travailleur temporaire (F15898, vérifiée le 08/12/2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898", type: "officiel", luLe: "2026-12-29" },
+    { titre: "Service-public : carte de séjour recherche d'emploi ou création d'entreprise (F17319, vérifiée le 01/12/2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319", type: "officiel", luLe: "2026-12-29" },
+    { titre: "Service-public : autorisation de travail d'un salarié étranger (F2728, vérifiée le 01/12/2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728", type: "officiel", luLe: "2026-12-29" },
+    { titre: "Service-public : carte talent, carte de séjour pluriannuelle (F16922, vérifiée le 21/12/2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922", type: "officiel", luLe: "2026-12-29" },
+    { titre: "Service-public : attestations de demande de titre de séjour (F36206, vérifiée le 16/12/2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F36206", type: "officiel", luLe: "2026-12-29" },
+    { titre: "Journal officiel du 29/12/2026 : décret n° 2026-1287 du 26 décembre 2026 (prestations familiales et changement de motif)", url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364790", type: "officiel", luLe: "2026-12-29" },
   ],
   aLireAussi: [
-    {
-      slug: "guide-anef-complet-2026-creer-compte-deposer-demande",
-      ancre: "Tutoriel ANEF complet 2026",
-    },
-    {
-      slug: "passeport-talent-2026-conditions-metiers-demarches",
-      ancre: "Passeport talent : alternative au changement de statut",
-    },
-    {
-      slug: "hausse-taxes-titres-sejour-mai-2026-nouveaux-tarifs-prefecture-loi-finances",
-      ancre: "Timbre fiscal du titre de séjour : les tarifs 2026",
-    },
-    { slug: "visa-long-sejour-vls-ts-validation-ofii-2026", ancre: "Validation du VLS-TS étudiant" },
+    { slug: "titre-de-sejour-salarie", ancre: "Titre de séjour salarié : pièces, prix et carte de 4 ans" },
+    { slug: "passeport-talent-2026-conditions-metiers-demarches", ancre: "Passeport talent : le salaire minimum de chaque carte" },
+    { slug: "titre-sejour-etudiant-france-guide-2025", ancre: "Titre de séjour étudiant : le guide" },
   ],
 };
 
