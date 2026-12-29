@@ -729,3 +729,10 @@ Gestes possibles : `publie`, `optimise`, `corrige`, `fusionne` (l'ancien slug en
 2026-12-29 | corrige | aides-sociales-etrangers-france-2026-caf-rsa-apl-prime-activite ; allocations-familiales-etrangers-delai-un-an ; avoir-enfant-france-etranger-2026-droit-sol-nationalite-allocations ; autorisation-provisoire-de-sejour | une phrase et un lien vers la nouvelle page, `modifieLe` inchangé | fait
 2026-12-29 | experience | articles neufs (format court et visuel) ; gabarit des articles (les 174) | verdicts à 28 jours : en partie confirmée (défilement 38 % contre 34 %, bouton `appli` 1 clic) ; confirmée (pas de baisse des clics) | fait
 2026-12-29 | banc | - | banc et maillage sur 3210 : 8 814/8 814, minimum 7 liens entrants ; contrôle à 390 px des deux pages et de `titre-voyage-refugie` (au hasard) : aucun débordement, aucune image cassée | fait
+2026-12-29 | indexation | caf-titre-de-sejour-documents-acceptes | page neuve | demandée
+2026-12-29 | indexation | changement-statut-etudiant-salarie-2026-demarches-anef | réécrite le 29/12 | demandée
+2026-12-29 | indexation | attestation-prolongation-instruction | corrigée le 29/12 | demandée
+2026-12-29 | indexation | attestation-prolongation-instruction-securite-sociale | corrigée le 29/12 | demandée
+2026-12-29 | indexation | aides-sociales-etrangers-france-2026-caf-rsa-apl-prime-activite | retouchée le 29/12 | demandée
+2026-12-29 | indexation | travailler-sans-papiers-france-2026-risques-regularisation | Explorée, actuellement non indexée (explorée le 29/12) ; à relire le 05/01, réécrire si elle n'est pas revenue | demandée
+2026-12-29 | indexation | - | seo:indexation : 217 adresses indexées sur 223, 6 non indexées ; `ressources-gratuites` proposée mais vue indexée dans Search Console le 28/12 : pas de demande ; IndexNow accepté pour quatre pages ; verrou de Chrome libéré | fait
