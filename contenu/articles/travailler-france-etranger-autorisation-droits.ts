@@ -178,7 +178,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La loi prévoit aussi une régularisation pour les personnes sans titre qui travaillent dans ces métiers. Elle est possible **jusqu'au 31 décembre 2026** ([service-public, fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Il faut notamment :",
+      texte: "La loi prévoit aussi une régularisation pour les personnes sans titre qui travaillent dans ces métiers. Elle s'applique **jusqu'au 31 décembre 2026** ; [voici ce qui reste possible après](/articles/regularisation-metiers-en-tension) ([service-public, fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Il faut notamment :",
     },
     {
       type: "liste",

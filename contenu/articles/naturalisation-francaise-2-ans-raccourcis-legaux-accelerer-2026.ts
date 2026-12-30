@@ -293,7 +293,7 @@ const article: Article = {
     { type: "h3", texte: "Les bénéficiaires de la protection subsidiaire" },
     {
       type: "p",
-      texte: "La protection subsidiaire (accordée par l'OFPRA quand le statut de réfugié n'est pas retenu) ne bénéficie **pas** de la dispense de résidence. Le droit commun de 5 ans s'applique.",
+      texte: "La [protection subsidiaire](/articles/protection-subsidiaire) (accordée par l'OFPRA quand le statut de réfugié n'est pas retenu) ne bénéficie **pas** de la dispense de résidence. Le droit commun de 5 ans s'applique.",
     },
     {
       type: "h2",

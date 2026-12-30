@@ -139,7 +139,7 @@ const article: Article = {
     { type: "p", texte: "C'est ici que se concentre **l'erreur la plus coûteuse** de tout ce guide." },
     {
       type: "p",
-      texte: "**La règle pour le titre de séjour :** les bénéficiaires d'une **protection internationale** : réfugiés statutaires, bénéficiaires de la **protection subsidiaire**, **apatrides** reconnus, ne sont pas soumis à l'examen civique pour la délivrance de leur titre de séjour. Leurs conditions d'intégration sont appréciées séparément.",
+      texte: "**La règle pour le titre de séjour :** les bénéficiaires d'une **protection internationale** : réfugiés statutaires, bénéficiaires de la **protection subsidiaire**, **apatrides** reconnus, ne sont pas soumis à l'examen civique pour la délivrance de leur titre de séjour. Une exception : la carte « résident de longue durée-UE », qui le demande ([le détail pour la protection subsidiaire](/articles/protection-subsidiaire)).",
     },
     {
       type: "p",

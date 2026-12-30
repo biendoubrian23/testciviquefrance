@@ -68,7 +68,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le nom du document change selon votre protection (articles L. 561-9 à L. 561-11 du CESEDA, [Légifrance](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772564/)). La protection subsidiaire, c'est une protection accordée à une personne menacée de graves dangers dans son pays, sans avoir le statut de réfugié. Un apatride, c'est une personne qu'aucun pays ne reconnaît comme son citoyen.",
+      texte: "Le nom du document change selon votre protection (articles L. 561-9 à L. 561-11 du CESEDA, [Légifrance](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772564/)). La [protection subsidiaire](/articles/protection-subsidiaire), c'est une protection accordée à une personne menacée de graves dangers dans son pays, sans avoir le statut de réfugié. Un apatride, c'est une personne qu'aucun pays ne reconnaît comme son citoyen.",
     },
     {
       type: "tableau",

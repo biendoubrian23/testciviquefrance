@@ -132,7 +132,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour le travail, lisez notre article sur [la régularisation par les métiers en tension](/articles/regularisation-metiers-en-tension). Il faut 12 mois de travail sur les 24 derniers mois et 3 ans de présence. Cette règle est limitée au 31 décembre 2026. Pour une maladie grave, lisez notre page sur [le titre de séjour pour soins](/articles/titre-sejour-etranger-malade-raisons-sante-2026).",
+      texte: "Pour le travail, lisez notre article sur [la régularisation par les métiers en tension](/articles/regularisation-metiers-en-tension). Il faut 12 mois de travail sur les 24 derniers mois et 3 ans de présence. Cette règle s'applique jusqu'au 31 décembre 2026 : notre article explique ce qui reste possible après. Pour une maladie grave, lisez notre page sur [le titre de séjour pour soins](/articles/titre-sejour-etranger-malade-raisons-sante-2026).",
     },
     {
       type: "h2",

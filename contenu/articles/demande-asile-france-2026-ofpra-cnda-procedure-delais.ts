@@ -143,7 +143,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour l'ensemble du Pacte européen, lisez [notre page sur le Pacte sur la migration et l'asile](/articles/pacte-europeen-migration-asile). Outre-mer, l'OFPRA échange autrement avec les demandeurs : voir [l'asile outre-mer](/articles/ofpra-outre-mer-convocation-notification). Votre entretien est en janvier 2027 ? L'OFPRA [change d'adresse le 11 janvier](/articles/ofpra-nouvelle-adresse). Pour les cas d'exemption, consultez [les dispenses de l'examen civique](/articles/dispense-examen-civique-2026-qui-est-exempte-age-refugie-accords).",
+      texte: "Pour l'ensemble du Pacte européen, lisez [notre page sur le Pacte sur la migration et l'asile](/articles/pacte-europeen-migration-asile). Outre-mer, l'OFPRA échange autrement avec les demandeurs : voir [l'asile outre-mer](/articles/ofpra-outre-mer-convocation-notification). Votre entretien est en janvier 2027 ? L'OFPRA [change d'adresse le 11 janvier](/articles/ofpra-nouvelle-adresse). L'Ofpra vous accorde l'autre forme d'asile ? Voyez [les droits de la protection subsidiaire](/articles/protection-subsidiaire). Pour les cas d'exemption, consultez [les dispenses de l'examen civique](/articles/dispense-examen-civique-2026-qui-est-exempte-age-refugie-accords).",
     },
     {
       type: "encadre",

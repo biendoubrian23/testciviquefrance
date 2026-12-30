@@ -158,6 +158,7 @@ import suffrageUniversel from "./articles/suffrage-universel";
 import ofpraNouvelleAdresse from "./articles/ofpra-nouvelle-adresse";
 import cafTitreDeSejourDocumentsAcceptes from "./articles/caf-titre-de-sejour-documents-acceptes";
 import autorisationProvisoireDeSejour from "./articles/autorisation-provisoire-de-sejour";
+import protectionSubsidiaire from "./articles/protection-subsidiaire";
 import mariageSousOqtf from "./articles/mariage-sous-oqtf";
 import eesTitreDeSejour from "./articles/ees-titre-de-sejour";
 import abolitionDeLEsclavage from "./articles/abolition-de-l-esclavage";
@@ -568,6 +569,7 @@ export const ARTICLES: readonly Article[] = [
   ressourcesNaturalisationFicheDePaie,
   cafTitreDeSejourDocumentsAcceptes,
   autorisationProvisoireDeSejour,
+  protectionSubsidiaire,
   ofpraNouvelleAdresse,
   suffrageUniversel,
   mariageSousOqtf,

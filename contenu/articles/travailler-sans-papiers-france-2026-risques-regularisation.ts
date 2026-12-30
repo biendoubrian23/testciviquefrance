@@ -11,7 +11,7 @@ const article: Article = {
   slug: "travailler-sans-papiers-france-2026-risques-regularisation",
   titre: "Travailler sans papiers en France en 2026 : risques réels pour l'employé et l'employeur, et les 3 façons légales de se régulariser",
   titreSeo: "Travailler sans papiers en France en 2026 : risques réels pour l'employé et l'employeur, et les 3 façons légales de se régulariser",
-  resume: "Entre 300 000 et 400 000 étrangers travaillent sans autorisation en France. Amendes de 15 000 € par salarié pour l'employeur, OQTF pour l'employé, mais aussi 3 vraies voies légales de régularisation : métiers en tension (loi 2024), ancienneté 10 ans, et procédure via l'employeur.",
+  resume: "Entre 300 000 et 400 000 étrangers travaillent sans autorisation en France. Amende de 30 000 € par salarié pour l'employeur, OQTF pour l'employé, mais aussi 3 vraies voies légales de régularisation : métiers en tension (loi 2024), ancienneté 10 ans, et procédure via l'employeur.",
   chapo: "En France, on estime entre 300 000 et 400 000 le nombre d'étrangers en situation irrégulière qui travaillent, souvent dans le BTP, la restauration, l'agriculture ou les services à la personne. Ce n'est pas un sujet que les gens osent chercher ouvertement, mais c'est une réalité qui touche des centaines de milliers de familles. Ce guide ne juge pas. Il expose les **risques réels** : ceux qu'on minimise trop souvent, pour l'employé comme pour l'employeur, et surtout il détaille les **3 voies légales qui permettent de se régulariser par le travail** en 2026. Parce que rester dans l'ombre n'est jamais une solution durable.",
   publieLe: "2026-04-12",
   modifieLe: "2026-04-12",
@@ -77,7 +77,7 @@ const article: Article = {
     { type: "h3", texte: "Risque n°1 : L'OQTF immédiate" },
     {
       type: "p",
-      texte: "Si vous êtes contrôlé sur votre lieu de travail (ou dans la rue), l'absence de titre de séjour valide peut aboutir à une **obligation de quitter le territoire français (OQTF)**. En 2026, avec les nouvelles dispositions de la loi immigration, les délais de départ volontaire ont été réduits à **15 jours** (contre 30 auparavant dans la plupart des cas).",
+      texte: "Si vous êtes contrôlé sur votre lieu de travail (ou dans la rue), l'absence de titre de séjour valide peut aboutir à une **obligation de quitter le territoire français (OQTF)**. Le délai de départ volontaire est de **30 jours**, ou aucun dans certains cas ([service-public, F18362](https://www.service-public.gouv.fr/particuliers/vosdroits/F18362)).",
     },
     { type: "h3", texte: "Risque n°2 : L'interdiction de retour sur le territoire français (IRTF)" },
     {
@@ -130,10 +130,9 @@ const article: Article = {
       type: "tableau",
       entetes: ["Infraction", "Amende", "Prison"],
       lignes: [
-        ["Emploi d'un étranger sans autorisation", "**15 000 € par salarié** concerné", "5 ans"],
-        ["Récidive", "**45 000 €**", "10 ans"],
-        ["Recours à un sous-traitant employant des sans-papiers", "15 000 € par salarié", "5 ans"],
-        ["Travail forcé ou conditions indignes", "300 000 €", "10 ans"],
+        ["Emploi d'un étranger sans autorisation", "**30 000 € par salarié** concerné", "5 ans"],
+        ["Même infraction en bande organisée", "**200 000 €**", "10 ans"],
+        ["Recours, en le sachant, à un employeur de personnes sans autorisation", "30 000 € par salarié", "5 ans"],
       ],
     },
     { type: "h3", texte: "Les sanctions administratives" },
@@ -143,9 +142,9 @@ const article: Article = {
       style: "puces",
       items: [
         "**Exclu des marchés publics** pendant 5 ans",
-        "**Contraint de rembourser** toutes les aides publiques perçues (subventions, chômage partiel, crédits d'impôt) sur 5 ans",
-        "**Condamné à payer** les frais de reconduite à la frontière du salarié",
-        "Soumis à une **fermeture administrative** de son établissement (3 mois à 3 ans)",
+        "**Contraint de rembourser** les aides publiques perçues au cours de l'année précédente",
+        "**Condamné à une amende administrative** de 21 950 € au plus par salarié ([service-public, F33886](https://www.service-public.gouv.fr/particuliers/vosdroits/F33886))",
+        "Soumis à une **fermeture administrative** de son établissement (3 mois au plus)",
       ],
     },
     { type: "h3", texte: "Le devoir de vigilance : ce que la loi exige" },
@@ -171,7 +170,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "C'est la voie la plus rapide et la plus accessible en 2026. La **circulaire du 3 janvier 2024** (dite \"circulaire Darmanin-Dussopt\") a institutionnalisé une procédure de régularisation pour les étrangers qui travaillent dans des **secteurs en tension de main-d'œuvre**.",
+      texte: "La loi du 26 janvier 2024 a créé une régularisation pour les personnes qui travaillent dans un **métier en tension**, c'est-à-dire un métier où les employeurs peinent à recruter. Elle s'applique **jusqu'au 31 décembre 2026**. Notre article sur [les métiers en tension](/articles/regularisation-metiers-en-tension) explique ce qui reste possible après.",
     },
     { type: "h3", texte: "Les conditions à remplir" },
     {
@@ -180,7 +179,7 @@ const article: Article = {
       items: [
         "**Résider en France depuis au moins 3 ans** (calculé à la date du dépôt de la demande)",
         "**Travailler ou avoir travaillé** dans un secteur figurant sur la liste des métiers en tension",
-        "**Justifier de 8 mois de travail** (continu ou non) dans les 24 derniers mois",
+        "**Justifier de 12 mois de travail** (continus ou non) dans les 24 derniers mois",
         "**Avoir un employeur prêt à régulariser** la relation (contrat à durée déterminée ou indéterminée)",
         "Ne pas représenter une menace pour l'ordre public",
       ],
@@ -216,7 +215,7 @@ const article: Article = {
     },
     {
       type: "encadre",
-      texte: "**Important** : Depuis la loi immigration 2024, cette procédure est **codifiée à l'article L. 435-4 du CESEDA**. Elle n'est plus une simple tolérance administrative mais un droit.",
+      texte: "**Important** : Depuis la loi immigration 2024, cette procédure est **codifiée à l'article L. 435-4 du CESEDA**. Ce n'est pas un droit automatique : la préfecture décide au cas par cas.",
       ton: "bleu",
     },
     {
@@ -270,7 +269,7 @@ const article: Article = {
     { type: "h3", texte: "Le rôle du préfet : pouvoir discrétionnaire" },
     {
       type: "p",
-      texte: "Contrairement à la voie métiers en tension (qui est un droit si les conditions sont remplies), cette voie repose sur le **pouvoir discrétionnaire du préfet**. Cela signifie que deux dossiers identiques peuvent aboutir à des résultats différents selon la préfecture. D'où l'importance :",
+      texte: "Comme la voie des métiers en tension, cette voie repose sur le **pouvoir discrétionnaire du préfet**. Cela signifie que deux dossiers identiques peuvent aboutir à des résultats différents selon la préfecture. D'où l'importance :",
     },
     {
       type: "liste",
@@ -343,7 +342,7 @@ const article: Article = {
   faq: [
     {
       question: "Peut-on être arrêté sur son lieu de travail et expulsé le jour même ?",
-      reponse: "Non. Même lors d'un contrôle, vous avez le droit d'être entendu, de contacter un avocat ou une association. Une OQTF donne généralement 15 à 30 jours de délai de départ volontaire, pendant lesquels vous pouvez déposer un recours devant le tribunal administratif.",
+      reponse: "Non. Même lors d'un contrôle, vous avez le droit d'être entendu, de contacter un avocat ou une association. Une OQTF donne en général 30 jours pour partir, parfois aucun délai. Un recours est possible devant le tribunal administratif, dans un délai court écrit sur la décision.",
     },
     {
       question: "Mon employeur peut-il me dénoncer à la police pour se débarrasser de moi ?",
@@ -365,13 +364,13 @@ const article: Article = {
   sources: [
     {
       titre: "Article L. 435-4 CESEDA, Régularisation par le travail",
-      url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048783752",
+      url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049044146",
       type: "juridique",
       description: "Base légale de la régularisation par les métiers en tension (loi immigration 2024)",
     },
     {
       titre: "Article L. 8256-2 du Code du travail, Sanctions employeur",
-      url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902710",
+      url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049049561",
       type: "juridique",
       description: "Sanctions pénales pour l'emploi d'étrangers sans autorisation de travail",
     },

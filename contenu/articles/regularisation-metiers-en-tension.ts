@@ -7,15 +7,20 @@ import type { Article } from "@/contenu/articles";
  * clés, 21/10/2026). L'article L. 435-4 du CESEDA, lu sur Légifrance le
  * 21/10/2026, est « en vigueur du 28 janvier 2024 au 31 décembre 2026 » :
  * aucune version plus récente n'y figure à cette date.
+ * Mis à jour le 30/12/2026, veille de l'échéance : L. 435-4 relu sur Légifrance
+ * (« applicables jusqu'au 31 décembre 2026 », III de l'article 27 de la loi
+ * n° 2024-42), F16053, A18881, rapport n° 117 du Sénat (28/10/2026) et rejet de
+ * la proposition de loi par le Sénat (05/11/2026). Aucun texte de prolongation
+ * au Journal officiel du 30/12/2026.
  */
 const article: Article = {
   slug: "regularisation-metiers-en-tension",
-  titre: "Métiers en tension : pouvez-vous encore demander votre régularisation avant le 31 décembre 2026 ?",
-  titreSeo: "Régularisation métiers en tension avant fin 2026",
-  resume: "La régularisation par un métier en tension (CESEDA L. 435-4) s'applique jusqu'au 31 décembre 2026 : conditions, pièces, taxes et recours, sources officielles.",
-  chapo: "Oui, jusqu'au ==31 décembre 2026==. La régularisation par le travail dans un métier en tension est une règle provisoire : la loi la limite à cette date. Au 21 octobre 2026, aucun texte voté et publié ne la prolonge. Voici les conditions, le dossier et les frais, d'après les textes officiels.",
+  titre: "Métiers en tension : la régularisation spéciale s'arrête le 31 décembre 2026. Quelle voie reste ouverte après ?",
+  titreSeo: "Métiers en tension : que faire après fin 2026 ?",
+  resume: "La régularisation par un métier en tension (CESEDA L. 435-4) s'applique jusqu'au 31 décembre 2026. Ce qui reste possible en 2027, et le dossier à préparer.",
+  chapo: "La régularisation spéciale des métiers en tension s'applique ==jusqu'au 31 décembre 2026==. Au 30 décembre 2026, aucun texte publié ne la prolonge. Ensuite, une voie reste ouverte pour travailler avec des papiers : la régularisation « cas général », décidée au cas par cas par la préfecture.",
   publieLe: "2026-10-21",
-  modifieLe: "2026-10-30",
+  modifieLe: "2026-12-30",
   minutes: 8,
   theme: "régularisation métiers en tension",
   motsCles: [
@@ -27,6 +32,7 @@ const article: Article = {
     "liste des métiers en tension 2026",
     "L435-4 CESEDA",
     "métiers en tension 31 décembre 2026",
+    "métiers en tension 2027",
   ],
   rubrique: "actualites",
   auteur: "Équipe Le Test Civique",
@@ -55,12 +61,63 @@ const article: Article = {
     {
       type: "encadre",
       titre: "La date à retenir",
-      texte: "Légifrance indique que l'article L. 435-4 est en vigueur ==jusqu'au 31 décembre 2026==. Service-public le dit aussi ([fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Le 21 octobre 2026, aucun texte publié ne prolonge cette date.",
+      texte: "Légifrance l'écrit sous l'article L. 435-4 : ces règles sont « applicables ==jusqu'au 31 décembre 2026== ». Service-public le dit aussi ([fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Nous avons relu les deux le 30 décembre 2026.",
       ton: "ambre",
     },
     {
       type: "h2",
-      texte: "Quelles sont les conditions à remplir ?",
+      texte: "Que se passe-t-il après le 31 décembre 2026 ?",
+    },
+    {
+      type: "p",
+      texte: "Les personnes qui travaillent dans un métier en tension devront demander leur régularisation par la voie générale, l'article L. 435-1 du CESEDA. C'est ce qu'explique [un rapport du Sénat](https://www.senat.fr/rap/l26-117/l26-117_mono.html) du 28 octobre 2026. Voici la différence :",
+    },
+    {
+      type: "comparaison",
+      titre: "Deux voies de régularisation par le travail",
+      colonnes: [
+        {
+          titre: "Métiers en tension (L. 435-4)",
+          ton: "rouge",
+          items: [
+            "Jusqu'au **31 décembre 2026**.",
+            "3 ans de présence en France.",
+            "12 mois de travail sur 24 dans un métier de la liste.",
+          ],
+        },
+        {
+          titre: "Cas général (L. 435-1)",
+          ton: "vert",
+          items: [
+            "Pas de date de fin.",
+            "La préfecture peut demander **7 ans** de présence.",
+            "Une certaine maîtrise du français, à prouver.",
+          ],
+        },
+      ],
+      legende: "Sources : Légifrance, article L. 435-4, et service-public F16053, lus le 30/12/2026.",
+    },
+    {
+      type: "p",
+      texte: "Le texte ne dit pas ce que deviennent les demandes déposées avant cette date et encore à l'étude. Si vous êtes dans ce cas, gardez la preuve de votre dépôt et posez la question à votre préfecture.",
+    },
+    {
+      type: "p",
+      texte: "Une proposition de loi voulait transformer cette mesure en droit. Le Sénat l'a [rejetée le 5 novembre 2026](https://www.senat.fr/dossier-legislatif/ppl24-865.html). Une proposition de loi ne change rien tant qu'elle n'est pas votée et publiée.",
+    },
+    {
+      type: "chiffres",
+      titre: "Combien de demandes « métiers en tension » ont été acceptées ?",
+      chiffres: [
+        { valeur: "4,5 %", libelle: "en 2024 (58 décisions favorables)" },
+        { valeur: "31 %", libelle: "en 2025 (1 476 décisions favorables)" },
+        { valeur: "64 %", libelle: "en 2026, au 28 octobre" },
+      ],
+      source: "[Sénat, rapport n° 117](https://www.senat.fr/rap/l26-117/l26-117_mono.html), chiffres du ministère de l'Intérieur, lu le 30/12/2026",
+    },
+    {
+      type: "h2",
+      texte: "Quelles conditions pour une demande faite avant cette date ?",
     },
     {
       type: "p",
@@ -106,7 +163,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le 21 octobre 2026, l'arrêté couvre les régions de l'Hexagone et la Corse. Aucune région d'outre-mer n'y figure. Si vous vivez en Guadeloupe, en Martinique, en Guyane, à La Réunion ou à Mayotte, renseignez-vous auprès de la préfecture de votre territoire.",
+      texte: "L'arrêté couvre les régions de l'Hexagone et la Corse. Aucune région d'outre-mer n'y figure. Si vous vivez en Guadeloupe, en Martinique, en Guyane, à La Réunion ou à Mayotte, renseignez-vous auprès de la préfecture de votre territoire.",
     },
     {
       type: "h2",
@@ -151,22 +208,6 @@ const article: Article = {
       texte: "S'y ajoute parfois le droit de visa de régularisation. Il est dû en cas d'entrée en France sans visa, ou sans titre demandé dans les délais. Il coûte ==300 €==, dont 100 € payés au dépôt et non remboursables (A18881). Notre page sur le [timbre fiscal du titre de séjour](/articles/hausse-taxes-titres-sejour-mai-2026-nouveaux-tarifs-prefecture-loi-finances) donne tout le barème.",
     },
     {
-      type: "h2",
-      texte: "Que se passe-t-il après le 31 décembre 2026 ?",
-    },
-    {
-      type: "p",
-      texte: "À cette date, l'article L. 435-4 cesse de s'appliquer, sauf si une loi le prolonge avant. Le texte ne dit pas ce que deviennent les demandes déposées avant et encore à l'étude. Si vous êtes dans ce cas, posez la question à votre préfecture.",
-    },
-    {
-      type: "p",
-      texte: "Une proposition de loi « visant à régulariser les étrangers travaillant dans un métier essentiel ou en tension » a été déposée à l'Assemblée nationale le 6 octobre 2026 ([texte n° 3266](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3266_proposition-loi)). Elle a été renvoyée à la commission des lois. Une proposition de loi est un texte déposé par des députés : elle ne change rien tant qu'elle n'est pas votée et publiée.",
-    },
-    {
-      type: "p",
-      texte: "Une autre voie reste ouverte : l'admission exceptionnelle « cas général » (article L. 435-1 du CESEDA). Les conditions y sont plus larges, mais la préfecture peut demander jusqu'à **7 ans** de présence en France. Elle suit pour cela une circulaire, une instruction du ministre aux préfets, datée du 23 janvier 2025 ([service-public, F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)).",
-    },
-    {
       type: "p",
       texte: "Pour les autres façons de travailler légalement en France, voyez notre guide sur l'[autorisation de travail](/articles/travailler-france-etranger-autorisation-droits).",
     },
@@ -193,22 +234,22 @@ const article: Article = {
     {
       type: "encadre",
       titre: "Le geste utile",
-      texte: "Rassemblez vos bulletins de salaire et vos preuves de présence dès maintenant, puis prenez rendez-vous en préfecture sans attendre décembre. Pour votre cas précis, faites-vous aider gratuitement par une association comme La Cimade, ou par un avocat.",
+      texte: "Rassemblez vos bulletins de salaire et vos preuves de présence dès maintenant, qui servent dans les deux voies. Regardez ensuite sur le site de votre préfecture comment déposer. Pour votre cas précis, faites-vous aider gratuitement par une association comme La Cimade, ou par un avocat.",
       ton: "vert",
     },
   ],
   faq: [
     {
       question: "Est-ce que les métiers en tension vont s'arrêter ?",
-      reponse: "La régularisation par un métier en tension (article L. 435-4 du CESEDA) s'applique jusqu'au 31 décembre 2026, selon Légifrance et service-public. Au 21 octobre 2026, aucun texte publié ne la prolonge. La liste des métiers en tension, elle, continue de servir pour les autorisations de travail demandées par les employeurs.",
+      reponse: "La régularisation par un métier en tension (article L. 435-4 du CESEDA) s'applique jusqu'au 31 décembre 2026, selon Légifrance et service-public. Au 30 décembre 2026, aucun texte publié ne la prolonge. La liste des métiers en tension, elle, continue de servir pour les autorisations de travail demandées par les employeurs.",
     },
     {
       question: "Comment se faire régulariser par le travail ?",
-      reponse: "Il faut déposer un dossier à la préfecture de votre lieu de résidence. Dans un métier en tension, il faut 12 mois de travail sur les 24 derniers mois, un emploi actuel dans ce métier et 3 ans de présence en France. Hors métier en tension, la préfecture peut demander 7 ans de présence.",
+      reponse: "Il faut déposer un dossier à la préfecture de votre lieu de résidence. Dans le cas général, la préfecture peut demander 7 ans de présence en France. La voie des métiers en tension demandait 3 ans de présence et 12 mois de travail sur 24 : elle s'applique jusqu'au 31 décembre 2026.",
     },
     {
       question: "Quelle est la liste des métiers en tension en 2026 ?",
-      reponse: "C'est la liste de l'arrêté du 21 mai 2025, publiée au Journal officiel du 22 mai 2025. Elle change selon la région : en Île-de-France, on y trouve par exemple les aides-soignants, les cuisiniers et les couvreurs. Les régions d'outre-mer n'y figurent pas au 21 octobre 2026.",
+      reponse: "C'est la liste de l'arrêté du 21 mai 2025, publiée au Journal officiel du 22 mai 2025. Elle change selon la région : en Île-de-France, on y trouve par exemple les aides-soignants, les cuisiniers et les couvreurs. Les régions d'outre-mer n'y figurent pas.",
     },
     {
       question: "Quel titre de séjour pour un métier en tension ?",
@@ -223,16 +264,22 @@ const article: Article = {
       luLe: "2026-10-30",
     },
     {
-      titre: "Assemblée nationale : proposition de loi n° 3266 visant à régulariser les étrangers travaillant dans un métier essentiel ou en tension (déposée le 06/10/2026)",
-      url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3266_proposition-loi",
+      titre: "Sénat : rapport n° 117 (2026-2027) sur l'emploi des étrangers dans les secteurs en tension, commission des lois, 28/10/2026",
+      url: "https://www.senat.fr/rap/l26-117/l26-117_mono.html",
       type: "officiel",
-      luLe: "2026-10-21",
+      luLe: "2026-12-30",
     },
     {
-      titre: "Légifrance : CESEDA, article L. 435-4 (version en vigueur du 28 janvier 2024 au 31 décembre 2026)",
+      titre: "Sénat : dossier de la proposition de loi n° 865, texte rejeté le 5 novembre 2026",
+      url: "https://www.senat.fr/dossier-legislatif/ppl24-865.html",
+      type: "officiel",
+      luLe: "2026-12-30",
+    },
+    {
+      titre: "Légifrance : CESEDA, article L. 435-4 (applicable jusqu'au 31 décembre 2026)",
       url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049044146",
       type: "officiel",
-      luLe: "2026-10-21",
+      luLe: "2026-12-30",
     },
     {
       titre: "Légifrance : arrêté du 21 mai 2025 fixant la liste des métiers et zones géographiques caractérisés par des difficultés de recrutement",
@@ -244,19 +291,19 @@ const article: Article = {
       titre: "Service-public : qu'est-ce que la régularisation d'un étranger par le travail ? (F16053)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16053",
       type: "officiel",
-      luLe: "2026-10-21",
+      luLe: "2026-12-30",
     },
     {
       titre: "Service-public : titres de séjour, augmentation des taxes à compter du 1er mai 2026 (A18881)",
       url: "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
       type: "officiel",
-      luLe: "2026-10-21",
+      luLe: "2026-12-30",
     },
     {
       titre: "Service-public : carte de séjour pluriannuelle et carte de résident, l'examen civique (F39530)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F39530",
       type: "officiel",
-      luLe: "2026-10-21",
+      luLe: "2026-12-30",
     },
   ],
 };
