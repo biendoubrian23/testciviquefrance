@@ -243,7 +243,7 @@ Ces articles portent des affirmations que la recherche n'a pas retrouvées sur u
 | Réunification familiale des réfugiés : différente du regroupement familial | réunification familiale réfugié ; famille réfugié visa ; différence regroupement réunification | à mesurer | CESEDA L. 561-2, OFPRA |
 | Titre de voyage pour réfugié ou apatride | titre de voyage réfugié ; passeport réfugié France ; document de voyage apatride | à mesurer | service-public, ANEF |
 | Le statut d'apatride : demande à l'OFPRA | apatride France ; statut apatride OFPRA ; demande apatridie | à mesurer | ofpra.gouv.fr |
-| Protection subsidiaire : la carte pluriannuelle | protection subsidiaire carte de séjour ; carte 4 ans protection subsidiaire ; renouvellement protection subsidiaire | à mesurer | CESEDA, OFPRA |
+| ~~Protection subsidiaire : la carte pluriannuelle~~ → `protection-subsidiaire`, 30/12/2026 | protection subsidiaire carte de séjour ; carte 4 ans protection subsidiaire ; renouvellement protection subsidiaire | à mesurer | CESEDA, OFPRA |
 | Victimes de violences conjugales : la protection prévue par le CESEDA | violences conjugales titre de séjour ; ordonnance de protection titre ; victime violence étrangère | à mesurer | CESEDA L. 425-6. Numéro 3919. Mise à jour de /articles/divorce-separation-titre-sejour-2026-droits-renouvellement-etranger |
 | Victime de traite des êtres humains : le titre de séjour | titre de séjour victime traite ; plainte traite titre ; protection victime exploitation | à mesurer | CESEDA L. 425-1 |
 | Acheter un timbre fiscal électronique sans se tromper | acheter timbre fiscal en ligne ; timbre fiscal électronique titre de séjour ; faux site timbre fiscal | à mesurer | timbres.impots.gouv.fr. Recoupe /articles/arnaques-etrangers-france-2026-faux-avocats-prefecture-anef |
@@ -941,3 +941,15 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Aides au logement et attestation de l'ANEF | apl attestation de prolongation d'instruction ; apl titre de séjour expiré | à mesurer | Le décret n° 2026-1287 ne cite pas les aides au logement ; L. 822-2 du CCH renvoie à L. 512-2. Attendre une position écrite de la CNAF ou de service-public |
 
 **Pages à relire à date fixe** : `caf-titre-de-sejour-documents-acceptes` quand service-public mettra F2787 et F12242 à jour (l'article dit que F2787 donne encore l'ancienne liste), et le jour de la décision du Conseil constitutionnel sur la loi de financement de la sécurité sociale.
+
+## Vu le 30/12/2026 (veille et Search Console, sans nouvelle mesure de volume)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~Protection subsidiaire~~ → `protection-subsidiaire` (30/12) | protection subsidiaire | 1 k à 10 k | Mesuré le 27/12 |
+| Titre de séjour salarié : les documents à fournir | titre de séjour salarié documents à fournir | à mesurer | Suggestion Google nouvelle |
+| Les questions de l'examen tapées mot pour mot | « lors d'une élection, le suffrage est toujours universel, égal et… » | à mesurer | `suffrage-universel` : 3 762 impressions en 4 jours, 1 clic. Ne pas retoucher la page avant le 02/01 |
+
+**À revérifier en premier** : `travailler-sans-papiers-france-2026-risques-regularisation`. Corrigée le 30/12 sur l'amende, les 12 mois, le délai de départ et l'échéance, mais le reste est sans source : « 10 ans de résidence » sous L. 423-23, taxes « 58 € à 580 € », délais de la DREETS, parts par secteur, liste des métiers. À réécrire en entier (le 05/01 au plus tard).
+
+**Page à relire à date fixe** : `regularisation-metiers-en-tension` dès qu'un texte paraît au Journal officiel sur L. 435-4 ou ses suites.
