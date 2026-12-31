@@ -32,15 +32,19 @@ import type { Article } from "@/contenu/articles";
  * Mis à jour le 27/12/2026 : adoption définitive le 18/12 (texte n° 413, lu
  * en entier par recherche : ni L. 436-1, ni L. 436-7, ni timbre de
  * naturalisation modifiés), Conseil constitutionnel saisi le 21/12.
+ * Mis à jour le 31/12/2026 : loi n° 2026-1330 du 30/12/2026 publiée au JORF
+ * n° 0305 du 31/12, lue par recherche dans l'archive de la DILA : ni taxe de
+ * titre de séjour, ni timbre de naturalisation modifiés (seul l'article 113
+ * cite L. 436-1, pour la part versée à l'ANTS).
  */
 const article: Article = {
   slug: "timbre-naturalisation-1000-euros-senat",
-  titre: "Timbre de naturalisation à 1 000 € : la mesure n'est pas dans le budget 2027 adopté. Combien payez-vous ?",
+  titre: "Timbre de naturalisation à 1 000 € : la mesure n'est pas dans la loi de finances 2027. Combien payez-vous ?",
   titreSeo: "Timbre naturalisation 1 000 € : retiré du budget",
-  resume: "Le budget 2027 adopté le 18 décembre ne contient pas le timbre de naturalisation à 1 000 € voté par le Sénat. Le montant reste 255 € : le point.",
-  chapo: "Le Sénat avait voté un timbre de naturalisation à 1 000 € au lieu de 255 €, et des taxes de titre de séjour doublées. Le budget 2027, adopté définitivement le 18 décembre 2026, ==ne contient pas cette hausse==. Le Conseil constitutionnel l'examine encore. ==Le timbre reste à 255 €== : les montants de mai 2026 s'appliquent.",
+  resume: "Le budget 2027, publié le 31 décembre, ne contient pas le timbre de naturalisation à 1 000 € voté par le Sénat. Le montant reste 255 € : le point.",
+  chapo: "Le Sénat avait voté un timbre de naturalisation à 1 000 € au lieu de 255 €, et des taxes de titre de séjour doublées. Le budget 2027, publié au Journal officiel le 31 décembre 2026, ==ne contient pas cette hausse==. ==Le timbre reste à 255 €== : les montants de mai 2026 s'appliquent.",
   publieLe: "2026-11-25",
-  modifieLe: "2026-12-27",
+  modifieLe: "2026-12-31",
   minutes: 8,
   theme: "Timbre de naturalisation et taxes de séjour : l'amendement du Sénat",
   motsCles: [
@@ -166,17 +170,17 @@ const article: Article = {
         { date: "11 décembre 2026", texte: "Article 49.3 à l'Assemblée : le Gouvernement retire l'article 27 bis (amendement n° 1805).", fort: true },
         { date: "14 décembre 2026", texte: "Motions de censure rejetées. Nouveau 49.3, sur la seconde partie du budget." },
         { date: "18 décembre 2026", texte: "Adoption définitive à l'Assemblée (texte n° 413). La hausse n'y est pas.", fort: true },
-        { date: "21 décembre 2026", texte: "Le Conseil constitutionnel est saisi. La loi paraîtra au Journal officiel (où l'État publie ses lois) après sa décision." },
+        { date: "31 décembre 2026", texte: "La loi paraît au Journal officiel (où l'État publie ses lois), sans la hausse.", fort: true },
       ],
     },
     {
       type: "p",
-      texte: "Le Sénat a rejeté le texte le 16 décembre. L'Assemblée a eu le dernier mot : le budget est considéré comme adopté définitivement le 18 décembre ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html)). Nous avons lu ce [texte définitif, n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire) : il ne change ni le timbre de naturalisation, ni les taxes des titres de séjour. Le Conseil constitutionnel, qui vérifie les lois, l'examine depuis le 21 décembre.",
+      texte: "Le Sénat a rejeté le texte le 16 décembre. L'Assemblée a eu le dernier mot : le budget est considéré comme adopté définitivement le 18 décembre ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html)). Nous avons lu ce [texte définitif, n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire) : il ne change ni le timbre de naturalisation, ni les taxes des titres de séjour. Le Conseil constitutionnel, qui vérifie les lois, a rendu sa décision le 30 décembre. La [loi de finances du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620) est parue le lendemain, sans cette hausse.",
     },
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Un premier titre de séjour coûte 350 € au tarif normal, un renouvellement 250 €, et le timbre de naturalisation 255 €. Le budget 2027 adopté le 18 décembre ne prévoit pas de hausse. Pour la rétablir, il faudrait une nouvelle loi.",
+      texte: "Un premier titre de séjour coûte 350 € au tarif normal, un renouvellement 250 €, et le timbre de naturalisation 255 €. Le budget 2027, publié le 31 décembre, ne prévoit pas de hausse. Pour la rétablir, il faudrait une nouvelle loi.",
       ton: "bleu",
     },
     {
@@ -185,7 +189,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Rien ne vous y oblige : la hausse n'est pas dans le budget adopté. Pour la naturalisation, le timbre fiscal est une des pièces du dossier : il se paie au moment du dépôt ([service-public, F2213](https://www.service-public.gouv.fr/particuliers/vosdroits/F2213)).",
+      texte: "Rien ne vous y oblige : la hausse n'est pas dans la loi publiée. Pour la naturalisation, le timbre fiscal est une des pièces du dossier : il se paie au moment du dépôt ([service-public, F2213](https://www.service-public.gouv.fr/particuliers/vosdroits/F2213)).",
     },
     {
       type: "p",
@@ -221,7 +225,7 @@ const article: Article = {
   faq: [
     {
       question: "Le timbre fiscal de naturalisation passe-t-il à 1 000 euros ?",
-      reponse: "Non. Le Sénat avait voté un timbre à 1 000 € au 1er janvier 2027, mais le Gouvernement a retiré cette mesure le 11 décembre. Le budget adopté définitivement le 18 décembre 2026 ne la contient pas. Le montant en vigueur reste 255 €.",
+      reponse: "Non. Le Sénat avait voté un timbre à 1 000 € au 1er janvier 2027, mais le Gouvernement a retiré cette mesure le 11 décembre. La loi de finances publiée le 31 décembre 2026 ne la contient pas. Le montant en vigueur reste 255 €.",
     },
     {
       question: "Quel est le prix du timbre fiscal pour une naturalisation ?",
@@ -237,6 +241,12 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Journal officiel du 31/12/2026 : loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+      type: "officiel",
+      luLe: "2026-12-31",
+    },
     {
       titre: "Assemblée nationale : projet de loi de finances pour 2027, texte définitif n° 413, considéré comme adopté le 18 décembre 2026",
       url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire",

@@ -173,8 +173,8 @@ const article: Article = {
     },
     {
       type: "encadre",
-      titre: "Le vote du Sénat sur les allocations familiales",
-      texte: "Le 17 novembre 2026, le Sénat a voté un an de résidence avant certaines aides de la CAF pour une partie des étrangers. Selon le gouvernement, la condition ne viserait pas les titres qui permettent de travailler, comme la carte talent-famille. Ce n'est pas encore une loi : tout est expliqué dans notre article sur [le délai d'un an des allocations familiales](/articles/allocations-familiales-etrangers-delai-un-an).",
+      titre: "La nouvelle loi sur les allocations familiales",
+      texte: "La loi du 30 décembre 2026 prévoit un an de résidence avant certaines aides de la CAF pour une partie des étrangers. Selon le gouvernement, la condition ne vise pas les titres qui permettent de travailler, comme la carte talent-famille. Elle attend encore un décret : tout est expliqué dans notre article sur [le délai d'un an des allocations familiales](/articles/allocations-familiales-etrangers-delai-un-an).",
       ton: "bleu",
     },
     {

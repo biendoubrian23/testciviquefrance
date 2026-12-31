@@ -186,7 +186,8 @@ const article: Article = {
         "**RSA et prime d'activité** : [d'autres conditions](/articles/aides-sociales-etrangers-france-2026-caf-rsa-apl-prime-activite), souvent 5 ans de titre.",
         "**Aides au logement** : le décret ne les cite pas. Interrogez votre CAF.",
         "**Soins** : la Sécurité sociale a [sa propre liste](/articles/attestation-prolongation-instruction-securite-sociale).",
-        "**Un an de résidence** : [cette autre règle](/articles/allocations-familiales-etrangers-delai-un-an) est votée, mais pas en vigueur.",
+        "**Enfant né à l'étranger** : [quand une preuve est demandée](/articles/caf-enfant-ne-a-l-etranger).",
+        "**Un an de résidence** : [cette autre règle](/articles/allocations-familiales-etrangers-delai-un-an) est dans la loi, mais elle attend un décret.",
       ],
     },
     {

@@ -953,3 +953,12 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 **À revérifier en premier** : `travailler-sans-papiers-france-2026-risques-regularisation`. Corrigée le 30/12 sur l'amende, les 12 mois, le délai de départ et l'échéance, mais le reste est sans source : « 10 ans de résidence » sous L. 423-23, taxes « 58 € à 580 € », délais de la DREETS, parts par secteur, liste des métiers. À réécrire en entier (le 05/01 au plus tard).
 
 **Page à relire à date fixe** : `regularisation-metiers-en-tension` dès qu'un texte paraît au Journal officiel sur L. 435-4 ou ses suites.
+## Vu le 31/12/2026 (Journal officiel et veille, sans Planificateur : règle de moins de 72 h)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~Papiers des enfants pour la CAF~~ → `caf-enfant-ne-a-l-etranger` (31/12) | caf enfant né à l'étranger ; caf enfant hors regroupement familial | à mesurer | Loi n° 2026-1331, article 64 |
+| Asile en Guyane : dossier en main propre et décision en ligne | ofpra cayenne ; demande d'asile guyane | à mesurer | Traité par une mise à jour de `ofpra-outre-mer-convocation-notification` |
+| Prestations familiales à Mayotte en 2027 | caf mayotte allocations ; complément familial mayotte | à mesurer | Décret n° 2026-1352 du 29/12/2026, pas encore étudié : lire les textes de Mayotte avant d'écrire |
+
+**Pages à relire à date fixe** : `allocations-familiales-etrangers-delai-un-an` et `caf-enfant-ne-a-l-etranger` dès que paraît le décret qui fixe la date du délai d'un an (au plus tard le 01/07/2027), une consigne de la Cnaf sur la réserve du point 251, ou la mise à jour de F2787.

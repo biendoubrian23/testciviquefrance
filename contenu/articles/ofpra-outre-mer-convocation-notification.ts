@@ -14,6 +14,8 @@ import type { Article } from "@/contenu/articles";
  * (Mayotte) ; service-public F2232 (demande d'asile, page signalée « en cours
  * de mise à jour » après les décrets de 2026 sur le délai de recours devant
  * la CNDA : ce délai n'est donc pas écrit en chiffre ici).
+ * Mis à jour le 31/12/2026 : deux arrêtés du 30/12/2026 (JORF n° 0305 du
+ * 31/12, lus en entier, archive de la DILA) pour la Guyane au 01/01/2027.
  */
 const article: Article = {
   slug: "ofpra-outre-mer-convocation-notification",
@@ -22,7 +24,7 @@ const article: Article = {
   resume: "Décret n° 2026-1060, en vigueur le 21/11/2026 : comment l'OFPRA vous notifie sa décision outre-mer, et pourquoi il ne faut pas manquer sa convocation.",
   chapo: "Depuis le ==21 novembre 2026==, dans les cinq départements et régions d'outre-mer, l'OFPRA peut vous remettre sa décision en main propre lors d'une convocation. Si vous ne venez pas sans motif légitime, la décision est ==réputée notifiée à la date de la convocation==. C'est le décret n° 2026-1060 du 17 novembre 2026 : voici ce qui change, et ce que vous pouvez faire.",
   publieLe: "2026-11-21",
-  modifieLe: "2026-11-21",
+  modifieLe: "2026-12-31",
   minutes: 7,
   theme: "L'asile outre-mer : décret n° 2026-1060",
   motsCles: [
@@ -72,6 +74,12 @@ const article: Article = {
         ["Absence à cette convocation, sans motif légitime", "décision réputée notifiée à la date de la convocation (procédures rapides)", "même règle, dans les cinq territoires"],
       ],
       legende: "Source : décret n° 2026-1060, art. 1 à 5, et CESEDA, R. 591-1 à R. 591-12-1 (Légifrance), lus le 21/11/2026.",
+    },
+    {
+      type: "encadre",
+      titre: "En Guyane, deux nouveautés le 1er janvier 2027",
+      texte: "**La décision en ligne.** Le procédé électronique de l'OFPRA est mis en place en Guyane pour les demandes d'asile enregistrées à partir du ==1er janvier 2027== ([arrêté du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401003)).\n**Le dossier en main propre.** À partir de la même date, vous remettez vous-même le formulaire de demande d'asile à un agent de l'OFPRA ([second arrêté du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401016)).",
+      ton: "ambre",
     },
     {
       type: "h2",
@@ -184,6 +192,18 @@ const article: Article = {
     },
   ],
   sources: [
+    {
+      titre: "Arrêté du 30 décembre 2026 modifiant l'arrêté du 29 avril 2021 (procédé électronique de l'OFPRA en Guyane), JORF n° 0305 du 31 décembre 2026",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401003",
+      type: "officiel",
+      luLe: "2026-12-31",
+    },
+    {
+      titre: "Arrêté du 30 décembre 2026 modifiant l'arrêté du 9 juin 2026 (formulaire remis en mains propres en Guyane), JORF n° 0305 du 31 décembre 2026",
+      url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401016",
+      type: "officiel",
+      luLe: "2026-12-31",
+    },
     {
       titre: "Décret n° 2026-1060 du 17 novembre 2026 relatif aux échanges de l'OFPRA avec les demandeurs d'asile dans les collectivités régies par l'article 73 de la Constitution, JORF n° 0271 du 20 novembre 2026",
       url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055111384",

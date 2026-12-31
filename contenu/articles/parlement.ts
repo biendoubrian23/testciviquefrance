@@ -140,12 +140,12 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Un exemple en ce moment : la loi de financement de la sécurité sociale pour 2027. Elle a été adoptée définitivement le 18 décembre 2026. Le 21 décembre, au moins 60 députés et 60 sénateurs ont saisi le Conseil constitutionnel ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/plfss2027.html)). Elle n'est donc pas encore promulguée.",
+      texte: "Un exemple récent : la loi de financement de la sécurité sociale pour 2027. Elle a été adoptée définitivement le 18 décembre 2026. Le 21 décembre, des députés et des sénateurs ont saisi le Conseil constitutionnel. Il a jugé le 30 décembre, et la [loi](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939) est parue au Journal officiel le 31.",
     },
     {
       type: "encadre",
       titre: "Ce que cette loi change pour les étrangers",
-      texte: "Elle prévoit ==un an de résidence== avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Rien ne change aujourd'hui : il faut la décision du Conseil, puis un décret. Tout est expliqué sur notre page [allocations familiales et délai d'un an](/articles/allocations-familiales-etrangers-delai-un-an).",
+      texte: "Elle prévoit ==un an de résidence== avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Le délai ne s'applique pas encore : un décret doit fixer la date, au plus tard le 1er juillet 2027. Tout est expliqué sur notre page [allocations familiales et délai d'un an](/articles/allocations-familiales-etrangers-delai-un-an).",
       ton: "ambre",
     },
     {

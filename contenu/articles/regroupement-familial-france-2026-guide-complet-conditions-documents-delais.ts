@@ -231,7 +231,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Ces obligations viennent de la [fiche F11166](https://www.service-public.gouv.fr/particuliers/vosdroits/F11166). Avec le CIR, la formation civique est obligatoire : 4 sessions, 24 heures au total. Une formation de français est proposée si le niveau est sous A2 ([F17048](https://www.service-public.gouv.fr/particuliers/vosdroits/F17048)). Notre page sur le [contrat d'intégration républicaine](/articles/contrat-integration-republicaine-cir-2026-formation-civique) détaille son contenu.",
+      texte: "Ces obligations viennent de la [fiche F11166](https://www.service-public.gouv.fr/particuliers/vosdroits/F11166). Avec le CIR, la formation civique est obligatoire : 4 sessions, 24 heures au total. Une formation de français est proposée si le niveau est sous A2 ([F17048](https://www.service-public.gouv.fr/particuliers/vosdroits/F17048)). Notre page sur le [contrat d'intégration républicaine](/articles/contrat-integration-republicaine-cir-2026-formation-civique) détaille son contenu. Pour les aides, voyez [les papiers que la CAF demande pour un enfant](/articles/caf-enfant-ne-a-l-etranger).",
     },
     {
       type: "p",

@@ -125,7 +125,7 @@ const article: Article = {
       type: "liste",
       style: "alertes",
       items: [
-        "**L'entrée régulière des enfants** peut être demandée pour un enfant né à l'étranger, sauf si votre titre vous permet de travailler. À Mayotte, cette preuve est demandée dans tous les cas (F2787).",
+        "**L'entrée régulière des enfants** peut être demandée pour un enfant né à l'étranger, sauf si votre titre vous permet de travailler. Voyez [les papiers demandés par la CAF](/articles/caf-enfant-ne-a-l-etranger). À Mayotte, cette preuve est demandée dans tous les cas (F2787).",
         "**L'aide au logement** demande un titre de séjour valide. Depuis le 1er juillet 2026, un étudiant non européen n'y a droit que dans trois cas, par exemple s'il est boursier ([service-public, F1563](https://www.service-public.gouv.fr/particuliers/vosdroits/F1563)). Voir notre article sur [l'APL des étudiants étrangers](/articles/apl-etudiant-etranger).",
       ],
     },

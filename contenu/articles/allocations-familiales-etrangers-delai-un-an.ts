@@ -32,17 +32,21 @@ import type { Article } from "@/contenu/articles";
  * lecture) : sa rédaction est celle du texte n° 33 adopté par le Sénat le
  * 18/11/2026, lu en entier le 23/12. La numérotation de l'article dans la
  * loi promulguée peut changer.
+ * Mis à jour le 31/12/2026 : loi n° 2026-1331 du 30/12/2026 publiée au JORF
+ * n° 0305 du 31/12 (l'article 37 du projet devient l'article 64), décision
+ * n° 2026-918 DC du 30/12 (points 235 à 252), lues en entier dans l'archive de
+ * la DILA. Le un an attend toujours son décret (III de l'article 64).
  */
 const article: Article = {
   slug: "allocations-familiales-etrangers-delai-un-an",
-  titre: "Allocations familiales et APL : un an de résidence pour certains étrangers, la loi adoptée attend le Conseil constitutionnel",
+  titre: "Allocations familiales et APL : un an de résidence pour certains étrangers. La loi est publiée, à partir de quand s'applique-t-elle ?",
   titreSeo: "Allocations familiales étrangers : délai d'un an",
-  resume: "Le budget de la Sécu 2027 est adopté : un an de résidence avant certaines aides de la CAF. Le Conseil constitutionnel doit juger. Qui est concerné.",
-  chapo: "Le Parlement a adopté le 18 décembre 2026 le budget de la Sécurité sociale pour 2027. Son article 37 prévoit ==un an de résidence== en France avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. **Rien ne change aujourd'hui** : le Conseil constitutionnel a été saisi le 21 décembre. Et la règle ne s'appliquerait qu'à une date fixée par décret, au plus tard le 1er juillet 2027.",
+  resume: "La loi du 30 décembre 2026 prévoit un an de résidence avant certaines aides de la CAF. Elle attend un décret, au plus tard le 1er juillet 2027.",
+  chapo: "La loi est publiée depuis le 31 décembre 2026. Elle prévoit ==un an de résidence== en France avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Le Conseil constitutionnel a validé cette durée. **Mais elle ne s'applique pas encore** : un décret doit fixer la date, ==au plus tard le 1er juillet 2027==.",
   publieLe: "2026-11-18",
-  modifieLe: "2026-12-23",
+  modifieLe: "2026-12-31",
   minutes: 7,
-  theme: "Article 37 du PLFSS 2027 : la condition d'un an de résidence pour les prestations familiales des étrangers",
+  theme: "Article 64 de la loi de financement de la sécurité sociale pour 2027 : la condition d'un an de résidence pour les prestations familiales des étrangers",
   motsCles: [
     "allocations familiales étrangers",
     "prestations familiales étrangers",
@@ -50,7 +54,7 @@ const article: Article = {
     "délai de carence prestations familiales",
     "allocation familiale étranger 1 an",
     "plfss 2027 étrangers",
-    "article 37 plfss 2027",
+    "article 64 loi de financement de la sécurité sociale 2027",
     "caf étranger titre de séjour",
   ],
   rubrique: "actualites",
@@ -67,41 +71,40 @@ const article: Article = {
   blocs: [
     {
       type: "h2",
-      texte: "Qu'est-ce que le Parlement a adopté ?",
+      texte: "Que dit la loi du 30 décembre 2026 ?",
     },
     {
       type: "p",
-      texte: "Chaque automne, le Parlement examine le budget de la Sécurité sociale pour l'année suivante. Son nom officiel est la loi de financement de la sécurité sociale. Celle pour 2027 a été ==adoptée définitivement le 18 décembre 2026== par l'Assemblée nationale ([dossier législatif du Sénat](https://www.senat.fr/dossier-legislatif/plfss2027.html), lu le 23/12/2026).",
+      texte: "Chaque année, une loi fixe le budget de la Sécurité sociale : c'est la loi de financement de la sécurité sociale. Celle pour 2027 est parue au Journal officiel, le journal des lois, le ==31 décembre 2026==. Son [article 64](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055400420) crée une condition nouvelle. Dans le projet, c'était l'article 37.",
     },
     {
       type: "p",
-      texte: "Son ==article 37== crée une condition nouvelle. Pour toucher la plupart des prestations familiales, certains étrangers devront résider en France ==depuis au moins un an==. Les prestations familiales sont les aides versées par la CAF (la caisse d'allocations familiales) pour les enfants et le logement. Cet article n'a plus changé depuis le vote du Sénat du 18 novembre ([texte n° 33](https://www.senat.fr/leg/tas26-033.html)).",
+      texte: "Pour toucher la plupart des prestations familiales, certains étrangers devront résider en France ==depuis au moins un an==. Les prestations familiales sont les aides versées par la CAF (la caisse d'allocations familiales) pour les enfants et le logement.",
     },
     {
       type: "frise",
       titre: "Le parcours du texte",
       dates: [
-        { date: "1er octobre 2026", texte: "Le gouvernement dépose le projet à l'Assemblée nationale." },
-        { date: "17 et 18 novembre 2026", texte: "Le Sénat vote l'article 37, puis l'ensemble du texte." },
-        { date: "26 novembre 2026", texte: "Députés et sénateurs ne trouvent pas de texte commun." },
         { date: "18 décembre 2026", texte: "Adoption définitive par l'Assemblée nationale." },
-        { date: "21 décembre 2026", texte: "Le Conseil constitutionnel est saisi.", fort: true },
-        { date: "1er juillet 2027 au plus tard", texte: "Entrée en vigueur, à une date fixée par décret, si l'article est validé." },
+        { date: "30 décembre 2026", texte: "Le Conseil constitutionnel valide la durée d'un an. Le Président signe la loi." },
+        { date: "31 décembre 2026", texte: "Publication au Journal officiel.", fort: true },
+        { date: "Date à venir", texte: "Un décret (un texte du gouvernement) fixe le premier jour du délai d'un an." },
+        { date: "1er juillet 2027", texte: "Date limite : la règle s'applique au plus tard ce jour-là." },
       ],
     },
     {
       type: "encadre",
-      titre: "Ce qui change aujourd'hui : rien",
-      texte: "Une loi adoptée ne s'applique pas tout de suite. Le Conseil constitutionnel doit d'abord juger si elle respecte la Constitution. Puis elle est publiée au Journal officiel. Et l'article 37 ne s'appliquera qu'à une date fixée par décret (un texte du gouvernement), ==au plus tard le 1er juillet 2027==. D'ici là, la CAF applique les règles actuelles.",
+      titre: "Le délai d'un an ne s'applique pas encore",
+      texte: "La loi vise les droits ouverts ==à partir d'une date fixée par décret==, et au plus tard le 1er juillet 2027. Au 31 décembre 2026, ce décret n'est pas paru. D'ici là, la CAF ne peut pas vous opposer un an de résidence pour ces aides.\nUne autre partie de l'article s'applique dès le 1er janvier 2027 : les [papiers demandés pour les enfants](/articles/caf-enfant-ne-a-l-etranger).",
       ton: "bleu",
     },
     {
       type: "h2",
-      texte: "Quelles aides seraient concernées ?",
+      texte: "Quelles aides sont concernées ?",
     },
     {
       type: "p",
-      texte: "La loi range neuf aides parmi les prestations familiales (article L. 511-1 du code de la sécurité sociale, cité par le [rapport du Sénat](https://www.senat.fr/rap/l26-144-2/l26-144-2_mono.html)). Le texte de l'article 37 en garde trois hors de la nouvelle condition ([texte n° 33](https://www.senat.fr/leg/tas26-033.html)).",
+      texte: "La loi range neuf aides parmi les prestations familiales (article L. 511-1 du code de la sécurité sociale, cité par le [rapport du Sénat](https://www.senat.fr/rap/l26-144-2/l26-144-2_mono.html)). L'[article 64](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055400420) en garde trois hors de la nouvelle condition.",
     },
     {
       type: "tableau",
@@ -124,19 +127,19 @@ const article: Article = {
     },
     {
       type: "h2",
-      texte: "Qui serait concerné, et qui ne le serait pas ?",
+      texte: "Qui est concerné, et qui ne l'est pas ?",
     },
     {
       type: "p",
-      texte: "La condition viserait les étrangers qui ne sont ni européens, ni d'un pays de l'Espace économique européen, ni suisses. Mais le texte prévoit de larges exceptions.",
+      texte: "La condition vise les étrangers qui ne sont ni européens, ni d'un pays de l'Espace économique européen, ni suisses. Mais la loi prévoit de larges exceptions.",
     },
     {
       type: "liste",
       style: "coches",
       items: [
-        "**Les réfugiés**, les bénéficiaires de la **protection subsidiaire** et les **apatrides** ne seraient pas concernés. La protection subsidiaire protège une personne menacée dans son pays. Un apatride est une personne qu'aucun pays ne reconnaît comme son citoyen.",
+        "**Les réfugiés**, les bénéficiaires de la **protection subsidiaire** et les **apatrides** ne sont pas concernés. La protection subsidiaire protège une personne menacée dans son pays. Un apatride est une personne qu'aucun pays ne reconnaît comme son citoyen.",
         "**Les étrangers qui ont droit à l'égalité de traitement** avec les Français, par le droit de l'Union européenne ou par un accord international, non plus. La France a signé 39 conventions bilatérales de sécurité sociale, selon le rapport du Sénat.",
-        "**Les titulaires d'une carte de résident** et **d'un titre qui permet de travailler** ne seraient pas concernés, selon l'exposé des motifs du gouvernement ([projet de loi n° 3211](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi)).",
+        "**Les titulaires d'une carte de résident** et **d'un titre qui permet de travailler** ne sont pas concernés, selon l'exposé des motifs du gouvernement ([projet de loi n° 3211](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi)).",
       ],
     },
     {
@@ -147,8 +150,8 @@ const article: Article = {
       type: "liste",
       style: "alertes",
       items: [
-        "Le texte vise les droits ==ouverts à partir== de la date d'entrée en vigueur. Les règles de passage pour les droits déjà ouverts seraient à lire dans le décret.",
-        "L'article 37 change aussi les papiers à fournir pour les enfants. Seuls les étrangers dont le titre ne permet pas de travailler devraient encore prouver la naissance en France ou l'entrée par le regroupement familial.",
+        "La loi vise les droits ==ouverts à partir== de la date du décret. Pour les droits déjà ouverts avant, lisez le décret quand il paraîtra.",
+        "L'article 64 change aussi, dès le 1er janvier 2027, [les papiers à fournir pour les enfants](/articles/caf-enfant-ne-a-l-etranger). Seuls les parents dont le titre ne permet pas de travailler doivent encore donner une preuve.",
         "À Mayotte, l'article modifie aussi l'ordonnance du 22 juillet 2026 sur la sécurité sociale de Mayotte. Pour une question précise, adressez-vous à la caisse de sécurité sociale de Mayotte.",
       ],
     },
@@ -158,7 +161,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Aujourd'hui, un étranger en situation régulière n'a ==aucune durée de résidence minimale== à justifier pour les prestations familiales. Il doit avoir un titre de séjour (la carte qui autorise à vivre en France) et habiter en France de façon stable. Il doit aussi prouver la situation de ses enfants, par exemple leur naissance en France ou leur entrée par le [regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais) (article L. 512-2 du code de la sécurité sociale, résumé par le rapport du Sénat).",
+      texte: "Aujourd'hui, un étranger en situation régulière n'a ==aucune durée de résidence minimale== à justifier pour les prestations familiales. Il doit avoir un titre de séjour (la carte qui autorise à vivre en France) et habiter en France de façon stable. Si ce titre ne permet pas de travailler, il doit aussi prouver la situation de ses enfants, par exemple leur entrée par le [regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais) (article L. 512-2 du code de la sécurité sociale).",
     },
     {
       type: "p",
@@ -188,23 +191,27 @@ const article: Article = {
     },
     {
       type: "h2",
-      texte: "Et maintenant, quelles étapes ?",
+      texte: "Qu'a décidé le Conseil constitutionnel ?",
     },
     {
       type: "p",
-      texte: "Le 21 décembre 2026, au moins 60 députés et 60 sénateurs ont saisi le Conseil constitutionnel, selon le dossier législatif du Sénat. Le Conseil a ==un mois== pour juger, et la loi ne peut pas être promulguée avant sa décision ([Constitution, article 61](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)). Il peut valider l'article 37, le censurer, ou le valider sous réserves.",
+      texte: "Des députés et des sénateurs avaient saisi le Conseil. Il a répondu le 30 décembre 2026 ([décision n° 2026-918 DC](https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm), points 235 à 252). Pour lui, la loi peut demander aux étrangers une durée de résidence, si cette durée n'est pas excessive. Il juge que le critère d'un an « n'est pas manifestement inapproprié au but poursuivi » (point 246).",
     },
     {
       type: "p",
-      texte: "Pour comprendre ce parcours, lisez nos pages sur le [Parlement](/articles/parlement) et le [Conseil constitutionnel](/articles/conseil-constitutionnel). Nous mettrons cette page à jour le jour de la décision.",
+      texte: "Il a posé une condition, appelée réserve, sur un autre point : les enfants dont le parent n'a pas le droit de travailler (point 251). Pour comprendre ce parcours, lisez nos pages sur le [Parlement](/articles/parlement) et le [Conseil constitutionnel](/articles/conseil-constitutionnel).",
+    },
+    {
+      type: "h2",
+      texte: "Que faire maintenant ?",
     },
     {
       type: "liste",
       style: "numeros",
       items: [
-        "Pour la durée de résidence, rien ne change encore. Seule la [liste des titres acceptés par la CAF](/articles/caf-titre-de-sejour-documents-acceptes) change, le 30 décembre 2026.",
+        "Pour la durée de résidence, rien ne change encore. Mais la [liste des titres acceptés par la CAF](/articles/caf-titre-de-sejour-documents-acceptes) a changé le 30 décembre 2026.",
         "Gardez vos papiers à jour, et surtout votre titre de séjour : un titre expiré coupe déjà les droits aujourd'hui. Pensez au [délai de 90 jours](/articles/delai-reponse-prefecture-titre-de-sejour-90-jours) de la préfecture pour un renouvellement.",
-        "Surveillez la date du décret : la règle ne s'appliquera qu'aux droits ouverts à partir de cette date.",
+        "Gardez une preuve de votre date d'arrivée, et surveillez la date du décret : la règle ne s'appliquera qu'aux droits ouverts à partir de cette date.",
       ],
     },
     {
@@ -214,29 +221,41 @@ const article: Article = {
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Le Parlement a adopté le 18 décembre 2026 ==un an de résidence== avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Réfugiés, apatrides, titulaires d'une carte de résident ou d'un titre qui permet de travailler ne seraient pas concernés. Le Conseil constitutionnel doit d'abord juger, et la règle ne viserait que les droits ouverts à une date fixée par décret, ==au plus tard le 1er juillet 2027==.",
+      texte: "La loi du 30 décembre 2026 prévoit ==un an de résidence== avant la plupart des prestations familiales et l'APL, pour une partie des étrangers non européens. Réfugiés, protégés subsidiaires et apatrides en sont exclus. Les titulaires d'une carte de résident ou d'un titre qui permet de travailler aussi, selon le gouvernement. La règle attend un décret, ==au plus tard le 1er juillet 2027==.",
       ton: "vert",
     },
   ],
   faq: [
     {
       question: "Les étrangers ont-ils droit aux allocations familiales ?",
-      reponse: "Oui, aujourd'hui, un étranger en situation régulière qui vit en France de façon stable peut toucher les prestations familiales, sans durée minimale de résidence. Il doit avoir un titre de séjour valable et prouver la situation de ses enfants. La loi de financement de la sécurité sociale pour 2027, adoptée le 18 décembre 2026, ajouterait un an de résidence pour certains.",
+      reponse: "Oui, aujourd'hui, un étranger en situation régulière qui vit en France de façon stable peut toucher les prestations familiales, sans durée minimale de résidence. Il doit avoir un titre de séjour valable. La loi du 30 décembre 2026 ajoute un an de résidence pour certains, à une date qu'un décret doit fixer, au plus tard le 1er juillet 2027.",
     },
     {
-      question: "Quand le délai d'un an s'appliquerait-il ?",
-      reponse: "Pas avant la décision du Conseil constitutionnel, saisi le 21 décembre 2026, et la publication de la loi. Le texte prévoit ensuite une date fixée par décret, au plus tard le 1er juillet 2027, pour les droits ouverts à partir de cette date. Aujourd'hui, la CAF applique les règles actuelles.",
+      question: "Quand le délai d'un an s'applique-t-il ?",
+      reponse: "Pas encore au 31 décembre 2026. La loi est publiée, mais elle renvoie à une date fixée par décret, au plus tard le 1er juillet 2027. Le délai d'un an vaudra pour les droits ouverts à partir de cette date. D'ici là, aucune durée de résidence n'est demandée.",
     },
     {
       question: "L'APL est-elle concernée par le délai de carence ?",
-      reponse: "Oui, selon le texte adopté par le Parlement. L'aide personnelle au logement fait partie des prestations familiales du code de la sécurité sociale. Seules trois aides resteraient hors de la condition : l'allocation d'éducation de l'enfant handicapé, l'allocation journalière de présence parentale et l'allocation versée en cas de décès d'un enfant.",
+      reponse: "Oui, selon l'article 64 de la loi. L'aide personnelle au logement fait partie des prestations familiales du code de la sécurité sociale. Seules trois aides restent hors de la condition : l'allocation d'éducation de l'enfant handicapé, l'allocation journalière de présence parentale et l'allocation versée en cas de décès d'un enfant.",
     },
     {
-      question: "Les titulaires d'une carte de résident seraient-ils concernés ?",
-      reponse: "Non, selon l'exposé des motifs du gouvernement : la condition ne viserait pas les titulaires d'une carte de résident, ni ceux dont le titre permet de travailler. Les réfugiés, les bénéficiaires de la protection subsidiaire et les apatrides seraient aussi exclus. Pour un cas personnel, interrogez votre CAF ou une association.",
+      question: "Les titulaires d'une carte de résident sont-ils concernés ?",
+      reponse: "Non, selon l'exposé des motifs du gouvernement : la condition ne vise pas les titulaires d'une carte de résident, ni ceux dont le titre permet de travailler. Les réfugiés, les bénéficiaires de la protection subsidiaire et les apatrides sont exclus par la loi elle-même. Pour un cas personnel, interrogez votre CAF ou une association.",
     },
   ],
   sources: [
+    {
+      titre: "Journal officiel du 31/12/2026 : loi n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027, article 64",
+      url: "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055400420",
+      type: "officiel",
+      luLe: "2026-12-31",
+    },
+    {
+      titre: "Conseil constitutionnel : décision n° 2026-918 DC du 30 décembre 2026 (points 235 à 252)",
+      url: "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm",
+      type: "officiel",
+      luLe: "2026-12-31",
+    },
     {
       titre: "Sénat : dossier législatif du projet de loi de financement de la sécurité sociale pour 2027 (adoption définitive le 18/12/2026, saisine du Conseil constitutionnel le 21/12/2026)",
       url: "https://www.senat.fr/dossier-legislatif/plfss2027.html",

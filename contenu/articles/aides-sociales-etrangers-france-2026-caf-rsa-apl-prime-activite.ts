@@ -155,7 +155,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La liste des titres acceptés change le 30 décembre 2026 : voyez [les papiers que la CAF accepte](/articles/caf-titre-de-sejour-documents-acceptes). À Mayotte, la preuve de l'entrée régulière des enfants est toujours demandée. Si vos enfants sont arrivés par le regroupement familial, la procédure qui permet à votre famille de vous rejoindre, lisez notre [guide du regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais).",
+      texte: "La liste des titres acceptés change le 30 décembre 2026 : voyez [les papiers que la CAF accepte](/articles/caf-titre-de-sejour-documents-acceptes). Pour un enfant né à l'étranger, voyez [quand la CAF peut demander une preuve](/articles/caf-enfant-ne-a-l-etranger). À Mayotte, elle est toujours demandée. Si vos enfants sont arrivés par le regroupement familial, la procédure qui permet à votre famille de vous rejoindre, lisez notre [guide du regroupement familial](/articles/regroupement-familial-france-2026-guide-complet-conditions-documents-delais).",
     },
     {
       type: "p",
