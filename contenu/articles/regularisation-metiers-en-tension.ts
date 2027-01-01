@@ -15,12 +15,12 @@ import type { Article } from "@/contenu/articles";
  */
 const article: Article = {
   slug: "regularisation-metiers-en-tension",
-  titre: "Métiers en tension : la régularisation spéciale s'arrête le 31 décembre 2026. Quelle voie reste ouverte après ?",
+  titre: "Métiers en tension : la régularisation spéciale a pris fin le 31 décembre 2026. Quelle voie reste ouverte ?",
   titreSeo: "Métiers en tension : que faire après fin 2026 ?",
-  resume: "La régularisation par un métier en tension (CESEDA L. 435-4) s'applique jusqu'au 31 décembre 2026. Ce qui reste possible en 2027, et le dossier à préparer.",
-  chapo: "La régularisation spéciale des métiers en tension s'applique ==jusqu'au 31 décembre 2026==. Au 30 décembre 2026, aucun texte publié ne la prolonge. Ensuite, une voie reste ouverte pour travailler avec des papiers : la régularisation « cas général », décidée au cas par cas par la préfecture.",
+  resume: "La régularisation par un métier en tension (CESEDA L. 435-4) a pris fin le 31 décembre 2026. Ce qui reste possible en 2027, et le dossier à préparer.",
+  chapo: "La régularisation spéciale des métiers en tension ==a pris fin le 31 décembre 2026==. Au 1er janvier 2027, aucun texte publié ne la prolonge. Une voie reste ouverte pour travailler avec des papiers : la régularisation « cas général », décidée au cas par cas par la préfecture.",
   publieLe: "2026-10-21",
-  modifieLe: "2026-12-30",
+  modifieLe: "2027-01-01",
   minutes: 8,
   theme: "régularisation métiers en tension",
   motsCles: [
@@ -61,16 +61,16 @@ const article: Article = {
     {
       type: "encadre",
       titre: "La date à retenir",
-      texte: "Légifrance l'écrit sous l'article L. 435-4 : ces règles sont « applicables ==jusqu'au 31 décembre 2026== ». Service-public le dit aussi ([fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Nous avons relu les deux le 30 décembre 2026.",
+      texte: "Légifrance l'écrit sous l'article L. 435-4 : ces règles sont « applicables ==jusqu'au 31 décembre 2026== ». Service-public écrit que le dispositif « a pris fin au 31 décembre 2026 » ([fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Nous avons relu les deux le 1er janvier 2027.",
       ton: "ambre",
     },
     {
       type: "h2",
-      texte: "Que se passe-t-il après le 31 décembre 2026 ?",
+      texte: "Que se passe-t-il depuis le 31 décembre 2026 ?",
     },
     {
       type: "p",
-      texte: "Les personnes qui travaillent dans un métier en tension devront demander leur régularisation par la voie générale, l'article L. 435-1 du CESEDA. C'est ce qu'explique [un rapport du Sénat](https://www.senat.fr/rap/l26-117/l26-117_mono.html) du 28 octobre 2026. Voici la différence :",
+      texte: "Les personnes qui travaillent dans un métier en tension doivent maintenant demander leur régularisation par la voie générale, l'article L. 435-1 du CESEDA. C'est ce qu'explique [un rapport du Sénat](https://www.senat.fr/rap/l26-117/l26-117_mono.html) du 28 octobre 2026. Voici la différence :",
     },
     {
       type: "comparaison",
@@ -241,11 +241,11 @@ const article: Article = {
   faq: [
     {
       question: "Est-ce que les métiers en tension vont s'arrêter ?",
-      reponse: "La régularisation par un métier en tension (article L. 435-4 du CESEDA) s'applique jusqu'au 31 décembre 2026, selon Légifrance et service-public. Au 30 décembre 2026, aucun texte publié ne la prolonge. La liste des métiers en tension, elle, continue de servir pour les autorisations de travail demandées par les employeurs.",
+      reponse: "La régularisation par un métier en tension (article L. 435-4 du CESEDA) a pris fin le 31 décembre 2026, selon Légifrance et service-public. Au 1er janvier 2027, aucun texte publié ne la prolonge. La liste des métiers en tension, elle, continue de servir pour les autorisations de travail demandées par les employeurs.",
     },
     {
       question: "Comment se faire régulariser par le travail ?",
-      reponse: "Il faut déposer un dossier à la préfecture de votre lieu de résidence. Dans le cas général, la préfecture peut demander 7 ans de présence en France. La voie des métiers en tension demandait 3 ans de présence et 12 mois de travail sur 24 : elle s'applique jusqu'au 31 décembre 2026.",
+      reponse: "Il faut déposer un dossier à la préfecture de votre lieu de résidence. Dans le cas général, la préfecture peut demander 7 ans de présence en France. La voie des métiers en tension demandait 3 ans de présence et 12 mois de travail sur 24 : elle a pris fin le 31 décembre 2026.",
     },
     {
       question: "Quelle est la liste des métiers en tension en 2026 ?",
@@ -279,7 +279,7 @@ const article: Article = {
       titre: "Légifrance : CESEDA, article L. 435-4 (applicable jusqu'au 31 décembre 2026)",
       url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049044146",
       type: "officiel",
-      luLe: "2026-12-30",
+      luLe: "2027-01-01",
     },
     {
       titre: "Légifrance : arrêté du 21 mai 2025 fixant la liste des métiers et zones géographiques caractérisés par des difficultés de recrutement",
@@ -291,7 +291,7 @@ const article: Article = {
       titre: "Service-public : qu'est-ce que la régularisation d'un étranger par le travail ? (F16053)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16053",
       type: "officiel",
-      luLe: "2026-12-30",
+      luLe: "2027-01-01",
     },
     {
       titre: "Service-public : titres de séjour, augmentation des taxes à compter du 1er mai 2026 (A18881)",

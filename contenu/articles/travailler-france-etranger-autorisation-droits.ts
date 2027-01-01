@@ -169,7 +169,7 @@ const article: Article = {
     },
     {
       type: "h2",
-      texte: "Métiers en tension : ce qui existe jusqu'au 31 décembre 2026",
+      texte: "Métiers en tension : ce qui a pris fin le 31 décembre 2026",
       id: "metiers-en-tension",
     },
     {
@@ -178,7 +178,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La loi prévoit aussi une régularisation pour les personnes sans titre qui travaillent dans ces métiers. Elle s'applique **jusqu'au 31 décembre 2026** ; [voici ce qui reste possible après](/articles/regularisation-metiers-en-tension) ([service-public, fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Il faut notamment :",
+      texte: "La loi prévoyait aussi une régularisation pour les personnes sans titre qui travaillent dans ces métiers. Elle **a pris fin le 31 décembre 2026** ; [voici ce qui reste possible](/articles/regularisation-metiers-en-tension) ([service-public, fiche F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Il fallait notamment :",
     },
     {
       type: "liste",
@@ -191,7 +191,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Dans ce cas, vous faites vous-même la demande d'autorisation, sans votre employeur. Avec un CDI, vous recevez une carte « salarié » d'un an. Ce n'est pas un droit automatique : la préfecture décide au cas par cas. Notre article sur le [travail sans papiers](/articles/travailler-sans-papiers-france-2026-risques-regularisation) détaille cette voie.",
+      texte: "Il reste la voie générale : la préfecture décide au cas par cas, et ce n'est pas un droit automatique. Notre article sur le [travail sans papiers](/articles/travailler-sans-papiers-france-2026-risques-regularisation) explique cette voie et les droits du salarié.",
     },
     {
       type: "h2",

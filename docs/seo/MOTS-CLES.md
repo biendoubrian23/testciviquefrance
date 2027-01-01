@@ -914,7 +914,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Les autres questions des listes CSP et CR sur les institutions : Premier ministre, durée des mandats, partis politiques | qui nomme le premier ministre ; durée mandat sénateur ; partis politiques examen civique | à mesurer | Listes relues le 26/12 (« Système institutionnel et politique ») ; fiches « Démocratie et droit de vote » (7 fiches) et « Organisation de la République française » sur formation-civique |
 | Loi de 1905 (questions de la liste CSP et CR sur l'année du vote de la loi) | loi 1905 | 1 k à 10 k (15/12) | Recoupe `laicite-definition` : vérifier d'abord si une section suffit |
 | Naturalisation déposée avant 2026 : examen civique ou B2 réclamé | naturalisation dossier avant 2026 examen civique | à mesurer | Blog d'avocat (24/12) ; à vérifier sur le décret n° 2025-648 (dispositions transitoires) avant d'écrire |
-| Réécritures courtes : surveiller la longue traîne | - | - | `oqtf-etudiant-…` (3 200 mots ramenés à 500) : 338 impressions avant, 38 après sur 28 jours, position tenue. Relire les autres pages coupées de plus de 80 % |
+| ~~Réécritures courtes : surveiller la longue traîne~~ (annulé le 01/01/2027 : 309 impressions, et non 38) | - | - | `oqtf-etudiant-…` (3 200 mots ramenés à 500) : 338 impressions avant, 38 après sur 28 jours, position tenue. Relire les autres pages coupées de plus de 80 % |
 
 ## Vu le 27/12/2026 (Planificateur et veille)
 
@@ -950,7 +950,7 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Titre de séjour salarié : les documents à fournir | titre de séjour salarié documents à fournir | à mesurer | Suggestion Google nouvelle |
 | Les questions de l'examen tapées mot pour mot | « lors d'une élection, le suffrage est toujours universel, égal et… » | à mesurer | `suffrage-universel` : 3 762 impressions en 4 jours, 1 clic. Ne pas retoucher la page avant le 02/01 |
 
-**À revérifier en premier** : `travailler-sans-papiers-france-2026-risques-regularisation`. Corrigée le 30/12 sur l'amende, les 12 mois, le délai de départ et l'échéance, mais le reste est sans source : « 10 ans de résidence » sous L. 423-23, taxes « 58 € à 580 € », délais de la DREETS, parts par secteur, liste des métiers. À réécrire en entier (le 05/01 au plus tard).
+**Fait le 01/01/2027** (réécrite en entier, liste « à revérifier en premier » vide) : ~~`travailler-sans-papiers-france-2026-risques-regularisation`~~. Corrigée le 30/12 sur l'amende, les 12 mois, le délai de départ et l'échéance, mais le reste est sans source : « 10 ans de résidence » sous L. 423-23, taxes « 58 € à 580 € », délais de la DREETS, parts par secteur, liste des métiers. À réécrire en entier (le 05/01 au plus tard).
 
 **Page à relire à date fixe** : `regularisation-metiers-en-tension` dès qu'un texte paraît au Journal officiel sur L. 435-4 ou ses suites.
 ## Vu le 31/12/2026 (Journal officiel et veille, sans Planificateur : règle de moins de 72 h)
@@ -962,3 +962,13 @@ Rappel : vérifier que chaque fonction citée existe réellement sur la platefor
 | Prestations familiales à Mayotte en 2027 | caf mayotte allocations ; complément familial mayotte | à mesurer | Décret n° 2026-1352 du 29/12/2026, pas encore étudié : lire les textes de Mayotte avant d'écrire |
 
 **Pages à relire à date fixe** : `allocations-familiales-etrangers-delai-un-an` et `caf-enfant-ne-a-l-etranger` dès que paraît le décret qui fixe la date du délai d'un an (au plus tard le 01/07/2027), une consigne de la Cnaf sur la réserve du point 251, ou la mise à jour de F2787.
+## Vu le 01/01/2027 (Journal officiel et veille, sans Planificateur : règle de moins de 72 h)
+
+| Sujet | Requêtes | Volume | Remarque |
+|---|---|---|---|
+| ~~Inscription à France Travail par l'OFII~~ → `inscription-france-travail-etranger-ofii` (01/01) | inscription france travail étranger ; quel titre de séjour pour s'inscrire à france travail ; inscription france travail récépissé | à mesurer | Arrêté du 11/12/2026, décret n° 2026-1120. Les trois requêtes sont des suggestions Google |
+| Travailleur sans papiers : dénonciation | travailleur sans papiers denonciation | à mesurer | Suggestion Google. Aucune source officielle lue : non traité dans la page |
+| Compte ANEF | compte anef | à mesurer | 745 impressions, position 10,3, 1 clic : page existante à optimiser |
+| Prix de l'examen civique | examen civique prix | à mesurer | Suggestion nouvelle |
+
+**Page à relire à date fixe** : `inscription-france-travail-etranger-ofii` dès que l'OFII, France Travail ou la fiche F17048 décrivent la démarche, et au plus tard le 01/02/2027. Mayotte reste candidat.

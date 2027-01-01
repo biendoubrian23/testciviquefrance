@@ -100,7 +100,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Vous êtes aussi dispensé si vous avez fait au moins 3 années d'études secondaires dans un établissement français, ou au moins 1 année d'études supérieures en France. Sans CIR à l'arrivée, vous pouvez demander à le signer, auprès de la direction de l'OFII de votre lieu de résidence.",
+      texte: "Vous êtes aussi dispensé si vous avez fait au moins 3 années d'études secondaires dans un établissement français, ou au moins 1 année d'études supérieures en France. Sans CIR à l'arrivée, vous pouvez demander à le signer, auprès de la direction de l'OFII de votre lieu de résidence. Depuis le 1er janvier 2027, l'OFII peut aussi [transmettre votre demande d'inscription à France Travail](/articles/inscription-france-travail-etranger-ofii).",
     },
     {
       type: "h2",

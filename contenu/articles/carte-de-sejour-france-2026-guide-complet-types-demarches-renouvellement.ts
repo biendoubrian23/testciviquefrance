@@ -251,7 +251,7 @@ const article: Article = {
       items: [
         "**L'examen civique et le niveau de français** (article 20) : en vigueur depuis le 1er janvier 2026, pour une première carte pluriannuelle ou de résident.",
         "**Le contrat d'engagement au respect des principes de la République** (article 46) : sans signature, aucun titre n'est délivré. Un manquement peut faire refuser un renouvellement.",
-        "**Les métiers en tension** : la voie spéciale s'applique jusqu'au 31 décembre 2026 ([que faire après](/articles/regularisation-metiers-en-tension)). Il faut 3 ans de séjour et 12 mois de travail sur 24 dans un métier en tension ([F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Le préfet reste libre de sa décision.",
+        "**Les métiers en tension** : la voie spéciale a pris fin le 31 décembre 2026 ([que faire maintenant](/articles/regularisation-metiers-en-tension)). Il fallait 3 ans de séjour et 12 mois de travail sur 24 dans un métier en tension ([F16053](https://www.service-public.gouv.fr/particuliers/vosdroits/F16053)). Le préfet reste libre de sa décision.",
       ],
     },
     {

@@ -74,7 +74,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "L'inscription à France Travail (ex-Pôle emploi) est **obligatoire** pour percevoir l'ARE et recommandée pour votre titre de séjour (preuve de recherche active d'emploi).",
+      texte: "L'inscription à France Travail (ex-Pôle emploi) est **obligatoire** pour percevoir l'ARE et recommandée pour votre titre de séjour (preuve de recherche active d'emploi). Après la signature du contrat d'intégration, [l'OFII peut aussi transmettre votre demande](/articles/inscription-france-travail-etranger-ofii) depuis le 1er janvier 2027.",
     },
     { type: "h3", texte: "Procédure d'inscription :" },
     {

@@ -100,7 +100,7 @@ const article: Article = {
       type: "liste",
       style: "numeros",
       items: [
-        "**Garder un caractère exceptionnel.** Quand la loi prévoit une voie précise pour votre situation, le préfet doit la privilégier. Pour le travail, il doit utiliser d'abord la voie des métiers en tension (article L. 435-4).",
+        "**Garder un caractère exceptionnel.** Quand la loi prévoit une voie précise pour votre situation, le préfet doit la privilégier. Pour le travail, il devait utiliser d'abord la voie des métiers en tension (article L. 435-4), jusqu'au 31 décembre 2026.",
         "**Regarder l'intégration.** Une présence en France d'==au moins 7 ans== est « l'un des indices d'intégration pertinent ». Un diplôme français ou une certification de langue délivrée par un organisme agréé doit être apprécié favorablement. Une demande sans le contrat d'engagement à respecter les principes de la République est incomplète.",
         "**Protéger l'ordre public.** Une personne qui menace l'ordre public, ou qui vit en situation de polygamie en France, est exclue. Une OQTF (obligation de quitter le territoire français) non exécutée peut justifier un refus, surtout si elle date de moins de 3 ans.",
       ],
@@ -123,7 +123,7 @@ const article: Article = {
       lignes: [
         ["Victime de traite des êtres humains", "L. 425-1 et L. 425-4"],
         ["Victime de violences conjugales", "L. 425-6 et L. 425-7"],
-        ["Travail dans un métier en tension", "L. 435-4 (jusqu'au 31 décembre 2026)"],
+        ["Travail dans un métier en tension", "L. 435-4 (fini depuis le 31 décembre 2026)"],
         ["Liens personnels et familiaux en France", "L. 423-23"],
         ["Accueil par un organisme d'accueil communautaire et d'activités solidaires", "L. 435-2"],
         ["Jeune confié à l'aide sociale à l'enfance entre 16 et 18 ans", "L. 435-3"],
@@ -132,7 +132,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour le travail, lisez notre article sur [la régularisation par les métiers en tension](/articles/regularisation-metiers-en-tension). Il faut 12 mois de travail sur les 24 derniers mois et 3 ans de présence. Cette règle s'applique jusqu'au 31 décembre 2026 : notre article explique ce qui reste possible après. Pour une maladie grave, lisez notre page sur [le titre de séjour pour soins](/articles/titre-sejour-etranger-malade-raisons-sante-2026).",
+      texte: "Pour le travail, lisez notre article sur [la régularisation par les métiers en tension](/articles/regularisation-metiers-en-tension). Il fallait 12 mois de travail sur les 24 derniers mois et 3 ans de présence. Cette règle a pris fin le 31 décembre 2026 : notre article explique ce qui reste possible après. Pour une maladie grave, lisez notre page sur [le titre de séjour pour soins](/articles/titre-sejour-etranger-malade-raisons-sante-2026).",
     },
     {
       type: "h2",
@@ -194,7 +194,7 @@ const article: Article = {
     },
     {
       question: "Combien d'années pour être régularisé en France ?",
-      reponse: "Aucun texte ne fixe une durée qui donne droit à un titre. La circulaire du 23 janvier 2025 fait d'une présence d'au moins 7 ans un indice d'intégration. Pour un métier en tension, la loi demande 3 ans de présence. Au-delà de 10 ans, un refus envisagé passe d'abord par la commission du titre de séjour.",
+      reponse: "Aucun texte ne fixe une durée qui donne droit à un titre. La circulaire du 23 janvier 2025 fait d'une présence d'au moins 7 ans un indice d'intégration. Pour un métier en tension, la loi demandait 3 ans de présence, jusqu'au 31 décembre 2026. Au-delà de 10 ans, un refus envisagé passe d'abord par la commission du titre de séjour.",
     },
     {
       question: "Comment se faire régulariser en France ?",

@@ -307,7 +307,7 @@ const article: Article = {
         "L'échange de permis étranger peut être bloqué pendant la période de récépissé",
       ],
     },
-    { type: "p", texte: "**Inscription à France Travail :**" },
+    { type: "p", texte: "**Inscription à France Travail** ([les titres acceptés](/articles/inscription-france-travail-etranger-ofii)) :" },
     {
       type: "liste",
       style: "puces",
