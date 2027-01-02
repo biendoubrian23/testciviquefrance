@@ -136,11 +136,11 @@ const article: Article = {
         ["Durée", "5 ans de séjour régulier et sans interruption en France."],
         ["Titres qui comptent", "Le VLS-TS, les cartes visiteur, vie privée et familiale (avec des exceptions), salarié, entrepreneur, talent, et la carte de résident."],
         ["Absences", "6 mois de suite au plus, et 10 mois au total sur les 5 ans."],
-        ["Ressources", "Stables et régulières, au moins égales au Smic : 1 867,02 € bruts par mois. Les aides comme les APL ou le RSA ne comptent pas."],
+        ["Ressources", "Stables et régulières, au moins égales au Smic : 1 897,35 € bruts par mois. Les aides comme les APL ou le RSA ne comptent pas."],
         ["Assurance maladie", "Obligatoire."],
         ["Intégration", "B1, examen civique, engagement à respecter les principes de la République, avis du maire de votre commune."],
       ],
-      legende: "Source : service-public, fiche F17359, vérifiée le 1er juin 2026, lue le 22/11/2026.",
+      legende: "Source : service-public, fiche F17359, vérifiée le 1er décembre 2026, lue le 02/01/2027.",
     },
     {
       type: "p",

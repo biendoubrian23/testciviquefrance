@@ -60,7 +60,7 @@ const article: Article = {
     { type: "h2", texte: "Qu'est-ce que le regroupement familial ?", id: "definition" },
     {
       type: "p",
-      texte: "Le regroupement familial, c'est la démarche qui permet à une personne étrangère installée en France de faire venir sa famille proche. Les règles sont dans le CESEDA (le code qui fixe le droit des étrangers en France), aux articles L434-1 et suivants. Service-public les résume dans sa [fiche F11166](https://www.service-public.gouv.fr/particuliers/vosdroits/F11166), vérifiée le 1er juin 2026.",
+      texte: "Le regroupement familial, c'est la démarche qui permet à une personne étrangère installée en France de faire venir sa famille proche. Les règles sont dans le CESEDA (le code qui fixe le droit des étrangers en France), aux articles L434-1 et suivants. Service-public les résume dans sa [fiche F11166](https://www.service-public.gouv.fr/particuliers/vosdroits/F11166), vérifiée le 1er décembre 2026.",
     },
     {
       type: "p",
@@ -131,11 +131,11 @@ const article: Article = {
       type: "tableau",
       entetes: ["Taille de la famille", "Moyenne mensuelle minimum sur 12 mois"],
       lignes: [
-        ["2 ou 3 personnes", "1 867,02 € brut (le Smic)"],
-        ["4 ou 5 personnes", "2 053,72 € brut (le Smic plus un dixième)"],
-        ["6 personnes ou plus", "2 240,42 € brut (le Smic plus un cinquième)"],
+        ["2 ou 3 personnes", "1 897,35 € brut (le Smic)"],
+        ["4 ou 5 personnes", "2 087,09 € brut (le Smic plus un dixième)"],
+        ["6 personnes ou plus", "2 276,82 € brut (le Smic plus un cinquième)"],
       ],
-      legende: "Source : service-public, fiche F11166 vérifiée le 1er juin 2026, lue le 20/10/2026. Les montants suivent le Smic et peuvent changer.",
+      legende: "Source : service-public, fiche F11166 vérifiée le 1er décembre 2026, lue le 02/01/2027. Les montants suivent le Smic et peuvent changer.",
     },
     {
       type: "liste",
@@ -250,7 +250,7 @@ const article: Article = {
   faq: [
     {
       question: "Quel salaire pour le regroupement familial en 2026 ?",
-      reponse: "Pour 2 ou 3 personnes, la moyenne de vos revenus sur 12 mois doit atteindre le Smic brut, soit 1 867,02 € par mois selon service-public. Il faut 2 053,72 € pour 4 ou 5 personnes, et 2 240,42 € à partir de 6. Les prestations familiales et le RSA ne comptent pas.",
+      reponse: "Pour 2 ou 3 personnes, la moyenne de vos revenus sur 12 mois doit atteindre le Smic brut, soit 1 897,35 € par mois selon service-public. Il faut 2 087,09 € pour 4 ou 5 personnes, et 2 276,82 € à partir de 6. Les prestations familiales et le RSA ne comptent pas.",
     },
     {
       question: "Combien de temps dure la procédure de regroupement familial ?",
@@ -270,7 +270,7 @@ const article: Article = {
       titre: "Service-public : regroupement familial (F11166)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166",
       type: "officiel",
-      description: "Conditions de séjour, ressources, logement, procédure, délai et recours. Vérifiée le 1er juin 2026.",
+      description: "Conditions de séjour, ressources, logement, procédure, délai et recours. Vérifiée le 1er décembre 2026.",
       luLe: "2026-10-20",
     },
     {

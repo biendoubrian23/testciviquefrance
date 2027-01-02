@@ -161,7 +161,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "C'est le Conseil constitutionnel, installé au Palais-Royal à Paris. Il vérifie qu'une loi respecte la Constitution, et il compte neuf membres nommés pour neuf ans. Pour aller plus loin, lisez nos pages sur la [séparation des pouvoirs](/articles/separation-des-pouvoirs), les [institutions françaises](/articles/institutions-francaises-president-assemblee-senat) et [la Révolution française](/articles/revolution-francaise).",
+      texte: "C'est le Conseil constitutionnel, installé au Palais-Royal à Paris. Il vérifie qu'une loi respecte la Constitution, et il compte neuf membres nommés pour neuf ans. Pour aller plus loin, lisez nos pages sur [le président de la République](/articles/president-de-la-republique), la [séparation des pouvoirs](/articles/separation-des-pouvoirs), les [institutions françaises](/articles/institutions-francaises-president-assemblee-senat) et [la Révolution française](/articles/revolution-francaise).",
     },
     {
       type: "encadre",

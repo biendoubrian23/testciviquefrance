@@ -150,7 +150,7 @@ const article: Article = {
       items: [
         "**Où ?** À la préfecture ou à la sous-préfecture de votre domicile, dans les 2 mois avant la fin de votre carte « étudiant ».",
         "**Combien ?** 150 € en timbres fiscaux. Elle vaut ==1 an== et ne se renouvelle pas.",
-        "**Pour quoi faire ?** Chercher un emploi ou créer une entreprise. Vous pouvez travailler sans la limite des 964 heures, sans autorisation de travail, si l'emploi est lié à vos études et payé plus de 2 800,53 € brut par mois.",
+        "**Pour quoi faire ?** Chercher un emploi ou créer une entreprise. Vous pouvez travailler sans la limite des 964 heures, sans autorisation de travail, si l'emploi est lié à vos études et payé plus de 2 846,02 € brut par mois.",
       ],
     },
     {

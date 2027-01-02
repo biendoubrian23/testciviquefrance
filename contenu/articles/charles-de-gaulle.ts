@@ -212,7 +212,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "L'appel du 18 juin se comprend mieux avec notre page sur la [Seconde Guerre mondiale](/articles/seconde-guerre-mondiale). Les dates de 1958 sont détaillées dans [la Constitution de 1958](/articles/constitution-1958). Pour le rôle du président aujourd'hui, lisez notre guide des [institutions françaises](/articles/institutions-francaises-president-assemblee-senat) et notre page sur [le Parlement](/articles/parlement).",
+      texte: "L'appel du 18 juin se comprend mieux avec notre page sur la [Seconde Guerre mondiale](/articles/seconde-guerre-mondiale). Les dates de 1958 sont détaillées dans [la Constitution de 1958](/articles/constitution-1958). Pour [le rôle du président aujourd'hui](/articles/president-de-la-republique), lisez notre page dédiée, notre guide des [institutions françaises](/articles/institutions-francaises-president-assemblee-senat) et notre page sur [le Parlement](/articles/parlement).",
     },
   ],
   faq: [

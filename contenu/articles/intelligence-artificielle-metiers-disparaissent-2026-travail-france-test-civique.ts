@@ -121,7 +121,7 @@ const article: Article = {
       items: [
         "Le **CDI** (contrat à durée indéterminée) est la norme en France",
         "Le **CDD** (contrat à durée déterminée) est l'exception, encadré par la loi",
-        "Le **SMIC** (salaire minimum) est garanti par l'État, en 2026, il est d'environ **1 400 € net/mois**",
+        "Le **SMIC** (salaire minimum) est garanti par l'État, il est de **1 501,94 € net par mois** à temps plein au 1er janvier 2027 ([F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300))",
         "Le **Code du travail** protège les salariés (durée légale : **35 heures/semaine**)",
       ],
     },

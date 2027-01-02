@@ -12,18 +12,25 @@ import type { Article } from "@/contenu/articles";
  * 13/08/2026), F34240 (13/08/2026), F34779 (01/10/2025), F1367 (03/03/2026).
  * Non écrit faute de source officielle : la date du décret de convocation (pas
  * encore publié), un nombre de personnes naturalisées non inscrites.
+ * Corrigé le 02/01/2027 : le 23/12/2026, l'élection a été avancée d'une
+ * semaine (11 et 25 avril au lieu des 18 avril et 2 mai). La date limite
+ * passe du 12 au 5 mars, et du 8 au 1er avril pour les cas particuliers.
+ * Lu le 02/01/2027 : F34240 et F1939 (vérifiées le 23/12/2026), F34778,
+ * info.gouv.fr « Présidentielle : comment voter ? ». À relire à la parution
+ * du décret de convocation (au plus tard début février 2027).
  */
 const article: Article = {
   slug: "inscription-listes-electorales-naturalise",
-  titre: "Naturalisation : êtes-vous bien inscrit pour voter à la présidentielle de 2027 ?",
-  titreSeo: "Liste électorale 2027 après une naturalisation",
-  resume: "Nationalité française acquise : inscription automatique ou non, comment vérifier, et les dates limites pour voter en avril 2027 (12 mars, 8 avril).",
-  chapo: "Si vous avez acquis la nationalité française ==depuis 2019==, vous êtes en principe inscrit automatiquement sur la liste électorale de votre commune. Avant 2019, c'est à vous de le demander. Pour voter au premier tour de la présidentielle, le ==18 avril 2027==, la date limite d'inscription est le ==12 mars 2027==, sauf cas particuliers.",
+  titre: "Présidentielle avancée au 11 avril 2027 : votre nom est-il sur la liste électorale ?",
+  titreSeo: "Inscription liste électorale 2027 : date limite",
+  resume: "L'élection présidentielle est avancée au 11 avril 2027. Date limite d'inscription : le 5 mars. Comment vérifier, s'inscrire, et voter après une naturalisation.",
+  chapo: "Pour voter à la présidentielle, inscrivez-vous ==au plus tard le 5 mars 2027==. Le premier tour est avancé au ==11 avril 2027== : les dates annoncées l'été dernier ont changé le 23 décembre. Si votre nationalité française date de 2019 ou après, l'inscription est en principe automatique. Avant 2019, c'est à vous de la demander.",
   publieLe: "2026-11-14",
-  modifieLe: "2026-11-14",
+  modifieLe: "2027-01-02",
   minutes: 7,
   theme: "Inscription sur les listes électorales après une naturalisation, avant la présidentielle 2027",
   motsCles: [
+    "inscription liste électorale",
     "inscription liste électorale 2027",
     "liste électorale naturalisé",
     "inscription liste électorale après naturalisation",
@@ -50,21 +57,21 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La liste électorale, c'est la liste des personnes qui peuvent voter dans une commune. Pour voter, il faut y être inscrit. Le Gouvernement a annoncé les dates de l'élection présidentielle au Conseil des ministres du 1er juillet 2026 ([info.gouv.fr, page mise à jour le 9 novembre 2026](https://www.info.gouv.fr/actualite/election-presidentielle-2027)).",
+      texte: "La liste électorale, c'est la liste des personnes qui peuvent voter dans une commune. Il faut y être inscrit pour voter. Attention, le calendrier a changé : le premier tour n'est plus le 18 avril, et la date limite d'inscription n'est plus le 12 mars ([info.gouv.fr](https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote)). Voici les bonnes dates :",
     },
     {
-      type: "tableau",
-      entetes: ["Étape", "Date"],
-      lignes: [
-        ["Date limite d'inscription, cas général", "Vendredi 12 mars 2027"],
-        ["Date limite pour les cas particuliers (dont une nationalité acquise récemment)", "Jeudi 8 avril 2027"],
-        ["Premier tour", "Dimanche 18 avril 2027"],
-        ["Second tour", "Dimanche 2 mai 2027"],
+      type: "frise",
+      titre: "Le calendrier à jour",
+      dates: [
+        { date: "5 mars 2027", texte: "Date limite d'inscription, cas général.", fort: true },
+        { date: "1er avril 2027", texte: "Date limite pour les cas particuliers, dont une nationalité acquise après le 5 mars." },
+        { date: "11 avril 2027", texte: "Premier tour.", fort: true },
+        { date: "25 avril 2027", texte: "Second tour." },
       ],
     },
     {
       type: "p",
-      texte: "Le décret de convocation des électeurs, le texte officiel qui lance l'élection, n'est pas encore publié. Il doit l'être au plus tard début février 2027, selon la même page du Gouvernement. Les dates ci-dessus sont celles annoncées par le Gouvernement à ce jour.",
+      texte: "Ces dates viennent de service-public ([F34240](https://www.service-public.gouv.fr/particuliers/vosdroits/F34240) et [F1939](https://www.service-public.gouv.fr/particuliers/vosdroits/F1939)), à jour du 23 décembre 2026. Le décret de convocation, le texte officiel qui lance l'élection, n'est pas encore publié. Il est attendu au plus tard début février 2027.",
     },
     {
       type: "h2",
@@ -89,12 +96,12 @@ const article: Article = {
     {
       type: "encadre",
       titre: "À retenir",
-      texte: "Inscrit d'office ne veut pas dire inscrit à la bonne adresse. Si vous avez déménagé depuis votre naturalisation, vous êtes peut-être encore inscrit dans votre ancienne commune. ==Vérifiez avant le 12 mars 2027.==",
+      texte: "Une inscription automatique ne se fait pas toujours à la bonne adresse. Après un déménagement, votre nom est peut-être encore sur la liste de votre ancienne commune. ==Vérifiez avant le 5 mars 2027.==",
       ton: "ambre",
     },
     {
       type: "h2",
-      texte: "Comment vérifier votre inscription en deux minutes ?",
+      texte: "Comment vérifier votre inscription sur la liste électorale ?",
     },
     {
       type: "p",
@@ -110,7 +117,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Vous pouvez demander votre inscription toute l'année, de trois façons, jusqu'au ==6e vendredi avant le premier tour==, soit le 12 mars 2027 ([service-public, F34240](https://www.service-public.gouv.fr/particuliers/vosdroits/F34240)) :",
+      texte: "Vous pouvez demander votre inscription toute l'année, de trois façons, jusqu'au ==6e vendredi avant le premier tour==, soit le 5 mars 2027 ([service-public, F34240](https://www.service-public.gouv.fr/particuliers/vosdroits/F34240)) :",
     },
     {
       type: "liste",
@@ -118,7 +125,7 @@ const article: Article = {
       items: [
         "**En ligne**, avec le service [Demande d'inscription en ligne sur les listes électorales](https://www.service-public.gouv.fr/particuliers/vosdroits/R16396). Vous joignez un scan de votre justificatif d'identité et d'un justificatif de domicile de moins de 3 mois.",
         "**À la mairie**, avec les mêmes papiers et le formulaire [cerfa n° 12669](https://www.service-public.gouv.fr/particuliers/vosdroits/R16024). Un cerfa, c'est un formulaire officiel numéroté. Une autre personne peut y aller pour vous, avec un pouvoir écrit et signé.",
-        "**Par courrier**, adressé à la mairie : votre courrier doit y ==arriver== au plus tard le 12 mars 2027, pas seulement être posté.",
+        "**Par courrier**, adressé à la mairie : votre courrier doit y ==arriver== au plus tard le 5 mars 2027, pas seulement être posté.",
       ],
     },
     {
@@ -135,11 +142,11 @@ const article: Article = {
     },
     {
       type: "h2",
-      texte: "Nationalité acquise après le 12 mars 2027 : pouvez-vous encore voter ?",
+      texte: "Nationalité acquise après le 5 mars 2027 : pouvez-vous encore voter ?",
     },
     {
       type: "p",
-      texte: "Oui, si vous faites vite. Prenons le cas où vous apprenez votre décret après le 12 mars 2027. Vous pouvez alors vous inscrire jusqu'au ==10e jour avant le premier tour==, soit le 8 avril 2027. La même règle vaut pour une déclaration enregistrée après cette date ([F34240](https://www.service-public.gouv.fr/particuliers/vosdroits/F34240)).",
+      texte: "Oui, si vous faites vite. Prenons le cas où vous apprenez votre décret après le 5 mars 2027. Vous pouvez alors vous inscrire jusqu'au ==10e jour avant le premier tour==, soit le 1er avril 2027. La même règle vaut pour une déclaration enregistrée après cette date ([F34240](https://www.service-public.gouv.fr/particuliers/vosdroits/F34240)).",
     },
     {
       type: "liste",
@@ -147,7 +154,7 @@ const article: Article = {
       items: [
         "Dans ce cas, l'inscription **en ligne n'est pas possible** : seulement à la mairie ou par courrier.",
         "Ajoutez un **justificatif récent d'acquisition de la nationalité**, en plus des papiers habituels.",
-        "Votre courrier doit arriver à la mairie au plus tard le 8 avril 2027.",
+        "Votre courrier doit arriver à la mairie au plus tard le 1er avril 2027.",
       ],
     },
     {
@@ -156,7 +163,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Dans sept territoires d'outre-mer, on vote ==la veille==, à cause du décalage horaire : les samedis 17 avril et 1er mai 2027. Ce sont la Guadeloupe, la Martinique, la Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et la Polynésie française ([info.gouv.fr](https://www.info.gouv.fr/actualite/election-presidentielle-2027)).",
+      texte: "Dans sept territoires d'outre-mer, on vote ==la veille==, à cause du décalage horaire : les samedis 10 et 24 avril 2027. Ce sont la Guadeloupe, la Martinique, la Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et la Polynésie française ([F1939](https://www.service-public.gouv.fr/particuliers/vosdroits/F1939)).",
     },
     {
       type: "p",
@@ -198,7 +205,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Un proche prépare sa naturalisation ? Il ou elle devra passer l'examen civique. Notre article sur [l'examen civique pour la naturalisation](/articles/examen-civique-naturalisation) explique le niveau demandé. Le [simulateur d'éligibilité](/eligibilite-examen-civique) dit en une minute si l'examen s'applique. Des enfants mineurs deviennent français avec leurs parents : lisez notre article sur [la naturalisation des enfants mineurs](/articles/naturalisation-enfant-mineur-france-2026-effet-collectif-declaration). À 18 ans, ils voteront à leur tour.",
+      texte: "Un proche prépare sa naturalisation ? Il ou elle devra passer l'examen civique. Notre article sur [l'examen civique pour la naturalisation](/articles/examen-civique-naturalisation) explique le niveau demandé. Le [simulateur d'éligibilité](/eligibilite-examen-civique) dit en une minute si l'examen s'applique. Des enfants mineurs deviennent français avec leurs parents : lisez notre article sur [la naturalisation des enfants mineurs](/articles/naturalisation-enfant-mineur-france-2026-effet-collectif-declaration). À 18 ans, ils voteront à leur tour. Et pour savoir ce que fait la personne élue, lisez [le rôle du président de la République](/articles/president-de-la-republique).",
     },
   ],
   faq: [
@@ -208,7 +215,7 @@ const article: Article = {
     },
     {
       question: "Quelle est la date limite pour s'inscrire sur les listes électorales pour 2027 ?",
-      reponse: "Pour la présidentielle de 2027, la date limite est le vendredi 12 mars 2027, selon le Gouvernement. Certaines personnes peuvent s'inscrire jusqu'au 8 avril 2027, notamment celles qui ont acquis la nationalité française après le 12 mars. Dans ce cas, l'inscription se fait à la mairie ou par courrier, pas en ligne.",
+      reponse: "Pour la présidentielle de 2027, la date limite est le vendredi 5 mars 2027, selon service-public. Certaines personnes peuvent s'inscrire jusqu'au 1er avril 2027, notamment celles qui ont acquis la nationalité française après le 5 mars. Dans ce cas, l'inscription se fait à la mairie ou par courrier, pas en ligne.",
     },
     {
       question: "Comment savoir si je suis inscrit sur les listes électorales ?",
@@ -221,34 +228,40 @@ const article: Article = {
   ],
   sources: [
     {
-      titre: "info.gouv.fr : « Élection présidentielle 2027 : dates, calendrier et démarches » (publiée le 08/09/2026, modifiée le 09/11/2026)",
-      url: "https://www.info.gouv.fr/actualite/election-presidentielle-2027",
+      titre: "Service-public : quelles sont les dates des prochaines élections ? (F1939, vérifiée le 23/12/2026)",
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939",
       type: "officiel",
-      luLe: "2026-11-14",
+      luLe: "2027-01-02",
+    },
+    {
+      titre: "info.gouv.fr : Présidentielle, comment voter ? (dates modifiées le 23/12/2026)",
+      url: "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
+      type: "officiel",
+      luLe: "2027-01-02",
     },
     {
       titre: "Service-public : inscription sur la liste électorale d'une personne devenue française (F34778, vérifiée le 13/08/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34778",
       type: "officiel",
-      luLe: "2026-11-14",
+      luLe: "2027-01-02",
     },
     {
-      titre: "Service-public : peut-on s'inscrire sur la liste électorale et voter la même année ? (F34240, vérifiée le 13/08/2026)",
+      titre: "Service-public : jusqu'à quelle date s'inscrire pour la présidentielle de 2027 ? (F34240, vérifiée le 23/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
       type: "officiel",
-      luLe: "2026-11-14",
+      luLe: "2027-01-02",
     },
     {
-      titre: "Service-public : justificatif d'identité pour l'inscription sur une liste électorale (F34779, vérifiée le 01/10/2025)",
+      titre: "Service-public : justificatif d'identité pour l'inscription sur une liste électorale (F34779, vérifiée le 04/12/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34779",
       type: "officiel",
-      luLe: "2026-11-14",
+      luLe: "2027-01-02",
     },
     {
       titre: "Service-public : inscription sur les listes électorales (F1367, vérifiée le 03/03/2026)",
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
       type: "officiel",
-      luLe: "2026-11-14",
+      luLe: "2027-01-02",
     },
   ],
 };

@@ -29,7 +29,7 @@ const article: Article = {
   chapo: "Le Parlement ==vote les lois== et contrôle le gouvernement. Il a deux assemblées : l'Assemblée nationale, avec 577 députés élus pour 5 ans, et le Sénat, avec 348 sénateurs élus pour 6 ans. Les listes officielles de l'examen civique posent 8 questions sur lui. Voici les réponses.",
   publieLe: "2026-12-23",
   modifieLe: "2026-12-23",
-  minutes: 4,
+  minutes: 6,
   theme: "Le Parlement français : rôle, Assemblée nationale et Sénat, vote de la loi, et les questions de la liste officielle de l'examen civique",
   motsCles: [
     "le parlement",
@@ -204,7 +204,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Le Parlement est l'un des trois pouvoirs : lisez notre page sur la [séparation des pouvoirs](/articles/separation-des-pouvoirs). Pour le contrôle des lois, voyez le [Conseil constitutionnel](/articles/conseil-constitutionnel). Notre guide des [institutions françaises](/articles/institutions-francaises-president-assemblee-senat) présente aussi le Président et le gouvernement.",
+      texte: "Le Parlement est l'un des trois pouvoirs : lisez notre page sur la [séparation des pouvoirs](/articles/separation-des-pouvoirs). Pour le contrôle des lois, voyez le [Conseil constitutionnel](/articles/conseil-constitutionnel). Notre guide des [institutions françaises](/articles/institutions-francaises-president-assemblee-senat) présente aussi le gouvernement, et une page explique [ce que peut faire le président](/articles/president-de-la-republique).",
     },
   ],
   faq: [

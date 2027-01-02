@@ -204,7 +204,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "La préfecture regarde alors si des candidats sont déjà disponibles pour ce poste. Avec un master, elle ne le fait pas pour un métier en tension, ni pour un emploi lié à vos études payé au moins **2 800,53 € brut par mois**. Avec une licence, seule l'exception du métier en tension existe (F2229).",
+      texte: "La préfecture regarde alors si des candidats sont déjà disponibles pour ce poste. Avec un master, elle ne le fait pas pour un métier en tension, ni pour un emploi lié à vos études payé au moins **2 846,02 € brut par mois**. Avec une licence, seule l'exception du métier en tension existe (F2229).",
     },
     {
       type: "p",

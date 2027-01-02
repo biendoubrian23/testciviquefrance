@@ -254,7 +254,7 @@ const article: Article = {
       style: "puces",
       items: [
         "**Le droit au travail** est garanti par le Préambule de la Constitution de 1946",
-        "**Le SMIC** (Salaire Minimum Interprofessionnel de Croissance) fixe le salaire minimum légal, environ 1 400 € net en 2026",
+        "**Le SMIC** (Salaire Minimum Interprofessionnel de Croissance) fixe le salaire minimum légal, soit 1 501,94 € net par mois à temps plein au 1er janvier 2027 ([F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300))",
         "**Le Code du travail** protège tous les salariés (français et étrangers) : durée du travail (35h), congés payés (5 semaines), protection contre le licenciement abusif",
         "**France Travail** (ex-Pôle emploi) est le service public de l'emploi",
         "**Les cotisations sociales** financent le chômage, la retraite et la santé, c'est le principe de solidarité",

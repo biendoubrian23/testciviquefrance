@@ -604,3 +604,15 @@ Période : décembre 2025 à novembre 2026.
 | protection subsidiaire ; droit d'asile | 1 k à 10 k | Candidat déjà en banque |
 | autorisation provisoire de séjour | 1 k à 10 k | À vérifier : page dédiée ? |
 | changement d'adresse titre de séjour ; renouvellement titre de séjour étudiant | 1 k à 10 k (- 90 %) | En baisse |
+### 2027-01-02 : France, toutes les langues (décembre 2025 à novembre 2026)
+
+| Requête | Volume mensuel | Remarque |
+|---|---|---|
+| inscription liste électorale | 100 k à 1 M (+ 900 %) | Page corrigée ce jour |
+| élection présidentielle 2027 ; date élection présidentielle 2027 | 10 k à 100 k (+ 900 % sur un an) | Dates avancées le 23/12/2026 |
+| date limite inscription liste électorale 2027 | 10 à 100 | Même page |
+| président de la république | 1 k à 10 k | Article du jour |
+| rôle du président de la république ; pouvoirs du président de la république ; durée mandat président ; qui nomme le premier ministre | 100 à 1 k chacune | Article du jour |
+| napoléon bonaparte ; palais de l'élysée ; compte anef ; anef connexion | 10 k à 100 k | `compte-anef-creer` à optimiser |
+| liberté d'expression | 1 k à 10 k (- 90 % sur un an) | |
+| droit de grève | 100 à 1 k (+ 900 %) | Candidat |

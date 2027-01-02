@@ -207,7 +207,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Pour aller plus loin, lisez notre page sur [le Parlement](/articles/parlement). Celle sur [Charles de Gaulle](/articles/charles-de-gaulle) raconte la réforme de 1962. Et celle sur [l'égalité entre les femmes et les hommes](/articles/egalite-femmes-hommes) prolonge l'histoire du vote des femmes.",
+      texte: "Pour aller plus loin, lisez nos pages sur [le président de la République](/articles/president-de-la-republique) et [le Parlement](/articles/parlement). Celle sur [Charles de Gaulle](/articles/charles-de-gaulle) raconte la réforme de 1962. Et celle sur [l'égalité entre les femmes et les hommes](/articles/egalite-femmes-hommes) prolonge l'histoire du vote des femmes.",
     },
   ],
   faq: [

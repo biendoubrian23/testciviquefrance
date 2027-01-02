@@ -117,7 +117,7 @@ const article: Article = {
     },
     {
       type: "p",
-      texte: "Mais il ne vote pas les lois : c'est le Parlement. Il ne juge pas : ce sont les juges. Et c'est le Gouvernement qui « détermine et conduit la politique de la nation » (article 20). Il est dirigé par le Premier ministre, qui « assure l'exécution des lois » (article 21). Pour aller plus loin sur chacun de ces acteurs, lisez [notre guide des institutions françaises](/articles/institutions-francaises-president-assemblee-senat).",
+      texte: "Mais [le président](/articles/president-de-la-republique) ne vote pas les lois : c'est le Parlement. Il ne juge pas : ce sont les juges. Et c'est le Gouvernement qui « détermine et conduit la politique de la nation » (article 20). Il est dirigé par le Premier ministre, qui « assure l'exécution des lois » (article 21). Pour aller plus loin sur chacun de ces acteurs, lisez [notre guide des institutions françaises](/articles/institutions-francaises-president-assemblee-senat).",
     },
     {
       type: "liste",
